@@ -1,6 +1,6 @@
 {
-  "_note": "Free tier: only ElevenLabs premade voices work through the API. eleven_flash_v2_5 = 0.5 credit/char (whole game ≈ 7.4k of 10k).",
-  "model_id": "eleven_flash_v2_5",
+  "_note": "Free tier: only ElevenLabs premade voices work through the API (library voices return 402). eleven_multilingual_v2 = 1 credit/char, clearer Arabic than flash. Stories 23-26 (docs/006) are voiced with these; older stories keep their Habibi/Gemini voices.",
+  "model_id": "eleven_multilingual_v2",
   "voices": {
     "farmer": {
       "voice_id": "pqHfZKP75CvOlQylNhV4",
@@ -37,7 +37,7 @@
         "similarity_boost": 0.75,
         "speed": 1.0
       },
-      "post": "generated at speed 1.0, then atempo=0.75 when importing (tools/normalize_audio.py)"
+      "post": "rubberband=pitch=1.18:formant=shifted"
     },
     "hamdan": {
       "voice_id": "nPczCjzI2devNBz1zQrb",
@@ -49,8 +49,26 @@
       }
     },
     "narrator": {
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "name": "Daniel",
+      "settings": {
+        "stability": 0.6,
+        "similarity_boost": 0.75,
+        "speed": 0.95
+      }
+    },
+    "sheikh": {
       "voice_id": "JBFqnCBsd6RMkjVDRZzb",
       "name": "George",
+      "settings": {
+        "stability": 0.6,
+        "similarity_boost": 0.75,
+        "speed": 0.93
+      }
+    },
+    "aunt": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "name": "Sarah",
       "settings": {
         "stability": 0.55,
         "similarity_boost": 0.75,

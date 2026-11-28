@@ -36,7 +36,7 @@ for i, L in enumerate(todo):
     if not v.get('voice_id') or v['voice_id'].startswith('PUT_') or L['speaker'] in SKIP:
         continue                                                      # voice not chosen yet → keep the fallback TTS
     body = json.dumps({'text': L['text'].replace('ﷺ', 'صلى الله عليه وسلم'), 'model_id': cfg.get('model_id', 'eleven_multilingual_v2'),
-                       'language_code': 'ar', 'voice_settings': v.get('settings', {'stability': 0.5, 'similarity_boost': 0.75})}).encode()
+                       **({'language_code': 'ar'} if 'flash' in cfg.get('model_id', '') or 'turbo' in cfg.get('model_id', '') else {}), 'voice_settings': v.get('settings', {'stability': 0.5, 'similarity_boost': 0.75})}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}?output_format=mp3_44100_64",
                                  data=body, method='POST', headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
     for attempt in range(4):

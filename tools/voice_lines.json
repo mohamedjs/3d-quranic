@@ -3828,6 +3828,624 @@
 "text": "الحمد لله على نعمه! وسأرفق بكلّ مخلوقٍ صغيرٍ ولا أؤذيه أبدًا!"
 },
 {
+"id": "salih-and-the-camel/farmer-38e80d48c1",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "أهلًا يا بُنيّ! تعالَ نروِ لك قصة نبيّ الله صالح عليه السلام والناقة."
+},
+{
+"id": "salih-and-the-camel/farmer-53245d1802",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "نحفظ عهدنا مع الله، ونرفق بالحيوان ولا نؤذيه."
+},
+{
+"id": "salih-and-the-camel/farmer-a7a50ff352",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "أهلًا يا بُنيّ! هنا في هذا الطريق الرمليّ، تذكّرتُ أنا والعمّ حمدان قصةَ قومٍ قدماء اسمهم «ثمود»."
+},
+{
+"id": "salih-and-the-camel/hamdan-3a2d069d5c",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "هل سمعتَ عن قوم «ثمود» الذين نحتوا بيوتًا في الجبال؟"
+},
+{
+"id": "salih-and-the-camel/player-3676e88ea5",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!"
+},
+{
+"id": "salih-and-the-camel/hamdan-1fd514e4da",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "أحسنت يا بُنيّ! أنعم الله عليهم بالقصور والبيوت المنحوتة في الجبال، وأرسل إليهم نبيّه صالحًا عليه السلام."
+},
+{
+"id": "salih-and-the-camel/player-6d47acd13b",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "لا، أخبراني عنهم!"
+},
+{
+"id": "salih-and-the-camel/farmer-542bcc7ca6",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "أعطى الله ثمودَ قوّةً ونِعَمًا، فبنَوا قصورًا ونحتوا بيوتًا في الجبال، وأرسل الله إليهم نبيّه صالحًا عليه السلام."
+},
+{
+"id": "salih-and-the-camel/player-5fd973815a",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "إلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟"
+},
+{
+"id": "salih-and-the-camel/farmer-17f4c01a51",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "دعاهم بلطفٍ أن يعبدوا الله وحده، ويشكروا نِعَمه، ولا يُفسدوا في الأرض."
+},
+{
+"id": "salih-and-the-camel/hamdan-bd40755b6f",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "لكنّ أكثرهم كذّبوه وطلبوا آيةً، فأعطاهم الله آيةً واضحة: ناقةً عظيمةً من عند الله."
+},
+{
+"id": "salih-and-the-camel/player-fadb2c27bf",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "وماذا كان الاختبار في هذه الناقة؟"
+},
+{
+"id": "salih-and-the-camel/hamdan-013bfb5784",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "أخبرهم صالحٌ عليه السلام أنّ الماء قِسمةٌ بينهم وبينها: يومٌ تشرب فيه الناقة، ويومٌ يشربون هم فيه."
+},
+{
+"id": "salih-and-the-camel/farmer-e95d83c491",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "كما قال القرآن: «هذه ناقةٌ لها شِربٌ ولكم شِربُ يومٍ معلوم»، وحذّرهم: «ولا تمسّوها بسوء»."
+},
+{
+"id": "salih-and-the-camel/farmer-c45adcad9b",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "بماذا أمر صالحٌ عليه السلام قومه نحو الناقة؟"
+},
+{
+"id": "salih-and-the-camel/farmer-5e9473c072",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "تذكّر تحذير صالحٍ عليه السلام: «ولا تمسّوها بسوء»…"
+},
+{
+"id": "salih-and-the-camel/farmer-bb879cae36",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "أحسنت يا بُنيّ! أمرهم أن يتركوها تشرب في يومها ولا يمسّوها بسوء."
+},
+{
+"id": "salih-and-the-camel/player-8fe97a38a4",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "هل حفظ قومُ ثمودٍ هذا العهد؟"
+},
+{
+"id": "salih-and-the-camel/hamdan-818b1016bd",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "للأسف لا! كذّبوا نبيّهم وآذَوا الناقة، رغم تحذير صالحٍ عليه السلام: «ناقةَ الله وسُقياها»."
+},
+{
+"id": "salih-and-the-camel/farmer-50b0edb10f",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "فنزل عذابُ الله على المكذّبين بسبب ذنبهم، ونجّى الله صالحًا عليه السلام والذين آمنوا معه برحمته."
+},
+{
+"id": "salih-and-the-camel/farmer-8d3245e669",
+"enc": "salih-and-the-camel",
+"speaker": "farmer",
+"text": "تعالَ نسمع الآيات من سورة الشمس بصوت الشيخ."
+},
+{
+"id": "salih-and-the-camel/hamdan-bbb657fa04",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "كلّ مخلوقٍ حولنا أمانةٌ من الله؛ والرفق بالحيوان وطاعة الله طريقٌ للنجاة."
+},
+{
+"id": "salih-and-the-camel/hamdan-97856a8119",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "فماذا نتعلّم من قصة صالحٍ عليه السلام والناقة؟"
+},
+{
+"id": "salih-and-the-camel/hamdan-92e317d233",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "تذكّر لماذا حذّرهم صالحٌ عليه السلام ألّا يؤذوا الناقة…"
+},
+{
+"id": "salih-and-the-camel/hamdan-5c9170b6c4",
+"enc": "salih-and-the-camel",
+"speaker": "hamdan",
+"text": "ممتاز يا بُنيّ! حفظُ العهد مع الله والرحمة بالحيوان من أجمل الأخلاق."
+},
+{
+"id": "salih-and-the-camel/player-aea059b9a5",
+"enc": "salih-and-the-camel",
+"speaker": "player",
+"text": "سأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!"
+},
+{
+"id": "ayyub-the-patient/sheikh-6739c980fd",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "السلام عليكم يا بُنيّ! تعالَ نسمع قصة نبيّ الله أيّوب عليه السلام وصبره الجميل."
+},
+{
+"id": "ayyub-the-patient/sheikh-81f8c029d1",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "عند المرض أو التعب، نصبر وندعو الله، فهو أرحم الراحمين."
+},
+{
+"id": "ayyub-the-patient/sheikh-ff15696043",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "السلام عليكم يا بُنيّ! ما أجمل صوت الماء البارد هنا! تذكّرتُ أنا والجدّة آمنة قصةَ نبيّ الله أيّوب عليه السلام."
+},
+{
+"id": "ayyub-the-patient/amina-999d5cc127",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "حين نصاب بمرضٍ أو تعبٍ يا حبيبي، ماذا نفعل؟"
+},
+{
+"id": "ayyub-the-patient/player-486d61c87f",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "نصبر وندعو الله أن يشفينا!"
+},
+{
+"id": "ayyub-the-patient/amina-4282681e96",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "أحسنت يا حبيبي! وأنا سعيدةٌ بإجابتك. هكذا كان نبيّ الله أيّوب عليه السلام قدوةً في الصبر الجميل."
+},
+{
+"id": "ayyub-the-patient/player-6f42596199",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "نحزن كثيرًا ولا ندري ماذا نفعل"
+},
+{
+"id": "ayyub-the-patient/sheikh-ce36cb3a21",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "الحزن طبيعيّ يا بُنيّ، لكنّ المؤمن يصبر ويلجأ إلى الله بالدعاء، كما فعل نبيّ الله أيّوب عليه السلام."
+},
+{
+"id": "ayyub-the-patient/player-0ee535e06d",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "ما الابتلاء الذي مرّ به أيّوب عليه السلام؟"
+},
+{
+"id": "ayyub-the-patient/sheikh-cd6c1af2b2",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "ابتلى الله نبيّه أيّوب عليه السلام بالمرض الشديد وفقدان أهله زمنًا طويلًا، فصبر وشكر الله ولم ييأس أبدًا."
+},
+{
+"id": "ayyub-the-patient/amina-b8f1dc1e09",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "لم يشتكِ إلى الناس، بل توجّه بقلبه إلى الله ودعاه بأدبٍ ورجاء: «أنّي مسّني الضُرّ وأنت أرحم الراحمين»."
+},
+{
+"id": "ayyub-the-patient/player-4a8ab3ce01",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "وهل استجاب الله لدعاء أيّوب عليه السلام؟"
+},
+{
+"id": "ayyub-the-patient/sheikh-9ebe9f9130",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "نعم يا بُنيّ! استجاب الله له، وأمره أن يضرب الأرض برجله، فنبع له ماءٌ باردٌ صافٍ."
+},
+{
+"id": "ayyub-the-patient/amina-a898e1c704",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "قال الله له: «اركض برجلك هذا مُغتسلٌ باردٌ وشراب». فاغتسل وشرب، فشفاه الله وكشف عنه كلّ ضُرّ!"
+},
+{
+"id": "ayyub-the-patient/amina-3b0dfb55a4",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "بماذا دعا أيّوب عليه السلام ربَّه حين اشتدّ به المرض؟"
+},
+{
+"id": "ayyub-the-patient/amina-19fe064c7a",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "تذكّر الدعاء اللطيف الذي ذكر فيه رحمة الله…"
+},
+{
+"id": "ayyub-the-patient/amina-ccf50ede1b",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "أحسنت يا حبيبي! دعا الله بأدبٍ وثقةٍ برحمته."
+},
+{
+"id": "ayyub-the-patient/player-11d328aaac",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "وماذا أعطى الله أيّوب عليه السلام بعد شفائه؟"
+},
+{
+"id": "ayyub-the-patient/sheikh-257941ff9b",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "ردّ الله إليه أهله ومِثلَهم معهم، رحمةً من عنده وذكرى لكلّ صابرٍ عابد."
+},
+{
+"id": "ayyub-the-patient/amina-7b51b0821b",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "وأثنى الله عليه في القرآن أجمل ثناء فقال: «إنّا وجدناه صابرًا نِعم العبد». ما أعظم أجر الصابرين!"
+},
+{
+"id": "ayyub-the-patient/sheikh-8e443d6ddf",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "تعالَ نسمع الآيتين من سورة الأنبياء بصوت الشيخ."
+},
+{
+"id": "ayyub-the-patient/amina-69da2453ad",
+"enc": "ayyub-the-patient",
+"speaker": "amina",
+"text": "كلّما تعبتُ أو مرضتُ، تذكّرتُ دعاء أيّوب عليه السلام، فشعرتُ بالطمأنينة لأنّ الله أرحم الراحمين."
+},
+{
+"id": "ayyub-the-patient/sheikh-bd8c8658d6",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "فماذا نتعلّم من قصة أيّوب عليه السلام؟"
+},
+{
+"id": "ayyub-the-patient/sheikh-0d0cfa047f",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "تذكّر كيف مدح الله أيّوب عليه السلام: «إنّا وجدناه صابرًا»…"
+},
+{
+"id": "ayyub-the-patient/sheikh-b042f5295c",
+"enc": "ayyub-the-patient",
+"speaker": "sheikh",
+"text": "ممتاز يا بُنيّ! الصبر الجميل والدعاء يفتحان أبواب الرحمة والشفاء."
+},
+{
+"id": "ayyub-the-patient/player-40d68879b9",
+"enc": "ayyub-the-patient",
+"speaker": "player",
+"text": "إذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!"
+},
+{
+"id": "owners-of-the-garden/aunt-33b4568da7",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "أهلًا يا حبيبي! تعالَ تحت النخيل نسمع قصة «أصحاب الجنّة» من سورة القلم."
+},
+{
+"id": "owners-of-the-garden/aunt-457e691a59",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "قُل دائمًا «إن شاء الله»، وشارك الفقراء، وتُب إلى الله إذا أخطأت."
+},
+{
+"id": "owners-of-the-garden/aunt-ce69f8694a",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "أهلًا يا حبيبي! كنتُ أعتني ببستان الواحة مع الجدّ سالم، فتذكّرتُ قصةً عجيبةً في سورة «القلم»: قصة «أصحاب الجنّة»."
+},
+{
+"id": "owners-of-the-garden/farmer-95e68bd000",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "إذا نضج ثمرُ بستانٍ جميل يا بُنيّ، هل نفرح بمشاركته مع الفقراء؟"
+},
+{
+"id": "owners-of-the-garden/player-a5e6c2afca",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "نعم، المشاركة تُبارك في الرزق!"
+},
+{
+"id": "owners-of-the-garden/farmer-b036afe81f",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "أحسنت يا بُنيّ! أمّا أصحابُ الجنّة — أي البستان الكبير — ففكّروا بطريقةٍ مختلفةٍ تمامًا."
+},
+{
+"id": "owners-of-the-garden/player-b8db2c82fe",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "نعم! وما قصة أصحابِ الجنّة؟"
+},
+{
+"id": "owners-of-the-garden/aunt-04f9d524c7",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "اسمع يا صغيري ما حدث لبستانهم، وكيف تعلّموا درسًا لا يُنسى!"
+},
+{
+"id": "owners-of-the-garden/player-c615dc7bc1",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "ماذا أقسم أصحابُ الجنّة أن يفعلوا؟"
+},
+{
+"id": "owners-of-the-garden/aunt-45a71766b7",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "أقسموا أن يقطفوا كلّ ثمار بستانهم في الصباح الباكر، ونَسُوا أن يقولوا «إن شاء الله»؛ قال القرآن: «ولا يستثنون»."
+},
+{
+"id": "owners-of-the-garden/farmer-c32768c562",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "وتهامسوا في الطريق ألّا يُعطوا الفقراء شيئًا: «أن لا يدخلنّها اليوم عليكم مسكين»."
+},
+{
+"id": "owners-of-the-garden/player-8f3c99cf65",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "وماذا وجدوا حين وصلوا إلى البستان؟"
+},
+{
+"id": "owners-of-the-garden/farmer-4d04e6b17e",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "في الليل وهم نائمون، أرسل الله عليها بلاءً أحرقها، فأصبحت سوداءَ خاليةً من الثمر كالليل المظلم."
+},
+{
+"id": "owners-of-the-garden/aunt-cb1fcadeb2",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "فلمّا رأوه لم يعرفوه وقالوا: «إنّا لضالّون» — ظنّوا أنّهم أخطؤوا الطريق! ثم أدركوا أنّه بستانُهم وقد حُرموا ثمره."
+},
+{
+"id": "owners-of-the-garden/aunt-6cb668af6a",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "ما الخطآن الكبيران اللذان وقع فيهما أصحابُ الجنّة؟"
+},
+{
+"id": "owners-of-the-garden/aunt-b3732e2eac",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "تذكّر ما نسوا أن يقولوه، ومَن أرادوا أن يمنعوه من دخول البستان…"
+},
+{
+"id": "owners-of-the-garden/aunt-43ae52a8e9",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "أحسنت يا حبيبي! بخلوا على الفقراء ونَسُوا مشيئة الله."
+},
+{
+"id": "owners-of-the-garden/player-3f3f00b863",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "وماذا فعلوا بعدما عرفوا خطأهم؟"
+},
+{
+"id": "owners-of-the-garden/aunt-30af44c1b5",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "ذكّرهم أعقلُهم بذكر الله، فندموا واعترفوا بذنبهم وقالوا: «سبحان ربّنا إنّا كنّا ظالمين»."
+},
+{
+"id": "owners-of-the-garden/farmer-e1970d03f0",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "وتابوا إلى الله ورجَوا رحمته: «عسى ربّنا أن يُبدلنا خيرًا منها إنّا إلى ربّنا راغبون». فالله يحبّ التوّابين."
+},
+{
+"id": "owners-of-the-garden/aunt-86fafbb0fe",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "تعالَ نسمع الآيات من سورة القلم بصوت الشيخ."
+},
+{
+"id": "owners-of-the-garden/aunt-044267ceed",
+"enc": "owners-of-the-garden",
+"speaker": "aunt",
+"text": "أنا أحرص دائمًا في بستاني أن أقول «إن شاء الله»، وأُبقي للفقراء والمحتاجين نصيبًا من الثمر."
+},
+{
+"id": "owners-of-the-garden/farmer-48edc57776",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "فماذا نتعلّم من قصة أصحاب الجنّة؟"
+},
+{
+"id": "owners-of-the-garden/farmer-8b30f5ad55",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "تذكّر الخطأ الذي ندموا عليه، وكيف رجعوا إلى الله بعده…"
+},
+{
+"id": "owners-of-the-garden/farmer-8d1b556e09",
+"enc": "owners-of-the-garden",
+"speaker": "farmer",
+"text": "ممتاز يا بُنيّ! الكرم والتوكّل على الله والتوبة الصادقة تُبارك حياتنا."
+},
+{
+"id": "owners-of-the-garden/player-4179c7a696",
+"enc": "owners-of-the-garden",
+"speaker": "player",
+"text": "سأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-e1c0ec8db2",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "أهلًا يا بُنيّ! تعالَ أحكِ لك عن أجمل مضيفٍ في المدينة: أبي أيّوب الأنصاري رضي الله عنه."
+},
+{
+"id": "abu-ayyub-the-host/hamdan-0600b72440",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "أكرِم الضيف بابتسامةٍ وأدب، وشارِك ما عندك بحبّ."
+},
+{
+"id": "abu-ayyub-the-host/hamdan-9144240587",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "أهلًا يا بُنيّ! حين أسافر للتجارة، أُسعَد بمن يفتح بابه بابتسامة. واليوم نحكي عن أعظم ضيافةٍ في المدينة!"
+},
+{
+"id": "abu-ayyub-the-host/amina-7964d06461",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "عندما يزوركم ضيفٌ في البيت يا حبيبي، كيف تستقبله؟"
+},
+{
+"id": "abu-ayyub-the-host/player-3c417c0dd7",
+"enc": "abu-ayyub-the-host",
+"speaker": "player",
+"text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!"
+},
+{
+"id": "abu-ayyub-the-host/amina-6b224c4512",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "أحسنت يا حبيبي! وأنا فخورةٌ بك. هكذا رحّب الصحابيّ الجليل أبو أيّوب الأنصاري رضي الله عنه بالنبيّ ﷺ."
+},
+{
+"id": "abu-ayyub-the-host/player-b88481a0dc",
+"enc": "abu-ayyub-the-host",
+"speaker": "player",
+"text": "أقدّم له الطعام والماء بلطف!"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-9782653346",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "رائع يا بُنيّ! وهكذا أكرم أبو أيّوب الأنصاري رضي الله عنه النبيَّ ﷺ حين وصل إلى المدينة."
+},
+{
+"id": "abu-ayyub-the-host/player-2ebc3d97bf",
+"enc": "abu-ayyub-the-host",
+"speaker": "player",
+"text": "كيف استقبل أهلُ المدينة النبيَّ ﷺ عند وصوله؟"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-bfb929c98f",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "فرح أهلُ المدينة وخرجوا يستقبلون النبيّ ﷺ وأبا بكرٍ رضي الله عنه، وكان الجميع يتمنّى ضيافته."
+},
+{
+"id": "abu-ayyub-the-host/amina-a83d7dcba4",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "ونزل النبيّ ﷺ قرب بيت أبي أيّوب رضي الله عنه، فرحّب أبو أيّوب ببيته وبابه وأسرع يهيّئ لهم مكان الراحة."
+},
+{
+"id": "abu-ayyub-the-host/player-01d4574b17",
+"enc": "abu-ayyub-the-host",
+"speaker": "player",
+"text": "وكيف كان أدبُ أبي أيّوب مع النبيّ ﷺ في بيته؟"
+},
+{
+"id": "abu-ayyub-the-host/amina-5a9724cc15",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "كان البيت طابقين؛ فسكن النبيّ ﷺ في الطابق السفليّ، وأبو أيّوب رضي الله عنه في الطابق العلويّ."
+},
+{
+"id": "abu-ayyub-the-host/hamdan-9cfbb19668",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "وفي ليلةٍ، استيقظ أبو أيّوب وخجل أن يمشي فوق السقف الذي تحته رسولُ الله ﷺ، فابتعد إلى جانب الغرفة وبات فيه!"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-0988749356",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "لماذا ابتعد أبو أيّوب رضي الله عنه إلى جانب الغرفة في تلك الليلة؟"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-500e068a93",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "تذكّر أين كان النبيّ ﷺ يسكن، وأين كان أبو أيّوب…"
+},
+{
+"id": "abu-ayyub-the-host/hamdan-0be1138173",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "أحسنت يا بُنيّ! كان يحترم النبيّ ﷺ ويكرمه بقلبه كلّه."
+},
+{
+"id": "abu-ayyub-the-host/amina-4700f2c7ed",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "أخبر أبو أيّوب النبيَّ ﷺ بذلك، فقال النبيّ ﷺ إنّ الطابق السفليّ أرفقُ به، لكنّ أبا أيّوب أصرّ بأدبٍ ألّا يسكن فوقه."
+},
+{
+"id": "abu-ayyub-the-host/hamdan-357179a239",
+"enc": "abu-ayyub-the-host",
+"speaker": "hamdan",
+"text": "فانتقل النبيّ ﷺ إلى الأعلى وأبو أيّوب إلى الأسفل، وكان يُعدّ له الطعام بمحبّة. وهكذا تقاسم الأنصارُ بيوتَهم مع المهاجرين!"
+},
+{
+"id": "abu-ayyub-the-host/amina-d87759a1cc",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "وقد مدح الله الأنصار في القرآن لأنّهم «يحبّون من هاجر إليهم». تعالَ نسمع الآية بصوت الشيخ."
+},
+{
+"id": "abu-ayyub-the-host/amina-ab8a3bdf42",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "كلّما استقبلتُ ضيفًا في بيتي، تذكّرتُ كرم أبي أيّوب رضي الله عنه وأدبه الجميل."
+},
+{
+"id": "abu-ayyub-the-host/amina-5de4ec68c7",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "فماذا نتعلّم من قصة أبي أيّوب الأنصاري رضي الله عنه؟"
+},
+{
+"id": "abu-ayyub-the-host/amina-0a61ec46cd",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "تذكّر كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ ﷺ وأكرمه…"
+},
+{
+"id": "abu-ayyub-the-host/amina-3f14cb0a69",
+"enc": "abu-ayyub-the-host",
+"speaker": "amina",
+"text": "ممتاز يا حبيبي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن."
+},
+{
+"id": "abu-ayyub-the-host/player-c45ba0a369",
+"enc": "abu-ayyub-the-host",
+"speaker": "player",
+"text": "سأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!"
+},
+{
 "id": "narrator/narrator-1008b57a58",
 "enc": "narrator",
 "speaker": "narrator",
@@ -3970,5 +4588,29 @@
 "enc": "narrator",
 "speaker": "narrator",
 "text": "اذهب إلى الخالة سلمى والجدّة آمنة في بستان الواحة، شرق البحيرة بين النخيل."
+},
+{
+"id": "narrator/narrator-c4d807bb7b",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهب إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية."
+},
+{
+"id": "narrator/narrator-0962b2622b",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهب إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر."
+},
+{
+"id": "narrator/narrator-93da2da14a",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهب إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل."
+},
+{
+"id": "narrator/narrator-542dc3adb2",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "زُر العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت."
 }
 ]

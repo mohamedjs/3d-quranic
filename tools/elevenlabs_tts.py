@@ -7,8 +7,11 @@
    Run:   python3 tools/elevenlabs_tts.py --dry     (count characters = credits, no calls)
           python3 tools/elevenlabs_tts.py           (only lines not voiced yet)
           python3 tools/elevenlabs_tts.py --all     (re-voice everything)
+          python3 tools/elevenlabs_tts.py --enc=a,b (only these encounters' lines)
+   Each clip goes through ffmpeg: trim silence, the voice's optional "post" filter (e.g. a pitch
+   shift for the child), loudnorm, mono 24 kHz 48 kbps — same as tools/voice_import.py.
    → public/audio/<encounter>/<speaker>-<hash>.mp3 + public/audio/manifest.json"""
-import json, os, sys, time, urllib.request, urllib.error
+import json, os, subprocess, sys, tempfile, time, urllib.request, urllib.error
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 env = {}
 if os.path.exists(os.path.join(ROOT, '.env')):
@@ -22,7 +25,8 @@ mpath = os.path.join(ROOT, 'public/audio/manifest.json')
 manifest = json.load(open(mpath)) if os.path.exists(mpath) else {}
 done_ids = set(manifest.get('_elevenlabs', []))
 SKIP = set(a.split('=',1)[1] for a in sys.argv if a.startswith('--skip=')) if any(a.startswith('--skip=') for a in sys.argv) else set()
-todo = [L for L in lines if '--all' in sys.argv or L['id'] not in done_ids]
+ENC = set(next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--enc=')), '').split(',')) - {''}
+todo = [L for L in lines if ('--all' in sys.argv or L['id'] not in done_ids) and (not ENC or L['enc'] in ENC)]
 chars = sum(len(L['text']) for L in todo)
 print(f'{len(todo)} lines, {chars} characters (≈ credits on multilingual v2; v3 / flash differ)')
 if '--dry' in sys.argv: sys.exit()
@@ -43,7 +47,12 @@ for i, L in enumerate(todo):
             json.dump(manifest, open(mpath, 'w'), ensure_ascii=False, indent=0)
             sys.exit(f'ElevenLabs error {e.code}: {msg!r}  (progress saved — rerun to continue)')
     rel = 'audio/' + L['id'] + '.mp3'; out = os.path.join(ROOT, 'public', rel)
-    os.makedirs(os.path.dirname(out), exist_ok=True); open(out, 'wb').write(data)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with tempfile.NamedTemporaryFile(suffix='.mp3') as raw:
+        raw.write(data); raw.flush()
+        af = ('silenceremove=start_periods=1:start_threshold=-45dB,' + (v.get('post') or 'anull') +
+              ',areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-18:TP=-2')
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw.name, '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
     manifest[L['text']] = rel; done_ids.add(L['id']); manifest['_elevenlabs'] = sorted(done_ids)
     if i % 10 == 0: json.dump(manifest, open(mpath, 'w'), ensure_ascii=False, indent=0)
     print(f'{i + 1}/{len(todo)} {L["speaker"]:7s} {len(data) // 1024} KB  {L["text"][:50]}')

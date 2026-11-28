@@ -8732,6 +8732,1485 @@
         "en": "Go to Aunt Salma and Grandma Amina in the oasis orchard, east of the pond among the palms.",
         "ru": "Иди к тёте Сальме и бабушке Амине в сад оазиса, к востоку от пруда среди пальм."
       }
+    },
+    {
+      "id": "salih-and-the-camel",
+      "category": "prophets",
+      "order": 8,
+      "area": "desert",
+      "requires": [
+        "sulayman-and-the-ant"
+      ],
+      "title": {
+        "ar": "صالح عليه السلام والناقة",
+        "en": "Salih and the She-Camel",
+        "ru": "Салих, мир ему, и верблюдица"
+      },
+      "host": "farmer",
+      "characters": [
+        {
+          "id": "farmer",
+          "name": {
+            "ar": "الجدّ سالم",
+            "en": "Grandpa Salim",
+            "ru": "Дедушка Салим"
+          },
+          "role": {
+            "ar": "المزارع",
+            "en": "The Farmer",
+            "ru": "Фермер"
+          },
+          "look": {
+            "robe": 7031342,
+            "skin": 10251080,
+            "beard": 15658730,
+            "headwear": "turban",
+            "cloth": 15921126,
+            "staff": true,
+            "height": 1.74
+          },
+          "model": "models/farmer.glb",
+          "position": [
+            146.5,
+            -73.0
+          ],
+          "facing": 1.1,
+          "pose": "stand",
+          "yOffset": 0
+        },
+        {
+          "id": "hamdan",
+          "name": {
+            "ar": "العمّ حمدان",
+            "en": "Uncle Hamdan",
+            "ru": "Дядя Хамдан"
+          },
+          "role": {
+            "ar": "التاجر",
+            "en": "The Trader",
+            "ru": "Торговец"
+          },
+          "look": {
+            "robe": 3033695,
+            "inner": 15329767,
+            "skin": 11036482,
+            "beard": 3813417,
+            "headwear": "keffiyeh",
+            "cloth": 15724527,
+            "band": 1710618,
+            "staff": true,
+            "height": 1.78
+          },
+          "model": "models/trader.glb",
+          "position": [
+            147.8,
+            -75.5
+          ],
+          "facing": 0.7,
+          "pose": "stand",
+          "yOffset": 0
+        }
+      ],
+      "stage": {
+        "distance": 2.4,
+        "talkRadius": 3.8
+      },
+      "player": {
+        "name": {
+          "ar": "أنا",
+          "en": "Me",
+          "ru": "Я"
+        },
+        "role": {
+          "ar": "",
+          "en": "",
+          "ru": ""
+        }
+      },
+      "objective": {
+        "ar": [
+          "اذهب إلى الجدّ سالم والعمّ حمدان في الحقول الشرقية",
+          "على الطريق الصحراوي جنوب شرق الحقول"
+        ],
+        "en": [
+          "Find Grandpa Salim and Uncle Hamdan in the Eastern Fields",
+          "Beside the desert trail south-east of the fields"
+        ],
+        "ru": [
+          "Иди к дедушке Салиму и дяде Хамдану в Восточных полях",
+          "У пустынной тропы к юго-востоку от полей"
+        ]
+      },
+      "greeting": {
+        "ar": "أهلًا يا بُنيّ! تعالَ نروِ لك قصة نبيّ الله صالح عليه السلام والناقة.",
+        "en": "Hello, my son! Come, let us tell you the story of Prophet Salih, peace be upon him, and the she-camel.",
+        "ru": "Здравствуй, сынок! Подойди, мы расскажем тебе историю пророка Салиха, мир ему, и верблюдицы."
+      },
+      "locked": {
+        "ar": "أهلًا يا بُنيّ! اسمع أولًا قصة «سليمان عليه السلام والنملة» في بستان الواحة، ثم تعالَ إلينا.",
+        "en": "Hello, my son! First hear “Sulayman (Solomon) and the Ant” in the oasis orchard, then come to us.",
+        "ru": "Здравствуй, сынок! Сначала послушай историю «Сулейман, мир ему, и муравей» в саду оазиса, а потом приходи к нам."
+      },
+      "after": {
+        "ar": "نحفظ عهدنا مع الله، ونرفق بالحيوان ولا نؤذيه.",
+        "en": "We keep our promise to Allah, and we are gentle with animals and never harm them.",
+        "ru": "Мы храним обещание перед Аллахом и бережно относимся к животным."
+      },
+      "sources": [
+        "Qur'an 7:73–79",
+        "Qur'an 11:61–66",
+        "Qur'an 26:141–159",
+        "Qur'an 54:27–31",
+        "Qur'an 91:11–15",
+        "Tafsir Ibn Kathir — Surat ash-Shams (91:11–15) & Surat ash-Shu'ara (26:141–159)",
+        "Tafsir al-Muyassar — Surat ash-Shams (91:11–15) & Surat al-A'raf (7:73–79)"
+      ],
+      "_note": "Qur'an-only retelling (7:73–79, 11:61–66, 26:141–159, 54:27–31, 91:11–15). For children aged 6–11, the harming of the she-camel and the punishment of Thamud (91:14) are kept brief without violent details, noting that Allah saved Salih and the believers. Extra-Quranic reports (such as the camel emerging from a rock or names of culprits) are omitted. Focuses on worshipping Allah alone, keeping promises, and kindness to animals. Verses 91:11–15 are played.",
+      "steps": [
+        {
+          "type": "say",
+          "speaker": "farmer",
+          "ar": "أهلًا يا بُنيّ! هنا في هذا الطريق الرمليّ، تذكّرتُ أنا والعمّ حمدان قصةَ قومٍ قدماء اسمهم «ثمود».",
+          "en": "Hello, my son! Here by this sandy trail, Uncle Hamdan and I remembered the story of an ancient people called “Thamud”.",
+          "ru": "Здравствуй, сынок! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян."
+        },
+        {
+          "type": "choice",
+          "speaker": "hamdan",
+          "ar": "هل سمعتَ عن قوم «ثمود» الذين نحتوا بيوتًا في الجبال؟",
+          "en": "Have you heard of the people of Thamud, who carved homes in the mountains?",
+          "options": [
+            {
+              "ar": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!",
+              "en": "Yes — Allah sent His prophet Salih, peace be upon him, to them!",
+              "reply": [
+                {
+                  "speaker": "hamdan",
+                  "ar": "أحسنت يا بُنيّ! أنعم الله عليهم بالقصور والبيوت المنحوتة في الجبال، وأرسل إليهم نبيّه صالحًا عليه السلام.",
+                  "en": "Well done, my boy! Allah blessed them with palaces and homes carved in the mountains, and sent them His prophet Salih, peace be upon him.",
+                  "ru": "Молодец, сынок! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему."
+                }
+              ],
+              "ru": "Да, Аллах послал к ним Своего пророка Салиха, мир ему!"
+            },
+            {
+              "ar": "لا، أخبراني عنهم!",
+              "en": "No — tell me about them!",
+              "reply": [
+                {
+                  "speaker": "farmer",
+                  "ar": "أعطى الله ثمودَ قوّةً ونِعَمًا، فبنَوا قصورًا ونحتوا بيوتًا في الجبال، وأرسل الله إليهم نبيّه صالحًا عليه السلام.",
+                  "en": "Allah gave Thamud strength and blessings; they built palaces and carved homes in the mountains, and Allah sent them Prophet Salih, peace be upon him.",
+                  "ru": "Аллах дал самудянам силу и блага: они строили дворцы и высекали дома в горах, и Аллах послал к ним пророка Салиха, мир ему."
+                }
+              ],
+              "ru": "Нет, расскажите мне о них!"
+            }
+          ],
+          "ru": "Ты слышал о народе самудян, которые высекали дома в горах?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "إلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟",
+              "en": "What did Salih, peace be upon him, call his people to?",
+              "reply": [
+                {
+                  "speaker": "farmer",
+                  "ar": "دعاهم بلطفٍ أن يعبدوا الله وحده، ويشكروا نِعَمه، ولا يُفسدوا في الأرض.",
+                  "en": "He gently called them to worship Allah alone, thank Him for His blessings, and not spread harm on the earth.",
+                  "ru": "Он мягко призывал их поклоняться одному Аллаху, благодарить Его за милости и не творить зла на земле."
+                },
+                {
+                  "speaker": "hamdan",
+                  "ar": "لكنّ أكثرهم كذّبوه وطلبوا آيةً، فأعطاهم الله آيةً واضحة: ناقةً عظيمةً من عند الله.",
+                  "en": "Yet most of them rejected him and asked for a sign, so Allah gave them a clear sign: a remarkable she-camel from Allah.",
+                  "ru": "Но большинство из них не поверили ему и попросили знамение, и тогда Аллах даровал им ясное знамение — удивительную верблюдицу."
+                }
+              ],
+              "ru": "К чему призывал Салих, мир ему, свой народ?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وماذا كان الاختبار في هذه الناقة؟",
+              "en": "What was the test with this she-camel?",
+              "reply": [
+                {
+                  "speaker": "hamdan",
+                  "ar": "أخبرهم صالحٌ عليه السلام أنّ الماء قِسمةٌ بينهم وبينها: يومٌ تشرب فيه الناقة، ويومٌ يشربون هم فيه.",
+                  "en": "Salih, peace be upon him, told them the water was shared: one day for the she-camel to drink, and another known day for them.",
+                  "ru": "Салих, мир ему, сообщил им, что вода поделена по очереди: один день пьёт верблюдица, а другой день пьют они."
+                },
+                {
+                  "speaker": "farmer",
+                  "ar": "كما قال القرآن: «هذه ناقةٌ لها شِربٌ ولكم شِربُ يومٍ معلوم»، وحذّرهم: «ولا تمسّوها بسوء».",
+                  "en": "As the Quran says: “This is a she-camel; for her is a time of drink, and for you is a time of drink on a known day,” and he warned them: “Do not touch her with harm.”",
+                  "ru": "Как сказано в Коране: «Вот верблюдица: ей пить в один день, а вам пить в известный день», и он предупредил их: «Не причиняйте ей зла»."
+                }
+              ],
+              "ru": "В чём было испытание с этой верблюдицей?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "question",
+          "speaker": "farmer",
+          "ar": "بماذا أمر صالحٌ عليه السلام قومه نحو الناقة؟",
+          "en": "What did Salih, peace be upon him, tell his people regarding the she-camel?",
+          "options": [
+            {
+              "ar": "أن يتركوها تشرب في يومها ولا يؤذوها",
+              "en": "To let her drink on her day and never harm her",
+              "correct": true,
+              "ru": "Давать ей пить в её день и не причинять ей вреда"
+            },
+            {
+              "ar": "أن يمنعوها من شرب الماء",
+              "en": "To stop her from drinking water",
+              "ru": "Не пускать её к воде"
+            },
+            {
+              "ar": "أن يُبعدوها عن الجبال",
+              "en": "To chase her away from the mountains",
+              "ru": "Прогнать её подальше от гор"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر تحذير صالحٍ عليه السلام: «ولا تمسّوها بسوء»…",
+            "en": "Remember the warning of Salih, peace be upon him: “Do not touch her with harm”…",
+            "ru": "Вспомни предупреждение Салиха, мир ему: «Не причиняйте ей зла»…"
+          },
+          "praise": {
+            "ar": "أحسنت يا بُنيّ! أمرهم أن يتركوها تشرب في يومها ولا يمسّوها بسوء.",
+            "en": "Well done, my son! He told them to let her drink on her day and never harm her.",
+            "ru": "Молодец, сынок! Он велел оставлять ей её день для питья и не обижать её."
+          },
+          "ru": "Что Салих, мир ему, велел своему народу о верблюдице?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "هل حفظ قومُ ثمودٍ هذا العهد؟",
+              "en": "Did the people of Thamud keep that promise?",
+              "reply": [
+                {
+                  "speaker": "hamdan",
+                  "ar": "للأسف لا! كذّبوا نبيّهم وآذَوا الناقة، رغم تحذير صالحٍ عليه السلام: «ناقةَ الله وسُقياها».",
+                  "en": "Sadly, no! They rejected their prophet and harmed the she-camel, despite the warning of Salih, peace be upon him: “the she-camel of Allah and her drink.”",
+                  "ru": "К сожалению, нет! Они отвергли пророка и причинили верблюдице вред, вопреки предупреждению Салиха, мир ему, беречь верблюдицу Аллаха и её водопой."
+                },
+                {
+                  "speaker": "farmer",
+                  "ar": "فنزل عذابُ الله على المكذّبين بسبب ذنبهم، ونجّى الله صالحًا عليه السلام والذين آمنوا معه برحمته.",
+                  "en": "So Allah's punishment came upon those who denied because of their wrongdoing, and Allah saved Salih, peace be upon him, and the believers by His mercy.",
+                  "ru": "Тогда наказание Аллаха постигло неверующих за их грех, а Салиха, мир ему, и уверовавших с ним Аллах спас по Своей милости."
+                }
+              ],
+              "ru": "Сохранили ли самудяне это обещание?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "say",
+          "speaker": "farmer",
+          "ar": "تعالَ نسمع الآيات من سورة الشمس بصوت الشيخ.",
+          "en": "Come, let's listen to the verses from Surat ash-Shams in the sheikh's voice.",
+          "ru": "Давай послушаем аяты из суры «Аш-Шамс» в чтении шейха."
+        },
+        {
+          "type": "verses",
+          "from": "91:11",
+          "to": "91:15"
+        },
+        {
+          "type": "say",
+          "speaker": "hamdan",
+          "ar": "كلّ مخلوقٍ حولنا أمانةٌ من الله؛ والرفق بالحيوان وطاعة الله طريقٌ للنجاة.",
+          "en": "Every creature around us is a trust from Allah; kindness to animals and obeying Allah lead to safety.",
+          "ru": "Каждое создание вокруг — доверенное нам от Аллаха; доброта к животным и послушание Аллаху ведут к спасению."
+        },
+        {
+          "type": "question",
+          "speaker": "hamdan",
+          "ar": "فماذا نتعلّم من قصة صالحٍ عليه السلام والناقة؟",
+          "en": "So what do we learn from the story of Salih, peace be upon him, and the she-camel?",
+          "options": [
+            {
+              "ar": "أن نحفظ عهدنا مع الله، ونرفق بالحيوان ولا نؤذيه",
+              "en": "To keep our promise to Allah and be kind to animals",
+              "correct": true,
+              "ru": "Хранить обещание перед Аллахом и бережно относиться к животным"
+            },
+            {
+              "ar": "أن نخالف الوعد إذا لم يرَنا أحد",
+              "en": "To break a promise when no one is looking",
+              "ru": "Нарушать обещание, когда никто не видит"
+            },
+            {
+              "ar": "أن ننسى نِعَم الله علينا",
+              "en": "To forget Allah's blessings upon us",
+              "ru": "Забывать о милостях Аллаха"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر لماذا حذّرهم صالحٌ عليه السلام ألّا يؤذوا الناقة…",
+            "en": "Remember why Salih, peace be upon him, warned them not to harm the she-camel…",
+            "ru": "Вспомни, почему Салих, мир ему, предупреждал не причинять зла верблюдице…"
+          },
+          "praise": {
+            "ar": "ممتاز يا بُنيّ! حفظُ العهد مع الله والرحمة بالحيوان من أجمل الأخلاق.",
+            "en": "Excellent, my boy! Keeping our promise to Allah and showing mercy to animals are among the finest manners.",
+            "ru": "Отлично, сынок! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества."
+          },
+          "ru": "Так чему нас учит история Салиха, мир ему, и верблюдицы?"
+        },
+        {
+          "type": "say",
+          "speaker": "player",
+          "ar": "سأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!",
+          "en": "I will obey Allah, keep my promise, and be gentle with every animal I meet!",
+          "ru": "Я буду слушаться Аллаха, сдерживать обещания и беречь каждое животное!"
+        },
+        {
+          "type": "reward"
+        }
+      ],
+      "reward": {
+        "points": 50,
+        "ar": "تعلّمت قصة صالح عليه السلام والناقة.",
+        "en": "You learned the story of Salih, peace be upon him, and the she-camel.",
+        "ru": "Ты узнал историю Салиха, мир ему, и верблюдицы."
+      },
+      "narration": {
+        "ar": "اذهب إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية.",
+        "en": "Go to Grandpa Salim and Uncle Hamdan beside the desert trail in the Eastern Fields.",
+        "ru": "Иди к дедушке Салиму и дяде Хамдану у пустынной тропы в Восточных полях."
+      }
+    },
+    {
+      "id": "ayyub-the-patient",
+      "category": "prophets",
+      "order": 9,
+      "area": "fields",
+      "requires": [
+        "salih-and-the-camel"
+      ],
+      "title": {
+        "ar": "أيّوب عليه السلام والصبر الجميل",
+        "en": "Ayyub (Job) and Beautiful Patience",
+        "ru": "Аюб, мир ему, и прекрасное терпение"
+      },
+      "host": "sheikh",
+      "characters": [
+        {
+          "id": "sheikh",
+          "name": {
+            "ar": "الشيخ يونس",
+            "en": "Sheikh Younis",
+            "ru": "Шейх Юнус"
+          },
+          "role": {
+            "ar": "معلّم القرية",
+            "en": "The Village Teacher",
+            "ru": "Учитель деревни"
+          },
+          "look": {
+            "robe": 9409080,
+            "inner": 15724527,
+            "skin": 10251080,
+            "beard": 12632256,
+            "headwear": "turban",
+            "cloth": 16777215,
+            "staff": false,
+            "height": 1.76
+          },
+          "model": "models/sheikh.glb",
+          "position": [
+            6.0,
+            90.0
+          ],
+          "facing": -2.0,
+          "pose": "stand",
+          "yOffset": 0
+        },
+        {
+          "id": "amina",
+          "name": {
+            "ar": "الجدّة آمنة",
+            "en": "Grandma Amina",
+            "ru": "Бабушка Амина"
+          },
+          "role": {
+            "ar": "حكّاءة القرية",
+            "en": "The Village Storyteller",
+            "ru": "Рассказчица деревни"
+          },
+          "look": {
+            "robe": 3822412,
+            "inner": 14140072,
+            "skin": 11564650,
+            "beard": null,
+            "headwear": "hijab",
+            "cloth": 15984612,
+            "staff": false,
+            "height": 1.6
+          },
+          "model": "models/grandma.glb",
+          "position": [
+            8.6,
+            90.8
+          ],
+          "facing": -2.3,
+          "pose": "stand",
+          "yOffset": 0
+        }
+      ],
+      "stage": {
+        "distance": 2.4,
+        "talkRadius": 3.8
+      },
+      "player": {
+        "name": {
+          "ar": "أنا",
+          "en": "Me",
+          "ru": "Я"
+        },
+        "role": {
+          "ar": "",
+          "en": "",
+          "ru": ""
+        }
+      },
+      "objective": {
+        "ar": [
+          "اذهب إلى الشيخ يونس والجدّة آمنة عند النهر والحقول",
+          "على الضفّة الشمالية للنهر، شرق الجسر"
+        ],
+        "en": [
+          "Find Sheikh Younis and Grandma Amina in River & Farms",
+          "On the north bank of the river, east of the bridge"
+        ],
+        "ru": [
+          "Иди к шейху Юнусу и бабушке Амине у реки и полей",
+          "На северном берегу реки, к востоку от моста"
+        ]
+      },
+      "greeting": {
+        "ar": "السلام عليكم يا بُنيّ! تعالَ نسمع قصة نبيّ الله أيّوب عليه السلام وصبره الجميل.",
+        "en": "Peace be upon you, my son! Come hear the story of Prophet Ayyub, peace be upon him, and his beautiful patience.",
+        "ru": "Ассаляму алейкум, сынок! Подойди послушать историю пророка Аюба, мир ему, и его прекрасного терпения."
+      },
+      "locked": {
+        "ar": "أهلًا يا بُنيّ! اسمع أولًا قصة «صالح عليه السلام والناقة» في الحقول الشرقية، ثم تعالَ إلينا.",
+        "en": "Hello, my son! First hear “Salih and the She-Camel” in the Eastern Fields, then come to us.",
+        "ru": "Здравствуй, сынок! Сначала послушай историю «Салих, мир ему, и верблюдица» в Восточных полях, а потом приходи к нам."
+      },
+      "after": {
+        "ar": "عند المرض أو التعب، نصبر وندعو الله، فهو أرحم الراحمين.",
+        "en": "In sickness or hardship, we stay patient and pray to Allah — He is the Most Merciful.",
+        "ru": "В болезни и трудности мы проявляем терпение и молим Аллаха — Он Милосерднейший из милосердных."
+      },
+      "sources": [
+        "Qur'an 21:83–84",
+        "Qur'an 38:41–44",
+        "Tafsir Ibn Kathir — Surat al-Anbiya (21:83–84) & Surat Sad (38:41–44)",
+        "Tafsir al-Muyassar — Surat al-Anbiya (21:83–84) & Surat Sad (38:41–44)"
+      ],
+      "_note": "Qur'an-only retelling (21:83–84, 38:42–44). Strictly omits all Isra'iliyyat (no worms, no year count, no wife's hair story). For young children, the mention of Shaytan in 38:41 and the oath/bundle-of-twigs clause at the start of 38:44 are also left out, keeping the story warm and focused on patience, gratitude, and du'a during sickness. Verses 21:83–84 are played.",
+      "steps": [
+        {
+          "type": "say",
+          "speaker": "sheikh",
+          "ar": "السلام عليكم يا بُنيّ! ما أجمل صوت الماء البارد هنا! تذكّرتُ أنا والجدّة آمنة قصةَ نبيّ الله أيّوب عليه السلام.",
+          "en": "Peace be upon you, my son! How soothing the cool water sounds here! Grandma Amina and I were remembering Prophet Ayyub, peace be upon him.",
+          "ru": "Ассаляму алейкум, сынок! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему."
+        },
+        {
+          "type": "choice",
+          "speaker": "amina",
+          "ar": "حين نصاب بمرضٍ أو تعبٍ يا حبيبي، ماذا نفعل؟",
+          "en": "When we feel sick or tired, my darling, what should we do?",
+          "options": [
+            {
+              "ar": "نصبر وندعو الله أن يشفينا!",
+              "en": "Stay patient and pray to Allah to heal us!",
+              "reply": [
+                {
+                  "speaker": "amina",
+                  "ar": "أحسنت يا حبيبي! وأنا سعيدةٌ بإجابتك. هكذا كان نبيّ الله أيّوب عليه السلام قدوةً في الصبر الجميل.",
+                  "en": "Well done, my darling! I am so glad to hear that. Prophet Ayyub, peace be upon him, was the finest example of beautiful patience.",
+                  "ru": "Молодец, мой милый! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему."
+                }
+              ],
+              "ru": "Терпеть и просить Аллаха об исцелении!"
+            },
+            {
+              "ar": "نحزن كثيرًا ولا ندري ماذا نفعل",
+              "en": "Feel sad and not know what to do",
+              "reply": [
+                {
+                  "speaker": "sheikh",
+                  "ar": "الحزن طبيعيّ يا بُنيّ، لكنّ المؤمن يصبر ويلجأ إلى الله بالدعاء، كما فعل نبيّ الله أيّوب عليه السلام.",
+                  "en": "Feeling sad is natural, my son, yet a believer stays patient and turns to Allah in prayer, just as Prophet Ayyub, peace be upon him, did.",
+                  "ru": "Грустить естественно, сынок, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему."
+                }
+              ],
+              "ru": "Грустить и не знать, что делать"
+            }
+          ],
+          "ru": "Когда мы болеем или устаём, мой милый, что нам делать?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "ما الابتلاء الذي مرّ به أيّوب عليه السلام؟",
+              "en": "What test did Ayyub, peace be upon him, go through?",
+              "reply": [
+                {
+                  "speaker": "sheikh",
+                  "ar": "ابتلى الله نبيّه أيّوب عليه السلام بالمرض الشديد وفقدان أهله زمنًا طويلًا، فصبر وشكر الله ولم ييأس أبدًا.",
+                  "en": "Allah tested His prophet Ayyub, peace be upon him, with severe illness and the loss of his family for a long time, yet he stayed patient and grateful and never despaired.",
+                  "ru": "Аллах испытал Своего пророка Аюба, мир ему, тяжёлой болезнью и потерей семьи на долгое время, но он оставался терпеливым, благодарным и никогда не отчаивался."
+                },
+                {
+                  "speaker": "amina",
+                  "ar": "لم يشتكِ إلى الناس، بل توجّه بقلبه إلى الله ودعاه بأدبٍ ورجاء: «أنّي مسّني الضُرّ وأنت أرحم الراحمين».",
+                  "en": "He did not complain to people; instead he turned to Allah with gentle hope and prayed: “Indeed, harm has touched me, and You are the Most Merciful of the merciful.”",
+                  "ru": "Он не жаловался людям, а обратился сердцем к Аллаху с мягкой мольбой: «Воистину, меня коснулась беда, а ведь Ты — Милосерднейший из милосердных»."
+                }
+              ],
+              "ru": "Какое испытание прошёл Аюб, мир ему?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وهل استجاب الله لدعاء أيّوب عليه السلام؟",
+              "en": "Did Allah answer the prayer of Ayyub, peace be upon him?",
+              "reply": [
+                {
+                  "speaker": "sheikh",
+                  "ar": "نعم يا بُنيّ! استجاب الله له، وأمره أن يضرب الأرض برجله، فنبع له ماءٌ باردٌ صافٍ.",
+                  "en": "Yes, my son! Allah answered him and told him to strike the ground with his foot, and cool, pure water sprang up for him.",
+                  "ru": "Да, сынок! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник."
+                },
+                {
+                  "speaker": "amina",
+                  "ar": "قال الله له: «اركض برجلك هذا مُغتسلٌ باردٌ وشراب». فاغتسل وشرب، فشفاه الله وكشف عنه كلّ ضُرّ!",
+                  "en": "Allah told him: “Strike with your foot: this is cool water to wash with and to drink.” He washed and drank, and Allah healed him and removed every hardship!",
+                  "ru": "Аллах сказал ему: «Ударь ногой: вот прохладная вода для омовения и питья». Он омылся и напился, и Аллах полностью исцелил его и снял всю беду!"
+                }
+              ],
+              "ru": "И Аллах ответил на мольбу Аюба, мир ему?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "question",
+          "speaker": "amina",
+          "ar": "بماذا دعا أيّوب عليه السلام ربَّه حين اشتدّ به المرض؟",
+          "en": "How did Ayyub, peace be upon him, pray to his Lord in his illness?",
+          "options": [
+            {
+              "ar": "«أنّي مسّني الضُرّ وأنت أرحم الراحمين»",
+              "en": "“Indeed, harm has touched me, and You are the Most Merciful of the merciful”",
+              "correct": true,
+              "ru": "«Воистину, меня коснулась беда, а ведь Ты — Милосерднейший из милосердных»"
+            },
+            {
+              "ar": "«رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً»",
+              "en": "“Our Lord, give us good in this world and good in the Hereafter”",
+              "ru": "«Господь наш! Даруй нам добро в этом мире и добро в Последней жизни»"
+            },
+            {
+              "ar": "«رَبِّ اشْرَحْ لِي صَدْرِي»",
+              "en": "“My Lord, expand for me my chest”",
+              "ru": "«Господь мой! Раскрой для меня мою грудь»"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر الدعاء اللطيف الذي ذكر فيه رحمة الله…",
+            "en": "Remember the gentle prayer where he called on Allah's mercy…",
+            "ru": "Вспомни мягкую мольбу, в которой он упомянул милость Аллаха…"
+          },
+          "praise": {
+            "ar": "أحسنت يا حبيبي! دعا الله بأدبٍ وثقةٍ برحمته.",
+            "en": "Well done, my darling! He prayed to Allah politely, trusting in His mercy.",
+            "ru": "Молодец, мой милый! Он обратился к Аллаху с мягкостью и верой в Его милость."
+          },
+          "ru": "С какой мольбой Аюб, мир ему, обратился к Господу в болезни?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وماذا أعطى الله أيّوب عليه السلام بعد شفائه؟",
+              "en": "What did Allah give Ayyub, peace be upon him, after healing him?",
+              "reply": [
+                {
+                  "speaker": "sheikh",
+                  "ar": "ردّ الله إليه أهله ومِثلَهم معهم، رحمةً من عنده وذكرى لكلّ صابرٍ عابد.",
+                  "en": "Allah restored his family to him and the like of them along with them, as a mercy from Him and a reminder for every patient worshipper.",
+                  "ru": "Аллах вернул ему семью и ещё столько же вместе с ними — по Своей милости и в напоминание всем терпеливым верующим."
+                },
+                {
+                  "speaker": "amina",
+                  "ar": "وأثنى الله عليه في القرآن أجمل ثناء فقال: «إنّا وجدناه صابرًا نِعم العبد». ما أعظم أجر الصابرين!",
+                  "en": "And Allah praised him in the Quran with the loveliest words: “Indeed, We found him patient — an excellent servant!” How great is the reward of the patient!",
+                  "ru": "И Аллах похвалил его в Коране прекрасными словами: «Воистину, Мы нашли его терпеливым — прекрасный раб!» Как велика награда терпеливых!"
+                }
+              ],
+              "ru": "А что Аллах даровал Аюбу, мир ему, после исцеления?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "say",
+          "speaker": "sheikh",
+          "ar": "تعالَ نسمع الآيتين من سورة الأنبياء بصوت الشيخ.",
+          "en": "Come, let's listen to the two verses from Surat al-Anbiya in the sheikh's voice.",
+          "ru": "Давай послушаем два аята из суры «Аль-Анбия» в чтении шейха."
+        },
+        {
+          "type": "verses",
+          "from": "21:83",
+          "to": "21:84"
+        },
+        {
+          "type": "say",
+          "speaker": "amina",
+          "ar": "كلّما تعبتُ أو مرضتُ، تذكّرتُ دعاء أيّوب عليه السلام، فشعرتُ بالطمأنينة لأنّ الله أرحم الراحمين.",
+          "en": "Whenever I felt tired or unwell, I remembered the prayer of Ayyub, peace be upon him, and felt peace because Allah is the Most Merciful.",
+          "ru": "Всякий раз, когда я уставала или болела, я вспоминала мольбу Аюба, мир ему, и на душе становилось спокойно, ведь Аллах — Милосерднейший."
+        },
+        {
+          "type": "question",
+          "speaker": "sheikh",
+          "ar": "فماذا نتعلّم من قصة أيّوب عليه السلام؟",
+          "en": "So what do we learn from the story of Ayyub, peace be upon him?",
+          "options": [
+            {
+              "ar": "أن نصبر عند المرض والتعب، وندعو الله ونثق برحمته",
+              "en": "To be patient in sickness and hardship, and pray trusting Allah's mercy",
+              "correct": true,
+              "ru": "Проявлять терпение в болезни и трудности и молиться, веря в милость Аллаха"
+            },
+            {
+              "ar": "أن نغضب ونشتكي دائمًا إذا تعبنا",
+              "en": "To get angry and always complain when we feel unwell",
+              "ru": "Сердиться и постоянно жаловаться, когда устаём"
+            },
+            {
+              "ar": "أن ننسى الدعاء حين نمرض",
+              "en": "To forget praying when we are sick",
+              "ru": "Забывать о мольбе во время болезни"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر كيف مدح الله أيّوب عليه السلام: «إنّا وجدناه صابرًا»…",
+            "en": "Remember how Allah praised Ayyub, peace be upon him: “Indeed, We found him patient”…",
+            "ru": "Вспомни, как Аллах похвалил Аюба, мир ему: «Мы нашли его терпеливым»…"
+          },
+          "praise": {
+            "ar": "ممتاز يا بُنيّ! الصبر الجميل والدعاء يفتحان أبواب الرحمة والشفاء.",
+            "en": "Excellent, my son! Beautiful patience and prayer open the doors of mercy and healing.",
+            "ru": "Отлично, сынок! Прекрасное терпение и мольба открывают двери милости и исцеления."
+          },
+          "ru": "Так чему нас учит история Аюба, мир ему?"
+        },
+        {
+          "type": "say",
+          "speaker": "player",
+          "ar": "إذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!",
+          "en": "Whenever I am sick or tired, I will be patient and pray: O Lord, You are the Most Merciful!",
+          "ru": "Если я заболею или устану, я буду терпеть и молиться: о Господь, Ты — Милосерднейший!"
+        },
+        {
+          "type": "reward"
+        }
+      ],
+      "reward": {
+        "points": 50,
+        "ar": "تعلّمت قصة أيّوب عليه السلام والصبر الجميل.",
+        "en": "You learned the story of Ayyub, peace be upon him, and beautiful patience.",
+        "ru": "Ты узнал историю Аюба, мир ему, и прекрасного терпения."
+      },
+      "narration": {
+        "ar": "اذهب إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر.",
+        "en": "Go to Sheikh Younis and Grandma Amina on the north riverbank, east of the bridge.",
+        "ru": "Иди к шейху Юнусу и бабушке Амине на северный берег реки, к востоку от моста."
+      }
+    },
+    {
+      "id": "owners-of-the-garden",
+      "category": "quran",
+      "order": 12,
+      "area": "oasis",
+      "requires": [
+        "luqman-wisdom"
+      ],
+      "title": {
+        "ar": "أصحاب الجنّة",
+        "en": "The Owners of the Garden",
+        "ru": "Хозяева сада"
+      },
+      "host": "aunt",
+      "characters": [
+        {
+          "id": "aunt",
+          "name": {
+            "ar": "الخالة سلمى",
+            "en": "Aunt Salma",
+            "ru": "Тётя Сальма"
+          },
+          "role": {
+            "ar": "صاحبة البستان",
+            "en": "The Orchard Keeper",
+            "ru": "Хозяйка сада"
+          },
+          "look": {
+            "robe": 13148000,
+            "inner": 15329767,
+            "skin": 11036482,
+            "beard": null,
+            "headwear": "hijab",
+            "cloth": 12609136,
+            "staff": false,
+            "height": 1.58
+          },
+          "model": "models/aunt.glb",
+          "position": [
+            -131.0,
+            -5.0
+          ],
+          "facing": 2.1,
+          "pose": "stand",
+          "yOffset": 0
+        },
+        {
+          "id": "farmer",
+          "name": {
+            "ar": "الجدّ سالم",
+            "en": "Grandpa Salim",
+            "ru": "Дедушка Салим"
+          },
+          "role": {
+            "ar": "المزارع",
+            "en": "The Farmer",
+            "ru": "Фермер"
+          },
+          "look": {
+            "robe": 7031342,
+            "skin": 10251080,
+            "beard": 15658730,
+            "headwear": "turban",
+            "cloth": 15921126,
+            "staff": true,
+            "height": 1.74
+          },
+          "model": "models/farmer.glb",
+          "position": [
+            -133.0,
+            -7.2
+          ],
+          "facing": 1.8,
+          "pose": "stand",
+          "yOffset": 0
+        }
+      ],
+      "stage": {
+        "distance": 2.4,
+        "talkRadius": 3.8
+      },
+      "player": {
+        "name": {
+          "ar": "أنا",
+          "en": "Me",
+          "ru": "Я"
+        },
+        "role": {
+          "ar": "",
+          "en": "",
+          "ru": ""
+        }
+      },
+      "objective": {
+        "ar": [
+          "اذهب إلى الخالة سلمى والجدّ سالم في واحة النخيل",
+          "شمال غرب بحيرة الواحة، بين النخيل"
+        ],
+        "en": [
+          "Find Aunt Salma and Grandpa Salim in the Palm Oasis",
+          "North-west of the oasis pond, among the palms"
+        ],
+        "ru": [
+          "Иди к тёте Сальме и дедушке Салиму в Пальмовый оазис",
+          "К северо-западу от пруда оазиса, среди пальм"
+        ]
+      },
+      "greeting": {
+        "ar": "أهلًا يا حبيبي! تعالَ تحت النخيل نسمع قصة «أصحاب الجنّة» من سورة القلم.",
+        "en": "Hello, my darling! Come under the palms to hear the story of “The Owners of the Garden” from Surat al-Qalam.",
+        "ru": "Здравствуй, мой милый! Подойди под пальмы — послушаем историю о хозяевах сада из суры «Аль-Калям»."
+      },
+      "locked": {
+        "ar": "أهلًا يا حبيبي! اسمع أولًا قصة «وصايا لقمان لابنه» شرق القرية، ثم تعالَ إلينا.",
+        "en": "Hello, my darling! First hear “Luqman's Advice to His Son” in the east of the village, then come to us.",
+        "ru": "Здравствуй, мой милый! Сначала послушай историю «Наставления Лукмана сыну» на востоке деревни, а потом приходи к нам."
+      },
+      "after": {
+        "ar": "قُل دائمًا «إن شاء الله»، وشارك الفقراء، وتُب إلى الله إذا أخطأت.",
+        "en": "Always say “in sha Allah”, share with the poor, and turn back to Allah after a mistake.",
+        "ru": "Всегда говори «ин ша Аллах», делись с бедными и обращайся к Аллаху после ошибки."
+      },
+      "sources": [
+        "Qur'an 68:17–33",
+        "Tafsir Ibn Kathir — Surat al-Qalam (68:17–33)",
+        "Tafsir al-Muyassar — Surat al-Qalam (68:17–33)"
+      ],
+      "_note": "Qur'an-only retelling (68:17–32). Omits unverified extra-Quranic details (place names and backstory about the owners' father) so only what the Qur'an states is told. Leaves out 68:33 (punishment of the Hereafter) and frames the overnight burning of the garden calmly so children focus on sharing with the poor, saying in sha Allah, and turning back to Allah in repentance. Verses 68:17–20 are played.",
+      "steps": [
+        {
+          "type": "say",
+          "speaker": "aunt",
+          "ar": "أهلًا يا حبيبي! كنتُ أعتني ببستان الواحة مع الجدّ سالم، فتذكّرتُ قصةً عجيبةً في سورة «القلم»: قصة «أصحاب الجنّة».",
+          "en": "Hello, my darling! I was tending the oasis orchard with Grandpa Salim when I remembered an amazing story in Surat al-Qalam: “The Owners of the Garden”.",
+          "ru": "Здравствуй, мой милый! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада."
+        },
+        {
+          "type": "choice",
+          "speaker": "farmer",
+          "ar": "إذا نضج ثمرُ بستانٍ جميل يا بُنيّ، هل نفرح بمشاركته مع الفقراء؟",
+          "en": "When the fruit of a lovely garden ripens, my son, should we happily share it with the poor?",
+          "options": [
+            {
+              "ar": "نعم، المشاركة تُبارك في الرزق!",
+              "en": "Yes — sharing brings blessing to our provision!",
+              "reply": [
+                {
+                  "speaker": "farmer",
+                  "ar": "أحسنت يا بُنيّ! أمّا أصحابُ الجنّة — أي البستان الكبير — ففكّروا بطريقةٍ مختلفةٍ تمامًا.",
+                  "en": "Well done, my son! As for the owners of that garden — a great orchard — they thought very differently.",
+                  "ru": "Молодец, сынок! А вот хозяева того большого сада рассудили совсем иначе."
+                }
+              ],
+              "ru": "Да, щедрость приносит благословение!"
+            },
+            {
+              "ar": "نعم! وما قصة أصحابِ الجنّة؟",
+              "en": "Yes! And what is the story of the owners of the garden?",
+              "reply": [
+                {
+                  "speaker": "aunt",
+                  "ar": "اسمع يا صغيري ما حدث لبستانهم، وكيف تعلّموا درسًا لا يُنسى!",
+                  "en": "Listen, little one, to what happened to their garden, and how they learned a lesson they could never forget!",
+                  "ru": "Послушай, малыш, что случилось с их садом и какой незабываемый урок они получили!"
+                }
+              ],
+              "ru": "Да! А что за история о хозяевах сада?"
+            }
+          ],
+          "ru": "Когда в прекрасном саду созреют плоды, сынок, радостно ли делиться ими с бедными?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "ماذا أقسم أصحابُ الجنّة أن يفعلوا؟",
+              "en": "What did the owners of the garden swear to do?",
+              "reply": [
+                {
+                  "speaker": "aunt",
+                  "ar": "أقسموا أن يقطفوا كلّ ثمار بستانهم في الصباح الباكر، ونَسُوا أن يقولوا «إن شاء الله»؛ قال القرآن: «ولا يستثنون».",
+                  "en": "They swore they would pick all their garden's fruit early in the morning, without saying “in sha Allah” — the Quran says they made no exception.",
+                  "ru": "Они поклялись собрать все плоды своего сада ранним утром и забыли сказать «ин ша Аллах» — Коран говорит, что они не сделали оговорки."
+                },
+                {
+                  "speaker": "farmer",
+                  "ar": "وتهامسوا في الطريق ألّا يُعطوا الفقراء شيئًا: «أن لا يدخلنّها اليوم عليكم مسكين».",
+                  "en": "And they whispered on the way to keep every poor person out: “Let no needy person enter it upon you today.”",
+                  "ru": "И по дороге они шептались, чтобы ничего не дать беднякам: «Пусть сегодня ни один бедняк не войдёт туда к вам»."
+                }
+              ],
+              "ru": "Что поклялись сделать хозяева сада?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وماذا وجدوا حين وصلوا إلى البستان؟",
+              "en": "What did they find when they reached the garden?",
+              "reply": [
+                {
+                  "speaker": "farmer",
+                  "ar": "في الليل وهم نائمون، أرسل الله عليها بلاءً أحرقها، فأصبحت سوداءَ خاليةً من الثمر كالليل المظلم.",
+                  "en": "During the night while they slept, Allah sent a calamity that burnt the garden, leaving it black and bare like a dark night.",
+                  "ru": "Ночью, пока они спали, Аллах наслал на сад бедствие, и он выгорел дочерна, оставшись пустым, словно тёмная ночь."
+                },
+                {
+                  "speaker": "aunt",
+                  "ar": "فلمّا رأوه لم يعرفوه وقالوا: «إنّا لضالّون» — ظنّوا أنّهم أخطؤوا الطريق! ثم أدركوا أنّه بستانُهم وقد حُرموا ثمره.",
+                  "en": "When they saw it they didn't recognise it and said: “Indeed, we have lost our way!” Then they realised it was their garden and they had been deprived of its fruit.",
+                  "ru": "Увидев его, они не узнали сад и сказали: «Мы сбились с пути!» А потом поняли, что это их сад и они лишились его плодов."
+                }
+              ],
+              "ru": "И что они увидели, когда пришли в сад?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "question",
+          "speaker": "aunt",
+          "ar": "ما الخطآن الكبيران اللذان وقع فيهما أصحابُ الجنّة؟",
+          "en": "What two big mistakes did the owners of the garden make?",
+          "options": [
+            {
+              "ar": "منعوا الفقراء ولم يقولوا «إن شاء الله»",
+              "en": "They kept out the poor and did not say “in sha Allah”",
+              "correct": true,
+              "ru": "Не пустили бедных и не сказали «ин ша Аллах»"
+            },
+            {
+              "ar": "استيقظوا متأخّرين جدًّا عن البستان",
+              "en": "They woke up much too late for the garden",
+              "ru": "Проснулись слишком поздно для работы в саду"
+            },
+            {
+              "ar": "زرعوا أشجارًا قليلةً فقط",
+              "en": "They planted only a few trees",
+              "ru": "Посадили слишком мало деревьев"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر ما نسوا أن يقولوه، ومَن أرادوا أن يمنعوه من دخول البستان…",
+            "en": "Remember what they forgot to say, and whom they wanted to keep out of the garden…",
+            "ru": "Вспомни, какие слова они забыли сказать и кого хотели не пустить в сад…"
+          },
+          "praise": {
+            "ar": "أحسنت يا حبيبي! بخلوا على الفقراء ونَسُوا مشيئة الله.",
+            "en": "Well done, my darling! They were stingy to the poor and forgot Allah's will.",
+            "ru": "Молодец, мой милый! Они пожадничали для бедных и забыли о воле Аллаха."
+          },
+          "ru": "Какие две большие ошибки совершили хозяева сада?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وماذا فعلوا بعدما عرفوا خطأهم؟",
+              "en": "What did they do once they realised their mistake?",
+              "reply": [
+                {
+                  "speaker": "aunt",
+                  "ar": "ذكّرهم أعقلُهم بذكر الله، فندموا واعترفوا بذنبهم وقالوا: «سبحان ربّنا إنّا كنّا ظالمين».",
+                  "en": "The wisest among them reminded them to glorify Allah; they felt sorry, admitted their wrong, and said: “Glory be to our Lord! Indeed, we were wrongdoers.”",
+                  "ru": "Самый разумный из них напомнил им о прославлении Аллаха. Они раскаялись, признали вину и сказали: «Пречист наш Господь! Воистину, мы были несправедливы»."
+                },
+                {
+                  "speaker": "farmer",
+                  "ar": "وتابوا إلى الله ورجَوا رحمته: «عسى ربّنا أن يُبدلنا خيرًا منها إنّا إلى ربّنا راغبون». فالله يحبّ التوّابين.",
+                  "en": "They turned back to Allah hoping for His mercy: “Perhaps our Lord will give us better than it; indeed, to our Lord we turn.” Allah loves those who repent.",
+                  "ru": "Они покаялись и обратились к Аллаху с надеждой: «Быть может, наш Господь даст нам взамен лучший сад. Воистину, к Господу мы устремляемся». Аллах любит кающихся."
+                }
+              ],
+              "ru": "А что они сделали, когда поняли свою ошибку?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "say",
+          "speaker": "aunt",
+          "ar": "تعالَ نسمع الآيات من سورة القلم بصوت الشيخ.",
+          "en": "Come, let's hear the verses from Surat al-Qalam in the sheikh's voice.",
+          "ru": "Давай послушаем аяты из суры «Аль-Калям» в чтении шейха."
+        },
+        {
+          "type": "verses",
+          "from": "68:17",
+          "to": "68:20"
+        },
+        {
+          "type": "say",
+          "speaker": "aunt",
+          "ar": "أنا أحرص دائمًا في بستاني أن أقول «إن شاء الله»، وأُبقي للفقراء والمحتاجين نصيبًا من الثمر.",
+          "en": "In my orchard I always make sure to say “in sha Allah”, and leave a share of the fruit for the poor and needy.",
+          "ru": "В своём саду я всегда стараюсь говорить «ин ша Аллах» и оставляю долю плодов для бедных и нуждающихся."
+        },
+        {
+          "type": "question",
+          "speaker": "farmer",
+          "ar": "فماذا نتعلّم من قصة أصحاب الجنّة؟",
+          "en": "So what do we learn from the story of the Owners of the Garden?",
+          "options": [
+            {
+              "ar": "أن نشارك الفقراء، ونقول «إن شاء الله»، ونتوب إذا أخطأنا",
+              "en": "To share with the poor, say “in sha Allah”, and turn back to Allah after a mistake",
+              "correct": true,
+              "ru": "Делиться с бедными, говорить «ин ша Аллах» и каяться после ошибки"
+            },
+            {
+              "ar": "أن نخفي خيراتنا عن المحتاجين",
+              "en": "To hide our good things from people in need",
+              "ru": "Прятать свои блага от нуждающихся"
+            },
+            {
+              "ar": "ألّا نعترف بخطئنا أبدًا",
+              "en": "Never to admit our mistakes",
+              "ru": "Никогда не признавать своих ошибок"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر الخطأ الذي ندموا عليه، وكيف رجعوا إلى الله بعده…",
+            "en": "Remember the mistake they regretted, and how they turned back to Allah afterwards…",
+            "ru": "Вспомни ошибку, о которой они пожалели, и как они потом обратились к Аллаху…"
+          },
+          "praise": {
+            "ar": "ممتاز يا بُنيّ! الكرم والتوكّل على الله والتوبة الصادقة تُبارك حياتنا.",
+            "en": "Excellent, my son! Generosity, relying on Allah, and sincere repentance bless our lives.",
+            "ru": "Отлично, сынок! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь."
+          },
+          "ru": "Так чему нас учит история о хозяевах сада?"
+        },
+        {
+          "type": "say",
+          "speaker": "player",
+          "ar": "سأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!",
+          "en": "I will always say “in sha Allah”, share with others, and turn to Allah if I make a mistake!",
+          "ru": "Я всегда буду говорить «ин ша Аллах», делиться с другими и обращаться к Аллаху, если ошибусь!"
+        },
+        {
+          "type": "reward"
+        }
+      ],
+      "reward": {
+        "points": 50,
+        "ar": "تعلّمت قصة أصحاب الجنّة.",
+        "en": "You learned the story of the Owners of the Garden.",
+        "ru": "Ты узнал историю о хозяевах сада."
+      },
+      "narration": {
+        "ar": "اذهب إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.",
+        "en": "Go to Aunt Salma and Grandpa Salim north-west of the oasis pond, among the palms.",
+        "ru": "Иди к тёте Сальме и дедушке Салиму к северо-западу от пруда оазиса, среди пальм."
+      }
+    },
+    {
+      "id": "abu-ayyub-the-host",
+      "category": "companions",
+      "order": 5,
+      "area": "village",
+      "requires": [
+        "ali-and-the-trusts"
+      ],
+      "title": {
+        "ar": "أبو أيّوب الأنصاري: إكرام الضيف",
+        "en": "Abu Ayyub al-Ansari: Honouring the Guest",
+        "ru": "Абу Аюб аль-Ансари: гостеприимство"
+      },
+      "host": "hamdan",
+      "characters": [
+        {
+          "id": "hamdan",
+          "name": {
+            "ar": "العمّ حمدان",
+            "en": "Uncle Hamdan",
+            "ru": "Дядя Хамдан"
+          },
+          "role": {
+            "ar": "التاجر",
+            "en": "The Trader",
+            "ru": "Торговец"
+          },
+          "look": {
+            "robe": 3033695,
+            "inner": 15329767,
+            "skin": 11036482,
+            "beard": 3813417,
+            "headwear": "keffiyeh",
+            "cloth": 15724527,
+            "band": 1710618,
+            "staff": true,
+            "height": 1.78
+          },
+          "model": "models/trader.glb",
+          "position": [
+            21.5,
+            -24.5
+          ],
+          "facing": -0.7,
+          "pose": "stand",
+          "yOffset": 0
+        },
+        {
+          "id": "amina",
+          "name": {
+            "ar": "الجدّة آمنة",
+            "en": "Grandma Amina",
+            "ru": "Бабушка Амина"
+          },
+          "role": {
+            "ar": "حكّاءة القرية",
+            "en": "The Village Storyteller",
+            "ru": "Рассказчица деревни"
+          },
+          "look": {
+            "robe": 3822412,
+            "inner": 14140072,
+            "skin": 11564650,
+            "beard": null,
+            "headwear": "hijab",
+            "cloth": 15984612,
+            "staff": false,
+            "height": 1.6
+          },
+          "model": "models/grandma.glb",
+          "position": [
+            24.0,
+            -25.8
+          ],
+          "facing": -1.0,
+          "pose": "stand",
+          "yOffset": 0
+        }
+      ],
+      "stage": {
+        "distance": 2.4,
+        "talkRadius": 3.8
+      },
+      "player": {
+        "name": {
+          "ar": "أنا",
+          "en": "Me",
+          "ru": "Я"
+        },
+        "role": {
+          "ar": "",
+          "en": "",
+          "ru": ""
+        }
+      },
+      "objective": {
+        "ar": [
+          "زُر العمّ حمدان والجدّة آمنة جنوب شرق القرية",
+          "في الساحة الهادئة قرب بيوت القرية"
+        ],
+        "en": [
+          "Visit Uncle Hamdan and Grandma Amina in the south-east of the village",
+          "In the quiet yard near the village houses"
+        ],
+        "ru": [
+          "Навести дядю Хамдана и бабушку Амину на юго-востоке деревни",
+          "На тихом дворике возле деревенских домов"
+        ]
+      },
+      "greeting": {
+        "ar": "أهلًا يا بُنيّ! تعالَ أحكِ لك عن أجمل مضيفٍ في المدينة: أبي أيّوب الأنصاري رضي الله عنه.",
+        "en": "Hello, my boy! Come hear about the warmest host in Madinah: Abu Ayyub al-Ansari, may Allah be pleased with him.",
+        "ru": "Здравствуй, сынок! Подойди послушать о самом радушном хозяине в Медине — Абу Аюбе аль-Ансари, да будет доволен им Аллах."
+      },
+      "locked": {
+        "ar": "أهلًا يا بُنيّ! اسمع أولًا قصة «عليّ بن أبي طالب: ليلةُ الهجرة والأمانات» غرب الساحة، ثم تعالَ إلينا.",
+        "en": "Hello, my boy! First hear “Ali ibn Abi Talib: The Night of the Hijra and the Trusts” west of the square, then come to us.",
+        "ru": "Здравствуй, сынок! Сначала послушай историю «Али ибн Абу Талиб: ночь хиджры и вверенное» к западу от площади, а потом приходи к нам."
+      },
+      "after": {
+        "ar": "أكرِم الضيف بابتسامةٍ وأدب، وشارِك ما عندك بحبّ.",
+        "en": "Welcome your guest with a smile and good manners, and share what you have with love.",
+        "ru": "Встречай гостя с улыбкой и уважением и делись тем, что у тебя есть, от всего сердца."
+      },
+      "sources": [
+        "Sahih al-Bukhari 3911 (https://sunnah.com/bukhari:3911) — Prophet's ﷺ arrival in Madinah and staying at the house of Abu Ayyub al-Ansari رضي الله عنه",
+        "Sahih Muslim 2053c (https://sunnah.com/muslim:2053c) & 2053a (https://sunnah.com/muslim:2053a) — upstairs/downstairs manners and preparing food for the Prophet ﷺ",
+        "Qur'an 59:9",
+        "Tafsir Ibn Kathir — Surat al-Hashr (59:9)",
+        "Tafsir al-Muyassar — Surat al-Hashr (59:9)"
+      ],
+      "_note": "Based strictly on Sahih al-Bukhari 3911, Sahih Muslim 2053c/2053a, and Qur'an 59:9. Left out for children: Suraqa's pursuit, armed escort, and the debate with Jewish leaders around Abdullah ibn Salam in Bukhari 3911; the garlic-odour fiqh discussion and finger-tracing detail in Muslim 2053. Extra-hadith reports (such as the camel kneeling or a broken water jug) are omitted. No prophet or companion is quoted as direct dialogue. Verse 59:9 is played.",
+      "steps": [
+        {
+          "type": "say",
+          "speaker": "hamdan",
+          "ar": "أهلًا يا بُنيّ! حين أسافر للتجارة، أُسعَد بمن يفتح بابه بابتسامة. واليوم نحكي عن أعظم ضيافةٍ في المدينة!",
+          "en": "Hello, my boy! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!",
+          "ru": "Здравствуй, сынок! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!"
+        },
+        {
+          "type": "choice",
+          "speaker": "amina",
+          "ar": "عندما يزوركم ضيفٌ في البيت يا حبيبي، كيف تستقبله؟",
+          "en": "When a guest visits your home, my darling, how do you welcome them?",
+          "options": [
+            {
+              "ar": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!",
+              "en": "I welcome them with a smile and give them the best seat!",
+              "reply": [
+                {
+                  "speaker": "amina",
+                  "ar": "أحسنت يا حبيبي! وأنا فخورةٌ بك. هكذا رحّب الصحابيّ الجليل أبو أيّوب الأنصاري رضي الله عنه بالنبيّ ﷺ.",
+                  "en": "Well done, my darling! I am so proud of you. That is how the noble companion Abu Ayyub al-Ansari, may Allah be pleased with him, welcomed the Prophet ﷺ.",
+                  "ru": "Молодец, мой милый! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка ﷺ."
+                }
+              ],
+              "ru": "Встречу с улыбкой и усажу на лучшее место!"
+            },
+            {
+              "ar": "أقدّم له الطعام والماء بلطف!",
+              "en": "I kindly offer them food and water!",
+              "reply": [
+                {
+                  "speaker": "hamdan",
+                  "ar": "رائع يا بُنيّ! وهكذا أكرم أبو أيّوب الأنصاري رضي الله عنه النبيَّ ﷺ حين وصل إلى المدينة.",
+                  "en": "Wonderful, my boy! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.",
+                  "ru": "Замечательно, сынок! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину."
+                }
+              ],
+              "ru": "Угощу его едой и водой!"
+            }
+          ],
+          "ru": "Когда к вам приходит гость, мой милый, как ты его встречаешь?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "كيف استقبل أهلُ المدينة النبيَّ ﷺ عند وصوله؟",
+              "en": "How did the people of Madinah welcome the Prophet ﷺ when he arrived?",
+              "reply": [
+                {
+                  "speaker": "hamdan",
+                  "ar": "فرح أهلُ المدينة وخرجوا يستقبلون النبيّ ﷺ وأبا بكرٍ رضي الله عنه، وكان الجميع يتمنّى ضيافته.",
+                  "en": "The people of Madinah rejoiced and came out to welcome the Prophet ﷺ and Abu Bakr, may Allah be pleased with him, and everyone wished to host him.",
+                  "ru": "Жители Медины обрадовались и вышли встречать Пророка ﷺ и Абу Бакра, да будет доволен им Аллах, и каждый мечтал принять его у себя."
+                },
+                {
+                  "speaker": "amina",
+                  "ar": "ونزل النبيّ ﷺ قرب بيت أبي أيّوب رضي الله عنه، فرحّب أبو أيّوب ببيته وبابه وأسرع يهيّئ لهم مكان الراحة.",
+                  "en": "The Prophet ﷺ stopped near the house of Abu Ayyub, may Allah be pleased with him; Abu Ayyub eagerly offered his home and door and hurried to prepare a place for them to rest.",
+                  "ru": "Пророк ﷺ остановился у дома Абу Аюба, да будет доволен им Аллах. Абу Аюб радостно предложил свой дом и поспешил приготовить место для отдыха."
+                }
+              ],
+              "ru": "Как жители Медины встретили Пророка ﷺ?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وكيف كان أدبُ أبي أيّوب مع النبيّ ﷺ في بيته؟",
+              "en": "What were Abu Ayyub's manners with the Prophet ﷺ in his home?",
+              "reply": [
+                {
+                  "speaker": "amina",
+                  "ar": "كان البيت طابقين؛ فسكن النبيّ ﷺ في الطابق السفليّ، وأبو أيّوب رضي الله عنه في الطابق العلويّ.",
+                  "en": "The house had two floors: the Prophet ﷺ stayed on the lower floor, and Abu Ayyub, may Allah be pleased with him, on the upper floor.",
+                  "ru": "Дом был двухэтажным: Пророк ﷺ поселился на нижнем этаже, а Абу Аюб, да будет доволен им Аллах, — на верхнем."
+                },
+                {
+                  "speaker": "hamdan",
+                  "ar": "وفي ليلةٍ، استيقظ أبو أيّوب وخجل أن يمشي فوق السقف الذي تحته رسولُ الله ﷺ، فابتعد إلى جانب الغرفة وبات فيه!",
+                  "en": "One night, Abu Ayyub woke up feeling shy to walk above the roof under which the Messenger of Allah ﷺ was staying, so they moved aside and spent the night in a corner!",
+                  "ru": "Однажды ночью Абу Аюб проснулся и постеснялся ходить по полу над крышей, под которой спал Посланник Аллаха ﷺ, поэтому они отошли в угол комнаты и провели там ночь!"
+                }
+              ],
+              "ru": "Какую вежливость проявил Абу Аюб к Пророку ﷺ у себя дома?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "question",
+          "speaker": "hamdan",
+          "ar": "لماذا ابتعد أبو أيّوب رضي الله عنه إلى جانب الغرفة في تلك الليلة؟",
+          "en": "Why did Abu Ayyub, may Allah be pleased with him, move to the side of the room that night?",
+          "options": [
+            {
+              "ar": "خجلًا وأدبًا ألّا يمشي فوق سقفٍ تحته النبيّ ﷺ",
+              "en": "Out of respect, not wanting to walk above the Prophet ﷺ",
+              "correct": true,
+              "ru": "Из уважения, не желая ходить над тем местом, где был Пророк ﷺ"
+            },
+            {
+              "ar": "لأنّ الغرفة كانت باردةً جدًّا",
+              "en": "Because the room was too cold",
+              "ru": "Потому что в комнате было слишком холодно"
+            },
+            {
+              "ar": "لأنّه كان يبحث عن مصباح",
+              "en": "Because he was looking for a lamp",
+              "ru": "Потому что он искал светильник"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر أين كان النبيّ ﷺ يسكن، وأين كان أبو أيّوب…",
+            "en": "Remember which floor the Prophet ﷺ stayed on, and which floor Abu Ayyub was on…",
+            "ru": "Вспомни, на каком этаже жил Пророк ﷺ, а на каком — Абу Аюб…"
+          },
+          "praise": {
+            "ar": "أحسنت يا بُنيّ! كان يحترم النبيّ ﷺ ويكرمه بقلبه كلّه.",
+            "en": "Well done, my boy! He respected and honoured the Prophet ﷺ with all his heart.",
+            "ru": "Молодец, сынок! Он уважал и почитал Пророка ﷺ всем сердцем."
+          },
+          "ru": "Почему Абу Аюб, да будет доволен им Аллах, отошёл в угол комнаты в ту ночь?"
+        },
+        {
+          "type": "choice",
+          "speaker": "player",
+          "ar": "اسأل:",
+          "en": "Ask:",
+          "options": [
+            {
+              "ar": "وماذا حدث في الصباح؟",
+              "en": "And what happened in the morning?",
+              "reply": [
+                {
+                  "speaker": "amina",
+                  "ar": "أخبر أبو أيّوب النبيَّ ﷺ بذلك، فقال النبيّ ﷺ إنّ الطابق السفليّ أرفقُ به، لكنّ أبا أيّوب أصرّ بأدبٍ ألّا يسكن فوقه.",
+                  "en": "Abu Ayyub told the Prophet ﷺ, who gently said the lower floor was more comfortable for him; yet Abu Ayyub politely insisted he could not live above him.",
+                  "ru": "Абу Аюб рассказал об этом Пророку ﷺ, и Пророк ﷺ мягко заметил, что нижний этаж ему удобнее, но Абу Аюб вежливо настоял, что не может жить выше него."
+                },
+                {
+                  "speaker": "hamdan",
+                  "ar": "فانتقل النبيّ ﷺ إلى الأعلى وأبو أيّوب إلى الأسفل، وكان يُعدّ له الطعام بمحبّة. وهكذا تقاسم الأنصارُ بيوتَهم مع المهاجرين!",
+                  "en": "So the Prophet ﷺ kindly moved upstairs and Abu Ayyub moved downstairs, preparing food for him with love. That is how the Ansar shared their homes with the Muhajirun!",
+                  "ru": "Тогда Пророк ﷺ перешёл на верхний этаж, а Абу Аюб — на нижний, и с любовью готовил для него еду. Так ансары делились своими домами с мухаджирами!"
+                }
+              ],
+              "ru": "А что случилось утром?"
+            }
+          ],
+          "ru": "Спроси:"
+        },
+        {
+          "type": "say",
+          "speaker": "amina",
+          "ar": "وقد مدح الله الأنصار في القرآن لأنّهم «يحبّون من هاجر إليهم». تعالَ نسمع الآية بصوت الشيخ.",
+          "en": "Allah praised the Ansar in the Quran because they “love those who emigrated to them”. Come, let's hear the verse in the sheikh's voice.",
+          "ru": "Аллах похвалил ансаров в Коране за то, что они «любят переселившихся к ним». Давай послушаем аят в чтении шейха."
+        },
+        {
+          "type": "verses",
+          "from": "59:9",
+          "to": "59:9"
+        },
+        {
+          "type": "say",
+          "speaker": "amina",
+          "ar": "كلّما استقبلتُ ضيفًا في بيتي، تذكّرتُ كرم أبي أيّوب رضي الله عنه وأدبه الجميل.",
+          "en": "Whenever I welcome a guest into my home, I remember the generosity and lovely manners of Abu Ayyub, may Allah be pleased with him.",
+          "ru": "Всякий раз, когда я встречаю гостя у себя дома, я вспоминаю щедрость и прекрасную вежливость Абу Аюба, да будет доволен им Аллах."
+        },
+        {
+          "type": "question",
+          "speaker": "amina",
+          "ar": "فماذا نتعلّم من قصة أبي أيّوب الأنصاري رضي الله عنه؟",
+          "en": "So what do we learn from the story of Abu Ayyub al-Ansari, may Allah be pleased with him?",
+          "options": [
+            {
+              "ar": "أن نُكرم الضيف بأدبٍ ومحبّة، ونُشارك ما عندنا",
+              "en": "To welcome guests with respect and love, and share what we have",
+              "correct": true,
+              "ru": "Встречать гостей с уважением и любовью и делиться тем, что у нас есть"
+            },
+            {
+              "ar": "ألّا نستقبل الضيوف في بيتنا",
+              "en": "Not to welcome guests into our home",
+              "ru": "Не принимать гостей в своём доме"
+            },
+            {
+              "ar": "أن نحتفظ بكلّ شيءٍ لأنفسنا فقط",
+              "en": "To keep everything only for ourselves",
+              "ru": "Оставлять всё только себе"
+            }
+          ],
+          "hint": {
+            "ar": "تذكّر كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ ﷺ وأكرمه…",
+            "en": "Remember how Abu Ayyub, may Allah be pleased with him, welcomed and honoured the Prophet ﷺ…",
+            "ru": "Вспомни, как Абу Аюб, да будет доволен им Аллах, встретил и уважил Пророка ﷺ…"
+          },
+          "praise": {
+            "ar": "ممتاز يا حبيبي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن.",
+            "en": "Excellent, my darling! Honouring guests and sharing are among a believer's loveliest manners.",
+            "ru": "Отлично, мой милый! Гостеприимство и щедрость — прекрасные качества верующего."
+          },
+          "ru": "Так чему нас учит история Абу Аюба аль-Ансари, да будет доволен им Аллах?"
+        },
+        {
+          "type": "say",
+          "speaker": "player",
+          "ar": "سأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!",
+          "en": "I will welcome every guest who visits us with a smile and good manners, and share what I have!",
+          "ru": "Я буду встречать каждого гостя с улыбкой и уважением и делиться тем, что у меня есть!"
+        },
+        {
+          "type": "reward"
+        }
+      ],
+      "reward": {
+        "points": 50,
+        "ar": "تعلّمت قصة أبي أيّوب الأنصاري وإكرام الضيف.",
+        "en": "You learned the story of Abu Ayyub al-Ansari and honouring the guest.",
+        "ru": "Ты узнал историю Абу Аюба аль-Ансари о гостеприимстве."
+      },
+      "narration": {
+        "ar": "زُر العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.",
+        "en": "Visit Uncle Hamdan and Grandma Amina in the south-east of the village, near the houses.",
+        "ru": "Навести дядю Хамдана и бабушку Амину на юго-востоке деревни, возле домов."
+      }
     }
   ],
   "areas": [

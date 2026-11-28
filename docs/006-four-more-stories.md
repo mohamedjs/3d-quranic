@@ -1,5 +1,5 @@
 # 006 — Four more stories (22 → 26)
-Status: Ready     Builds on: docs/003-new-stories-and-cast.md (format, content rules, checks), docs/asbab-stories.md
+Status: Implemented (2026-11-28)     Builds on: docs/003-new-stories-and-cast.md (format, content rules, checks), docs/asbab-stories.md
 
 Executor: Gemini 4 Neon (xhigh). Reviewer: Claude Opus 5.5 (also reviews the religious content).
 Voices (ElevenLabs) are done by the reviewer after the content passes review — not by the executor.
@@ -89,3 +89,7 @@ No code, no audio, no illustrations, no edits to existing stories, no edits to `
   3. `ayyub-the-patient`, question «بماذا دعا أيّوب عليه السلام ربَّه…»: the two wrong options must not describe a prophet giving up or getting angry. Replace them with two real du'as of others, exact Mushaf text: «رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً» and «رَبِّ اشْرَحْ لِي صَدْرِي». Keep the correct option and hint.
   4. `salih-and-the-camel`, hamdan reply «لكنّ أكثرهم كذّبوه، فأعطاهم الله آيةً…»: make it «لكنّ أكثرهم كذّبوه وطلبوا آيةً، فأعطاهم الله آيةً واضحة: ناقةً عظيمةً من عند الله.» (26:154–155).
   Change nothing else. Re-run the JSON check and the Arabic character counts.
+- Implemented: round 1 fixes applied; build OK, balance green for all 26 stories (min 22 coins), no page errors.
+  Arabic voices recorded by the reviewer with ElevenLabs eleven_multilingual_v2 (tools/voices_elevenlabs.json):
+  child Jessica + pitch 1.18, sheikh George, aunt Sarah, narrator Daniel (all 28 narrator lines re-voiced).
+  English and Russian for these 4 stories fall back to device TTS (10.2k EN chars did not fit the month's credits).

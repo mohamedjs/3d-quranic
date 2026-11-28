@@ -83,3 +83,9 @@ Area centres/radius: village (0,0) r42 · fields (0,55) r60 · oasis (-110,-20) 
 No code, no audio, no illustrations, no edits to existing stories, no edits to `docs/`. Do not commit or push.
 
 ## 11. Decisions
+- Review round 1 (reviewer): content approved except these four fixes — apply in ar, en and ru:
+  1. `ayyub-the-patient`, sheikh reply «نعم يا بُنيّ! استجاب الله له فورًا…»: remove «فورًا» (the Qur'an says «فاستجبنا له» with no timing).
+  2. `ayyub-the-patient`, sheikh reply «ابتلى الله نبيّه أيّوب عليه السلام بالمرض وفقدان الأهل والمال…»: say «بالمرض الشديد وفقدان أهله» — loss of wealth is from tafsir reports, not the Qur'an.
+  3. `ayyub-the-patient`, question «بماذا دعا أيّوب عليه السلام ربَّه…»: the two wrong options must not describe a prophet giving up or getting angry. Replace them with two real du'as of others, exact Mushaf text: «رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً» and «رَبِّ اشْرَحْ لِي صَدْرِي». Keep the correct option and hint.
+  4. `salih-and-the-camel`, hamdan reply «لكنّ أكثرهم كذّبوه، فأعطاهم الله آيةً…»: make it «لكنّ أكثرهم كذّبوه وطلبوا آيةً، فأعطاهم الله آيةً واضحة: ناقةً عظيمةً من عند الله.» (26:154–155).
+  Change nothing else. Re-run the JSON check and the Arabic character counts.

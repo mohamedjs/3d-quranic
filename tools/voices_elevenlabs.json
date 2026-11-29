@@ -37,7 +37,8 @@
         "similarity_boost": 0.75,
         "speed": 1.0
       },
-      "post": "rubberband=pitch=1.18:formant=shifted"
+      "post": "rubberband=pitch=1.18:formant=shifted",
+      "_replaced": "The child's lines in stories 23-26 were re-voiced with Gemini TTS Leda + rubberband pitch 1.14 (tools/voices_openrouter.json player), the same voice as stories 1-22."
     },
     "hamdan": {
       "voice_id": "nPczCjzI2devNBz1zQrb",

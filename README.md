@@ -273,7 +273,8 @@ Every row also has `launch_id` (random per page load, memory only), `platform` (
 
 The public key can only INSERT (RLS + grants; no select/update/delete). Read the numbers in the Supabase SQL editor
 from the views in the private `stats` schema (not exposed by the API): `stats.daily`, `stats.stories`,
-`stats.sources`, `stats.audience`, `stats.crashes`. A pg_cron job deletes rows older than 12 months.
+`stats.sources`, `stats.audience`, `stats.crashes`. The older dashboard views in `public` (`stats_daily`, `stats_devices`, `stats_countries`,
+`stats_funnel`, `recent_crashes`) were rebuilt on `play_events` too (security_invoker, no anon access). A pg_cron job deletes rows older than 12 months.
 
 ## Hosting
 

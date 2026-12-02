@@ -277,8 +277,7 @@ from the views in the private `stats` schema (not exposed by the API): `stats.da
 
 ## Hosting
 
-- **Main link: https://rehla-ma3-alquran.up.railway.app** — Railway project `rehla-ma3-alquran`, service `game`,
-  region Amsterdam (`europe-west4-drams3a`). It is connected to GitHub `mohamedjs/3d-quranic`, branch `main`:
-  every push builds (`npm ci` → `vite build`, detected by Railpack) and serves `dist/` with Caddy.
-- GitHub Pages (https://mohamedjs.github.io/3d-quranic/) still deploys from the same pushes via
-  `.github/workflows/build.yml` and stays as a mirror.
+- **Main link: https://mohamedjs.github.io/3d-quranic/** — GitHub Pages, deployed on every push to `main` by
+  `.github/workflows/build.yml` (`npm ci` → `vite build`, `base: './'`).
+- The old Railway link (rehla-ma3-alquran.up.railway.app) is gone: Railway stopped deploying on 2026-10-13 and
+  the domain now answers "Application not found". Don't use it anywhere.

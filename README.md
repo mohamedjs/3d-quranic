@@ -251,18 +251,29 @@ are scale-keyed in every clip: blinks and a talking mouth.
 
 ## Play statistics (Supabase)
 
-`src/telemetry.js` sends anonymous rows to one Supabase table, `public.events` (project `rehla-ma3-alquran`,
-eu-central-1), in the background — fire-and-forget, never blocks or breaks the game, off on localhost:
+`src/telemetry.js` sends anonymous rows to one Supabase table, `public.events` (project `rehla-ma3-alquran-stats`,
+ref `javoxzrotbyapdfwbrjk`, eu-central-1, org "mohamedjs's Org"), in the background — fire-and-forget, never blocks
+or breaks the game, off on localhost unless `localStorage['quran-journey-telemetry'] = '1'`.
+The schema lives in `supabase/migrations/` (see docs/009-visit-tracking.md).
 
-| kind  | when | notable columns |
-|-------|------|-----------------|
-| visit | once per app launch, a few seconds after load | visitor_id (random, kept on the device), os, browser, device, model, screen, gpu, memory_gb, cores, quality, installed, app_version, referrer |
-| crash | uncaught error / rejected promise / React error — max 5 per launch, no repeats | message, stack, extra.where / extra.mode |
-| story | a story finished | message = story id, extra.difficulty |
+The game is for children, so rows carry **no IP, no user agent, no persistent id, no device model / GPU / screen and
+no full URLs**. The database trigger only stamps `created_at` and a 2-letter `country` from the `cf-ipcountry` header.
 
-`ip`, `country` and `user_agent` are filled by a database trigger from the request headers. The public key can
-only INSERT (RLS + grants); read the data in the Supabase dashboard, or the views `stats_daily`, `stats_devices`,
-`stats_countries`, `recent_crashes`. Every row carries `app_version` (package version + git sha, set in vite.config.js).
+| kind  | when | columns |
+|-------|------|---------|
+| visit | once per launch, a few seconds after load | new_today, seen_before (from a date kept on the device), referrer_host |
+| ready | world loaded | num = ms since page start |
+| start | a story was started | story_id, detail = difficulty |
+| story | a story was finished | story_id, num = stories done, detail = difficulty |
+| time  | page hidden / closed | num = active seconds, detail = average fps |
+| crash | uncaught error / rejected promise / React error — max 5 per launch | detail = where + short message |
+
+Every row also has `launch_id` (random per page load, memory only), `platform` (web / pwa / android-app),
+`device_class`, `os_family`, `lang`, `quality`, `app_version` (package version + git sha, set in vite.config.js).
+
+The public key can only INSERT (RLS + grants; no select/update/delete). Read the numbers in the Supabase SQL editor
+from the views in the private `stats` schema (not exposed by the API): `stats.daily`, `stats.stories`,
+`stats.sources`, `stats.audience`, `stats.crashes`. A pg_cron job deletes rows older than 12 months.
 
 ## Hosting
 

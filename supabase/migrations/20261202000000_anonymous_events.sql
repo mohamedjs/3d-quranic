@@ -1,3 +1,4 @@
+-- Superseded on 2026-12-02 by 20261202120000_play_events_old_project.sql (the game moved back to project jyxlaiyiymcahxjlwyzi).
 -- Anonymous play events for Quran Journey (project rehla-ma3-alquran-stats, javoxzrotbyapdfwbrjk).
 -- Applied 2026-12-02. No IP, no user agent, no persistent id. The public key can only INSERT.
 create table public.events (

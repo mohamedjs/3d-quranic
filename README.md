@@ -251,8 +251,8 @@ are scale-keyed in every clip: blinks and a talking mouth.
 
 ## Play statistics (Supabase)
 
-`src/telemetry.js` sends anonymous rows to one Supabase table, `public.events` (project `rehla-ma3-alquran-stats`,
-ref `javoxzrotbyapdfwbrjk`, eu-central-1, org "mohamedjs's Org"), in the background — fire-and-forget, never blocks
+`src/telemetry.js` sends anonymous rows to one Supabase table, `public.play_events` (project `rehla-ma3-alquran`,
+ref `jyxlaiyiymcahxjlwyzi`, eu-central-1, org "mohamedjs"; the older `public.events` table from the first design is kept untouched), in the background — fire-and-forget, never blocks
 or breaks the game, off on localhost unless `localStorage['quran-journey-telemetry'] = '1'`.
 The schema lives in `supabase/migrations/` (see docs/009-visit-tracking.md).
 

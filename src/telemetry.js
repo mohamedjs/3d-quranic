@@ -1,4 +1,4 @@
-// Anonymous play statistics → Supabase table `public.events` (project rehla-ma3-alquran-stats, Frankfurt).
+// Anonymous play statistics → Supabase table `public.play_events` (project rehla-ma3-alquran, Frankfurt).
 // The game is for children, so nothing here can point to a person or a device:
 //   no IP (never stored), no user agent, no id that lasts beyond one page load, no device model / GPU / screen,
 //   no full URLs. The database adds only the country (from the network, 2 letters) and the time.
@@ -14,8 +14,8 @@
 // Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost unless
 // localStorage['quran-journey-telemetry'] = '1'. The public key can only INSERT; reading is done in the Supabase
 // dashboard (views in the private `stats` schema: daily · stories · sources · audience · crashes).
-const URL_ = 'https://javoxzrotbyapdfwbrjk.supabase.co/rest/v1/events';
-const KEY = 'sb_publishable_uCNb0lk2dqloyEuiunXr-w_JKBHajQj';   // public by design: it can only INSERT rows
+const URL_ = 'https://jyxlaiyiymcahxjlwyzi.supabase.co/rest/v1/play_events';
+const KEY = 'sb_publishable_2XbnPlF49_8BE32etSn_6g__P60BFMs';   // public by design: it can only INSERT rows
 const VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev';
 
 const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);

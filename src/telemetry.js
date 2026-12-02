@@ -1,68 +1,81 @@
-// Anonymous play statistics → Supabase table `public.events` (one table, insert-only for this key).
-//   visit : one row per app launch (device, browser, screen, GPU, graphics level, installed app…)
-//   crash : an uncaught error / rejected promise / React error — at most 5 per launch, no repeats
-//   story : a story finished (message = story id)
-//   ready : the world finished loading (extra.ms = time since page start)
-//   start : a story was started (message = story id)
-//   time  : active (visible) play time so far in this launch (extra.sec), sent when the page is hidden
-// The IP address and country are added by the database from the request itself (a trigger), so
-// the page never needs to know them. Everything runs in the background: fire-and-forget fetches
-// with keepalive, never awaited by the game, errors swallowed. Off on localhost unless
-// localStorage['quran-journey-telemetry'] = '1'. Reading the data: Supabase dashboard (the views
-// stats_daily · stats_devices · stats_countries · recent_crashes).
-const URL_ = 'https://jyxlaiyiymcahxjlwyzi.supabase.co/rest/v1/events';
-const KEY = 'sb_publishable_2XbnPlF49_8BE32etSn_6g__P60BFMs';   // public by design: it can only INSERT rows
+// Anonymous play statistics → Supabase table `public.events` (project rehla-ma3-alquran-stats, Frankfurt).
+// The game is for children, so nothing here can point to a person or a device:
+//   no IP (never stored), no user agent, no id that lasts beyond one page load, no device model / GPU / screen,
+//   no full URLs. The database adds only the country (from the network, 2 letters) and the time.
+// Rows (kind):
+//   visit : one per launch — platform, phone/tablet/desktop, OS family, language, graphics level, the site that sent
+//           the player (host only), and two yes/no flags: first launch on this device today / played on an earlier day
+//           (both from a date kept on the device; no id is sent)
+//   ready : the world finished loading (num = ms since page start)
+//   start : a story was started (story_id, detail = difficulty)
+//   story : a story was finished (story_id, num = stories done, detail = difficulty)
+//   time  : active (visible) play time so far in this launch (num = seconds, detail = average fps), sent when hidden
+//   crash : uncaught error / rejected promise / React error — short message only, at most 5 per launch, no repeats
+// Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost unless
+// localStorage['quran-journey-telemetry'] = '1'. The public key can only INSERT; reading is done in the Supabase
+// dashboard (views in the private `stats` schema: daily · stories · sources · audience · crashes).
+const URL_ = 'https://javoxzrotbyapdfwbrjk.supabase.co/rest/v1/events';
+const KEY = 'sb_publishable_uCNb0lk2dqloyEuiunXr-w_JKBHajQj';   // public by design: it can only INSERT rows
 const VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev';
 
 const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } return v; };
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { return null; } return v; };
 const enabled = !local || store('quran-journey-telemetry') === '1';
-const rid = () => (crypto.randomUUID?.() ?? Math.random().toString(36).slice(2) + Date.now().toString(36));
-const visitorId = store('quran-journey-visitor') || store('quran-journey-visitor', rid());
-const sessionId = rid();
+function uuid() {   // random per page load, kept in memory only (links a story start to its finish)
+  if (crypto.randomUUID) try { return crypto.randomUUID(); } catch { /* insecure context */ }
+  const b = new Uint8Array(16); crypto.getRandomValues(b); b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;
+  const h = [...b].map(x => x.toString(16).padStart(2, '0')).join('');
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+}
+const launchId = uuid();
 
-// ---- device -------------------------------------------------------------------------------------
+// first launch today / played before: only a date is kept on the device, nothing identifying is sent
+const today = new Date().toLocaleDateString('en-CA');            // YYYY-MM-DD, local time
+const lastDay = store('quran-journey-last-day');
+const hadOldId = store('quran-journey-visitor') != null;          // the old version kept a permanent id: remove it
+if (hadOldId) store('quran-journey-visitor', null);
+const newToday = lastDay !== today;
+const seenBefore = (lastDay != null && lastDay !== today) || (lastDay == null && hadOldId);
+store('quran-journey-last-day', today);
+
+// ---- device: coarse classes only -----------------------------------------------------------------
 function device() {
-  const ua = navigator.userAgent, uad = navigator.userAgentData;
+  const ua = navigator.userAgent;
   const ipad = /iPad/.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(ua));
-  const os = /Android ([\d.]+)/.test(ua) ? `Android ${RegExp.$1}`
-    : /(iPhone|iPad|iPod).*? OS ([\d_]+)/.test(ua) ? `iOS ${RegExp.$2.replace(/_/g, '.')}` : ipad ? 'iPadOS'
-    : /Windows NT ([\d.]+)/.test(ua) ? `Windows ${{ '10.0': '10/11', '6.3': '8.1', '6.1': '7' }[RegExp.$1] ?? RegExp.$1}`
-    : /CrOS/.test(ua) ? 'ChromeOS' : /Mac OS X ([\d_]+)/.test(ua) ? `macOS ${RegExp.$1.replace(/_/g, '.')}` : /Linux/.test(ua) ? 'Linux' : 'other';
-  const browser = /SamsungBrowser\/([\d.]+)/.test(ua) ? `Samsung ${RegExp.$1.split('.')[0]}`
-    : /Edg\/([\d.]+)/.test(ua) ? `Edge ${RegExp.$1.split('.')[0]}` : /OPR\/([\d.]+)/.test(ua) ? `Opera ${RegExp.$1.split('.')[0]}`
-    : /(CriOS|Chrome)\/([\d.]+)/.test(ua) ? `Chrome ${RegExp.$2.split('.')[0]}` : /(FxiOS|Firefox)\/([\d.]+)/.test(ua) ? `Firefox ${RegExp.$2.split('.')[0]}`
-    : /Version\/([\d.]+).*Safari/.test(ua) ? `Safari ${RegExp.$1.split('.')[0]}` : 'other';
+  const os_family = /Android/.test(ua) ? 'android' : /(iPhone|iPod)/.test(ua) || ipad ? 'ios' : /Windows/.test(ua) ? 'windows'
+    : /CrOS/.test(ua) ? 'chromeos' : /Mac OS X/.test(ua) ? 'macos' : /Linux/.test(ua) ? 'linux' : 'other';
   const phone = /Mobi|iPhone|iPod|Android.*Mobile/.test(ua), tablet = ipad || (/Android/.test(ua) && !/Mobile/.test(ua));
-  const model = /Android[^;)]*;\s*(?:[a-z]{2}[-_][a-z]{2};\s*)?([^;)]+?)(?:\s+Build\/|\))/i.test(ua) ? RegExp.$1.trim() : /iPhone/.test(ua) ? 'iPhone' : ipad ? 'iPad' : null;
-  let gpu = null;
-  try { const gl = document.createElement('canvas').getContext('webgl'); const x = gl?.getExtension('WEBGL_debug_renderer_info'); gpu = x ? gl.getParameter(x.UNMASKED_RENDERER_WEBGL) : null; gl?.getExtension('WEBGL_lose_context')?.loseContext(); } catch { /* none */ }
-  return {
-    os, browser, device: tablet ? 'tablet' : phone ? 'phone' : 'desktop', model: model && model !== 'K' ? model : uad?.mobile ? 'Android' : model,
-    screen: `${screen.width}x${screen.height}@${Math.round((devicePixelRatio || 1) * 100) / 100}`,
-    lang: navigator.language, gpu: gpu && gpu.slice(0, 120), memory_gb: navigator.deviceMemory ?? null, cores: navigator.hardwareConcurrency ?? null,
-    ...(window.Capacitor?.isNativePlatform?.() ? { browser: 'android-app' } : {}),
-    installed: window.Capacitor?.isNativePlatform?.() || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true,
-  };
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  const pwa = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true;
+  return { platform: native ? 'android-app' : pwa ? 'pwa' : 'web', device_class: tablet ? 'tablet' : phone ? 'phone' : 'desktop', os_family };
 }
 import { perfSummary } from './perf.js';
-const quality = () => window.__game?.store?.getState?.().quality ?? window.__quality?.level ?? null;
+const quality = () => { const q = window.__game?.store?.getState?.().quality ?? window.__quality?.level ?? null; return q == null ? null : String(q).slice(0, 12); };
+function gameLang() {   // the language chosen in the game (ar / en / ru …), not the browser's
+  try { return window.__game?.save?.()?.settings?.lang ?? JSON.parse(localStorage.getItem('quran-journey-v1'))?.settings?.lang ?? null; } catch { return null; }
+}
+const lang = l => String(l || gameLang() || 'ar').slice(0, 8);
+function referrerHost() {
+  try { const h = document.referrer ? new URL(document.referrer).hostname : ''; return h && h !== location.hostname ? h.slice(0, 80) : null; } catch { return null; }
+}
 
 // ---- send ------------------------------------------------------------------------------------------
 let base = null;
 function send(kind, row = {}) {
   if (!enabled || !navigator.onLine) return;
   try {
-    base ??= { visitor_id: visitorId, session_id: sessionId, app_version: VERSION, ...device() };
-    const body = JSON.stringify({ kind, ...base, quality: quality(), page: location.pathname + location.search, ...row });
-    fetch(URL_, { method: 'POST', keepalive: body.length < 60000, mode: 'cors', credentials: 'omit',
+    base ??= { launch_id: launchId, app_version: String(VERSION).slice(0, 40), ...device() };
+    const body = JSON.stringify({ kind, ...base, quality: quality(), ...row, lang: lang(row.lang) });
+    fetch(URL_, { method: 'POST', keepalive: true, mode: 'cors', credentials: 'omit',
       headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body }).catch(() => {});
   } catch { /* never let statistics break the game */ }
 }
+const clip = (s, n) => (s == null ? null : String(s).slice(0, n));
+const int = n => (Number.isFinite(n) ? Math.max(0, Math.min(86400000, Math.round(n))) : null);
 
 // one visit per launch, once the game had a moment to load (never competes with the first frames)
 function visit() {
-  const go = () => send('visit', { referrer: document.referrer ? document.referrer.slice(0, 300) : null });
+  const go = () => send('visit', { new_today: newToday, seen_before: seenBefore, referrer_host: referrerHost() });
   const later = () => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 8000 }) : setTimeout(go, 1500));
   if (document.readyState === 'complete') setTimeout(later, 3000); else addEventListener('load', () => setTimeout(later, 3000), { once: true });
 }
@@ -72,25 +85,26 @@ const seen = new Set(); let crashes = 0;
 const NOISE = /ResizeObserver loop|^Script error\.?$|chrome-extension:|moz-extension:|safari-extension:|Non-Error promise rejection|AbortError|The play\(\) request was interrupted/i;
 export function reportCrash(err, where = 'error', extra = {}) {
   try {
-    const message = String(err?.message ?? err ?? 'unknown').slice(0, 1500), stack = err?.stack ? String(err.stack).slice(0, 3800) : null;
-    if (NOISE.test(message) || (stack && NOISE.test(stack))) return;
+    const message = String(err?.message ?? err ?? 'unknown'), stack = err?.stack ? String(err.stack) : '';
+    if (NOISE.test(message) || NOISE.test(stack)) return;
     const key = message + '|' + where;
     if (seen.has(key) || crashes >= 5) return;
     seen.add(key); crashes++;
-    send('crash', { message, stack, extra: { where, mode: window.__game?.state ?? null, online: navigator.onLine, ...extra } });
+    send('crash', { detail: clip(`${where}${extra.src ? ` @${extra.src}` : ''}: ${message}`, 300) });
   } catch { /* ignore */ }
 }
-export function trackStory(id, extra = {}) { send('story', { message: String(id).slice(0, 100), extra }); }
+const diff = extra => (extra?.difficulty != null ? clip(`difficulty=${extra.difficulty}`, 300) : null);
+export function trackStory(id, extra = {}) { send('story', { story_id: clip(id, 64), num: int(extra.done), detail: diff(extra) }); }
 let readySent = false;
-export function trackReady() { if (readySent) return; readySent = true; send('ready', { extra: { ms: Math.round(performance.now()) } }); }
-export function trackStart(id, extra = {}) { send('start', { message: String(id).slice(0, 100), extra }); }
+export function trackReady() { if (readySent) return; readySent = true; send('ready', { num: int(performance.now()) }); }
+export function trackStart(id, extra = {}) { send('start', { story_id: clip(id, 64), detail: diff(extra), lang: extra.lang }); }
 
 // active play time: counts only while the page is visible; reported whenever it gets hidden/closed
 let active = 0, since = document.visibilityState === 'visible' ? performance.now() : null, lastSent = 0;
 function reportTime() {
   if (since != null) { active += performance.now() - since; since = null; }
   const sec = Math.round(active / 1000);
-  if (sec >= 5 && sec - lastSent >= 5) { lastSent = sec; const perf = perfSummary(); send('time', { extra: perf ? { sec, ...perf } : { sec } }); }
+  if (sec >= 5 && sec - lastSent >= 5) { lastSent = sec; const perf = perfSummary(); send('time', { num: sec, detail: perf ? `fps=${perf.fps}` : null }); }
 }
 
 if (typeof window !== 'undefined') {

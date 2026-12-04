@@ -4,7 +4,8 @@
  *   self.__VERSION  = '<hash of that list>'
  *
  * · precache: the app shell, JS/CSS chunks, story data, UI svgs, all models (+ Draco decoder),
- *   illustrations and the recorded voice lines. Files already cached with the same revision are
+ *   illustrations and the recorded voice lines of the first stories; the other stories' voice lines
+ *   (`late`) follow in the background once the game is ready (backfill). Files already cached with the same revision are
  *   kept across versions (an update only downloads what changed). Core files must all arrive;
  *   an audio/illustration that fails is fetched again at runtime.
  * · runtime: Quran.com API JSON → stale-while-revalidate; recitation mp3s → cache-first with
@@ -33,7 +34,7 @@ const AUDIO_HOSTS = /(^|\.)(verses\.quran\.com|audio\.qurancdn\.com|everyayah\.c
 
 async function precache() {
   const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
-  const todo = PRECACHE.filter(e => !have.has(keyFor(e)));
+  const todo = PRECACHE.filter(e => !e.late && !have.has(keyFor(e)));   // `late` voice lines: backfill() after activation
   let i = 0, failed = [];
   const worker = async () => {
     while (i < todo.length) {
@@ -48,6 +49,31 @@ async function precache() {
   await Promise.all(Array.from({ length: 6 }, worker));
   const core = failed.filter(e => e.core);
   if (core.length) throw new Error('precache failed: ' + core.map(e => e.url).join(', '));
+}
+
+// The voice lines of the later stories (`late`) are fetched after the worker is active, three at a
+// time, while the child is already playing. A line needed before it arrives is fetched on demand
+// (fromShell) and kept. Started on activation and again whenever a page asks (BACKFILL), so a
+// worker that the browser stopped half-way picks up where it left off.
+let backfilling = null;
+function backfill() {
+  if (backfilling) return backfilling;
+  backfilling = (async () => {
+    const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
+    const todo = PRECACHE.filter(e => e.late && !have.has(keyFor(e)));
+    let i = 0;
+    const worker = async () => {
+      while (i < todo.length) {
+        const e = todo[i++];
+        try {
+          const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
+          if (r.ok) await cache.put(keyFor(e), await unredirect(r));
+        } catch (err) { /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
+      }
+    };
+    await Promise.all(Array.from({ length: 3 }, worker));
+  })().finally(() => { backfilling = null; });
+  return backfilling;
 }
 
 // A new version waits for the child to tap «تحديث» — but only when a page is actually running on
@@ -66,9 +92,11 @@ self.addEventListener('activate', e => {
     await self.clients.claim();
     for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'SW_ACTIVE', version: VERSION });
   })());
+  backfill();   // not waited on: activation (and every fetch) must never wait for the later stories
 });
 self.addEventListener('message', e => {
   if (e.data?.type === 'SKIP_WAITING') self.skipWaiting();
+  if (e.data?.type === 'BACKFILL') e.waitUntil(backfill());
   if (e.data?.type === 'VERSION') e.source?.postMessage({ type: 'VERSION', version: VERSION, files: PRECACHE.length });
 });
 

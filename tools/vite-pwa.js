@@ -11,6 +11,18 @@ import crypto from 'node:crypto';
 
 const SKIP = [/^assets\/(piper|ort|draco_)/, /^models\/README/, /^textures\/env\/(1024|2048)\//, /^textures\/v4\/(1024|2048)\//, /^models\/env\/.*_hi\.glb$/, /(^|\/)\.[^/]+$/, /\.map$/, /^_(headers|redirects)$/];   // Cloudflare Pages config & lazy High/Ultra env textures, never precached
 const OPTIONAL = [/^audio\/(?!manifest\.json)/, /^illustrations\//, /^icons\/(?!icon-192)/];   // fetched again at runtime if they fail
+// Voice lines of the first EARLY_STORIES stories (in play order: each category's 1st, 2nd, 3rd… story)
+// and the narrator are installed with the game; every other story's voice lines are `late`: the
+// service worker fetches them in the background after the game is ready, while the child plays.
+const EARLY_STORIES = 10;
+function earlyStories(publicDir) {
+  try {
+    const enc = JSON.parse(fs.readFileSync(path.join(publicDir, 'data/encounters.json'), 'utf8')).encounters;
+    return new Set(enc.map((e, i) => ({ id: e.id, o: e.order ?? 99, i })).sort((a, b) => a.o - b.o || a.i - b.i)
+      .slice(0, EARLY_STORIES).map(e => e.id).concat('narrator'));
+  } catch { return null; }
+}
+const storyOf = url => (/^audio\/(?:(?:en|ru)\/)?([^/]+)\//.exec(url) || [])[1];
 const md5 = buf => crypto.createHash('md5').update(buf).digest('hex').slice(0, 10);
 
 function walk(dir, base = dir, out = []) {
@@ -40,15 +52,21 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
           files.set(rel, { size: buf.length, rev: md5(buf) });
         }
       }
+      const early = earlyStories(config.publicDir);
       const list = [...files].filter(([u]) => !SKIP.some(re => re.test(u)) && u !== 'sw.js')
-        .map(([url, { size, rev }]) => ({ url, rev, size, core: !OPTIONAL.some(re => re.test(url)) }))
-        .sort((a, b) => (a.core === b.core ? a.url.localeCompare(b.url) : a.core ? -1 : 1));
+        .map(([url, { size, rev }]) => {
+          const e = { url, rev, size, core: !OPTIONAL.some(re => re.test(url)) }, st = storyOf(url);
+          if (early && st && !early.has(st)) e.late = true;
+          return e;
+        })
+        .sort((a, b) => (a.core !== b.core ? (a.core ? -1 : 1) : !!a.late !== !!b.late ? (a.late ? 1 : -1) : a.url.localeCompare(b.url)));
       const version = md5(JSON.stringify(list.map(e => e.url + e.rev)));
       const total = list.reduce((a, e) => a + e.size, 0), core = list.filter(e => e.core).reduce((a, e) => a + e.size, 0);
+      const late = list.filter(e => e.late).reduce((a, e) => a + e.size, 0);
       const sw = `self.__VERSION = ${JSON.stringify(version)};\nself.__PRECACHE = ${JSON.stringify(list)};\n` + fs.readFileSync(path.resolve(config.root, swSource), 'utf8');
       this.emitFile({ type: 'asset', fileName: 'sw.js', source: sw });
-      this.emitFile({ type: 'asset', fileName: 'precache-report.json', source: JSON.stringify({ version, files: list.length, bytes: total, coreBytes: core }, null, 1) });
-      config.logger.info(`\n[pwa] sw.js ${version}: precache ${list.length} files, ${(total / 1048576).toFixed(1)} MB (core ${(core / 1048576).toFixed(1)} MB)`);
+      this.emitFile({ type: 'asset', fileName: 'precache-report.json', source: JSON.stringify({ version, files: list.length, bytes: total, coreBytes: core, lateBytes: late, earlyStories: early ? [...early] : null }, null, 1) });
+      config.logger.info(`\n[pwa] sw.js ${version}: precache ${list.length} files, ${(total / 1048576).toFixed(1)} MB (core ${(core / 1048576).toFixed(1)} MB, later in the background ${(late / 1048576).toFixed(1)} MB)`);
     },
   };
 }

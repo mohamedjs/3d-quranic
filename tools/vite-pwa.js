@@ -33,8 +33,31 @@ function walk(dir, base = dir, out = []) {
   return out;
 }
 
+// audio/manifest.json as it ships: every voice file gets `?v=<content hash>`, so a re-recorded line
+// that kept its file name is a NEW url — no browser HTTP cache, WebView cache or old service-worker
+// copy can ever play the old take under the new text. And where two characters say the very same
+// words (one text key, one file), "<story>/<speaker>|<text>" keys point each speaker to its own take.
+function versionVoices(root, files) {
+  const src = path.join(root, 'public/audio/manifest.json');
+  if (!fs.existsSync(src)) return null;
+  const m = JSON.parse(fs.readFileSync(src, 'utf8')), out = {};
+  const ver = f => (files.get(f) ? `${f}?v=${files.get(f).rev}` : f);
+  for (const [k, v] of Object.entries(m)) out[k] = typeof v === 'string' && v.startsWith('audio/') ? ver(v) : v;
+  for (const lang of ['', '_en', '_ru']) {
+    const lf = path.join(root, `tools/voice_lines${lang}.json`);
+    if (!fs.existsSync(lf)) continue;
+    for (const L of JSON.parse(fs.readFileSync(lf, 'utf8'))) {
+      const own = `audio/${L.id}.mp3`;
+      if (files.has(own) && typeof m[L.text] === 'string' && m[L.text] !== own) out[`${L.enc}/${L.speaker}|${L.text}`] = ver(own);
+    }
+  }
+  const text = JSON.stringify(out);
+  files.set('audio/manifest.json', { size: Buffer.byteLength(text), rev: md5(text) });
+  return text;
+}
+
 export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
-  let config;
+  let config, manifestOut = null;
   return {
     name: 'quran-journey-pwa',
     apply: 'build', enforce: 'post',          // after Vite has emitted index.html
@@ -52,6 +75,7 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
           files.set(rel, { size: buf.length, rev: md5(buf) });
         }
       }
+      manifestOut = versionVoices(config.root, files);
       const early = earlyStories(config.publicDir);
       const list = [...files].filter(([u]) => !SKIP.some(re => re.test(u)) && u !== 'sw.js')
         .map(([url, { size, rev }]) => {
@@ -67,6 +91,10 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
       this.emitFile({ type: 'asset', fileName: 'sw.js', source: sw });
       this.emitFile({ type: 'asset', fileName: 'precache-report.json', source: JSON.stringify({ version, files: list.length, bytes: total, coreBytes: core, lateBytes: late, earlyStories: early ? [...early] : null }, null, 1) });
       config.logger.info(`\n[pwa] sw.js ${version}: precache ${list.length} files, ${(total / 1048576).toFixed(1)} MB (core ${(core / 1048576).toFixed(1)} MB, later in the background ${(late / 1048576).toFixed(1)} MB)`);
+    },
+    // Vite copies public/ as it is; the versioned manifest replaces that copy once the build is written.
+    closeBundle() {
+      if (manifestOut) fs.writeFileSync(path.resolve(config.root, config.build.outDir, 'audio/manifest.json'), manifestOut);
     },
   };
 }

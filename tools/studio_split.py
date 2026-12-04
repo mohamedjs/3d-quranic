@@ -17,7 +17,8 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-ST = ROOT / 'tools/voice_studio'
+ST = Path(next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--studio=')), ROOT / 'tools/voice_studio'))
+sys.path.insert(0, str(ROOT / 'tools'))
 TAKES, LINES, REPORT = ST / 'takes', ST / 'lines', ST / 'report.json'
 SR, FRAME = 16000, 160                 # 10 ms frames
 SIL_DB, MIN_GAP = -40, 0.35            # silence threshold, shortest pause counted as a cut
@@ -124,34 +125,74 @@ def split(b, take):
         else:
             cuts.append((a + c) / 2)
     edges = [max(0.0, t_begin - .05)] + cuts + [min(len(x) / SR, t_end + .08)]
-    res, ok = [], True
-    for i, L in enumerate(b['lines']):
-        a0, a1 = edges[i], edges[i + 1]
-        seg, _ = whisper(b['lang']).transcribe(x[int(a0 * SR):int(a1 * SR)], language=b['lang'], beam_size=5)   # no prompt: an honest check
-        heard = ''.join(sg.text for sg in seg).strip()
-        sc = score(L['text'], heard)
-        ok &= sc >= MIN_SCORE
-        res.append({'id': L['id'], 'want': L['text'], 'heard': heard, 'score': round(sc, 2),
-                    'start': round(a0, 2), 'end': round(a1, 2)})
+    res = [{'id': L['id'], 'want': L['text'], 'start': round(edges[i], 2), 'end': round(edges[i + 1], 2)}
+           for i, L in enumerate(b['lines'])]
+    return write_checked(b, take, res)
+
+
+def cut(take, a0, a1, dst):
+    """One line, cut from the DECODED take. Never `-ss X -i take`: AI Studio's wav downloads carry a wrong
+    byte rate in their header (96000 for 24 kHz mono 16-bit = twice the real one), so ffmpeg's input
+    seek lands at 2·X — the file got another line's words, or nothing at all past half the take."""
+    af = (f'atrim=start={a0}:end={a1},asetpts=PTS-STARTPTS,'
+          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
+          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-18:TP=-2')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(take), '-af', af, '-ac', '1', '-ar', '24000', str(dst)], check=True)
+
+
+def write_checked(b, take, res, per_line=False):
+    """Cut every line, then check THE FILE THAT WAS WRITTEN (not the in-memory slice): Whisper without a
+    prompt, the whole-line score, and both ends (no words of the line cut off, no neighbour's words leaked in).
+    Lines are only moved into LINES when every line of the take passes (per_line: each line that passes;
+    a line that fails gets NO file — no audio is better than the wrong audio)."""
+    from voice_verify import check
+    tmp = ST / f'lines_tmp_{take.stem}'; tmp.mkdir(parents=True, exist_ok=True)
+    ok = True
+    for r in res:
+        dst = tmp / (r['id'].replace('/', '__') + '.wav')
+        cut(take, r['start'], r['end'], dst)
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(dst)],
+                                   capture_output=True, text=True).stdout.strip() or 0)
+        seg, _ = whisper(b['lang']).transcribe(load(dst), language=b['lang'], beam_size=5, condition_on_previous_text=False)
+        r['heard'] = ''.join(sg.text for sg in seg).strip()
+        r['score'], r['why'] = check(r['want'], r['heard'])
+        if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
+        ok &= not r['why']
     out = {'ok': ok, 'lines': res}
-    if not ok:
-        out['error'] = 'line text does not match: ' + ', '.join(r['id'] for r in res if r['score'] < MIN_SCORE)
-        return out
     LINES.mkdir(parents=True, exist_ok=True)
     for r in res:
-        dst = LINES / (r['id'].replace('/', '__') + '.wav')
-        af = ('silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
-              'silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-18:TP=-2')
-        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(r['start']), '-to', str(r['end']), '-i', str(take),
-                        '-af', af, '-ac', '1', '-ar', '24000', str(dst)], check=True)
+        n = r['id'].replace('/', '__') + '.wav'
+        if ok or (per_line and not r['why']): (tmp / n).replace(LINES / n)
+        else:
+            (tmp / n).unlink(missing_ok=True)
+            if per_line: (LINES / n).unlink(missing_ok=True)
+    if not ok:
+        out['error'] = 'line text does not match: ' + ', '.join(f"{r['id']} ({'; '.join(r['why'])})" for r in res if r['why'])
     return out
+
+
+def takes_now():
+    return {p.stem: p for p in TAKES.iterdir() if p.suffix.lower() in ('.wav', '.mp3', '.m4a', '.ogg', '.flac')}
 
 
 def main():
     batches = {b['id']: b for b in json.loads((ST / 'batches.json').read_text())}
     report = json.loads(REPORT.read_text()) if REPORT.exists() else {}
     redo = set(sys.argv[sys.argv.index('--redo') + 1:]) if '--redo' in sys.argv else None
-    takes = {p.stem: p for p in TAKES.iterdir() if p.suffix.lower() in ('.wav', '.mp3', '.m4a', '.ogg', '.flac')}
+    if '--recut' in sys.argv:            # cut again at the report's times (files written by the old seek bug)
+        k, n = map(int, next((a.split('=')[1] for a in sys.argv if a.startswith('--shard=')), '0/1').split('/'))
+        for j, (bid, take) in enumerate(sorted(takes_now().items())):
+            rep = report.get(bid)
+            if j % n != k: continue
+            if bid not in batches or not rep or not rep.get('ok') or rep.get('mtime') != take.stat().st_mtime: continue
+            r = write_checked(batches[bid], take, [{f: L[f] for f in ('id', 'want', 'start', 'end')} for L in rep['lines']], per_line=True)
+            r['mtime'] = take.stat().st_mtime; r['recut'] = True
+            out = ST / f'recut_{k}of{n}.json'          # one file per shard: shards run side by side
+            done = json.loads(out.read_text()) if out.exists() else {}
+            done[bid] = r; out.write_text(json.dumps(done, ensure_ascii=False, indent=1))
+            print(('✓ ' if r['ok'] else '✗ ') + bid, '' if r['ok'] else '— ' + r['error'], flush=True)
+        return
+    takes = takes_now()
     for bid, take in sorted(takes.items()):
         if bid not in batches:
             print('?', take.name, '— no batch with this id'); continue

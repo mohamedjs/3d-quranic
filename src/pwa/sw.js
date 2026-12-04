@@ -119,7 +119,9 @@ async function fromShell(req, entry) {
   let res = await unredirect(await cache.match(keyFor(entry)));
   if (!res) {                                                  // not cached yet (or evicted): network, then keep it
     try {
-      res = await unredirect(await fetch(abs(entry.url), { credentials: 'same-origin' }));
+      // no-cache: the HTTP cache may still hold the previous recording of a file that kept its name,
+      // and it must never be stored under this revision's key
+      res = await unredirect(await fetch(abs(entry.url), { cache: 'no-cache', credentials: 'same-origin' }));
       if (res.ok) cache.put(keyFor(entry), res.clone());
     } catch (e) { return Response.error(); }
   }

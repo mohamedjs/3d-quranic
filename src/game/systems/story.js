@@ -51,6 +51,8 @@ export class Story {
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
+  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
+  voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
 
   scene(name) {
     const el = document.getElementById('scene');
@@ -68,7 +70,7 @@ export class Story {
     const el = $('.text'), next = $('.next');
     this.stopLine?.();  // a hint may still be typing when the next line starts
     this.talk(true);
-    const t0 = performance.now(), spoken = Voice.speak(text, this.lang()); this.lastSpoken = spoken;
+    const t0 = performance.now(), spoken = Voice.speak(text, this.lang(), this.voiceOf()); this.lastSpoken = spoken;
     el.textContent = ''; next.hidden = true;
     let n = 0, full = false, finished = false, autoTimer = 0;
     return new Promise(resolve => {

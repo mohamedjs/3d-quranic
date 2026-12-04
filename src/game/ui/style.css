@@ -486,7 +486,6 @@ body.touch #dialogue { bottom: calc(3vh + var(--sa-b)); }
 .story.locked .st .ic { color: #2b1a10; background: #a39a88; }
 .story.locked .st em { color: #b9b09a; }
 .story.locked .thumb img { filter: grayscale(.55) brightness(.8); }
-.story.locked { cursor: not-allowed; }
 .story.current { border-color: var(--sun); background: rgba(244, 199, 102, .1); box-shadow: 0 0 0 1px var(--sun), 0 0 22px rgba(244, 199, 102, .28); }
 .story.current .st em { color: #fff0c0; }
 @media (max-width: 520px) {

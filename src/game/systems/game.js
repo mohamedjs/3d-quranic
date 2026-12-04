@@ -319,13 +319,14 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (st === 'failed') ui.toast(`${S().voiceFail}${err ? ' (' + err + ')' : ''}`, 6000);
   };
   const prepareVoice = () => { if (save.settings.voice) Voice.prepare(save.settings.lang); };
+  // Story picker / world-map pin: make any story the target (unlocking a locked one, reopening a
+  // done one for a replay). The trail, beacon, minimap, objective and 👣 all follow `target`.
   // Story picker / world-map pin: make any story the target. A done one reopens for a replay; one
   // that isn't open yet becomes the target with its coins laid out, but still opens only with its
   // coin share. The trail, beacon, minimap, objective and 👣 all follow `target`.
   function chooseStory(id) {
     const npc = npcById(id);
     if (!npc || mode !== 'explore') return;
-    if (npc.state === 'locked' && !save.done.includes(id)) return;   // a locked story can't be picked: finish the ones before it first
     save.chosen = id; save.category = prog.catOf(id) ?? save.category; persist();
     coins.want([id], true);
     coins.ensure(id);

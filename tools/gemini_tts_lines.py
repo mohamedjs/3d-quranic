@@ -60,19 +60,12 @@ def wav_from_pcm(data, mime):
                        rate, rate * block, block, bits, b'data', len(data)) + data, rate, bits
 
 
-PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему'}
-NOTES = {'ar': 'Speak Modern Standard Arabic (فصحى) clearly, following the tashkeel exactly. ',
-         'en': 'Speak clear, natural English (Arabic names pronounced the Arabic way). ',
-         'ru': 'Speak clear, natural Russian (Arabic names pronounced the Arabic way). '}
-LANG = 'ar'
-
-
 def prompt(line, v, plain):
-    text = line['text'].replace('ﷺ', PBUH[LANG])
+    text = line['text'].replace('ﷺ', 'صلى الله عليه وسلم')
     if plain:
         return '## Transcript:\n' + text
     return ('# AUDIO PROFILE\n' + v['profile'] + '\n'
-            '## DIRECTOR\'S NOTES\n' + NOTES[LANG] + ''
+            '## DIRECTOR\'S NOTES\nSpeak Modern Standard Arabic (فصحى) clearly, following the tashkeel exactly. '
             'Natural storytelling for children. Read only the transcript, nothing else.\n'
             '## Transcript:\n' + text)
 
@@ -114,13 +107,7 @@ def main():
     ap.add_argument('--limit', type=int, default=0, help='stop after N lines')
     ap.add_argument('--rpm', type=float, default=8, help='max requests per minute (default 8)')
     ap.add_argument('--plain', action='store_true', help='send only the transcript, no voice profile')
-    ap.add_argument('--lang', default='ar', choices=['ar', 'en', 'ru'], help='which line list (tools/voice_lines[_en|_ru].json)')
-    ap.add_argument('--enc', help='only these stories (comma-separated encounter ids)')
-    ap.add_argument('--missing', action='store_true', help='skip lines that already have a voice in public/audio/manifest.json')
     a = ap.parse_args()
-    global LANG
-    LANG = a.lang
-    lines_file = LINES if LANG == 'ar' else ROOT / f'tools/voice_lines_{LANG}.json'
 
     from google import genai
     from google.genai import types
@@ -130,12 +117,7 @@ def main():
     if not VOICES.exists():
         VOICES.write_text(json.dumps(DEFAULT_VOICES, ensure_ascii=False, indent=2))
     voices = json.loads(VOICES.read_text())
-    lines = json.loads(lines_file.read_text())
-    if a.enc:
-        lines = [L for L in lines if L['enc'] in a.enc.split(',')]
-    if a.missing:
-        have = json.loads((ROOT / 'public/audio/manifest.json').read_text())
-        lines = [L for L in lines if L['text'] not in have]
+    lines = json.loads(LINES.read_text())
     failed = json.loads(FAILED.read_text()) if FAILED.exists() else {}
     suspect = json.loads(SUSPECT.read_text()) if SUSPECT.exists() else {}
 
@@ -201,7 +183,7 @@ def main():
     print(f'\nDone: {ok} generated, {len(failed)} failed (see {FAILED.relative_to(ROOT)}).')
     if failed:
         print('Retry them with:  python3 tools/gemini_tts_lines.py --retry-failed')
-    print(f'Then import:      python3 tools/voice_import.py tools/voice_raw_gemini --no-post --lang={LANG}')
+    print('Then import:      python3 tools/voice_import.py tools/voice_raw_gemini --no-post')
 
 
 if __name__ == '__main__':

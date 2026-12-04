@@ -30,11 +30,3 @@ android/app/src/main/assets/public/
 
 android/keystore.properties
 .cache/
-
-# Gemini TTS takes from AI Studio and the cut lines (tools/studio_split.py)
-tools/voice_studio/takes/
-tools/voice_studio/lines/
-tools/voice_studio/node_modules/
-tools/voice_studio/takes_rejected/
-tools/voice_studio/record.log
-tools/voice_studio/report.json

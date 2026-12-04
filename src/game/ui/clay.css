@@ -122,7 +122,6 @@ body.touch #talk kbd { font-size: 0; } body.touch #talk kbd::before { content: n
 .story.open .st .ic { color: #fff; background: var(--c-teal); box-shadow: var(--clay-color); } .story.open .st em { color: var(--c-teal-d); }
 .story.done .st .ic { color: #fff; background: var(--c-green); box-shadow: var(--clay-color); } .story.done .st em { color: var(--c-green-d); }
 .story.locked .st .ic { color: #fff; background: #b9a88e; } .story.locked .st em { color: var(--c-dim); }
-.story.locked { cursor: not-allowed; }
 .story.gated .st .ic { color: #4a2e05; background: var(--c-gold); box-shadow: var(--clay-color); } .story.gated .st em { color: #9a5a05; }
 .story.current .st em { color: var(--c-teal-d); }
 .story .gate { background: var(--c-bg2); border: 0; box-shadow: var(--clay-well); height: 22px; }

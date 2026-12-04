@@ -103,9 +103,6 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
         w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(reg); });
       });
       if (navigator.serviceWorker.controller) pwa.ready = true;
-      // the later stories' voice lines download in the background; ask again on every visit in
-      // case the browser stopped the worker before it finished
-      navigator.serviceWorker.ready.then(r => r.active?.postMessage({ type: 'BACKFILL' })).catch(() => {});
       // look for a new version now and then (and when the app comes back to the foreground)
       setInterval(() => reg.update().catch(() => {}), 30 * 60e3);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });

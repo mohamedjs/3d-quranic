@@ -3,6 +3,9 @@
 
     python3 tools/studio_split.py                 # every take in tools/voice_studio/takes/ not split yet
     python3 tools/studio_split.py --redo ID ...   # split these takes again
+    python3 tools/studio_split.py --recut         # cut every good take again at its report times (no alignment)
+      [--studio=DIR] [--shard=i/n] [--per-line] [--no-requeue]   (other studio folder · run n side by side ·
+      keep each passing line of a failed take · never move a failed take aside)
     python3 tools/voice_import.py tools/voice_studio/lines --no-post [--lang=en|ru]   # → public/audio + manifest
 
 Take: tools/voice_studio/takes/<batch id>.(wav|mp3|m4a|ogg) recorded from tools/voice_studio/batches/<id>.txt.
@@ -85,6 +88,9 @@ def silences(x, a, b):
     return out
 
 
+PER_LINE = '--per-line' in sys.argv     # keep each line that passes even when others of its take fail
+
+
 def split(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
@@ -127,7 +133,7 @@ def split(b, take):
     edges = [max(0.0, t_begin - .05)] + cuts + [min(len(x) / SR, t_end + .08)]
     res = [{'id': L['id'], 'want': L['text'], 'start': round(edges[i], 2), 'end': round(edges[i + 1], 2)}
            for i, L in enumerate(b['lines'])]
-    return write_checked(b, take, res)
+    return write_checked(b, take, res, per_line=PER_LINE)
 
 
 def cut(take, a0, a1, dst):
@@ -193,20 +199,26 @@ def main():
             print(('✓ ' if r['ok'] else '✗ ') + bid, '' if r['ok'] else '— ' + r['error'], flush=True)
         return
     takes = takes_now()
-    for bid, take in sorted(takes.items()):
+    k, n = map(int, next((a.split('=')[1] for a in sys.argv if a.startswith('--shard=')), '0/1').split('/'))
+    out_report = REPORT if n == 1 else ST / f'report_{k}of{n}.json'   # shards: one report each, merge after
+    for j, (bid, take) in enumerate(sorted(takes.items())):
+        if j % n != k: continue
         if bid not in batches:
             print('?', take.name, '— no batch with this id'); continue
         if redo is not None and bid not in redo: continue
         if redo is None and report.get(bid, {}).get('ok') and report[bid].get('mtime') == take.stat().st_mtime: continue
         r = split(batches[bid], take); r['mtime'] = take.stat().st_mtime
-        if not r['ok']:
+        if not r['ok'] and '--no-requeue' not in sys.argv:
             # first failure: move the take aside so `record.mjs --all` records it again; a second
             # failure stays in the report for a person to look at
             rej = ST / 'takes_rejected'; rej.mkdir(exist_ok=True)
             if not (rej / take.name).exists():
                 take.rename(rej / take.name); r['requeued'] = True
         report[bid] = r
-        REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1))
+        if out_report is REPORT: REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1))
+        else:
+            mine = json.loads(out_report.read_text()) if out_report.exists() else {}
+            mine[bid] = r; out_report.write_text(json.dumps(mine, ensure_ascii=False, indent=1))
         print(('✓ ' if r['ok'] else '✗ ') + bid, '' if r['ok'] else '— ' + r['error'], flush=True)
     done = [b for b in batches if report.get(b, {}).get('ok')]
     bad = [b for b in batches if b in report and not report[b]['ok']]

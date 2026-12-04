@@ -163,7 +163,10 @@ export class Story {
   }
   async askQuestion(step) {
     await this.line(this.t(step), { wait: false });
-    await this.options(step.options, async (o, b) => {
+    // The data always lists the right answer first: show the options in a new random order each time.
+    const opts = step.options.slice();
+    for (let i = opts.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [opts[i], opts[j]] = [opts[j], opts[i]]; }
+    await this.options(opts, async (o, b) => {
       if (o.correct) { b.classList.add('right'); await new Promise(r => setTimeout(r, 450)); return true; }
       b.classList.add('wrong'); b.disabled = true;
       this.line(this.t(step.hint), { wait: false });

@@ -142,23 +142,52 @@ export const Voice = {
   // Recorded voice lines (public/audio/manifest.json: { "<exact text>": "audio/<file>" }),
   // made offline with tools/voice_lines.py + Habibi-TTS. Played first; TTS is the fallback.
   manifest: null,
-  async recorded(text) {
+  // `who` ("<story>/<speaker>") picks that speaker's own take when two characters say the same
+  // words (the build adds "<story>/<speaker>|<text>" keys for those); else the text alone.
+  async recorded(text, who) {
     if (!this.manifest) this.manifest = fetch('./audio/manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}));
-    const m = await this.manifest; return m[text] || null;
+    const m = await this.manifest, own = who && m[who + '|' + text];
+    return (typeof own === 'string' && own) || (typeof m[text] === 'string' && m[text]) || null;
+  },
+  // Plays one clip on the voice element. Resolves true when it played to its end, false when it
+  // was cut off (a newer line, cancel) or failed. Only events of THIS clip count: the `pause` that
+  // cancel() queued for the previous clip arrives before this clip's `playing` and is ignored, so
+  // it can no longer end the new line early.
+  clip(url, rate, my) {
+    return new Promise(resolve => {
+      let started = false, settled = false;
+      const end = v => {
+        if (settled) return; settled = true;
+        voiceAudio.removeEventListener('playing', onPlaying); voiceAudio.removeEventListener('pause', onPause);
+        voiceAudio.removeEventListener('ended', onEnded); voiceAudio.removeEventListener('error', onError);
+        resolve(v);
+      };
+      const onPlaying = () => { started = true; if (my !== token) end(false); };
+      // a clip that reaches its end fires `pause` (with .ended set) right before `ended`
+      const onPause = () => { if (started || my !== token) end(voiceAudio.ended && my === token); };
+      const onEnded = () => end(my === token);
+      const onError = () => end(false);
+      voiceAudio.addEventListener('playing', onPlaying); voiceAudio.addEventListener('pause', onPause);
+      voiceAudio.addEventListener('ended', onEnded); voiceAudio.addEventListener('error', onError);
+      voiceAudio.src = url; voiceAudio.playbackRate = rate;
+      voiceAudio.play().catch(e => end(e?.name === 'NotAllowedError' ? 'blocked' : false));
+    });
   },
   // Resolves when the line has been spoken: true = a voice played to the end,
   // false = nothing was voiced (disabled, still downloading, blocked, or interrupted).
-  async speak(text, lang) {
+  // Every await is followed by a token check: a line that was interrupted while its clip was
+  // still loading must NEVER fall back to speech synthesis — that used to read the old line
+  // aloud (and, with Piper, take over the voice element) while the box showed the new one.
+  async speak(text, lang, who) {
     this.cancel();
     if (!this.enabled) return false;
-    const my0 = token, file = await this.recorded(text);
+    const my0 = token, file = await this.recorded(text, who);
     if (my0 !== token) return false;                             // a newer line started meanwhile
     if (file) {
-      voiceAudio.src = './' + file; voiceAudio.playbackRate = 1;
-      try {
-        await voiceAudio.play();
-        return await new Promise(r => { voiceAudio.onended = () => r(my0 === token); voiceAudio.onpause = () => r(false); });
-      } catch (e) { /* autoplay blocked / missing → fall back */ }
+      const ok = await this.clip('./' + file, 1, my0);
+      if (ok === true || my0 !== token) return ok === true;
+      if (ok !== 'blocked' && voiceAudio.error == null) return false;   // stopped, not broken: no fallback
+      /* missing / undecodable file, or autoplay blocked → fall back to TTS */
     }
     const clean = text.replace(/ﷺ/g, lang === 'ar' ? 'صلى الله عليه وسلم' : lang === 'ru' ? 'мир ему' : 'peace be upon him');
     const v = this.system(lang);
@@ -172,17 +201,17 @@ export const Voice = {
     }
     if (piperState !== 'ready' || !PIPER_VOICE[lang]) return false;   // still downloading: text only
     // synthesise sentence by sentence; the next one renders while the current one plays
-    const my = ++token, parts = sentences(clean);
+    // (never ++token here: that used to cancel whichever line was current by then)
+    const my = token, parts = sentences(clean);
     let next = piper.predict(parts[0]);
     for (let i = 0; i < parts.length; i++) {
       let wav; try { wav = await next; } catch (e) { console.error('Piper TTS:', e); return false; }
       if (my !== token) return false;
       if (i + 1 < parts.length) next = piper.predict(parts[i + 1]);
       const url = URL.createObjectURL(wav);
-      voiceAudio.src = url; voiceAudio.playbackRate = 0.95;
-      await voiceAudio.play().then(() => new Promise(r => { voiceAudio.onended = voiceAudio.onpause = r; })).catch(() => {});
+      const ok = await this.clip(url, 0.95, my);
       URL.revokeObjectURL(url);
-      if (my !== token) return false;
+      if (my !== token || ok !== true) return false;
     }
     return true;
   },

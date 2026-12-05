@@ -142,8 +142,13 @@ def cut(take, a0, a1, dst):
     seek lands at 2·X — the file got another line's words, or nothing at all past half the take."""
     af = (f'atrim=start={a0}:end={a1},asetpts=PTS-STARTPTS,'
           'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
-          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-18:TP=-2')
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(take), '-af', af, '-ac', '1', '-ar', '24000', str(dst)], check=True)
+          'silenceremove=start_periods=1:start_threshold=-45dB,areverse')
+    # loudnorm runs as its own pass: chained after areverse it can hang ffmpeg forever on some pieces
+    raw = Path(str(dst) + '.raw.wav')
+    ff = ['ffmpeg', '-y', '-v', 'error', '-i']
+    subprocess.run(ff + [str(take), '-af', af, '-ac', '1', '-ar', '24000', str(raw)], check=True, timeout=120)
+    subprocess.run(ff + [str(raw), '-af', 'loudnorm=I=-18:TP=-2', '-ac', '1', '-ar', '24000', str(dst)], check=True, timeout=120)
+    raw.unlink(missing_ok=True)
 
 
 def write_checked(b, take, res, per_line=False):

@@ -51,6 +51,8 @@ export class Story {
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
+  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
+  voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
 
   scene(name) {
     const el = document.getElementById('scene');
@@ -68,7 +70,7 @@ export class Story {
     const el = $('.text'), next = $('.next');
     this.stopLine?.();  // a hint may still be typing when the next line starts
     this.talk(true);
-    const t0 = performance.now(), spoken = Voice.speak(text, this.lang()); this.lastSpoken = spoken;
+    const t0 = performance.now(), spoken = Voice.speak(text, this.lang(), this.voiceOf()); this.lastSpoken = spoken;
     el.textContent = ''; next.hidden = true;
     let n = 0, full = false, finished = false, autoTimer = 0;
     return new Promise(resolve => {
@@ -163,7 +165,10 @@ export class Story {
   }
   async askQuestion(step) {
     await this.line(this.t(step), { wait: false });
-    await this.options(step.options, async (o, b) => {
+    // The data always lists the right answer first: show the options in a new random order each time.
+    const opts = step.options.slice();
+    for (let i = opts.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [opts[i], opts[j]] = [opts[j], opts[i]]; }
+    await this.options(opts, async (o, b) => {
       if (o.correct) { b.classList.add('right'); await new Promise(r => setTimeout(r, 450)); return true; }
       b.classList.add('wrong'); b.disabled = true;
       this.line(this.t(step.hint), { wait: false });

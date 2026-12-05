@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Split the game's dialogue lines into short takes for Gemini TTS in AI Studio (generate-speech page).
+
+    python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
+
+One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characters, read in ONE voice.
+→ tools/voice_studio/batches.json   [{id, lang, enc, speaker, voice, style, lines:[{id, text}], text}]
+  tools/voice_studio/batches/<id>.txt   the exact text to paste (one line per paragraph)
+The recorded take goes to tools/voice_studio/takes/<id>.wav; tools/studio_split.py cuts it into lines.
+"""
+import json, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / 'tools/voice_studio'
+MAX_LINES, MAX_CHARS = 12, 1100
+voices = json.loads((ROOT / 'tools/voices_gemini.json').read_text())
+manifest = json.loads((ROOT / 'public/audio/manifest.json').read_text())
+
+STYLE = {
+    'ar': ('{profile} Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, '
+           'natural storytelling for children. Read every paragraph word for word, nothing else, '
+           'and leave a silent pause of about two seconds between paragraphs.'),
+    'en': ('{profile} Read in clear, natural English, Arabic names said the Arabic way, '
+           'natural storytelling for children. Read every paragraph word for word, nothing else, '
+           'and leave a silent pause of about two seconds between paragraphs.'),
+    'ru': ('{profile} Read in clear, natural Russian, Arabic names said the Arabic way, '
+           'natural storytelling for children. Read every paragraph word for word, nothing else, '
+           'and leave a silent pause of about two seconds between paragraphs.'),
+}
+PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему'}
+
+
+def spoken(text, lang):
+    return re.sub(r'\s+', ' ', text.replace('ﷺ', PBUH[lang])).strip()
+
+
+batches = []
+for lang, f in (('ar', 'voice_lines.json'), ('en', 'voice_lines_en.json'), ('ru', 'voice_lines_ru.json')):
+    lines = json.loads((ROOT / 'tools' / f).read_text())
+    if lang != 'ar':
+        lines = [L for L in lines if L['text'] not in manifest]
+    groups = {}
+    for L in lines:
+        groups.setdefault((L['enc'], L['speaker']), []).append(L)
+    for (enc, sp), ls in groups.items():
+        chunk, size, part = [], 0, 1
+        for L in ls + [None]:
+            t = spoken(L['text'], lang) if L else ''
+            if chunk and (L is None or len(chunk) >= MAX_LINES or size + len(t) > MAX_CHARS):
+                v = voices[sp]
+                bid = f"{lang}__{enc}__{sp}__{part:02d}"
+                batches.append({'id': bid, 'lang': lang, 'enc': enc, 'speaker': sp, 'voice': v['voice'],
+                                'style': STYLE[lang].format(profile=v['profile']),
+                                'lines': chunk, 'text': '\n\n'.join(c['text'] for c in chunk)})
+                chunk, size, part = [], 0, part + 1
+            if L:
+                chunk.append({'id': L['id'], 'text': t}); size += len(t)
+
+(OUT / 'batches').mkdir(parents=True, exist_ok=True)
+(OUT / 'takes').mkdir(exist_ok=True)
+for old in (OUT / 'batches').glob('*.txt'):
+    old.unlink()
+for b in batches:
+    (OUT / 'batches' / f"{b['id']}.txt").write_text(b['text'] + '\n')
+(OUT / 'batches.json').write_text(json.dumps(batches, ensure_ascii=False, indent=1))
+for lang in ('ar', 'en', 'ru'):
+    bs = [b for b in batches if b['lang'] == lang]
+    print(lang, len(bs), 'takes,', sum(len(b['lines']) for b in bs), 'lines,', sum(len(b['text']) for b in bs), 'chars')

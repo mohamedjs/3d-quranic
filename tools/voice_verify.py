@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that every recorded voice line says exactly its text (and nothing of its neighbours).
 
-    python3 tools/voice_verify.py [--lang=ar|en|ru] [--only=story,story] [--out=report.json] [--jobs=3] [--public=dir]
+    python3 tools/voice_verify.py [--lang=ar|en|ru] [--only=story,story] [--out=report.json] [--jobs=3] [--public=dir] [--ids=file]
 
 For each line of tools/voice_lines*.json it transcribes the mp3 the manifest maps that text to
 (faster-whisper large-v3-turbo, cpu int8, NO initial prompt: an honest check) and aligns the heard
@@ -70,7 +70,8 @@ def main():
     lines = json.loads((ROOT / ('tools/voice_lines.json' if lang == 'ar' else f'tools/voice_lines_{lang}.json')).read_text())
     PUB = Path(arg('public', str(ROOT / 'public')))       # --public=<dir>: check another copy (e.g. a git export)
     manifest = json.loads((PUB / 'audio/manifest.json').read_text())
-    todo = [L for L in lines if not only or L['enc'] in only]
+    ids = set(Path(arg('ids')).read_text().split()) if arg('ids') else None   # --ids=<file>: only these line ids
+    todo = [L for L in lines if (not only or L['enc'] in only) and (ids is None or L['id'] in ids)]
     from faster_whisper import WhisperModel
     jobs = int(arg('jobs', '3'))
     model = WhisperModel(MODEL, device='cpu', compute_type='int8', cpu_threads=max(1, 12 // jobs), num_workers=jobs)

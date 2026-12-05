@@ -184,7 +184,7 @@ def takes_now():
 def main():
     batches = {b['id']: b for b in json.loads((ST / 'batches.json').read_text())}
     report = json.loads(REPORT.read_text()) if REPORT.exists() else {}
-    redo = set(sys.argv[sys.argv.index('--redo') + 1:]) if '--redo' in sys.argv else None
+    redo = {a for a in sys.argv[sys.argv.index('--redo') + 1:] if not a.startswith('--')} if '--redo' in sys.argv else None
     if '--recut' in sys.argv:            # cut again at the report's times (files written by the old seek bug)
         k, n = map(int, next((a.split('=')[1] for a in sys.argv if a.startswith('--shard=')), '0/1').split('/'))
         for j, (bid, take) in enumerate(sorted(takes_now().items())):
@@ -201,6 +201,7 @@ def main():
     takes = takes_now()
     k, n = map(int, next((a.split('=')[1] for a in sys.argv if a.startswith('--shard=')), '0/1').split('/'))
     out_report = REPORT if n == 1 else ST / f'report_{k}of{n}.json'   # shards: one report each, merge after
+    out_report = Path(next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--report-to=')), out_report))
     for j, (bid, take) in enumerate(sorted(takes.items())):
         if j % n != k: continue
         if bid not in batches:

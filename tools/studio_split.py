@@ -95,7 +95,7 @@ def split(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
     x = load(take)
-    words = [w for sg in whisper(b['lang']).transcribe(x, language=b['lang'], beam_size=5, word_timestamps=True,
+    words = [w for sg in whisper(b['lang']).transcribe(x, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
                                                        initial_prompt=' '.join(l['text'] for l in b['lines'])[:400])[0]
              for w in sg.words]
     hc, ht = [], []                                   # heard letters and their times

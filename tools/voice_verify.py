@@ -50,6 +50,9 @@ def edges(want, heard):
 def check(want, heard):
     for h in HALLU:
         heard = re.sub(h, '', heard, flags=re.I)
+    # ﷺ is read out in full (the game's TTS fallback does the same)
+    said = ' мир ему ' if re.search('[а-яё]', want, re.I) else ' peace be upon him ' if re.search('[a-z]', want, re.I) else ' صلى الله عليه وسلم '
+    want = want.replace('ﷺ', said)
     sc = score(want, heard)
     mp, xp, ms, xs = edges(want, heard)
     why = []

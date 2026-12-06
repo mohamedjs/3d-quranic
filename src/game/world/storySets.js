@@ -190,7 +190,7 @@ export const STORY_SETS = {
     ['rock_small', 3.4, 2.8, 0.4, 0.95],
     ['bush_a', 4.6, -2.5, 1.2, 0.9],
   ],
-  // 19. Oasis palm shade ([-95.96,-8.61], oasis pond south-west, arish east)
+  // 19. Oasis arish bench ([-92.35,-8.55], grandma on the rug bench under the shelter)
   'isa-in-the-cradle': [
     ['ph_wooden_stool_02', -2.7, 2.2, 0.5, 2.1],
     ['ph_ceramic_pot', -2.1, 3.0, 1.3, 1.05],

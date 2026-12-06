@@ -83,6 +83,15 @@ function visit() {
 // ---- crashes ---------------------------------------------------------------------------------------
 const seen = new Set(); let crashes = 0;
 const NOISE = /ResizeObserver loop|^Script error\.?$|chrome-extension:|moz-extension:|safari-extension:|Non-Error promise rejection|AbortError|The play\(\) request was interrupted/i;
+// An error thrown by a script that isn't ours: in-app browsers (Instagram's Android WebView injects
+// `navigation_performance_logger_android`, which throws "Java object is gone"), extensions, ads.
+// It is not a game failure, so it is neither reported nor allowed to stop the loading screen.
+export function isForeignError(e) {
+  const f = e?.filename;
+  if (!f) return false;
+  try { return new URL(f).origin !== location.origin; }   // our scripts always report a full URL on this origin
+  catch { return true; }                                   // not a URL at all, e.g. 'navigation_performance_logger_android'
+}
 export function reportCrash(err, where = 'error', extra = {}) {
   try {
     const message = String(err?.message ?? err ?? 'unknown'), stack = err?.stack ? String(err.stack) : '';
@@ -108,7 +117,7 @@ function reportTime() {
 }
 
 if (typeof window !== 'undefined') {
-  addEventListener('error', e => reportCrash(e.error ?? e.message, 'error', { src: e.filename ? `${e.filename.split('/').pop()}:${e.lineno}:${e.colno}` : null }));
+  addEventListener('error', e => !isForeignError(e) && reportCrash(e.error ?? e.message, 'error', { src: e.filename ? `${e.filename.split('/').pop()}:${e.lineno}:${e.colno}` : null }));
   addEventListener('unhandledrejection', e => reportCrash(e.reason, 'promise'));
   visit();
   addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') reportTime(); else since = performance.now(); });

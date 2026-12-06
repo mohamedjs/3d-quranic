@@ -8,7 +8,7 @@
  *   (`late`) follow in the background once the game is ready (backfill). Files already cached with the same revision are
  *   kept across versions (an update only downloads what changed). Core files must all arrive;
  *   an audio/illustration that fails is fetched again at runtime.
- * · runtime: Quran.com API JSON → stale-while-revalidate; recitation mp3s → cache-first with
+ * · runtime: Quran API JSON (our /api/quran proxy or api.quran.com) → stale-while-revalidate; recitation mp3s → cache-first with
  *   Range support (a story played once works offline); Google Fonts → cached.
  * · never cached here: the Piper voice (~63 MB, the library keeps it in its own storage) and
  *   its onnxruntime / CDN files.
@@ -19,7 +19,12 @@
 const PRECACHE = self.__PRECACHE || [];
 const VERSION = self.__VERSION || 'dev';
 const SHELL = 'qj-shell';                 // one cache; keys carry the revision: <url>?__rev=<rev>
-const API = 'qj-quran-api', AUDIO = 'qj-quran-audio', FONTS = 'qj-fonts';
+const API = 'qj-quran-api', AUDIO = 'qj-quran-audio', FONTS = 'qj-fonts', STAMPS = 'qj-quran-stamps';
+// Quran Foundation terms: Quran text, translations and recitation audio may be kept at most one week.
+// Each stored API reply / mp3 gets a timestamp (kept in STAMPS, since opaque responses can't carry
+// headers); older copies are dropped and fetched again.
+const MAX_AGE = 7 * 24 * 3600 * 1000;
+const isQuranApi = url => url.hostname === 'api.quran.com' || /\/api\/quran\//.test(url.pathname);
 const scope = new URL(self.registration.scope);
 const abs = u => new URL(u, scope).href;
 const keyFor = e => abs(e.url) + (e.url.includes('?') ? '&' : '?') + '__rev=' + e.rev;
@@ -89,6 +94,7 @@ self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const cache = await caches.open(SHELL), keep = new Set(PRECACHE.map(keyFor));
     for (const r of await cache.keys()) if (!keep.has(r.url)) await cache.delete(r);   // files of old versions
+    await pruneQuran().catch(() => {});
     await self.clients.claim();
     for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'SW_ACTIVE', version: VERSION });
   })());
@@ -129,9 +135,27 @@ async function fromShell(req, entry) {
   return ranged(req, res);
 }
 
+async function stamp(url) { (await caches.open(STAMPS)).put(url, new Response(String(Date.now()))); }
+async function tooOld(url) {
+  const r = await (await caches.open(STAMPS)).match(url);
+  return !r || Date.now() - Number(await r.text()) > MAX_AGE;
+}
+async function forget(cache, url) { await cache.delete(url); await (await caches.open(STAMPS)).delete(url); }
+// Drop every Quran copy older than a week (run on activation and now and then on fetches).
+async function pruneQuran() {
+  for (const name of [API, AUDIO]) {
+    const cache = await caches.open(name);
+    for (const r of await cache.keys()) if (await tooOld(r.url)) await forget(cache, r.url);
+  }
+}
+let lastPrune = 0;
+const maybePrune = () => { if (Date.now() - lastPrune > 3600e3) { lastPrune = Date.now(); pruneQuran().catch(() => {}); } };
+
 async function staleWhileRevalidate(req, name) {
-  const cache = await caches.open(name), hit = await cache.match(req);
-  const net = fetch(req).then(r => { if (r.ok || r.type === 'opaque') cache.put(req, r.clone()); return r; }).catch(() => null);
+  const cache = await caches.open(name), quran = name === API;
+  let hit = await cache.match(req);
+  if (hit && quran && await tooOld(req.url)) { await forget(cache, req.url); hit = null; }
+  const net = fetch(req).then(r => { if (r.ok || r.type === 'opaque') { cache.put(req, r.clone()); if (quran) stamp(req.url); } return r; }).catch(() => null);
   if (hit) { net.catch(() => {}); return hit; }
   return (await net) || Response.error();
 }
@@ -141,6 +165,7 @@ async function staleWhileRevalidate(req, name) {
 async function audio(req) {
   const cache = await caches.open(AUDIO), url = req.url;
   let res = await cache.match(url);
+  if (res && await tooOld(url)) { await forget(cache, url); res = null; }
   if (!res) {
     try {
       res = await fetch(url, { mode: 'cors', credentials: 'omit' });
@@ -148,7 +173,7 @@ async function audio(req) {
     } catch (e) {
       try { res = await fetch(url, { mode: 'no-cors', credentials: 'omit' }); } catch (e2) { return Response.error(); }
     }
-    await cache.put(url, res.clone());
+    await cache.put(url, res.clone()); await stamp(url);
   }
   return ranged(req, res);
 }
@@ -157,6 +182,7 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' && req.method !== 'HEAD') return;
   const url = new URL(req.url);
+  if (req.method === 'GET' && isQuranApi(url)) { maybePrune(); e.respondWith(staleWhileRevalidate(req, API)); return; }
   if (url.origin === scope.origin) {
     const clean = url.origin + url.pathname;
     if (req.mode === 'navigate' && clean.startsWith(scope.href)) {
@@ -168,7 +194,6 @@ self.addEventListener('fetch', e => {
     return;                                                    // anything else same-origin: the network as usual
   }
   if (req.method !== 'GET') return;
-  if (url.hostname === 'api.quran.com') { e.respondWith(staleWhileRevalidate(req, API)); return; }
   if (AUDIO_HOSTS.test(url.hostname)) { e.respondWith(audio(req)); return; }
   if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') { e.respondWith(staleWhileRevalidate(req, FONTS)); return; }
 });

@@ -40,6 +40,8 @@ export const useGame = create(set => ({
   detail: startLevel,
   dprScale: 1,                 // adaptive resolution (PerformanceMonitor factor), applied on top of the preset
   focus: null,                 // THREE.Vector3 the DoF focuses on during dialogue
+  warm: false,
+  revealed: false,             // loading screen gone (title visible): the plants load after this                 // shaders compiled (in parallel, off the main thread): nothing is drawn before that
   setMode: mode => set({ mode }),
   setQuality: q => set({ quality: q }),
   // AUTO dropping to LITE mid-play switches only the per-frame costs (30 fps cap, DPR ≤ 1, baked

@@ -1,7 +1,7 @@
 // <Environment/>: golden-hour sky (warm-graded sun.json gradient on Lite–Med, 2k equirect HDRI
 // on High–Ultra), warm-graded PMREM IBL on every tier (disposing old targets on tier switch),
 // 3-layer horizon escarpment ring (`backdrop_hills.glb`), directional haze uniforms, and atmosphere.
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import * as THREE from 'three';
 import { useThree, useFrame } from '@react-three/fiber';
 import { Atmosphere } from './Atmosphere.jsx';
@@ -150,7 +150,9 @@ export function Environment({ env }) {
   useEffect(() => () => { backdrop?.material.dispose(); }, [backdrop]);
 
   const [fogNear, fogFar] = preset.fog ?? [90, 600];
-  useEffect(() => {
+  // layout effect: fog, background and sky must be in the scene BEFORE the first frame is drawn,
+  // or every material compiles once without fog and again with it (a whole set of extra shaders)
+  useLayoutEffect(() => {
     updateAerialFog(env.sunDir);
     AERIAL.uAerialWarm.value.copy(palette.aerialWarm);
     AERIAL.uAerialCool.value.copy(palette.aerialCool);

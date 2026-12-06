@@ -120,29 +120,51 @@ export function upgradeFoliageAtlas(texRes = 512, maxAniso = 1) {
 }
 
 // ---- GLB Loader & Material Router ----------------------------------------------------------
-let promise;
+// Trees, crops, grass and other plants only <Vegetation/> places: downloaded AFTER the core set
+// (houses, props, story sets), so the village and the title appear first and the plants grow in
+// a moment later.
+export const LATE_MODELS = new Set([
+  'palm_a', 'palm_b', 'palm_c', 'palm_d', 'sycamore_a', 'sycamore_b', 'acacia',
+  'bougainvillea_bush', 'bougainvillea_vine', 'lotus_pad', 'ph_grass_medium_01', 'ph_flower_gazania',
+  'crop_berseem', 'crop_maize', 'crop_wheat', 'crop_cotton', 'crop_cabbage',
+  'grass_a', 'grass_b', 'grass_c', 'reeds', 'papyrus', 'wildflowers',
+]);
+
+let corePromise, allPromise;
+async function loadSet(names) {
+  const initTier = useGame.getState().detail;
+  const initShading = (PRESETS[initTier] ?? PRESETS.lite).shading ?? 'toon';
+  const useHiProps = initTier === 'high' || initTier === 'ultra';
+  const loader = gltfLoader();
+  const out = {};
+  await Promise.all(names.map(async name => {
+    const file = useHiProps && HI_PROP_MODELS.has(name) ? `${name}_hi` : name;
+    const gltf = await loader.loadAsync(`./models/env/${file}.glb`).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
+    out[name] = extract(gltf.scene, name, initShading);
+  }));
+  return out;
+}
+
+// Core set: everything except LATE_MODELS. The world is built from it.
 export function loadEnvModels() {
-  promise ??= (async () => {
+  corePromise ??= (async () => {
     // Ensure the core 512px foliage atlas is ready before first render; upgrade lazily on Med–Ultra
     const initTier = useGame.getState().detail;
     const detailPreset = PRESETS[initTier] ?? PRESETS.lite;
     const initRes = detailPreset.texRes ?? 512;
     const initShading = detailPreset.shading ?? 'toon';
-    const useHiProps = initTier === 'high' || initTier === 'ultra';
     getFoliageAlbedo();
     if (initRes >= 1024) upgradeFoliageAtlas(initRes, detailPreset.waterMode === 'ultra' ? 8 : 4);
     ensureBuildingTextures(initShading);
-
-    const loader = gltfLoader();
-    const out = {};
-    await Promise.all(ENV_MODELS.map(async name => {
-      const file = useHiProps && HI_PROP_MODELS.has(name) ? `${name}_hi` : name;
-      const gltf = await loader.loadAsync(`./models/env/${file}.glb`).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
-      out[name] = extract(gltf.scene, name, initShading);
-    }));
-    return out;
+    return loadSet(ENV_MODELS.filter(n => !LATE_MODELS.has(n)));
   })();
-  return promise;
+  return corePromise;
+}
+
+// Core + plants (one object, the same model entries as the core set). Starts after the core set.
+export function loadAllEnvModels() {
+  allPromise ??= loadEnvModels().then(async core => ({ ...core, ...(await loadSet([...LATE_MODELS])) }));
+  return allPromise;
 }
 
 const baseName = n => n.replace(/\.\d+$/, '');

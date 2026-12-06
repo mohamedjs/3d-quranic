@@ -7112,13 +7112,13 @@
           },
           "model": "models/grandma_zainab.glb",
           "position": [
-            -95.96,
-            -8.61
+            -92.35,
+            -8.55
           ],
           "facing": 0.0,
           "pose": "sit",
-          "yOffset": -0.15,
-          "seat": 0.3
+          "yOffset": -0.1,
+          "seat": 0.35
         }
       ],
       "stage": {
@@ -7173,7 +7173,7 @@
         "Tafsir Ibn Kathir — Surat Maryam",
         "Tafsir al-Muyassar — Surat Maryam"
       ],
-      "_note": "Qur'an-only retelling. For children, Maryam's question (19:20) is given as 'how can I have a son when I have no husband?' and the people's words (19:27–28) only as 'they said words blaming her'. Who called her 'from beneath her' (19:24) is left unnamed (tafsir differs: Jibril or Isa). Verses 19:30–33 are played. Grandma Zainab (sit-only model) sits on the rug bench of the oasis shelter (arish) — needs an in-game visual check (bench top ≈0.30 m vs mastaba 0.45 m, hence yOffset −0.15).",
+      "_note": "Qur'an-only retelling. For children, Maryam's question (19:20) is given as 'how can I have a son when I have no husband?' and the people's words (19:27–28) only as 'they said words blaming her'. Who called her 'from beneath her' (19:24) is left unnamed (tafsir differs: Jibril or Isa). Verses 19:30–33 are played. Grandma Zainab (sit-only model) sits on the rug bench of the oasis shelter (arish at [-92,-9], bench centre [-92,-8.4], top ≈0.35 m vs mastaba 0.45 m, hence yOffset −0.10). She used to sit in mid-air at [-95.96,-8.61], 4 m west of the bench.",
       "steps": [
         {
           "type": "say",

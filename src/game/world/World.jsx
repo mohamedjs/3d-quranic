@@ -1,3 +1,4 @@
+import { fetchRetry } from './loaders.js';
 import { trackReady } from '../../telemetry.js';
 import { perfFrame } from '../../perf.js';
 // The scene graph. Suspends until the Blender models and story data are loaded, then
@@ -46,7 +47,7 @@ function PostFX() {
 }
 
 let dataPromise;
-const loadData = () => (dataPromise ??= fetch('./data/encounters.json').then(r => {
+const loadData = () => (dataPromise ??= fetchRetry('./data/encounters.json').then(r => {
   if (!r.ok) throw new Error('encounters.json: HTTP ' + r.status);
   return r.json();
 }).then(normalizeEncounters));
@@ -180,8 +181,9 @@ function LateVegetation({ onAssets, ...props }) {
   const all = use(loadAllEnvModels());
   const gl = useThree(s => s.gl), camera = useThree(s => s.camera), scene = useThree(s => s.scene);
   const group = useRef(null), [shown, setShown] = useState(false);
-  useLayoutEffect(() => { onAssets(all); }, [all, onAssets]);
+  useLayoutEffect(() => { if (all) onAssets(all); }, [all, onAssets]);
   useEffect(() => {
+    if (!all) return;
     let alive = true;
     const frame = () => new Promise(r => requestAnimationFrame(r));
     (async () => {
@@ -190,7 +192,8 @@ function LateVegetation({ onAssets, ...props }) {
       if (alive) setShown(true);
     })();
     return () => { alive = false; };
-  }, [gl, camera, scene]);
+  }, [gl, camera, scene, all]);
+  if (!all) return null;
   return <group ref={group} visible={shown}><Vegetation {...props} assets={all} /></group>;
 }
 

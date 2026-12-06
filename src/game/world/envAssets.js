@@ -163,7 +163,12 @@ export function loadEnvModels() {
 
 // Core + plants (one object, the same model entries as the core set). Starts after the core set.
 export function loadAllEnvModels() {
-  allPromise ??= loadEnvModels().then(async core => ({ ...core, ...(await loadSet([...LATE_MODELS])) }));
+  // The plants are decoration: if they still can't be downloaded after the retries, the game goes on
+  // without them (null) instead of stopping a child mid-play.
+  allPromise ??= loadEnvModels().then(async core => {
+    try { return { ...core, ...(await loadSet([...LATE_MODELS])) }; }
+    catch (e) { console.warn('[vegetation] plants not loaded', e); return null; }
+  });
   return allPromise;
 }
 

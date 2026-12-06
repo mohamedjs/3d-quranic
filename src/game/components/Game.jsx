@@ -27,7 +27,10 @@ export function showError(msg) {
   const l = document.getElementById('loading'); if (!l) return;
   l.hidden = false; l.classList.remove('gone');
   l.querySelector('.spin').hidden = true;
-  l.querySelector('p').textContent = 'Something went wrong while loading — تعذّر تحميل اللعبة:\n' + msg;
+  // no WebGL (old phone, GPU blocked, some in-app browsers): say what to do instead of a raw error
+  l.querySelector('p').textContent = /WebGL context|WebGL.*(not|un)supported|creating WebGL/i.test(String(msg))
+    ? 'الجهاز أو المتصفح ده مش قادر يشغّل رسومات اللعبة 3D.\nافتح اللينك في Chrome أو Safari، ولو لسه مش شغالة جرّب من جهاز تاني.\n\nThis browser can\'t run 3D graphics (WebGL). Open the link in Chrome or Safari.'
+    : 'Something went wrong while loading — تعذّر تحميل اللعبة:\n' + msg;
   l.querySelector('p').style.whiteSpace = 'pre-line';
 }
 class Boundary extends Component {

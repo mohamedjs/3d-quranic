@@ -4,12 +4,36 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
+// A weak mobile connection drops a request now and then ("Failed to fetch" / "Load failed").
+// Network errors and 5xx/408/429 answers are retried with a short backoff (0.8 s, 1.6 s, 3.2 s)
+// before giving up, so one dropped file no longer stops the whole game.
+const RETRYABLE = /failed to fetch|load failed|networkerror|network error|network connection|err_|timed? ?out|aborted|responded with (5\d\d|408|429)|HTTP (5\d\d|408|429)/i;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+export async function withRetry(fn, tries = 4) {
+  for (let i = 0; ; i++) {
+    try { return await fn(); }
+    catch (e) {
+      if (i >= tries - 1 || !RETRYABLE.test(String(e?.message ?? e))) throw e;
+      await sleep(800 * 2 ** i);
+    }
+  }
+}
+export function fetchRetry(url, init) {
+  return withRetry(async () => {
+    const res = await fetch(url, init);
+    if (res.status >= 500 || res.status === 408 || res.status === 429) throw new Error(`${url}: HTTP ${res.status}`);
+    return res;
+  });
+}
+
 let loader;
 export function gltfLoader() {
   if (!loader) {
     const draco = new DRACOLoader().setDecoderPath('./draco/');
     draco.preload();                                   // start fetching the decoder with the first model
     loader = new GLTFLoader().setDRACOLoader(draco).setMeshoptDecoder(MeshoptDecoder);
+    const once = loader.loadAsync.bind(loader);
+    loader.loadAsync = (url, onProgress) => withRetry(() => once(url, onProgress));
   }
   return loader;
 }
@@ -21,7 +45,7 @@ for (let i = 0; i < 256; i++) {
 }
 
 async function decodeImage(url) {
-  const res = await fetch(url);
+  const res = await fetchRetry(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   const blob = await res.blob();
   if (typeof createImageBitmap === 'function') {

@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { World } from '../world/World.jsx';
 import { useGame, usePreset, rememberLite } from '../systems/store.js';
 import { LEVELS, PRESETS, isMobile, liteDpr } from '../systems/quality.js';
-import { reportCrash } from '../../telemetry.js';
+import { reportCrash, isForeignError } from '../../telemetry.js';
 
 function step(dir, fps = 0) {
   const { qualitySetting, quality, setQuality, mode } = useGame.getState();
@@ -36,7 +36,7 @@ class Boundary extends Component {
   componentDidCatch(e) { console.error(e); reportCrash(e, 'react'); showError(e?.message || String(e)); }
   render() { return this.state.failed ? null : this.props.children; }
 }
-addEventListener('error', e => { if (document.getElementById('loading')?.hidden === false) showError(e.message); });
+addEventListener('error', e => { if (!isForeignError(e) && document.getElementById('loading')?.hidden === false) showError(e.message); });
 addEventListener('unhandledrejection', e => { if (document.getElementById('loading')?.hidden === false) showError(e.reason?.message || String(e.reason)); });
 
 // Resolution: the preset's scale, capped by the screen (and at 1.5 on phones, whose 3x

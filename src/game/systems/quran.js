@@ -1,7 +1,16 @@
-// QuranService — the only module that talks to the Quran source (Quran.com API v4).
+// QuranService — the only module that talks to the Quran source (Quran Foundation / Quran.com v4).
 // No Quran text or audio is hard-coded anywhere in the game: encounters reference verse
 // keys only, and everything shown or played is fetched from here.
-export const API = 'https://api.quran.com/api/v4';
+//
+// First choice: our Cloudflare Pages Function (functions/api/quran), which calls the Quran
+// Foundation Content API with the secret kept on the server (same paths and JSON as v4). It is
+// same-origin on Cloudflare Pages; GitHub Pages and local dev use the production one.
+// Fallback: the old public API (deprecated 2026-12-01, still online), so nothing breaks if
+// the function is missing, misconfigured or down.
+const PAGES = typeof location !== 'undefined' && /(^|\.)3d-quranic\.pages\.dev$/.test(location.hostname);
+export const PROXY_API = PAGES ? location.origin + '/api/quran' : 'https://3d-quranic.pages.dev/api/quran';
+export const LEGACY_API = 'https://api.quran.com/api/v4';
+export const API = PROXY_API;
 const AUDIO_CDN = 'https://verses.quran.com/';
 export const DEFAULT_RECITER = 9;  // Mohamed Siddiq al-Minshawi — Murattal
 export const TRANSLATION_EN = 20;  // Saheeh International
@@ -9,12 +18,19 @@ export const TRANSLATION_RU = 45;  // Elmir Kuliev (Russian meaning)
 export const TAFSIR_AR = 16;       // Tafsir al-Muyassar
 
 const cache = new Map();
+let proxyDown = false;                       // after one proxy failure this session goes straight to the fallback
+async function fetchJson(base, path) {
+  const r = await fetch(base + path);
+  if (!r.ok) throw new Error(`Quran.com ${r.status} ${r.statusText}: ${path}`);
+  if (!/json/i.test(r.headers.get('content-type') || '')) throw new Error(`Quran.com: not JSON: ${path}`);
+  return r.json();
+}
 function get(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(API + path).then(async r => {
-      if (!r.ok) throw new Error(`Quran.com ${r.status} ${r.statusText}: ${path}`);
-      return r.json();
-    }).catch(e => { cache.delete(path); throw e; }));
+    const viaProxy = proxyDown ? Promise.reject(new Error('proxy down'))
+      : fetchJson(PROXY_API, path).catch(e => { proxyDown = true; console.warn('[quran] proxy failed, using the old API:', e.message); throw e; });
+    cache.set(path, viaProxy.catch(() => fetchJson(LEGACY_API, path))
+      .catch(e => { cache.delete(path); throw e; }));
   }
   return cache.get(path);
 }

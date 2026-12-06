@@ -344,6 +344,7 @@ html:not([lang="ar"]) #title .tagline2 { font-family: 'Tajawal', sans-serif; let
 #title nav button:not(.primary):hover::before, #title nav button:not(.primary):hover::after { opacity: 1; }
 #title nav button.primary, #title #btn-continue[hidden] + #btn-new { margin: 0 0 8px; padding: 14px 44px; font-size: 20px; }
 #title #btn-continue[hidden] + #btn-new::before, #title #btn-continue[hidden] + #btn-new::after { content: none; }
+#title .credit a { color: inherit; }
 #title .credit { position: absolute; bottom: 14px; left: 7vw; margin: 0; font-size: 12px; color: rgba(255, 244, 220, .6); direction: ltr; }
 
 #loading { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; justify-items: center; gap: 16px; background: radial-gradient(circle at 50% 40%, #2a1d10, #1a130c 70%); transition: opacity .9s; }

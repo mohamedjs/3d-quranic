@@ -55,7 +55,7 @@ function useDpr() {
 // (which covers the world) it drops to ~8 fps.
 function FrameGovernor() {
   const setFrameloop = useThree(s => s.setFrameloop), invalidate = useThree(s => s.invalidate);
-  const mode = useGame(s => s.mode), fps = usePreset().fps;
+  const mode = useGame(s => s.mode), fps = usePreset().fps, warm = useGame(s => s.warm);
   useEffect(() => {
     let timer = 0, raf = 0;
     const capped = hz => {
@@ -66,7 +66,9 @@ function FrameGovernor() {
     };
     const apply = () => {
       clearInterval(timer); cancelAnimationFrame(raf);
-      if (document.hidden) { setFrameloop('never'); return; }
+      // until every shader is compiled (World → GameSystem), draw nothing: a frame drawn earlier
+      // would link ~70 programs synchronously and freeze a phone for seconds
+      if (document.hidden || !warm) { setFrameloop('never'); return; }
       if (mode === 'panel') { setFrameloop('demand'); timer = setInterval(invalidate, fps ? 125 : 80); return; }
       if (fps && mode === 'quran') { capped(8); return; }
       if (fps) { capped(fps); return; }
@@ -75,7 +77,7 @@ function FrameGovernor() {
     apply();
     document.addEventListener('visibilitychange', apply);
     return () => { clearInterval(timer); cancelAnimationFrame(raf); document.removeEventListener('visibilitychange', apply); };
-  }, [mode, fps, setFrameloop, invalidate]);
+  }, [mode, fps, warm, setFrameloop, invalidate]);
   return null;
 }
 
@@ -116,7 +118,7 @@ export function Game() {
       dpr={dpr}
       gl={{ antialias: false, powerPreference: 'high-performance', stencil: false }}
       camera={{ fov: 50, near: 0.1, far: 1600, position: [0, 3, -64] }}
-      onCreated={({ gl }) => { gl.toneMapping = THREE.NoToneMapping; }}
+      onCreated={({ gl }) => { gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping; }}
       fallback={<p className="nogl">This game needs WebGL 2 (3D graphics). Try Chrome, Edge, Firefox or Safari with hardware acceleration on. — تحتاج اللعبة إلى WebGL.</p>}
     >
       {/* resolution first; at the bottom of the range drop a level (and start it at full res),

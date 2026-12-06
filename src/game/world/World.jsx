@@ -2,7 +2,7 @@ import { trackReady } from '../../telemetry.js';
 import { perfFrame } from '../../perf.js';
 // The scene graph. Suspends until the Blender models and story data are loaded, then
 // builds everything once; the game loop starts when it mounts.
-import { use, useMemo, useEffect, useRef, useState, lazy, Suspense } from 'react';
+import { use, useMemo, useEffect, useLayoutEffect, useRef, useState, lazy, Suspense } from 'react';
 import * as THREE from 'three';
 import { useThree, useFrame } from '@react-three/fiber';
 import { Lighting } from '../lighting/Lighting.jsx';
@@ -15,7 +15,7 @@ import { Built } from '../buildings/Buildings.jsx';
 import { buildVillage } from '../buildings/village.js';
 import { buildCanalScene } from './details.js';
 import { buildStorySets } from './storySets.js';
-import { loadEnvModels } from './envAssets.js';
+import { loadEnvModels, loadAllEnvModels } from './envAssets.js';
 import { syncBuildingShading } from '../shaders/buildingMaterial.js';
 import { syncPropShading } from '../shaders/propMaterial.js';
 import { Props } from './Props.jsx';
@@ -41,7 +41,7 @@ const VILLAGE_DRESSING = new Set(['pot_plant', 'jar', 'jar_b', 'hay']);
 const Effects = lazy(() => import('../effects/Effects.jsx').then(m => ({ default: m.Effects })));
 function PostFX() {
   const post = usePreset().post, gl = useThree(s => s.gl);
-  useEffect(() => { gl.toneMapping = post ? THREE.NoToneMapping : THREE.CustomToneMapping; }, [gl, post]);
+  useLayoutEffect(() => { gl.toneMapping = post ? THREE.NoToneMapping : THREE.CustomToneMapping; }, [gl, post]);   // before the first frame (else every shader compiles twice)
   return post ? <Suspense fallback={null}><Effects /></Suspense> : null;
 }
 
@@ -51,10 +51,30 @@ const loadData = () => (dataPromise ??= fetch('./data/encounters.json').then(r =
   return r.json();
 }).then(normalizeEncounters));
 
+// Start every download the moment this module loads, then build the terrain (pure CPU, ~1 s on
+// a phone) while the files are still on the way, instead of after they all arrived.
+let preTerrain = null;
+if (typeof window !== 'undefined') {
+  loadEnvironment(); loadData(); loadEnvModels();
+  setTimeout(() => {
+    const detail = useGame.getState().detail;
+    try { preTerrain = { detail, data: buildTerrainGeometry(PRESETS[detail].terrainSeg) }; } catch (e) { console.warn('[terrain] prebuild', e); }
+  }, 0);
+}
+const takeTerrain = detail => {
+  const t = preTerrain?.detail === detail ? preTerrain.data : null; preTerrain = null;
+  return t ?? buildTerrainGeometry(PRESETS[detail].terrainSeg);
+};
+
 export function World() {
   const env = use(loadEnvironment());
   const data = use(loadData());
-  const assets = use(loadEnvModels());
+  const core = use(loadEnvModels());
+  // the plants' models arrive a moment later (<LateVegetation/> waits for them); from then on
+  // every consumer gets the full set
+  const [all, setAll] = useState(null);
+  const revealed = useGame(s => s.revealed);   // the title is on screen: now fetch and grow the plants
+  const assets = all ?? core;
   refs.sunDir = env.sunDir;
   const scene = useThree(s => s.scene);
   const bldShading = usePreset().shading ?? 'toon';
@@ -67,7 +87,7 @@ export function World() {
 
   const world = useMemo(() => {
     (window.__builds ??= []).push('world:' + useGame.getState().detail);   // test probe: the world must be built exactly once
-    const terrain = buildTerrainGeometry(PRESETS[useGame.getState().detail].terrainSeg);
+    const terrain = takeTerrain(useGame.getState().detail);
     const village = buildVillage();
     const first = data.encounters[0], farmer = (first.characters.find(c => c.pose !== 'sit') ?? first.character).position;
     const canal = buildCanalScene(farmer, first.characters.some(c => c.pose === 'sit') ? village.home : null);
@@ -132,13 +152,15 @@ export function World() {
       <Lighting env={env} />
       <Terrain data={world.terrain} />
       <Built geometries={world.village.geometries} blocker />
-      {!lite && <Props assets={assets} placements={villageMajor} blocker lodDistance={40} />}
+      {!lite && <Props assets={core} placements={villageMajor} blocker lodDistance={40} />}
       <Built geometries={world.canal.geometries} />
-      {!lite && dressingPl.length > 0 && <Props assets={assets} placements={dressingPl} mergeDressing />}
+      {!lite && dressingPl.length > 0 && <Props assets={core} placements={dressingPl} mergeDressing />}
       {!lite && <primitive object={world.canal.overlays} />}{/* puddles + footprints: not on LITE */}
       {lite && <Props assets={assets} placements={litePl} />}
       {world.lanterns.map((l, i) => <primitive key={'lantern' + i} object={l} />)}
-      <Vegetation colliders={world.colliders} clearings={world.clearings} assets={assets} gardens={world.village.gardens} onTrees={lite ? setTreePl : null} />
+      {revealed && <Suspense fallback={null}>
+        <LateVegetation colliders={world.colliders} clearings={world.clearings} gardens={world.village.gardens} onTrees={lite ? setTreePl : null} onAssets={setAll} />
+      </Suspense>}
       <Player colliders={world.colliders} />
       <Blobs />
       {data.encounters.map(e => <NPC key={e.id} encounter={e} />)}
@@ -148,6 +170,28 @@ export function World() {
       <PostFX />
     </>
   );
+}
+
+// Trees, crops and grass: suspends on the late model set (its own Suspense boundary, so the
+// village and the title never wait for it), then hands the full set back to <World/>.
+// It mounts hidden, its shaders compile in parallel (compileAsync), and only then is it shown,
+// so the plants appearing never stall a frame.
+function LateVegetation({ onAssets, ...props }) {
+  const all = use(loadAllEnvModels());
+  const gl = useThree(s => s.gl), camera = useThree(s => s.camera), scene = useThree(s => s.scene);
+  const group = useRef(null), [shown, setShown] = useState(false);
+  useLayoutEffect(() => { onAssets(all); }, [all, onAssets]);
+  useEffect(() => {
+    let alive = true;
+    const frame = () => new Promise(r => requestAnimationFrame(r));
+    (async () => {
+      await frame(); await frame();                       // let <Vegetation/> build its first chunks
+      try { if (gl.compileAsync && group.current) await gl.compileAsync(group.current, camera, scene); } catch (e) { console.warn('[vegetation] compile', e); }
+      if (alive) setShown(true);
+    })();
+    return () => { alive = false; };
+  }, [gl, camera, scene]);
+  return <group ref={group} visible={shown}><Vegetation {...props} assets={all} /></group>;
 }
 
 // Starts the imperative game (player, NPCs, story, UI) once the scene exists.
@@ -163,20 +207,35 @@ function GameSystem({ world, data }) {
     (async () => {
       const l = document.getElementById('loading'), msg = l?.querySelector('p');
       if (msg) msg.textContent = 'نجهّز كل شيء… · Getting everything ready…';
-      try { await (gl.compileAsync ? gl.compileAsync(scene, camera) : gl.compile(scene, camera)); } catch (e) { console.warn('[warm-up] compile', e); }
+      // compile every shader BEFORE the first frame. compileAsync uses KHR_parallel_shader_compile
+      // where the driver has it, so the main thread (spinner, input) stays free meanwhile.
+      const tc = performance.now();
+      try {
+        if (gl.compileAsync) {
+          await gl.compileAsync(scene, camera);
+          if (['high', 'ultra'].includes(PRESETS[useGame.getState().quality].waterMode)) {   // planar water reflection (High/Ultra) renders the scene into a target
+            const rt = new THREE.WebGLRenderTarget(4, 4), prev = gl.getRenderTarget();
+            gl.setRenderTarget(rt); try { await gl.compileAsync(scene, camera); } finally { gl.setRenderTarget(prev); rt.dispose(); }
+          }
+        } else gl.compile(scene, camera);
+      } catch (e) { console.warn('[warm-up] compile', e); }
+      if (window.__game) window.__game.compileMs = +(performance.now() - tc).toFixed(0);
+      useGame.setState({ warm: true });
       const t0 = performance.now();
       await new Promise(done => {
         const check = () => {
           if (!alive) return done();
           const f = frames.current, recent = f.dts.slice(-10), avg = recent.reduce((a, b) => a + b, 0) / Math.max(1, recent.length);
-          // 30+ frames drawn and the last ten smooth (< 70 ms), or give up waiting after 12 s
-          if ((f.n >= 30 && recent.length === 10 && avg < 0.07) || performance.now() - t0 > 12000) return done();
+          // shaders are already compiled, so a dozen smooth frames (last ten < 70 ms) is enough;
+          // never hold the title back more than 5 s
+          if ((f.n >= 12 && recent.length === 10 && avg < 0.07) || performance.now() - t0 > 5000) return done();
           requestAnimationFrame(check);
         };
         check();
       });
       if (window.__game) window.__game.warmup = +(performance.now() - t0).toFixed(0);
       l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900); trackReady();
+      useGame.setState({ revealed: true });
     })();
     return () => { alive = false; };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps

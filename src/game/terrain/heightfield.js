@@ -107,6 +107,28 @@ export function canalDist(x, z) {
   }
   return m;
 }
+// Fast "distance to the nearest segment, capped at `cap`" for height(): segments whose box is
+// farther than `cap` are skipped and only squared distances are compared. Returns exactly
+// min(dist, cap), so the smoothsteps in height() (which saturate below `cap`) give the same
+// heights as the full pathDist / canalDist — at a fraction of the cost (height() runs ~10^5
+// times while the world is built).
+const packSegs = segs => segs.map(([[ax, az], [bx, bz]]) => {
+  const dx = bx - ax, dz = bz - az;
+  return [ax, az, dx, dz, 1 / (dx * dx + dz * dz), Math.min(ax, bx), Math.max(ax, bx), Math.min(az, bz), Math.max(az, bz)];
+});
+const PSEG = packSegs(SEGS), CSEG = packSegs(CSEGS);
+function nearSeg(G, x, z, cap) {
+  let m2 = cap * cap;
+  for (let i = 0; i < G.length; i++) {
+    const g = G[i];
+    if (x < g[5] - cap || x > g[6] + cap || z < g[7] - cap || z > g[8] + cap) continue;
+    let t = ((x - g[0]) * g[2] + (z - g[1]) * g[3]) * g[4];
+    if (t < 0) t = 0; else if (t > 1) t = 1;
+    const px = x - g[0] - g[2] * t, pz = z - g[1] - g[3] * t, d2 = px * px + pz * pz;
+    if (d2 < m2) m2 = d2;
+  }
+  return Math.sqrt(m2);
+}
 // footbridges across the canals: { x, z, rot } (rot: plank direction across the water)
 export const FOOTBRIDGES = [{ x: 5, z: -76, rot: 0 }, { x: -65, z: -8.5, rot: Math.PI / 2 - 0.19 }, { x: 70, z: -23.8, rot: Math.PI / 2 + 0.32 }, { x: 4, z: 40, rot: 0 }, { x: -15, z: 34.5, rot: 0 }];
 export const FOOTBRIDGE_DECK = 1.1;   // plank top height (the plain sits near 1.0)
@@ -147,14 +169,14 @@ export function height(x, z) {
   h = lerp(h, 0.9, 1 - smooth(22, 40, dO));
   const dR = Math.hypot(x - RUINS.x, z - RUINS.z);
   h = lerp(h, 1.4, 1 - smooth(26, 40, dR));
-  h -= 0.1 * (1 - smooth(1.5, 2.6, pathDist(x, z)));
+  h -= 0.1 * (1 - smooth(1.5, 2.6, nearSeg(PSEG, x, z, 2.6)));
 
   // carve water: river, field canals, road canals, oasis pond
   h = lerp(-2.4, h, smooth(4.5, 9, Math.abs(z - riverZ(x))));
   for (const c of CANALS) {
     if (z > 15 && z < riverZ(c) + 2) h = lerp(-0.85, h, Math.max(smooth(0.9, 1.7, Math.abs(x - c)), 1 - smooth(16, 19, z)));
   }
-  h = lerp(-1.3, h, smooth(1.0, 2.3, canalDist(x, z)));
+  h = lerp(-1.3, h, smooth(1.0, 2.3, nearSeg(CSEG, x, z, 2.3)));
   h = lerp(-2.2, h, smooth(OASIS.r * 0.6, OASIS.r, dO + fbm(x * 0.1, z * 0.1) * 2));
   return h;
 }

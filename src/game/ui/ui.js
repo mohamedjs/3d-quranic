@@ -14,7 +14,9 @@ export const spritesReady = typeof document === 'undefined' ? Promise.resolve() 
   const host = document.getElementById('sprites') ?? document.body.appendChild(Object.assign(document.createElement('div'), { id: 'sprites' }));
   host.innerHTML = svgs.join('').replace(/style="display:none"/g, '');
 });
-if (typeof document !== 'undefined') document.documentElement.style.setProperty('--title-img', `url("${asset('illustrations/title.webp')}")`);
+// The title painting (~130 KB) is set by World.jsx once the world's own models have arrived, so on a
+// slow phone connection it doesn't share the line with the files the loading screen waits for.
+export const showTitleArt = () => document.documentElement.style.setProperty('--title-img', `url("${asset('illustrations/title.webp')}")`);
 export const icon = (name, cls = 'ic') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const si = (name, tone) => `<span class="si ${tone}">${icon(name)}</span>`;   // settings row badge
 // Speaker portrait for the dialogue name tag: by character id, else guessed from the look.

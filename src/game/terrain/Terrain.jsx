@@ -41,13 +41,30 @@ function tiles(geo, seg) {
   return out;
 }
 
+// The ground's texture arrays for a quality level (cached in loadTextureArray, so the early
+// prefetch in World.jsx and the component share the same download).
+export function terrainTexSize(quality, shading) { return quality === 'ultra' ? 2048 : (shading === 'pbr' ? 1024 : 512); }
+function loadTerrainTextures(texSize, pbr) {
+  const aniso = pbr ? 4 : 1;
+  return pbr
+    ? Promise.all([
+      loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso }),
+      loadTextureArray(layerUrls(texSize, 'nor'),  { srgb: false, size: texSize, anisotropy: aniso }),
+      loadTextureArray(layerUrls(texSize, 'arm'),  { srgb: false, size: texSize, anisotropy: aniso }),
+    ]).then(([diff, nor, arm]) => ({ diff, nor, arm }))
+    : loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso }).then(diff => ({ diff, nor: null, arm: null }));
+}
+export function prefetchTerrainTextures(quality, shading = 'toon') {
+  return loadTerrainTextures(terrainTexSize(quality, shading), shading === 'pbr').catch(() => {});
+}
+
 export function Terrain({ data, onReady }) {
   const quality = useGame(s => s.quality);
   const preset = usePreset();
   const shading = preset.shading ?? 'toon';
   const pbr = shading === 'pbr';
   const triplanar = quality === 'high' || quality === 'ultra';
-  const texSize = quality === 'ultra' ? 2048 : (pbr ? 1024 : 512);
+  const texSize = terrainTexSize(quality, shading);
   const texKey = `${texSize}|${pbr ? 1 : 0}`;
 
   const material = useMemo(() => createTerrainMaterial({ shading, triplanar }), [shading, triplanar]);
@@ -63,15 +80,7 @@ export function Terrain({ data, onReady }) {
 
   useEffect(() => {
     let alive = true;
-    const aniso = pbr ? 4 : 1;
-    const jobs = pbr
-      ? Promise.all([
-        loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso }),
-        loadTextureArray(layerUrls(texSize, 'nor'),  { srgb: false, size: texSize, anisotropy: aniso }),
-        loadTextureArray(layerUrls(texSize, 'arm'),  { srgb: false, size: texSize, anisotropy: aniso }),
-      ]).then(([diff, nor, arm]) => ({ key: texKey, diff, nor, arm }))
-      : loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso })
-        .then(diff => ({ key: texKey, diff, nor: null, arm: null }));
+    const jobs = loadTerrainTextures(texSize, pbr).then(t => ({ key: texKey, ...t }));
 
     jobs.then(next => {
       if (!alive) {

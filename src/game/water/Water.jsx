@@ -51,6 +51,12 @@ function waterInView(camera, scale = 1.0) {
   return false;
 }
 
+// The water normal map for a quality preset (cached in loadWaterNormal: World.jsx prefetches it).
+export function prefetchWaterNormal(preset) {
+  const tier = WATER_TIERS[preset.waterMode ?? (preset.lite ? 'lite' : 'medium')] ?? 0, size = tier >= 2 ? 1024 : 512;
+  return loadWaterNormal(size, { anisotropy: size >= 1024 ? 4 : 1 }).catch(() => {});
+}
+
 export function Water({ clock }) {
   const preset = usePreset();
   const gl = useThree(s => s.gl);

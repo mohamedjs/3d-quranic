@@ -47,7 +47,8 @@ function device() {
   const phone = /Mobi|iPhone|iPod|Android.*Mobile/.test(ua), tablet = ipad || (/Android/.test(ua) && !/Mobile/.test(ua));
   const native = !!window.Capacitor?.isNativePlatform?.();
   const pwa = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true;
-  return { platform: native ? 'android-app' : pwa ? 'pwa' : 'web', device_class: tablet ? 'tablet' : phone ? 'phone' : 'desktop', os_family };
+  // 'android-app' / 'ios-app' — the native shell says which (an iOS app is coming, docs/018)
+  return { platform: native ? `${window.Capacitor.getPlatform()}-app` : pwa ? 'pwa' : 'web', device_class: tablet ? 'tablet' : phone ? 'phone' : 'desktop', os_family };
 }
 import { perfSummary } from './perf.js';
 const quality = () => { const q = window.__game?.store?.getState?.().quality ?? window.__quality?.level ?? null; return q == null ? null : String(q).slice(0, 12); };

@@ -41,7 +41,10 @@ world, compiling shaders and the "smooth frames" warm-up.
 ## Checked
 - Story 1 (People of the Elephant) on the new build: 54 dialogue lines, quiz answered, Surat al-Fil recitation opens,
   all voice files load (29 audio responses, none failed), no page errors.
-- Same look: before/after screenshots (see 1.).
+- Same look: before/after screenshots (see 1.). The desktop run really was High (`?q=high`: store quality `high`, the 7
+  re-encoded `_hi.glb` props loaded).
+- Android 2.1.0 (versionCode 2) was built from this branch before the commits, so its statistics rows carry
+  `app_version = 2.0.0+a756ff4` (same tag as the live site). package.json is now 2.1.0, so later builds tag correctly.
 
 ## Not done, and why
 - **KTX2 textures**: the plan assumed the weight was in `env/*_hi.glb`. Measured, those files are only loaded on

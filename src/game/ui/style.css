@@ -350,6 +350,10 @@ html:not([lang="ar"]) #title .tagline2 { font-family: 'Tajawal', sans-serif; let
 #loading { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; justify-items: center; gap: 16px; background: radial-gradient(circle at 50% 40%, #2a1d10, #1a130c 70%); transition: opacity .9s; }
 #loading.gone { opacity: 0; pointer-events: none; }
 #loading p { color: var(--ink-dim); text-align: center; }
+/* real progress (bytes of the world's models, then the warm-up), so a slow connection shows movement */
+#loading .bar { width: min(240px, 60vw); height: 6px; border-radius: 999px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+#loading .bar i { display: block; height: 100%; background: var(--sun, #f4c766); border-radius: inherit; transform-origin: left; transform: scaleX(.03); transition: transform .3s ease-out; }
+html[dir="rtl"] #loading .bar i { transform-origin: right; }
 .spin { width: 44px; height: 44px; border-radius: 50%; border: 3px solid rgba(244, 199, 102, .2); border-top-color: var(--sun); animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 

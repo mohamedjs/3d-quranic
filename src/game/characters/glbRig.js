@@ -15,10 +15,21 @@ import {
 } from '../shaders/characterMaterial.js';
 import { useGame } from '../systems/store.js';
 import { PRESETS } from '../systems/quality.js';
-import { gltfLoader } from '../world/loaders.js';
+import { gltfLoader, fetchRetry } from '../world/loaders.js';
 
 // Resolves to a rig, or null when the file is absent (so the caller falls back quietly).
+// Bytes fetched ahead of time (World.jsx starts the player's model with the first downloads),
+// taken once by loadGlbRig. Each call still builds its own scene, as before.
+const early = new Map();
+export function prefetchGlb(url) {
+  if (!early.has(url)) early.set(url, fetchRetry(url).then(r => (r.ok && !/text\/html/i.test(r.headers.get('content-type') || '') ? r.arrayBuffer() : null)).catch(() => null));
+}
+
 export async function loadGlbRig(url, targetHeight) {
+  if (early.has(url)) {
+    const buf = await early.get(url); early.delete(url);
+    if (buf) return new GlbRig(await gltfLoader().parseAsync(buf, url.replace(/[^/]*$/, '')), targetHeight);
+  }
   try {
     const head = await fetch(url, { method: 'HEAD' });
     if (!head.ok || /text\/html/i.test(head.headers.get('content-type') || '')) return null;

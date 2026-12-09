@@ -110,6 +110,8 @@ function createBackdropMaterial(sunDir, palette, lite) {
   });
 }
 
+export const skyResFor = quality => (quality === 'high' || quality === 'ultra' ? '2k' : '1k');
+
 export function Environment({ env }) {
   const scene = useThree(s => s.scene);
   const gl = useThree(s => s.gl);
@@ -117,8 +119,7 @@ export function Environment({ env }) {
   const preset = usePreset(), lite = !!preset.lite;
   const skyOct = preset.skyOct ?? (lite ? 2 : 4);
   const pbr = preset.shading === 'pbr';
-  const hiSky = quality === 'high' || quality === 'ultra';
-  const skyRes = hiSky ? '2k' : '1k';
+  const skyRes = skyResFor(quality), hiSky = skyRes === '2k';
 
   const [skyTex, setSkyTex] = useState({ res: null, tex: null });
   useEffect(() => {

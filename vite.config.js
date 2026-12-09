@@ -11,9 +11,26 @@ const sha = (process.env.RAILWAY_GIT_COMMIT_SHA || process.env.GITHUB_SHA || pro
 // Vendor code is split into long-lived chunks (three · react/r3f) that download in parallel
 // and stay cached across game updates; post-processing and the Piper voice are lazy chunks.
 // tools/vite-pwa.js emits the service worker (offline play) with this build's precache list.
+// The game module is imported only after the quality level is settled (main.jsx), so the browser
+// would discover it ~0.3–0.6 s late. modulepreload fetches it (and its own imports) right away,
+// next to three/react, without running it before the level is known.
+const preloadGame = () => ({
+  name: 'preload-game-chunk',
+  transformIndexHtml: {
+    order: 'post',
+    handler(html, ctx) {
+      const chunks = Object.values(ctx.bundle ?? {}).filter(c => c.type === 'chunk');
+      const game = chunks.find(c => /components[\\/]Game\.jsx$/.test(c.facadeModuleId ?? ''));
+      if (!game) return html;
+      const files = [game.fileName, ...game.imports].filter(f => !html.includes(f));
+      return files.map(f => ({ tag: 'link', attrs: { rel: 'modulepreload', crossorigin: true, href: './' + f }, injectTo: 'head' }));
+    },
+  },
+});
+
 export default defineConfig({
   base: './',
-  plugins: [react(), pwa()],
+  plugins: [react(), pwa(), preloadGame()],
   define: { __APP_VERSION__: JSON.stringify(`${pkg.version}+${sha}`) },   // tagged on every statistics row
   build: {
     target: 'es2022', chunkSizeWarningLimit: 900,

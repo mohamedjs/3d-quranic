@@ -2,7 +2,7 @@
 import { toMap, HALF, SIZE } from '../terrain/heightfield.js';
 import { QuranService } from '../systems/quran.js';
 import { PAINTED, illustrationURL } from './scenes.js';
-import { pwa, downloadAllStories, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
+import { pwa, downloadAllStories, canInstall, installApp, isStandalone, isNativeApp } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
 
 // ---- UI kit assets (public/ui) -------------------------------------------------------------
@@ -41,7 +41,7 @@ const REGIONS = {
 
 export const STR = {
   ar: {
-    title: 'رحلة مع القرآن', alt: 'Quran Journey', tagline: 'استكشف · استمع · تعلّم · انمُ', tagline2: 'Explore · Listen · Learn · Grow', cont: 'متابعة الرحلة', newGame: 'رحلة جديدة', settings: 'الإعدادات',
+    title: 'رحلة مع القرآن', alt: 'Quran Journey', tagline: 'استكشف · استمع · تعلّم · انمُ', tagline2: 'Explore · Listen · Learn · Grow', gaza1: 'ادعوا لأهل غزة', gaza2: 'ستظل فلسطين حرة وسيظل الأقصى حرًّا إلى الأبد', cont: 'متابعة الرحلة', newGame: 'رحلة جديدة', settings: 'الإعدادات',
     talk: 'تحدّث', journal: 'دفتر المعرفة', map: 'خريطة العالم', mapSub: 'اكتشف المزيد من قصص القرآن', unlocked: 'فتحتَ كنزًا من المعرفة!', unlockedAlt: 'Knowledge Unlocked', lesson: 'ماذا نتعلّم؟', here: 'أنت هنا',
     points: 'نقطة معرفة', continue: 'متابعة', nextStory: 'قصة جديدة متاحة', discovered: 'مكان جديد', explore: 'استكشف العالم',
     exploreSub: 'قصص جديدة قريبًا إن شاء الله', soon: 'قريبًا', empty: 'لم تفتح أي قصة بعد. تجوّل وتحدّث مع أهل القرية!',
@@ -63,7 +63,7 @@ export const STR = {
     stGated: 'اجمع العملات', stChain: 'بعد القصة السابقة', catEmpty: 'قصص هذا القسم قريبًا إن شاء الله', coinsWord: 'عملة',
   },
   en: {
-    title: 'Quran Journey', alt: 'رحلة مع القرآن', tagline: 'Explore · Listen · Learn · Grow', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continue', newGame: 'New Journey', settings: 'Settings',
+    title: 'Quran Journey', alt: 'رحلة مع القرآن', tagline: 'Explore · Listen · Learn · Grow', tagline2: 'استكشف · استمع · تعلّم · انمُ', gaza1: 'Pray for the people of Gaza', gaza2: 'Palestine will stay free, and Al-Aqsa free forever', cont: 'Continue', newGame: 'New Journey', settings: 'Settings',
     talk: 'Talk', journal: 'Knowledge Book', map: 'Explore the World', mapSub: 'Discover more Quranic stories', unlocked: 'Knowledge Unlocked!', unlockedAlt: 'فتحتَ كنزًا من المعرفة', lesson: 'What do we learn?', here: 'You are here',
     points: 'Knowledge Points', continue: 'Continue', nextStory: 'Next story available', discovered: 'Discovered', explore: 'Explore the world',
     exploreSub: 'More stories coming soon, in sha Allah', soon: 'Coming soon', empty: 'No stories unlocked yet. Walk around and talk to the villagers!',
@@ -85,7 +85,7 @@ export const STR = {
     stGated: 'Collect coins', stChain: 'After the previous story', catEmpty: 'Stories for this section are coming soon, in sha Allah', coinsWord: 'coins',
   },
   ru: {
-    title: 'Путешествие с Кораном', alt: 'رحلة مع القرآن', tagline: 'Исследуй · Слушай · Учись · Расти', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Продолжить путешествие', newGame: 'Новое путешествие', settings: 'Настройки',
+    title: 'Путешествие с Кораном', alt: 'رحلة مع القرآن', tagline: 'Исследуй · Слушай · Учись · Расти', tagline2: 'استكشف · استمع · تعلّم · انمُ', gaza1: 'Молитесь за жителей Газы', gaza2: 'Палестина будет свободной, а Аль-Акса — свободной навеки', cont: 'Продолжить путешествие', newGame: 'Новое путешествие', settings: 'Настройки',
     talk: 'Поговорить', journal: 'Книга знаний', map: 'Карта мира', mapSub: 'Открой новые истории из Корана', unlocked: 'Ты открыл сокровище знаний!', unlockedAlt: 'فتحتَ كنزًا من المعرفة', lesson: 'Чему мы учимся?', here: 'Ты здесь',
     points: 'Очки знаний', continue: 'Дальше', nextStory: 'Доступна новая история', discovered: 'Новое место', explore: 'Исследуй мир',
     exploreSub: 'Скоро новые истории, ин ша Аллах', soon: 'Скоро', empty: 'Ты ещё не открыл ни одной истории. Погуляй и поговори с жителями деревни!',
@@ -167,6 +167,8 @@ export class UI {
     const lesson = document.querySelector('#dialogue .lesson span'); if (lesson) lesson.textContent = S.lesson;
     $('btn-continue').textContent = S.cont; $('btn-new').textContent = S.newGame; $('btn-settings').textContent = S.settings;
     $('talk').querySelector('span').textContent = S.talk;
+    const rib = $('ribbon'); if (rib && isNativeApp()) rib.remove();   // web only: not shown in the Android app
+    else if (rib) { rib.querySelector('b').textContent = S.gaza1; rib.querySelector('small').textContent = S.gaza2; rib.setAttribute('aria-label', `${S.gaza1} · ${S.gaza2}`); }
     for (const b of $('dock').children) b.title = S[b.dataset.open === 'settings' ? 'settings' : b.dataset.open];
     $('walk').title = S.walk; $('walk').setAttribute('aria-label', S.walk);
     for (const b of document.querySelectorAll('#zoom button[data-zoom]')) { b.title = S[b.dataset.zoom === 'in' ? 'zoomIn' : 'zoomOut']; b.setAttribute('aria-label', b.title); }

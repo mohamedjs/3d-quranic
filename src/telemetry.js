@@ -20,7 +20,9 @@ const VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev'
 
 const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { return null; } return v; };
-const enabled = !local || store('quran-journey-telemetry') === '1';
+// the iPhone app sends nothing: the App Store privacy answer stays "Data Not Collected" (Kids category, docs/018)
+const iosApp = typeof window !== 'undefined' && window.Capacitor?.getPlatform?.() === 'ios';
+const enabled = !iosApp && (!local || store('quran-journey-telemetry') === '1');
 function uuid() {   // random per page load, kept in memory only (links a story start to its finish)
   if (crypto.randomUUID) try { return crypto.randomUUID(); } catch { /* insecure context */ }
   const b = new Uint8Array(16); crypto.getRandomValues(b); b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;

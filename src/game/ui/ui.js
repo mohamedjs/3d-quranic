@@ -167,7 +167,7 @@ export class UI {
     const lesson = document.querySelector('#dialogue .lesson span'); if (lesson) lesson.textContent = S.lesson;
     $('btn-continue').textContent = S.cont; $('btn-new').textContent = S.newGame; $('btn-settings').textContent = S.settings;
     $('talk').querySelector('span').textContent = S.talk;
-    const rib = $('ribbon'); if (rib && isNativeApp()) rib.remove();   // web only: not shown in the Android app
+    const rib = $('ribbon'); if (rib && isNativeApp()) rib.remove();   // web only: not shown in the Android or iPhone app
     else if (rib) { rib.querySelector('b').textContent = S.gaza1; rib.querySelector('small').textContent = S.gaza2; rib.setAttribute('aria-label', `${S.gaza1} · ${S.gaza2}`); }
     for (const b of $('dock').children) b.title = S[b.dataset.open === 'settings' ? 'settings' : b.dataset.open];
     $('walk').title = S.walk; $('walk').setAttribute('aria-label', S.walk);

@@ -440,7 +440,7 @@ export class UI {
   stories(player, npcs, current, onPick, opts = {}) {
     const S = this.S, lang = this.save.settings.lang, ar = lang === 'ar', wrap = document.createElement('div'); wrap.className = 'stories';
     const prog = opts.prog ?? this.prog;
-    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories' }, ids: this.data.encounters.map(e => e.id) }];
+    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories', ru: 'Истории', de: 'Geschichten' }, ids: this.data.encounters.map(e => e.id) }];
     const sub = document.createElement('p'); sub.className = 'sub'; sub.textContent = S.storiesSub; wrap.append(sub);
     const num = n => (ar ? arDigits(n) : String(n));
     const tt = o => (typeof o === 'string' ? o : this.t(o));

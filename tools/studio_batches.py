@@ -31,16 +31,19 @@ STYLE = {
     'ru': ('{profile} Read in clear, natural Russian, Arabic names said the Arabic way, '
            'natural storytelling for children. Read every paragraph word for word, nothing else, '
            'and leave a silent pause of about two seconds between paragraphs.'),
+    'fr': ('{profile} Read in clear, natural standard French, Arabic names said the Arabic way, '
+           'natural storytelling for children. Read every paragraph word for word, nothing else, '
+           'and leave a silent pause of about two seconds between paragraphs.'),
     'de': ('{profile} Read in clear, natural standard German (Hochdeutsch), Arabic names said the Arabic way, '
            'natural storytelling for children. Read every paragraph word for word, nothing else, '
            'and leave a silent pause of about two seconds between paragraphs.'),
 }
-PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему', 'de': 'Friede sei mit ihm'}
+PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему', 'de': 'Friede sei mit ihm', 'fr': 'paix et salut sur lui'}
 
 
 def spoken(text, lang):
-    if lang == 'de':   # „den Propheten ﷺ empfangen“ → „den Propheten, Friede sei mit ihm, empfangen“
-        text = re.sub(r'\s*ﷺ', ', Friede sei mit ihm,', text)
+    if lang in ('de', 'fr'):   # „den Propheten ﷺ empfangen“ → „den Propheten, Friede sei mit ihm, empfangen“
+        text = re.sub(r'\s*ﷺ', f', {PBUH[lang]},', text)
         text = re.sub(r',\s*([,.!?;:“”…])', r'\1', text)
     return re.sub(r'\s+', ' ', text.replace('ﷺ', PBUH[lang])).strip()
 

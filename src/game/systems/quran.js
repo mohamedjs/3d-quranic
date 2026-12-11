@@ -15,11 +15,11 @@ const AUDIO_CDN = 'https://verses.quran.com/';
 export const DEFAULT_RECITER = 9;  // Mohamed Siddiq al-Minshawi — Murattal
 export const TRANSLATION_EN = 20;  // Saheeh International
 export const TRANSLATION_RU = 45;  // Elmir Kuliev (Russian meaning)
-export const TRANSLATION_DE = 27;  // Frank Bubenheim & Nadeem Elyas (German meaning)
-// German is asked for only while the game is in German, so the cached (offline) answers of the
-// other languages keep the exact URL they always had.
-let withDe = false;
-export const setQuranLang = lang => { withDe = lang === 'de'; };
+// Meanings asked for only while the game is in that language, so the cached (offline) answers of
+// the other languages keep the exact URL they always had.
+export const TRANSLATION_LOCAL = { de: 27, fr: 31 };  // Bubenheim & Elyas (German) · Muhammad Hamidullah (French)
+let localId = null;
+export const setQuranLang = lang => { localId = TRANSLATION_LOCAL[lang] ?? null; };
 export const TAFSIR_AR = 16;       // Tafsir al-Muyassar
 
 const cache = new Map();
@@ -80,12 +80,12 @@ export const QuranService = {
     return { number: c.id, nameArabic: c.name_arabic, nameSimple: c.name_simple, nameTranslated: c.translated_name?.name, verses: c.verses_count, place: c.revelation_place };
   },
   async getVerse(key, reciter = DEFAULT_RECITER) {
-    const j = await get(`/verses/by_key/${key}?words=true&word_fields=text_uthmani&fields=text_uthmani&translations=${TRANSLATION_EN},${TRANSLATION_RU}${withDe ? ',' + TRANSLATION_DE : ''}&audio=${reciter}`);
+    const j = await get(`/verses/by_key/${key}?words=true&word_fields=text_uthmani&fields=text_uthmani&translations=${TRANSLATION_EN},${TRANSLATION_RU}${localId ? ',' + localId : ''}&audio=${reciter}`);
     const v = j.verse, words = v.words.filter(w => w.char_type_name === 'word').map(w => w.text_uthmani);
     return {
       key: v.verse_key, surah: +key.split(':')[0], verse: v.verse_number, arabicText: v.text_uthmani, words,
       end: v.words.find(w => w.char_type_name === 'end')?.text_uthmani ?? String(v.verse_number),
-      translation: tr(v, TRANSLATION_EN), translationRu: tr(v, TRANSLATION_RU), translationDe: tr(v, TRANSLATION_DE),
+      translation: tr(v, TRANSLATION_EN), translationRu: tr(v, TRANSLATION_RU), translationLocal: localId ? tr(v, localId) : '',
       audioUrl: v.audio?.url ? absolute(v.audio.url) : null,
       timing: normalizeSegments(v.audio?.segments, words.length), reciter,
     };

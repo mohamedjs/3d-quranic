@@ -44,3 +44,10 @@ tools/voice_studio_de/node_modules/
 tools/voice_studio_de/takes_rejected/
 tools/voice_studio_de/record.log
 tools/voice_studio_de/report.json
+tools/voice_studio_fr/takes/
+tools/voice_studio_fr/lines/
+tools/voice_studio_fr/node_modules/
+tools/voice_studio_fr/takes_rejected/
+tools/voice_studio_fr/record.log
+tools/voice_studio_fr/report.json
+tools/voice_studio_*/rec.out

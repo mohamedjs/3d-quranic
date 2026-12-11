@@ -11,7 +11,7 @@ import { portrait } from '../ui/ui.js';
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
 
-const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich' }, role: { ar: '', en: '', ru: '', de: '' } };
+const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, role: { ar: '', en: '', ru: '', de: '', fr: '' } };
 
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }

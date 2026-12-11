@@ -189,7 +189,7 @@ export const Voice = {
       if (ok !== 'blocked' && voiceAudio.error == null) return false;   // stopped, not broken: no fallback
       /* missing / undecodable file, or autoplay blocked → fall back to TTS */
     }
-    const clean = text.replace(/ﷺ/g, lang === 'ar' ? 'صلى الله عليه وسلم' : lang === 'ru' ? 'мир ему' : lang === 'de' ? 'Friede sei mit ihm' : 'peace be upon him');
+    const clean = text.replace(/ﷺ/g, lang === 'ar' ? 'صلى الله عليه وسلم' : lang === 'ru' ? 'мир ему' : lang === 'de' ? 'Friede sei mit ihm' : lang === 'fr' ? 'paix et salut sur lui' : 'peace be upon him');
     const v = this.system(lang);
     if (v && window.speechSynthesis) {
       const u = new SpeechSynthesisUtterance(clean); u.voice = v; u.lang = v.lang; u.rate = 0.92;

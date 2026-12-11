@@ -2,6 +2,7 @@
 """Split the game's dialogue lines into short takes for Gemini TTS in AI Studio (generate-speech page).
 
     python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
+    python3 tools/studio_batches.py --lang=de --studio=tools/voice_studio_de   # one language into its own studio folder
 
 One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characters, read in ONE voice.
 → tools/voice_studio/batches.json   [{id, lang, enc, speaker, voice, style, lines:[{id, text}], text}]
@@ -12,7 +13,10 @@ import json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'tools/voice_studio'
+import sys
+ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
+OUT = ROOT / (ARG('studio') or 'tools/voice_studio')
+LANGS = ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
 MAX_LINES, MAX_CHARS = 12, 1100
 voices = json.loads((ROOT / 'tools/voices_gemini.json').read_text())
 manifest = json.loads((ROOT / 'public/audio/manifest.json').read_text())
@@ -27,16 +31,23 @@ STYLE = {
     'ru': ('{profile} Read in clear, natural Russian, Arabic names said the Arabic way, '
            'natural storytelling for children. Read every paragraph word for word, nothing else, '
            'and leave a silent pause of about two seconds between paragraphs.'),
+    'de': ('{profile} Read in clear, natural standard German (Hochdeutsch), Arabic names said the Arabic way, '
+           'natural storytelling for children. Read every paragraph word for word, nothing else, '
+           'and leave a silent pause of about two seconds between paragraphs.'),
 }
-PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему'}
+PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему', 'de': 'Friede sei mit ihm'}
 
 
 def spoken(text, lang):
+    if lang == 'de':   # „den Propheten ﷺ empfangen“ → „den Propheten, Friede sei mit ihm, empfangen“
+        text = re.sub(r'\s*ﷺ', ', Friede sei mit ihm,', text)
+        text = re.sub(r',\s*([,.!?;:“”…])', r'\1', text)
     return re.sub(r'\s+', ' ', text.replace('ﷺ', PBUH[lang])).strip()
 
 
 batches = []
-for lang, f in (('ar', 'voice_lines.json'), ('en', 'voice_lines_en.json'), ('ru', 'voice_lines_ru.json')):
+for lang in LANGS:
+    f = 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
     lines = json.loads((ROOT / 'tools' / f).read_text())
     if lang != 'ar':
         lines = [L for L in lines if L['text'] not in manifest]
@@ -64,6 +75,6 @@ for old in (OUT / 'batches').glob('*.txt'):
 for b in batches:
     (OUT / 'batches' / f"{b['id']}.txt").write_text(b['text'] + '\n')
 (OUT / 'batches.json').write_text(json.dumps(batches, ensure_ascii=False, indent=1))
-for lang in ('ar', 'en', 'ru'):
+for lang in LANGS:
     bs = [b for b in batches if b['lang'] == lang]
     print(lang, len(bs), 'takes,', sum(len(b['lines']) for b in bs), 'lines,', sum(len(b['text']) for b in bs), 'chars')

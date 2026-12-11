@@ -11,11 +11,11 @@ import { portrait } from '../ui/ui.js';
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
 
-const YOU = { name: { ar: 'أنا', en: 'Me' }, role: { ar: '', en: '' } };
+const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich' }, role: { ar: '', en: '', ru: '', de: '' } };
 
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
-  t(o) { return o?.[this.lang()] ?? o?.ar ?? ''; }
+  t(o) { const l = this.lang(); return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player
   async run(enc, group) {

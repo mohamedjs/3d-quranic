@@ -123,7 +123,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   } });
   player.onManual = () => auto.stop('manual');
   const toggleWalk = () => { if (mode === 'explore') auto.toggle(); };
-  const t = o => o?.[save.settings.lang] ?? o?.ar ?? '';
+  const t = o => { const l = save.settings.lang; return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; };
   let timeScale = 1, timeTarget = 1;
 
   // Narrator: tells the child where to go (voiced lines in public/audio, text from encounters.json)

@@ -9,9 +9,9 @@ export const DIFF_KEYS = ['easy', 'medium', 'hard'];
 export const needFor = (total, diff) => (total ? Math.max(1, Math.ceil((DIFFICULTY[diff] ?? DIFFICULTY.easy) * total - 1e-9)) : 0);
 
 const DEFAULT_TITLES = {
-  quran: { ar: 'قصص من القرآن', en: 'Stories from the Quran' },
-  prophets: { ar: 'قصص الأنبياء', en: 'Stories of the Prophets' },
-  companions: { ar: 'قصص الصحابة', en: 'Stories of the Companions' },
+  quran: { ar: 'قصص من القرآن', en: 'Stories from the Quran', de: 'Geschichten aus dem Koran' },
+  prophets: { ar: 'قصص الأنبياء', en: 'Stories of the Prophets', de: 'Geschichten der Propheten' },
+  companions: { ar: 'قصص الصحابة', en: 'Stories of the Companions', de: 'Geschichten der Gefährten' },
 };
 // sprite icon for a category: its own `icon` if the sprite has it, else guessed from the id
 export function categoryIcon(c) {

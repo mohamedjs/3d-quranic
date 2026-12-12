@@ -1,5 +1,5 @@
-// <Player/>: the child you play. Procedural rig until models/player.glb exists, then the
-// GLB (with idle/walk/run blending). Owns the movement controller and the camera rig.
+// <Player/>: the child you play, a boy or a girl. Procedural rig until the GLB
+// (models/player.glb or models/player_girl.glb) has loaded, then the GLB (with idle/walk/run blending). Owns the movement controller and the camera rig.
 import { useMemo, useState, useLayoutEffect, useEffect } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { makeChild } from './procedural.js';
@@ -8,6 +8,9 @@ import { PlayerController } from './PlayerController.js';
 import { CameraRig } from '../camera/CameraRig.js';
 import { refs } from '../systems/refs.js';
 import { LAYER_NO_REFLECT } from '../systems/layers.js';
+
+const HERO_MODEL = { boy: 'models/player.glb', girl: 'models/player_girl.glb' };
+const savedHero = () => { try { return JSON.parse(localStorage.getItem('quran-journey-v1'))?.settings?.hero; } catch { return null; } };
 
 export function Player({ colliders }) {
   const { scene, camera, gl } = useThree();
@@ -25,12 +28,30 @@ export function Player({ colliders }) {
     refs.player = sys.ctl; refs.cameraRig = sys.cam;
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Boy or girl (save.settings.hero): load the saved choice straight away, and swap the model
+  // in place when the game calls refs.setHero() (first-start picker, Settings). Both GLBs share
+  // the skeleton, height and clips, so the controller and camera keep working unchanged.
   useEffect(() => {
-    loadGlbRig('models/player.glb', 1.25).then(g => {
-      if (!g) return;
-      g.root.position.copy(sys.ctl.rig.root.position); g.root.rotation.copy(sys.ctl.rig.root.rotation);
-      sys.ctl.rig = g; setRig(g);
-    }).catch(e => console.error('player.glb:', e));
+    const cache = new Map();
+    let want = null;
+    const load = h => {
+      if (!cache.has(h)) cache.set(h, loadGlbRig(HERO_MODEL[h], 1.25).catch(e => { console.error(HERO_MODEL[h], e); return null; }));
+      return cache.get(h);
+    };
+    refs.setHero = h => {
+      h = h === 'girl' ? 'girl' : 'boy';
+      if (h === want) return;
+      want = h;
+      load(h).then(g => {
+        if (!g || want !== h || sys.ctl.rig === g) return;
+        const old = sys.ctl.rig;
+        g.root.position.copy(old.root.position); g.root.rotation.copy(old.root.rotation);
+        g.root.visible = old.root.visible; g.talking = old.talking;
+        sys.ctl.rig = g; setRig(g);
+      });
+    };
+    refs.setHero(savedHero());
+    return () => { refs.setHero = null; };
   }, [sys]);
 
   useFrame((_, dt) => {

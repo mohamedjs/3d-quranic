@@ -19,9 +19,13 @@ export const icon = (name, cls = 'ic') => `<svg class="${cls}" aria-hidden="true
 const si = (name, tone) => `<span class="si ${tone}">${icon(name)}</span>`;   // settings row badge
 // Speaker portrait for the dialogue name tag: by character id, else guessed from the look.
 const PORTRAITS = ['grandma', 'farmer', 'player'];
+// The child's own portrait follows the boy / girl choice (save.settings.hero).
+let hero = 'boy';
+export const setHeroLook = h => { hero = h === 'girl' ? 'girl' : 'boy'; };
 export function portrait(id, who) {
   const hw = who?.look?.headwear;
-  const p = PORTRAITS.includes(id) ? id : hw === 'hijab' ? 'grandma' : hw === 'turban' ? 'farmer' : 'default';
+  let p = PORTRAITS.includes(id) ? id : hw === 'hijab' ? 'grandma' : hw === 'turban' ? 'farmer' : 'default';
+  if (p === 'player' && hero === 'girl') p = 'player-girl';
   return `<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#p-${p}"/></svg>`;
 }
 // World-map painting (public/ui/world-map.webp) covers this world rectangle (metres):
@@ -54,6 +58,7 @@ export const STR = {
     dlAll: 'تنزيل كل القصص للّعب بدون إنترنت', dlBusy: 'جارٍ التنزيل…', dlDone: 'تم! كل القصص تعمل الآن بدون إنترنت', dlSome: 'تعذّر تنزيل بعض الملفات — حاول مرة أخرى وأنت متصل', dlNeedNet: 'تحتاج اتصالًا بالإنترنت للتنزيل', dlHint: 'الآيات والتلاوات من Quran.com لكل القصص (بضعة ميغابايت)',
     offlineVerse: 'هذه الآيات تحتاج اتصالًا بالإنترنت أول مرة. سنكمل القصة الآن، ويمكنك الاستماع إليها لاحقًا من دفتر المعرفة.', close: 'إغلاق', partOf: 'جزء من الآية', simple: 'شرح مبسّط', noVoice: 'لا يوجد صوت عربي مثبّت في المتصفح — سيظهر الكلام مكتوبًا.', showPath: 'إظهار الطريق إلى القصة التالية', combo: 'رائع!',
     walk: 'امشِ إلى القصة', stories: 'القصص', storiesSub: 'اختر قصة مفتوحة لتذهب إليها — والمقفولة تُفتح حين تُنهي ما قبلها', stDone: 'أنهيتها', stOpen: 'متاحة', stLocked: 'لم تُفتح بعد', stCurrent: 'وجهتك الآن', headingTo: 'وجهتك', surah: 'سورة', meters: 'م', mapPick: 'اضغط على علامة قصة لتذهب إليها', walkStuck: 'تعذّر إكمال الطريق — امشِ قليلًا ثم جرّب مرة أخرى', controlsTouch: 'استخدم العصا تحت لتمشي · اسحب في أي مكان لتلفّ الكاميرا · 👣 يمشي بك إلى القصة',
+    heroTitle: 'اختر بطل رحلتك', heroHint: 'العب بولد أو ببنت، ويمكنك تغييره لاحقًا من الإعدادات.', boy: 'ولد', girl: 'بنت', hero: 'بطل الرحلة',
     diffTitle: 'اختر مستوى الرحلة', diffHint: 'لكل قصة عملات ذهبية على الطريق إليها. يجمع طفلك نسبة منها لتُفتح القصة — اختاروا ما يناسب عمره، ويمكن تغييره لاحقًا من الإعدادات.',
     easy: 'سهل', medium: 'متوسط', hard: 'صعب', easySub: 'اجمع ٢٠٪ من عملات كل قصة', mediumSub: 'اجمع ٥٠٪ من عملات كل قصة', hardSub: 'اجمع ٩٠٪ من عملات كل قصة', back: 'رجوع',
     difficulty: 'مستوى الصعوبة', diffNote: 'يُطبَّق على القصص التي لم تُفتح بعد', gateObj: 'اجمع العملات', gatePrep: 'نجهّز العملات على الطريق…', gateOpen: 'فتحت القصة! 🎉',
@@ -76,6 +81,7 @@ export const STR = {
     dlAll: 'Download all stories for offline play', dlBusy: 'Downloading…', dlDone: 'Done! Every story now works offline', dlSome: 'Some files could not be downloaded — try again while online', dlNeedNet: 'You need the internet to download', dlHint: 'Verses and recitations from Quran.com for every story (a few MB)',
     offlineVerse: 'These verses need the internet the first time. The story continues now — you can listen to them later from the Journal.', close: 'Close', partOf: 'Part of verse', simple: 'Simple explanation', noVoice: 'No English voice installed — lines will show as text.', showPath: 'Show the path to the next story', combo: 'Great!',
     walk: 'Walk to the story', stories: 'Stories', storiesSub: 'Choose an open story to go to — locked ones open when you finish the stories before them', stDone: 'Done', stOpen: 'Open', stLocked: 'Not yet', stCurrent: 'Heading here', headingTo: 'Heading to', surah: 'Surah', meters: 'm', mapPick: 'Tap a story marker to go there', walkStuck: 'Couldn’t finish the walk — move a little and try again', controlsTouch: 'Use the stick at the bottom to walk · drag anywhere to turn the camera · 👣 walks you to the story',
+    heroTitle: 'Choose your explorer', heroHint: 'Play as a boy or a girl. You can change it later in Settings.', boy: 'Boy', girl: 'Girl', hero: 'Explorer',
     diffTitle: 'Choose the journey level', diffHint: 'Every story has gold coins on the way to it. Your child collects a share of them to open the story — pick what suits their age (you can change it later in Settings).',
     easy: 'Easy', medium: 'Medium', hard: 'Hard', easySub: 'Collect 20% of each story’s coins', mediumSub: 'Collect 50% of each story’s coins', hardSub: 'Collect 90% of each story’s coins', back: 'Back',
     difficulty: 'Difficulty', diffNote: 'Applies to the stories that are not open yet', gateObj: 'Collect coins', gatePrep: 'Laying out the coins on the way…', gateOpen: 'Story unlocked! 🎉',
@@ -98,6 +104,7 @@ export const STR = {
     dlAll: 'Скачать все истории для игры без интернета', dlBusy: 'Скачиваем…', dlDone: 'Готово! Все истории теперь работают без интернета', dlSome: 'Некоторые файлы не скачались — попробуй ещё раз, когда будет интернет', dlNeedNet: 'Для скачивания нужен интернет', dlHint: 'Аяты и чтение Корана с Quran.com для всех историй (несколько МБ)',
     offlineVerse: 'В первый раз для этих аятов нужен интернет. История продолжается, а послушать их можно позже в Книге знаний.', close: 'Закрыть', partOf: 'Часть аята', simple: 'Простое объяснение', noVoice: 'Русский голос не установлен — реплики будут показаны текстом.', showPath: 'Показать дорогу к следующей истории', combo: 'Здорово!',
     walk: 'Идти к истории', stories: 'Истории', storiesSub: 'Выбери открытую историю — закрытые откроются, когда пройдёшь истории перед ними', stDone: 'Пройдена', stOpen: 'Открыта', stLocked: 'Пока закрыта', stCurrent: 'Идём сюда', headingTo: 'Идём к', surah: 'Сура', meters: 'м', mapPick: 'Нажми на значок истории, чтобы пойти туда', walkStuck: 'Не получилось дойти — отойди немного и попробуй ещё раз', controlsTouch: 'Двигай джойстик внизу, чтобы идти · тяни в любом месте, чтобы повернуть камеру · 👣 ведёт тебя к истории',
+    heroTitle: 'Выбери героя', heroHint: 'Играй мальчиком или девочкой. Это можно изменить позже в настройках.', boy: 'Мальчик', girl: 'Девочка', hero: 'Герой',
     diffTitle: 'Выбери уровень путешествия', diffHint: 'На пути к каждой истории лежат золотые монеты. Чтобы открыть историю, ребёнок собирает часть из них — выберите уровень по возрасту (потом его можно изменить в настройках).',
     easy: 'Лёгкий', medium: 'Средний', hard: 'Сложный', easySub: 'Собери 20% монет каждой истории', mediumSub: 'Собери 50% монет каждой истории', hardSub: 'Собери 90% монет каждой истории', back: 'Назад',
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
@@ -487,6 +494,7 @@ export class UI {
     const S = this.S, host = $('title');
     let el = $('difficulty');
     if (!el) { el = document.createElement('div'); el.id = 'difficulty'; host.append(el); }
+    el.classList.remove('hero');
     const cur = this.save.difficulty ?? 'easy';
     el.innerHTML = `<div class="card" role="dialog" aria-modal="true"><h2>${esc(S.diffTitle)}</h2><p class="hint">${esc(S.diffHint)}</p>
       <div class="opts">${DIFF_KEYS.map((d, i) => `<button type="button" data-d="${d}" class="lv ${d}${d === cur ? ' cur' : ''}"><span class="stars">${'★'.repeat(i + 1)}</span><b>${esc(S[d])}</b><em>${this.save.settings.lang === 'ar' ? arDigits([20, 50, 90][i]) + '٪' : [20, 50, 90][i] + '%'}</em><small>${esc(S[d + 'Sub'])}</small></button>`).join('')}</div>
@@ -497,6 +505,22 @@ export class UI {
     el.onclick = e => { if (e.target === el) close(); };
     for (const b of el.querySelectorAll('.opts button')) b.onclick = () => { close(); onPick(b.dataset.d); };
     el.querySelector('.cur')?.focus?.();
+  }
+
+  // First start: play as a boy or a girl. Same overlay as the level picker, two big portraits.
+  heroPicker(onPick) {
+    const S = this.S, host = $('title');
+    let el = $('difficulty');
+    if (!el) { el = document.createElement('div'); el.id = 'difficulty'; host.append(el); }
+    el.classList.add('hero');
+    el.innerHTML = `<div class="card" role="dialog" aria-modal="true"><h2>${esc(S.heroTitle)}</h2><p class="hint">${esc(S.heroHint)}</p>
+      <div class="opts">${['boy', 'girl'].map(h => `<button type="button" data-h="${h}" class="lv ${h}"><span class="pic"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#p-${h === 'girl' ? 'player-girl' : 'player'}"/></svg></span><b>${esc(S[h])}</b></button>`).join('')}</div></div>`;
+    el.hidden = false; requestAnimationFrame(() => el.classList.add('show'));
+    for (const b of el.querySelectorAll('.opts button')) b.onclick = () => {
+      el.classList.remove('show');
+      setTimeout(() => { el.hidden = true; el.classList.remove('hero'); onPick(b.dataset.h); }, 200);   // after the fade, so a picker that follows can reuse the overlay
+    };
+    el.querySelector('.opts button')?.focus?.();
   }
 
   journal(onReplay) {
@@ -518,6 +542,7 @@ export class UI {
     const S = this.S, st = this.save.settings, f = document.createElement('form'); f.className = 'settings';
     f.innerHTML = `
       <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option></select></label>
+      <label>${si('star', 'coral')}<span class="lb">${esc(S.hero)}</span><select name="hero"><option value="boy">${esc(S.boy)}</option><option value="girl">${esc(S.girl)}</option></select></label>
       <label>${si('mic', 'teal')}<span class="lb">${esc(S.reciter)}</span><select name="reciter"><option value="${st.reciter}">…</option></select></label>
       <label>${si('medal', 'gold')}<span class="lb">${esc(S.difficulty)}</span><select name="difficulty">${DIFF_KEYS.map(d => `<option value="${d}">${esc(S[d])} · ${esc(S[d + 'Sub'])}</option>`).join('')}</select><small class="note">${esc(S.diffNote)}</small></label>
       <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"><option value="auto">${esc(S.qAuto)}</option><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>
@@ -531,13 +556,13 @@ export class UI {
       ${pwa.supported ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
-    f.lang.value = st.lang; f.quality.value = st.quality ?? 'auto'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
+    f.lang.value = st.lang; f.hero.value = st.hero === 'girl' ? 'girl' : 'boy'; f.quality.value = st.quality ?? 'auto'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
     QuranService.getReciters().then(rs => {
       f.reciter.innerHTML = rs.map(r => `<option value="${r.id}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
       f.reciter.value = st.reciter;
     }).catch(e => { f.reciter.innerHTML = `<option value="${st.reciter}">${esc(e.message)}</option>`; });
     f.onchange = () => {
-      Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value, autoPicked: f.quality.value === 'auto' });
+      Object.assign(st, { lang: f.lang.value, hero: f.hero.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value, autoPicked: f.quality.value === 'auto' });
       this.save.difficulty = f.difficulty.value;
       this.persist(); this.onSettings();
     };

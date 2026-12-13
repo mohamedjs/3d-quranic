@@ -131,7 +131,16 @@ export const LATE_MODELS = new Set([
 ]);
 
 let corePromise, allPromise;
-async function loadSet(names) {
+// Loading-screen bar: the world's own models fill it to 85 % as their bytes arrive (each file
+// counts the same); World.jsx moves it on through the warm-up.
+export function setLoadProgress(f) {
+  const el = typeof document !== 'undefined' && document.querySelector('#loading .bar i');
+  if (el) el.style.transform = `scaleX(${Math.max(0.03, Math.min(1, f)).toFixed(3)})`;
+}
+
+async function loadSet(names, progress = false) {
+  const got = progress ? new Map() : null;
+  const tick = progress ? (name, f) => { got.set(name, f); let s = 0; got.forEach(v => { s += v; }); setLoadProgress(0.85 * s / names.length); } : null;
   const initTier = useGame.getState().detail;
   const initShading = (PRESETS[initTier] ?? PRESETS.lite).shading ?? 'toon';
   const useHiProps = initTier === 'high' || initTier === 'ultra';
@@ -139,7 +148,9 @@ async function loadSet(names) {
   const out = {};
   await Promise.all(names.map(async name => {
     const file = useHiProps && HI_PROP_MODELS.has(name) ? `${name}_hi` : name;
-    const gltf = await loader.loadAsync(`./models/env/${file}.glb`).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
+    const onProgress = tick ? e => { if (e.total) tick(name, 0.9 * e.loaded / e.total); } : undefined;
+    const gltf = await loader.loadAsync(`./models/env/${file}.glb`, onProgress).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
+    tick?.(name, 1);
     out[name] = extract(gltf.scene, name, initShading);
   }));
   return out;
@@ -153,10 +164,13 @@ export function loadEnvModels() {
     const detailPreset = PRESETS[initTier] ?? PRESETS.lite;
     const initRes = detailPreset.texRes ?? 512;
     const initShading = detailPreset.shading ?? 'toon';
+    // The models first: the world waits for them. The atlas and the building textures don't block
+    // (placeholders until decoded), so they start the moment the models are in, while the world is built.
+    const set = await loadSet(ENV_MODELS.filter(n => !LATE_MODELS.has(n)), true);
     getFoliageAlbedo();
     if (initRes >= 1024) upgradeFoliageAtlas(initRes, detailPreset.waterMode === 'ultra' ? 8 : 4);
     ensureBuildingTextures(initShading);
-    return loadSet(ENV_MODELS.filter(n => !LATE_MODELS.has(n)));
+    return set;
   })();
   return corePromise;
 }

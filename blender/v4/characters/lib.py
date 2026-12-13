@@ -12,9 +12,11 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-ROOT = '/var/www/html/old/3d-quranic/'
+ROOT = str(Path(__file__).resolve().parents[3]) + '/'
 HERE = ROOT + 'blender/v4/characters/'
-PREV = ROOT + 'blender/v4/previews/'
+PREV = os.environ.get('QURAN_PREVIEW_DIR', ROOT + 'blender/v4/previews/')
+if not PREV.endswith('/'):
+    PREV += '/'
 TEX_V4 = ROOT + 'public/textures/v4/'
 MODELS = ROOT + 'public/models/'
 

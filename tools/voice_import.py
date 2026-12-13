@@ -19,7 +19,7 @@ for L in lines:
     rel = 'audio/' + L['id'] + '.mp3'; out = os.path.join(ROOT, 'public', rel)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     post = 'anull' if '--no-post' in sys.argv else (voices.get(L['speaker'], {}).get('post') or 'anull')
-    af = f"silenceremove=start_periods=1:start_threshold=-45dB,{post},areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" + ("" if "--no-post" in sys.argv else ",loudnorm=I=-18:TP=-2")
+    af = f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,{post},areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse" + ("" if "--no-post" in sys.argv else ",loudnorm=I=-18:TP=-2")
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
     manifest[L['text']] = rel; done += 1
 json.dump(manifest, open(mpath, 'w'), ensure_ascii=False, indent=0)

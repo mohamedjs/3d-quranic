@@ -47,12 +47,39 @@ def edges(want, heard):
     return f.a, f.b, len(a) - (l.a + l.size), len(b) - (l.b + l.size)
 
 
-def check(want, heard):
+PBUH = {'ar': ' صلى الله عليه وسلم ', 'en': ' peace be upon him ', 'ru': ' мир ему ',
+        'de': ' Friede sei mit ihm ', 'fr': ' paix et salut sur lui '}
+NUM_WORDS = [
+    ('300', ('trois cents', 'dreihundert')),
+    ('100', ('cent', 'hundert')),
+    ('9', ('neuf', 'neun')),
+    ('7', ('sept', 'sieben')),
+]
+
+
+def _normalize_whisper_variants(want, heard):
+    """Map Whisper digit formatting and French Yusuf spelling to match the script text."""
+    heard = re.sub(r'\byouss?ouf\b', 'Yusuf', heard, flags=re.I)
+    wl = want.lower()
+    for digits, words in NUM_WORDS:
+        if re.search(rf'\b{digits}\b', heard):
+            for w in words:
+                if re.search(rf'\b{w}\b', wl):
+                    heard = re.sub(rf'\b{digits}\b', w, heard)
+                    break
+    return heard
+
+
+def check(want, heard, lang=None):
     for h in HALLU:
         heard = re.sub(h, '', heard, flags=re.I)
     # ﷺ is read out in full (the game's TTS fallback does the same)
-    said = ' мир ему ' if re.search('[а-яё]', want, re.I) else ' peace be upon him ' if re.search('[a-z]', want, re.I) else ' صلى الله عليه وسلم '
+    if lang in PBUH:
+        said = PBUH[lang]
+    else:
+        said = PBUH['ru'] if re.search('[а-яё]', want, re.I) else PBUH['en'] if re.search('[a-z]', want, re.I) else PBUH['ar']
     want = want.replace('ﷺ', said)
+    heard = _normalize_whisper_variants(want, heard)
     sc = score(want, heard)
     mp, xp, ms, xs = edges(want, heard)
     why = []
@@ -88,9 +115,10 @@ def main():
             x = np.zeros(0, np.float32)
         if len(x) < 16000 * 0.3:
             return {'id': L['id'], 'text': L['text'], 'file': f, 'heard': '', 'score': 0, 'why': [f'empty file ({len(x) / 16000:.2f} s)']}
-        seg, _ = model.transcribe(x, language=lang, beam_size=5, condition_on_previous_text=False)
+        xp = np.pad(x, (int(16000 * 0.3), int(16000 * 0.3)))
+        seg, _ = model.transcribe(xp, language=lang, beam_size=5, condition_on_previous_text=False)
         heard = ''.join(s.text for s in seg).strip()
-        sc, why = check(L['text'], heard)
+        sc, why = check(L['text'], heard, lang=lang)
         return {'id': L['id'], 'text': L['text'], 'file': f, 'heard': heard, 'score': sc, 'why': why}
 
     out, bad = [], 0

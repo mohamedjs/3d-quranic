@@ -1,6 +1,6 @@
 // HUD, minimap, world map, journal, settings, title, reward card, toasts.
 import { toMap, HALF, SIZE } from '../terrain/heightfield.js';
-import { QuranService } from '../systems/quran.js';
+import { QuranService, setQuranLang } from '../systems/quran.js';
 import { PAINTED, illustrationURL } from './scenes.js';
 import { pwa, downloadAllStories, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
@@ -29,12 +29,12 @@ const MAP_X0 = -235, MAP_X1 = 265, MAP_Z0 = -178, MAP_Z1 = 179;
 const mapPct = (x, z) => [(x - MAP_X0) / (MAP_X1 - MAP_X0) * 100, (MAP_Z1 - z) / (MAP_Z1 - MAP_Z0) * 100];
 // Region pins as named on the concept board (falls back to the area's own name).
 const REGIONS = {
-  oasis: { ar: 'الواحة', en: 'Oasis', ru: 'Оазис', g: 'oasis' },
-  village: { ar: 'القرية', en: 'Village', ru: 'Деревня', g: 'village' },
-  fields: { ar: 'النهر والمزارع', en: 'River & Farms', ru: 'Река и поля', g: 'fields' },
-  mountains: { ar: 'الجبال', en: 'Mountains', ru: 'Горы', g: 'mountains' },
-  ruins: { ar: 'المدينة القديمة', en: 'Ancient Settlement', ru: 'Древнее поселение', g: 'ruins' },
-  desert: { ar: 'طريق الصحراء', en: 'Desert Path', ru: 'Пустынная тропа', g: 'desert' },
+  oasis: { ar: 'الواحة', en: 'Oasis', ru: 'Оазис', de: 'Oase', fr: 'Oasis', g: 'oasis' },
+  village: { ar: 'القرية', en: 'Village', ru: 'Деревня', de: 'Dorf', fr: 'Village', g: 'village' },
+  fields: { ar: 'النهر والمزارع', en: 'River & Farms', ru: 'Река и поля', de: 'Fluss & Felder', fr: 'Rivière et champs', g: 'fields' },
+  mountains: { ar: 'الجبال', en: 'Mountains', ru: 'Горы', de: 'Berge', fr: 'Montagnes', g: 'mountains' },
+  ruins: { ar: 'المدينة القديمة', en: 'Ancient Settlement', ru: 'Древнее поселение', de: 'Alte Siedlung', fr: 'Ancien village', g: 'ruins' },
+  desert: { ar: 'طريق الصحراء', en: 'Desert Path', ru: 'Пустынная тропа', de: 'Wüstenweg', fr: 'Chemin du désert', g: 'desert' },
 };
 
 export const STR = {
@@ -49,7 +49,7 @@ export const STR = {
     offline: 'تعذّر الاتصال بموقع Quran.com. تأكّد من الاتصال بالإنترنت ثم أعد المحاولة.', noAudio: 'لا يتوفّر تسجيل لهذا القارئ لهذه الآيات. جرّب قارئًا آخر من الإعدادات.',
     audioErr: 'تعذّر تشغيل التلاوة.', tapToPlay: 'اضغط «إعادة المحاولة» لتشغيل التلاوة.', retry: 'إعادة المحاولة', skip: 'تخطٍّ', reciting: 'القارئ',
     verse: 'الآية', of: 'من', tafsir: 'التفسير الميسّر', translation: 'Saheeh International', sources: 'المصادر', building: 'نبني العالم…', you: 'أنت',
-    voiceDl: 'نجهّز صوت الشخصيات العربي لأول مرة', voiceReady: 'صوت الشخصيات جاهز', voiceFail: 'تعذّر تحميل الصوت العربي — سيظهر الكلام مكتوبًا.', quality: 'جودة الرسوم', qAuto: 'تلقائي', qLite: 'خفيف جدًا · Lite',
+    voiceDl: 'نجهّز صوت الشخصيات العربي لأول مرة', voiceReady: 'صوت الشخصيات جاهز', voiceFail: 'تعذّر تحميل الصوت العربي — سيظهر الكلام مكتوبًا.', quality: 'جودة الرسوم', qLite: 'خفيف جدًا · Lite',
     install: 'ثبّت اللعبة', installTitle: 'ثبّت «رحلة مع القرآن» على جهازك', installText: 'تفتحها بلمسة من الشاشة الرئيسية، وتلعبها من غير إنترنت.', installNow: 'ثبّت الآن', installed: 'اللعبة متثبّتة على جهازك ✓', installRow: 'تثبيت اللعبة', iosHint: 'لتثبيت اللعبة: اضغط زر المشاركة ⬆︎ في Safari ثم «إضافة إلى الشاشة الرئيسية».', updateReady: 'تحديث جديد متاح — اضغط للتحديث', offlineReady: 'اللعبة جاهزة للّعب بدون إنترنت',
     dlAll: 'تنزيل كل القصص للّعب بدون إنترنت', dlBusy: 'جارٍ التنزيل…', dlDone: 'تم! كل القصص تعمل الآن بدون إنترنت', dlSome: 'تعذّر تنزيل بعض الملفات — حاول مرة أخرى وأنت متصل', dlNeedNet: 'تحتاج اتصالًا بالإنترنت للتنزيل', dlHint: 'الآيات والتلاوات من Quran.com لكل القصص (بضعة ميغابايت)',
     offlineVerse: 'هذه الآيات تحتاج اتصالًا بالإنترنت أول مرة. سنكمل القصة الآن، ويمكنك الاستماع إليها لاحقًا من دفتر المعرفة.', close: 'إغلاق', partOf: 'جزء من الآية', simple: 'شرح مبسّط', noVoice: 'لا يوجد صوت عربي مثبّت في المتصفح — سيظهر الكلام مكتوبًا.', showPath: 'إظهار الطريق إلى القصة التالية', combo: 'رائع!',
@@ -71,7 +71,7 @@ export const STR = {
     offline: 'Could not reach Quran.com. Check your internet connection and try again.', noAudio: 'This reciter has no recording for these verses. Try another reciter in Settings.',
     audioErr: 'The recitation could not be played.', tapToPlay: 'Press “Try again” to start the recitation.', retry: 'Try again', skip: 'Skip', reciting: 'Reciting',
     verse: 'Verse', of: 'of', tafsir: 'Tafsir al-Muyassar', translation: 'Saheeh International', sources: 'Sources', building: 'Building the world…', you: 'You',
-    voiceDl: 'Preparing the Arabic character voice (first time only)', voiceReady: 'Character voice ready', voiceFail: 'Could not load the Arabic voice — lines will show as text.', quality: 'Graphics quality', qAuto: 'Auto', qLite: 'Lite · خفيف جدًا',
+    voiceDl: 'Preparing the Arabic character voice (first time only)', voiceReady: 'Character voice ready', voiceFail: 'Could not load the Arabic voice — lines will show as text.', quality: 'Graphics quality', qLite: 'Lite · خفيف جدًا',
     install: 'Install the game', installTitle: 'Install Quran Journey on your device', installText: 'Open it with one tap from your home screen and play without internet.', installNow: 'Install now', installed: 'The game is installed on this device ✓', installRow: 'Install the game', iosHint: 'To install: tap the Share button ⬆︎ in Safari, then “Add to Home Screen”.', updateReady: 'A new version is ready — tap to update', offlineReady: 'The game is ready to play offline',
     dlAll: 'Download all stories for offline play', dlBusy: 'Downloading…', dlDone: 'Done! Every story now works offline', dlSome: 'Some files could not be downloaded — try again while online', dlNeedNet: 'You need the internet to download', dlHint: 'Verses and recitations from Quran.com for every story (a few MB)',
     offlineVerse: 'These verses need the internet the first time. The story continues now — you can listen to them later from the Journal.', close: 'Close', partOf: 'Part of verse', simple: 'Simple explanation', noVoice: 'No English voice installed — lines will show as text.', showPath: 'Show the path to the next story', combo: 'Great!',
@@ -93,7 +93,7 @@ export const STR = {
     offline: 'Не удалось связаться с Quran.com. Проверь подключение к интернету и попробуй ещё раз.', noAudio: 'У этого чтеца нет записи этих аятов. Выбери другого чтеца в настройках.',
     audioErr: 'Не удалось включить чтение Корана.', tapToPlay: 'Нажми «Попробовать ещё раз», чтобы включить чтение.', retry: 'Попробовать ещё раз', skip: 'Пропустить', reciting: 'Читает',
     verse: 'Аят', of: 'из', tafsir: 'Тафсир «аль-Муяссар»', translation: 'Перевод смыслов', sources: 'Источники', building: 'Строим мир…', you: 'Ты',
-    voiceDl: 'Готовим арабский голос персонажей (только в первый раз)', voiceReady: 'Голос персонажей готов', voiceFail: 'Не удалось загрузить арабский голос — реплики будут показаны текстом.', quality: 'Качество графики', qAuto: 'Авто', qLite: 'Облегчённое · Lite',
+    voiceDl: 'Готовим арабский голос персонажей (только в первый раз)', voiceReady: 'Голос персонажей готов', voiceFail: 'Не удалось загрузить арабский голос — реплики будут показаны текстом.', quality: 'Качество графики', qLite: 'Облегчённое · Lite',
     install: 'Установить игру', installTitle: 'Установи «Путешествие с Кораном» на своё устройство', installText: 'Открывай её одним касанием с главного экрана и играй без интернета.', installNow: 'Установить сейчас', installed: 'Игра установлена на это устройство ✓', installRow: 'Установить игру', iosHint: 'Чтобы установить: нажми кнопку «Поделиться» ⬆︎ в Safari, затем «На экран „Домой“».', updateReady: 'Доступна новая версия — нажми, чтобы обновить', offlineReady: 'Игра готова к игре без интернета',
     dlAll: 'Скачать все истории для игры без интернета', dlBusy: 'Скачиваем…', dlDone: 'Готово! Все истории теперь работают без интернета', dlSome: 'Некоторые файлы не скачались — попробуй ещё раз, когда будет интернет', dlNeedNet: 'Для скачивания нужен интернет', dlHint: 'Аяты и чтение Корана с Quran.com для всех историй (несколько МБ)',
     offlineVerse: 'В первый раз для этих аятов нужен интернет. История продолжается, а послушать их можно позже в Книге знаний.', close: 'Закрыть', partOf: 'Часть аята', simple: 'Простое объяснение', noVoice: 'Русский голос не установлен — реплики будут показаны текстом.', showPath: 'Показать дорогу к следующей истории', combo: 'Здорово!',
@@ -103,6 +103,50 @@ export const STR = {
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
     gateLine: n => `Собери ещё ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'монету' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'монеты' : 'монет'} на пути, чтобы открыть историю!`,
     stGated: 'Собери монеты', stChain: 'После предыдущей истории', catEmpty: 'Истории этого раздела скоро появятся, ин ша Аллах', coinsWord: 'монет',
+  },
+  de: {
+    title: 'Reise mit dem Koran', alt: 'رحلة مع القرآن', tagline: 'Entdecken · Zuhören · Lernen · Wachsen', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Reise fortsetzen', newGame: 'Neue Reise', settings: 'Einstellungen',
+    talk: 'Sprechen', journal: 'Wissensbuch', map: 'Weltkarte', mapSub: 'Entdecke weitere Geschichten aus dem Koran', unlocked: 'Du hast einen Wissensschatz entdeckt!', unlockedAlt: 'فتحتَ كنزًا من المعرفة', lesson: 'Was lernen wir daraus?', here: 'Du bist hier',
+    points: 'Wissenspunkte', continue: 'Weiter', nextStory: 'Neue Geschichte verfügbar', discovered: 'Neuer Ort', explore: 'Entdecke die Welt',
+    exploreSub: 'Bald gibt es neue Geschichten, in scha Allah', soon: 'Bald', empty: 'Du hast noch keine Geschichte freigeschaltet. Geh herum und sprich mit den Leuten im Dorf!',
+    listenAgain: 'Noch einmal anhören', lang: 'Sprache', reciter: 'Rezitator', voice: 'Stimmen der Figuren (Sprachausgabe)', meaning: 'Bedeutung unter dem Vers zeigen', auto: 'Dialog läuft automatisch weiter',
+    volume: 'Naturgeräusche', music: 'Sanfter Klangteppich (standardmäßig aus)', reset: 'Fortschritt löschen', resetQ: 'Den ganzen Fortschritt löschen?',
+    controls: 'Laufen mit WASD oder Pfeiltasten · F bringt dich zur Geschichte · ziehen, um dich umzusehen · tippe auf den Boden, um dorthin zu gehen · Mausrad, + / − oder zwei Finger zum Heraus- und Hineinzoomen', zoomIn: 'Näher heran', zoomOut: 'Weiter weg (Vogelperspektive)', centerMe: 'Wo bin ich?', mapZoom: 'Ziehen, um die Karte zu bewegen · Mausrad oder zwei Finger zum Zoomen', loading: 'Verse werden von Quran.com geladen…',
+    offline: 'Quran.com ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es noch einmal.', noAudio: 'Von diesem Rezitator gibt es keine Aufnahme dieser Verse. Wähle in den Einstellungen einen anderen.',
+    audioErr: 'Die Rezitation konnte nicht abgespielt werden.', tapToPlay: 'Tippe auf „Noch einmal versuchen“, um die Rezitation zu starten.', retry: 'Noch einmal versuchen', skip: 'Überspringen', reciting: 'Es rezitiert',
+    verse: 'Vers', of: 'von', tafsir: 'Tafsir al-Muyassar', translation: 'Bedeutung (Bubenheim & Elyas)', sources: 'Quellen', building: 'Die Welt wird aufgebaut…', you: 'Du',
+    voiceDl: 'Die arabische Stimme der Figuren wird vorbereitet (nur beim ersten Mal)', voiceReady: 'Stimme der Figuren ist bereit', voiceFail: 'Die arabische Stimme konnte nicht geladen werden — die Sätze erscheinen als Text.', quality: 'Grafikqualität', qLite: 'Sehr leicht · Lite',
+    install: 'Spiel installieren', installTitle: 'Installiere „Reise mit dem Koran“ auf deinem Gerät', installText: 'Öffne es mit einem Tipp vom Startbildschirm und spiele ohne Internet.', installNow: 'Jetzt installieren', installed: 'Das Spiel ist auf diesem Gerät installiert ✓', installRow: 'Spiel installieren', iosHint: 'Zum Installieren: Tippe in Safari auf „Teilen“ ⬆︎ und dann auf „Zum Home-Bildschirm“.', updateReady: 'Eine neue Version ist da — tippe zum Aktualisieren', offlineReady: 'Das Spiel funktioniert jetzt auch ohne Internet',
+    dlAll: 'Alle Geschichten für das Spielen ohne Internet herunterladen', dlBusy: 'Wird heruntergeladen…', dlDone: 'Fertig! Alle Geschichten funktionieren jetzt ohne Internet', dlSome: 'Einige Dateien konnten nicht geladen werden — versuche es mit Internet noch einmal', dlNeedNet: 'Zum Herunterladen brauchst du Internet', dlHint: 'Verse und Rezitationen von Quran.com für alle Geschichten (einige MB)',
+    offlineVerse: 'Diese Verse brauchen beim ersten Mal Internet. Die Geschichte geht jetzt weiter — anhören kannst du sie später im Wissensbuch.', close: 'Schließen', partOf: 'Teil des Verses', simple: 'Einfach erklärt', noVoice: 'Keine deutsche Stimme installiert — die Sätze erscheinen als Text.', showPath: 'Weg zur nächsten Geschichte zeigen', combo: 'Super!',
+    walk: 'Zur Geschichte gehen', stories: 'Geschichten', storiesSub: 'Wähle eine offene Geschichte — die gesperrten öffnen sich, wenn du die Geschichten davor beendet hast', stDone: 'Geschafft', stOpen: 'Offen', stLocked: 'Noch gesperrt', stCurrent: 'Dein Ziel', headingTo: 'Unterwegs zu', surah: 'Sure', meters: 'm', mapPick: 'Tippe auf das Zeichen einer Geschichte, um dorthin zu gehen', walkStuck: 'Der Weg konnte nicht beendet werden — geh ein Stück und versuche es noch einmal', controlsTouch: 'Mit dem Joystick unten läufst du · ziehe irgendwo, um die Kamera zu drehen · 👣 bringt dich zur Geschichte',
+    diffTitle: 'Wähle die Stufe der Reise', diffHint: 'Auf dem Weg zu jeder Geschichte liegen Goldmünzen. Ihr Kind sammelt einen Teil davon, um die Geschichte zu öffnen — wählen Sie, was zu seinem Alter passt (später in den Einstellungen änderbar).',
+    easy: 'Leicht', medium: 'Mittel', hard: 'Schwer', easySub: 'Sammle 20 % der Münzen jeder Geschichte', mediumSub: 'Sammle 50 % der Münzen jeder Geschichte', hardSub: 'Sammle 90 % der Münzen jeder Geschichte', back: 'Zurück',
+    difficulty: 'Schwierigkeit', diffNote: 'Gilt für die Geschichten, die noch nicht offen sind', gateObj: 'Sammle Münzen', gatePrep: 'Die Münzen werden auf den Weg gelegt…', gateOpen: 'Geschichte freigeschaltet! 🎉',
+    gateLine: n => `Sammle noch ${n === 1 ? 'eine Münze' : `${n} Münzen`} auf dem Weg, um die Geschichte zu öffnen!`,
+    stGated: 'Sammle Münzen', stChain: 'Nach der vorigen Geschichte', catEmpty: 'Die Geschichten dieses Bereichs kommen bald, in scha Allah', coinsWord: 'Münzen',
+  },
+  fr: {
+    title: 'Voyage avec le Coran', alt: 'رحلة مع القرآن', tagline: 'Explore · Écoute · Apprends · Grandis', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continuer le voyage', newGame: 'Nouveau voyage', settings: 'Réglages',
+    talk: 'Parler', journal: 'Livre du savoir', map: 'Carte du monde', mapSub: 'Découvre d’autres histoires du Coran', unlocked: 'Tu as trouvé un trésor de savoir !', unlockedAlt: 'فتحتَ كنزًا من المعرفة', lesson: 'Qu’apprenons-nous ?', here: 'Tu es ici',
+    points: 'Points de savoir', continue: 'Continuer', nextStory: 'Nouvelle histoire disponible', discovered: 'Nouveau lieu', explore: 'Explore le monde',
+    exploreSub: 'De nouvelles histoires bientôt, in cha Allah', soon: 'Bientôt', empty: 'Tu n’as encore ouvert aucune histoire. Promène-toi et parle aux gens du village !',
+    listenAgain: 'Écouter encore', lang: 'Langue', reciter: 'Récitateur', voice: 'Voix des personnages (synthèse vocale)', meaning: 'Afficher le sens sous le verset', auto: 'Le dialogue avance tout seul',
+    volume: 'Sons de la nature', music: 'Fond sonore doux (désactivé par défaut)', reset: 'Effacer la progression', resetQ: 'Effacer toute la progression ?',
+    controls: 'Marche avec WASD ou les flèches · F t’emmène à l’histoire · fais glisser pour regarder · touche le sol pour y aller · molette, + / − ou deux doigts pour zoomer et prendre de la hauteur', zoomIn: 'Zoomer', zoomOut: 'Dézoomer (vue d’en haut)', centerMe: 'Où suis-je ?', mapZoom: 'Fais glisser pour déplacer la carte · molette ou deux doigts pour zoomer', loading: 'Chargement des versets depuis Quran.com…',
+    offline: 'Impossible de joindre Quran.com. Vérifie ta connexion Internet et réessaie.', noAudio: 'Ce récitateur n’a pas d’enregistrement de ces versets. Choisis-en un autre dans les réglages.',
+    audioErr: 'La récitation n’a pas pu être lue.', tapToPlay: 'Appuie sur « Réessayer » pour lancer la récitation.', retry: 'Réessayer', skip: 'Passer', reciting: 'Récite',
+    verse: 'Verset', of: 'sur', tafsir: 'Tafsir al-Muyassar', translation: 'Sens (Hamidullah)', sources: 'Sources', building: 'Construction du monde…', you: 'Toi',
+    voiceDl: 'Préparation de la voix arabe des personnages (la première fois seulement)', voiceReady: 'La voix des personnages est prête', voiceFail: 'La voix arabe n’a pas pu être chargée — les phrases s’affichent en texte.', quality: 'Qualité graphique', qLite: 'Très léger · Lite',
+    install: 'Installer le jeu', installTitle: 'Installe « Voyage avec le Coran » sur ton appareil', installText: 'Ouvre-le d’un geste depuis l’écran d’accueil et joue sans Internet.', installNow: 'Installer maintenant', installed: 'Le jeu est installé sur cet appareil ✓', installRow: 'Installer le jeu', iosHint: 'Pour installer : touche le bouton Partager ⬆︎ dans Safari, puis « Sur l’écran d’accueil ».', updateReady: 'Une nouvelle version est prête — touche pour mettre à jour', offlineReady: 'Le jeu fonctionne maintenant sans Internet',
+    dlAll: 'Télécharger toutes les histoires pour jouer sans Internet', dlBusy: 'Téléchargement…', dlDone: 'C’est fait ! Toutes les histoires fonctionnent sans Internet', dlSome: 'Certains fichiers n’ont pas pu être téléchargés — réessaie avec Internet', dlNeedNet: 'Il faut Internet pour télécharger', dlHint: 'Versets et récitations de Quran.com pour toutes les histoires (quelques Mo)',
+    offlineVerse: 'Ces versets ont besoin d’Internet la première fois. L’histoire continue maintenant — tu pourras les écouter plus tard dans le Livre du savoir.', close: 'Fermer', partOf: 'Partie du verset', simple: 'Explication simple', noVoice: 'Aucune voix française installée — les phrases s’affichent en texte.', showPath: 'Montrer le chemin vers la prochaine histoire', combo: 'Bravo !',
+    walk: 'Aller à l’histoire', stories: 'Histoires', storiesSub: 'Choisis une histoire ouverte — les autres s’ouvrent quand tu as fini celles d’avant', stDone: 'Terminée', stOpen: 'Ouverte', stLocked: 'Pas encore', stCurrent: 'Ta destination', headingTo: 'En route vers', surah: 'Sourate', meters: 'm', mapPick: 'Touche le signe d’une histoire pour y aller', walkStuck: 'Impossible de finir le chemin — bouge un peu et réessaie', controlsTouch: 'Utilise le joystick en bas pour marcher · fais glisser n’importe où pour tourner la caméra · 👣 t’emmène à l’histoire',
+    diffTitle: 'Choisis le niveau du voyage', diffHint: 'Sur le chemin de chaque histoire, il y a des pièces d’or. Votre enfant en ramasse une partie pour ouvrir l’histoire — choisissez selon son âge (modifiable plus tard dans les réglages).',
+    easy: 'Facile', medium: 'Moyen', hard: 'Difficile', easySub: 'Ramasse 20 % des pièces de chaque histoire', mediumSub: 'Ramasse 50 % des pièces de chaque histoire', hardSub: 'Ramasse 90 % des pièces de chaque histoire', back: 'Retour',
+    difficulty: 'Difficulté', diffNote: 'S’applique aux histoires pas encore ouvertes', gateObj: 'Ramasse des pièces', gatePrep: 'On pose les pièces sur le chemin…', gateOpen: 'Histoire ouverte ! 🎉',
+    gateLine: n => `Ramasse encore ${n === 1 ? 'une pièce' : `${n} pièces`} sur le chemin pour ouvrir l’histoire !`,
+    stGated: 'Ramasse des pièces', stChain: 'Après l’histoire précédente', catEmpty: 'Les histoires de cette partie arrivent bientôt, in cha Allah', coinsWord: 'pièces',
   },
 };
 
@@ -152,9 +196,10 @@ export class UI {
     this.toastTimer = 0; this.bannerTimer = 0;
   }
   get S() { return STR[this.save.settings.lang]; }
-  t(o) { return o?.[this.save.settings.lang] ?? o?.ar ?? ''; }
+  t(o) { const l = this.save.settings.lang; return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; }
 
   applyLang() {
+    setQuranLang(this.save.settings.lang);
     const ar = this.save.settings.lang === 'ar';
     document.documentElement.lang = this.save.settings.lang; document.documentElement.dir = ar ? 'rtl' : 'ltr';
     const S = this.S;
@@ -415,7 +460,7 @@ export class UI {
   stories(player, npcs, current, onPick, opts = {}) {
     const S = this.S, lang = this.save.settings.lang, ar = lang === 'ar', wrap = document.createElement('div'); wrap.className = 'stories';
     const prog = opts.prog ?? this.prog;
-    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories' }, ids: this.data.encounters.map(e => e.id) }];
+    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories', ru: 'Истории', de: 'Geschichten', fr: 'Histoires' }, ids: this.data.encounters.map(e => e.id) }];
     const sub = document.createElement('p'); sub.className = 'sub'; sub.textContent = S.storiesSub; wrap.append(sub);
     const num = n => (ar ? arDigits(n) : String(n));
     const tt = o => (typeof o === 'string' ? o : this.t(o));
@@ -515,10 +560,10 @@ export class UI {
   settings(onReset) {
     const S = this.S, st = this.save.settings, f = document.createElement('form'); f.className = 'settings';
     f.innerHTML = `
-      <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option></select></label>
+      <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
       <label>${si('mic', 'teal')}<span class="lb">${esc(S.reciter)}</span><select name="reciter"><option value="${st.reciter}">…</option></select></label>
       <label>${si('medal', 'gold')}<span class="lb">${esc(S.difficulty)}</span><select name="difficulty">${DIFF_KEYS.map(d => `<option value="${d}">${esc(S[d])} · ${esc(S[d + 'Sub'])}</option>`).join('')}</select><small class="note">${esc(S.diffNote)}</small></label>
-      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"><option value="auto">${esc(S.qAuto)}</option><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>
+      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>
       <label class="row">${si('voice', 'teal')}<span class="lb">${esc(S.voice)}</span><input type="checkbox" name="voice"></label>
       <label class="row">${si('text', 'green')}<span class="lb">${esc(S.meaning)}</span><input type="checkbox" name="meaning"></label>
       <label class="row">${si('auto', 'sky')}<span class="lb">${esc(S.auto)}</span><input type="checkbox" name="auto"></label>
@@ -529,13 +574,13 @@ export class UI {
       ${pwa.supported ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
-    f.lang.value = st.lang; f.quality.value = st.quality ?? 'auto'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
+    f.lang.value = st.lang; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
     QuranService.getReciters().then(rs => {
       f.reciter.innerHTML = rs.map(r => `<option value="${r.id}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
       f.reciter.value = st.reciter;
     }).catch(e => { f.reciter.innerHTML = `<option value="${st.reciter}">${esc(e.message)}</option>`; });
     f.onchange = () => {
-      Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value, autoPicked: f.quality.value === 'auto' });
+      Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value });
       this.save.difficulty = f.difficulty.value;
       this.persist(); this.onSettings();
     };

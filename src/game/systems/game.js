@@ -29,7 +29,7 @@ function loadSave() {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
     if (s) {
       const r = { ...f, ...s, settings: { ...f.settings, ...s.settings } };
-      if (r.settings.quality === 'auto' && !r.settings.autoPicked) r.settings.quality = 'lite';   // the game now starts on Lite; AUTO only when picked
+      if (!PRESETS[r.settings.quality]) r.settings.quality = 'lite';   // old 'auto' or invalid saves load as Lite
       return r;
     }
   } catch { /* private mode */ }
@@ -123,7 +123,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   } });
   player.onManual = () => auto.stop('manual');
   const toggleWalk = () => { if (mode === 'explore') auto.toggle(); };
-  const t = o => o?.[save.settings.lang] ?? o?.ar ?? '';
+  const t = o => { const l = save.settings.lang; return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; };
   let timeScale = 1, timeTarget = 1;
 
   // Narrator: tells the child where to go (voiced lines in public/audio, text from encounters.json)

@@ -29,7 +29,6 @@ function loadSave() {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
     if (s) {
       const r = { ...f, ...s, settings: { ...f.settings, ...s.settings } };
-      if (!r.settings.hero && (r.done?.length || r.pos || r.seenHint || r.seenStickHint)) r.settings.hero = 'boy';   // played before the boy/girl choice existed: stay the boy, no picker
       if (!PRESETS[r.settings.quality]) r.settings.quality = 'lite';   // old 'auto' or invalid saves load as Lite
       return r;
     }

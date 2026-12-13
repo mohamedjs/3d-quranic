@@ -16,7 +16,7 @@ from head import head_shape, head_front_y
 import rig as R
 
 
-def _skin_robe_body(obj, rig_obj, lm, hem_z, calf_follow=0.68, seated_mode=False, pelvis_lag=0.10):
+def _skin_robe_body(obj, rig_obj, lm, hem_z, calf_follow=0.68, seated_mode=False):
     z_hip = lm['hip_z']
     z_wst = lm['waist_z']
     z_chs = lm['chest_z']
@@ -41,7 +41,7 @@ def _skin_robe_body(obj, rig_obj, lm, hem_z, calf_follow=0.68, seated_mode=False
             t = smoothstep(z_hip + 0.04, z_wst, z)
             bw = {'pelvis': 1.0 - t, 'spine_01': t}
         else:
-            lr_span = hip_x * (1.05 if seated_mode else (1.12 if pelvis_lag < 0.05 else 1.32))
+            lr_span = hip_x * (1.05 if seated_mode else 1.32)
             w_l = smoothstep(-lr_span, lr_span, p.x)
             w_r = 1.0 - w_l
             if seated_mode:
@@ -63,7 +63,7 @@ def _skin_robe_body(obj, rig_obj, lm, hem_z, calf_follow=0.68, seated_mode=False
             else:
                 t_leg = smoothstep(z_hip + 0.04, z_hip - 0.13, z)
                 t_calf = smoothstep(z_knee + 0.09, z_knee - 0.10, z) * calf_follow
-                w_pel = 1.0 - t_leg * (1.0 - pelvis_lag)
+                w_pel = 1.0 - t_leg * 0.90
                 w_legs = 1.0 - w_pel
                 w_th = w_legs * (1.0 - t_calf)
                 w_cf = w_legs * t_calf
@@ -134,10 +134,6 @@ def build_galabiya(
     trim_mat=None,
     trim_color=None,
     trim_style=None,
-    calf_follow=0.72,
-    stride_ease=0.026,
-    pelvis_lag=0.10,
-    inner_lining=False,
 ):
     """Build a galabiya/thobe/dress with real sculpted waist/elbow/hem folds & metric UVs."""
     parts = []
@@ -189,7 +185,7 @@ def build_galabiya(
             t_sk = smoothstep(z_hip, hem_z, z)
             base_rx = max(bx + ease * 1.32, lm['hip_x'] * 1.72 + ease)
             base_ry = max(by + ease * 1.42, lm['pelvis_d'] + ease * 1.45)
-            stride_extra = (0.045 if seated_mode else stride_ease) * scale * (t_sk ** 1.1)
+            stride_extra = (0.045 if seated_mode else 0.026) * scale * (t_sk ** 1.1)
             rx = base_rx * (1.0 + skirt_flare * (t_sk ** 1.35))
             ry = base_ry * (1.0 + skirt_flare * 0.92 * (t_sk ** 1.35)) + stride_extra
             rx = max(rx, prev_rx)
@@ -225,49 +221,14 @@ def build_galabiya(
             ring.append(bm.verts.new((rx * f * math.cos(th), cy + py, z_mod)))
         rings.append(ring)
 
-    lining_pairs = {}
-    if inner_lining:
-        # True thin cloth backing (0.97x) mirroring consecutive lower skirt rings 1-for-1 with copied bone weights -> zero chord-cutting or cross-leg poke-through!
-        hem_outer = rings[-1]
-        in_ring_lip = [bm.verts.new((v.co.x * 0.985, v.co.y * 0.985, v.co.z + 0.003 * scale)) for v in hem_outer]
-        in_ring_specs = [(hem_outer, in_ring_lip)]
-        for ref_ring, sc_in in ((rings[-2], 0.965), (rings[-3], 0.965), (rings[-4], 0.965)):
-            ir = [bm.verts.new((v.co.x * sc_in, v.co.y * sc_in, v.co.z)) for v in ref_ring]
-            in_ring_specs.append((ref_ring, ir))
-        in_rings = [ir for _, ir in in_ring_specs]
-        rings.extend(in_rings)
-        lining_verts = set(v for r in in_rings for v in r)
-    else:
-        hem_inner = [bm.verts.new((v.co.x * 0.92, v.co.y * 0.92, v.co.z + 0.022 * scale)) for v in rings[-1]]
-        rings.append(hem_inner)
-        lining_verts = set()
+    hem_inner = [bm.verts.new((v.co.x * 0.92, v.co.y * 0.92, v.co.z + 0.022 * scale)) for v in rings[-1]]
+    rings.append(hem_inner)
     collar_inner = [bm.verts.new((v.co.x * 0.88, v.co.y * 0.88, v.co.z - 0.014 * scale)) for v in rings[0]]
     rings.insert(0, collar_inner)
 
     loft_rings(bm, rings, closed_u=True, cap_start=False, cap_end=False, metric_uv=True)
-    if inner_lining:
-        bm.verts.index_update()
-        for ref_ring, ir in in_ring_specs:
-            for v_out, v_in in zip(ref_ring, ir):
-                lining_pairs[v_in.index] = v_out.index
-        col_b = bm.loops.layers.float_color.new('Color')
-        c_out = (*lin(color), 1.0)
-        c_in = tuple(c_out[j] * 0.68 for j in range(3)) + (1.0,)
-        for f in bm.faces:
-            is_lin = sum(1 for v in f.verts if v in lining_verts) >= 3
-            for lp in f.loops:
-                lp[col_b] = c_in if is_lin else c_out
-        body_obj = bm_to_obj(bm, name + '_body', col, mat, ensure_uv=False)
-    else:
-        body_obj = bm_to_obj(bm, name + '_body', col, mat, color=color, ensure_uv=False)
-    _skin_robe_body(body_obj, rig_obj, lm, hem_z, calf_follow=calf_follow, seated_mode=seated_mode, pelvis_lag=pelvis_lag)
-    if lining_pairs:
-        vgs = list(body_obj.vertex_groups)
-        for vi_in, vi_out in lining_pairs.items():
-            for vg in vgs:
-                vg.remove([vi_in])
-            for g in body_obj.data.vertices[vi_out].groups:
-                body_obj.vertex_groups[g.group].add([vi_in], g.weight, 'REPLACE')
+    body_obj = bm_to_obj(bm, name + '_body', col, mat, color=color, ensure_uv=False)
+    _skin_robe_body(body_obj, rig_obj, lm, hem_z, calf_follow=0.72, seated_mode=seated_mode)
     parts.append(body_obj)
 
     # --- 2) Natural downward-sloping sleeves with sculpted elbow compression creases & cuff drape
@@ -885,9 +846,8 @@ def build_hijab(
     drop_back=0.30,
     asymmetric_tail=False,
     bun_puff=0.22,
-    compact=False,
 ):
-    """Build slimmer soft-draped modest linen hijab/tarha with natural face framing & soft shoulder folds."""
+    """Build slimmer soft-draped modest linen hijab/tarha with natural face framing & 4-5 soft shoulder folds."""
     C = lm['head_center']
     R_h = lm['head_r']
     scale = lm['height'] / 1.60
@@ -895,8 +855,8 @@ def build_hijab(
 
     # --- 1) Slim, graceful head wrap smoothly framing forehead, cheeks & tucking seamlessly under chin
     bm_h = bmesh.new()
-    u_segs = 36 if compact else 40
-    v_segs = 11 if compact else 14
+    u_segs = 40
+    v_segs = 14
     face_rx = 0.78
     face_top = 0.48
     face_bot = -0.96
@@ -938,7 +898,7 @@ def build_hijab(
 
     rings.extend([rim_in, rim_lip, rim_outer])
 
-    d_back = Vector((0.0, 1.0, 0.06 if compact else -0.06)).normalized()
+    d_back = Vector((0.0, 1.0, -0.06)).normalized()
     for j in range(1, v_segs + 1):
         tv = 0.04 + (j / v_segs) * 0.89
         ring = []
@@ -957,13 +917,8 @@ def build_hijab(
                 0.016 * math.sin(tv * 4.5 * math.pi + 0.8 * math.cos(a - 0.35)) * smoothstep(0.06, 0.28, tv)
                 + 0.010 * math.cos(4.0 * a + 2.4 * tv) * smoothstep(0.10, 0.36, tv)
             )
-            if compact:
-                fold *= 0.45
             chin_taper = smoothstep(0.25, -0.68, math.sin(a)) * smoothstep(0.42, 0.02, tv)
-            if compact:
-                thick = (0.068 + 0.008 * smoothstep(0.06, 0.38, tv)) * (1.0 - 0.42 * chin_taper) + bun + fold
-            else:
-                thick = (0.076 + 0.022 * smoothstep(0.06, 0.38, tv)) * (1.0 - 0.42 * chin_taper) + bun + fold
+            thick = (0.076 + 0.022 * smoothstep(0.06, 0.38, tv)) * (1.0 - 0.42 * chin_taper) + bun + fold
             p_out = p_head + sdir * thick
             if math.sin(a) < -0.35 and tv < 0.34:
                 chin_f = (-math.sin(a) - 0.35) / 0.65
@@ -974,10 +929,7 @@ def build_hijab(
 
     back_c = sum((v.co for v in rings[-1]), Vector()) / u_segs
     back_n = (back_c - C).normalized()
-    if compact:
-        rings.append([bm_h.verts.new(back_c.lerp(v.co, 0.45) + back_n * (0.004 * R_h)) for v in rings[-1]])
-    else:
-        rings.append([bm_h.verts.new(back_c.lerp(v.co, 0.42) + back_n * (0.014 * R_h)) for v in rings[-1]])
+    rings.append([bm_h.verts.new(back_c.lerp(v.co, 0.42) + back_n * (0.014 * R_h)) for v in rings[-1]])
 
     loft_rings(bm_h, rings, closed_u=True, cap_start=False, cap_end=True, metric_uv=True)
 
@@ -1004,40 +956,29 @@ def build_hijab(
         R.skin_rigid(tr_h, rig_obj, 'head')
         parts.append(tr_h)
 
-    # --- 2) Soft gravity-draped shawl over neck & shoulders with outward-sculpted cloth folds (ZERO cone, ZERO dress clip!)
+    # --- 2) Soft gravity-draped shawl over neck & shoulders with 5 outward-sculpted cloth folds (ZERO cone, ZERO dress clip!)
     sh_z = lm['sh_z']
     z_nb = lm['neck_bot'].z
-    z_top_d = C.z - R_h * (0.62 if compact else 0.74)
-    neck_r = R_h * (0.55 if compact else 0.65)
+    z_top_d = C.z - R_h * 0.74
+    neck_r = R_h * 0.65
     bx_s, by_s, cy_s = torso_radii(lm, p, sh_z)
     bx_c, by_c, cy_c = torso_radii(lm, p, lm['chest_z'])
     bx_w, by_w, cy_w = torso_radii(lm, p, lm['waist_z'])
 
-    # Base profile clears dress chest/back/shoulders cleanly everywhere,
+    # Base profile clears dress chest/back/shoulders cleanly everywhere (>= 2.0 cm clearance, incl. talk/sit),
     # and all cloth folds build OUTWARD from the base so the dress/sleeves NEVER poke through!
-    if compact:
-        ctrl_levels = [
-            # Neat short kids' hijab: slender neck tuck, sits cleanly above swinging sleeves, short neat front/back bib
-            (z_top_d,                  neck_r * 1.00,                      neck_r * 1.05,        C.y + 0.006 * scale, 0.00,  0.000),
-            (C.z - R_h * 0.94,         neck_r * 1.08,                      neck_r * 1.12,        C.y + 0.005 * scale, 0.14,  0.000),
-            (z_nb + 0.014 * scale,     neck_r * 1.24,                      neck_r * 1.28,        0.005 * scale,       0.32,  0.002),
-            (sh_z + 0.022 * scale,     lm['sh_x'] * 0.84 + 0.032 * scale,  by_s + 0.044 * scale, cy_s + 0.002 * scale, 0.56, -0.004),
-            (sh_z - 0.006 * scale,     lm['sh_x'] * 0.96 + 0.044 * scale,  by_c + 0.046 * scale, cy_c + 0.000 * scale, 0.80, -0.008),
-            (sh_z - 0.032 * scale,     lm['sh_x'] * 0.94 + 0.044 * scale,  by_c + 0.042 * scale, cy_c + 0.000 * scale, 1.00, -0.012),
-        ]
-    else:
-        side_pad = 0.062 if trim_mat is not None else 0.072
-        ctrl_levels = [
-            # (z_base, rx, ry, cy, t_drop, side_slope)
-            (z_top_d,                  neck_r * 1.04,                      neck_r * 1.08,        C.y + 0.005 * scale, 0.00, 0.000),
-            (C.z - R_h * 0.96,         neck_r * 1.14,                      neck_r * 1.18,        C.y + 0.004 * scale, 0.06, 0.000),
-            (z_nb + 0.018 * scale,     neck_r * 1.32,                      neck_r * 1.36,        0.005 * scale,       0.14, 0.004),
-            (z_nb - 0.004 * scale,     lm['sh_x'] * 0.78 + 0.036 * scale,  by_s + 0.072 * scale, cy_s + 0.008 * scale, 0.24, 0.012),
-            (sh_z + 0.004 * scale,     lm['sh_x'] * 1.00 + 0.050 * scale,  by_s + 0.084 * scale, cy_s + 0.010 * scale, 0.38, 0.018),
-            (sh_z - 0.028 * scale,     lm['sh_x'] + side_pad * 0.98 * scale, by_c + 0.086 * scale, cy_c + 0.010 * scale, 0.56, 0.018),
-            (sh_z - 0.072 * scale,     lm['sh_x'] + side_pad * 0.96 * scale, by_c + 0.080 * scale, cy_c + 0.008 * scale, 0.78, 0.012),
-            (sh_z - 0.114 * scale,     lm['sh_x'] + side_pad * 0.90 * scale, by_w + 0.072 * scale, cy_w + 0.006 * scale, 1.00, 0.006),
-        ]
+    side_pad = 0.062 if trim_mat is not None else 0.072
+    ctrl_levels = [
+        # (z_base, rx, ry, cy, t_drop, side_slope)
+        (z_top_d,                  neck_r * 1.04,                      neck_r * 1.08,        C.y + 0.005 * scale, 0.00, 0.000),
+        (C.z - R_h * 0.96,         neck_r * 1.14,                      neck_r * 1.18,        C.y + 0.004 * scale, 0.06, 0.000),
+        (z_nb + 0.018 * scale,     neck_r * 1.32,                      neck_r * 1.36,        0.005 * scale,       0.14, 0.004),
+        (z_nb - 0.004 * scale,     lm['sh_x'] * 0.78 + 0.036 * scale,  by_s + 0.072 * scale, cy_s + 0.008 * scale, 0.24, 0.012),
+        (sh_z + 0.004 * scale,     lm['sh_x'] * 1.00 + 0.050 * scale,  by_s + 0.084 * scale, cy_s + 0.010 * scale, 0.38, 0.018),
+        (sh_z - 0.028 * scale,     lm['sh_x'] + side_pad * 0.98 * scale, by_c + 0.086 * scale, cy_c + 0.010 * scale, 0.56, 0.018),
+        (sh_z - 0.072 * scale,     lm['sh_x'] + side_pad * 0.96 * scale, by_c + 0.080 * scale, cy_c + 0.008 * scale, 0.78, 0.012),
+        (sh_z - 0.114 * scale,     lm['sh_x'] + side_pad * 0.90 * scale, by_w + 0.072 * scale, cy_w + 0.006 * scale, 1.00, 0.006),
+    ]
     levels = []
     for idx in range(len(ctrl_levels) - 1):
         a0, a1 = ctrl_levels[idx], ctrl_levels[idx + 1]
@@ -1046,8 +987,7 @@ def build_hijab(
     levels.append(ctrl_levels[-1])
 
     bm_d = bmesh.new()
-    d_segs = 30 if compact else 36
-    fold_k = 0.40 if compact else 1.0
+    d_segs = 36
     d_rings = []
     for z, rx, ry, cy, t, s_slope in levels:
         ring = []
@@ -1060,19 +1000,19 @@ def build_hijab(
             # 4 soft outward-sculpted diagonal scarf wrap folds (purely positive crests -> ZERO chest/back clipping!)
             # Fold 1: cozy diagonal neck/under-chin scarf wrap breaking any cylinder look at the throat
             t1_c = 0.08 + 0.08 * math.cos(th + 0.42)
-            fold1 = 0.018 * fold_k * math.exp(-((t - t1_c) / 0.048) ** 2) * scale * (0.55 + 0.45 * front_w) * smoothstep(0.0, 0.03, t)
+            fold1 = 0.018 * math.exp(-((t - t1_c) / 0.048) ** 2) * scale * (0.55 + 0.45 * front_w) * smoothstep(0.0, 0.03, t)
 
             # Fold 2: upper collarbone diagonal swag sweeping from right neck to left shoulder
             t2_c = 0.27 - 0.14 * math.cos(th - 0.25)
-            fold2 = 0.020 * fold_k * math.exp(-((t - t2_c) / 0.060) ** 2) * scale * (0.35 + 0.65 * front_w) * smoothstep(0.07, 0.17, t)
+            fold2 = 0.020 * math.exp(-((t - t2_c) / 0.060) ** 2) * scale * (0.35 + 0.65 * front_w) * smoothstep(0.07, 0.17, t)
 
             # Fold 3: mid-chest sweeping shawl fold catching warm light across the front
             t3_c = 0.54 + 0.15 * math.cos(th + 0.22)
-            fold3 = 0.021 * fold_k * math.exp(-((t - t3_c) / 0.070) ** 2) * scale * (0.30 + 0.70 * front_w) * smoothstep(0.28, 0.40, t)
+            fold3 = 0.021 * math.exp(-((t - t3_c) / 0.070) ** 2) * scale * (0.30 + 0.70 * front_w) * smoothstep(0.28, 0.40, t)
 
             # Fold 4: lower shawl fold across chest & upper back shoulder blades
             t4_c = 0.80 - 0.11 * math.cos(th - 0.35)
-            fold4 = 0.016 * fold_k * math.exp(-((t - t4_c) / 0.068) ** 2) * scale * (0.38 + 0.62 * max(front_w, back_w * 0.85)) * smoothstep(0.54, 0.66, t)
+            fold4 = 0.016 * math.exp(-((t - t4_c) / 0.068) ** 2) * scale * (0.38 + 0.62 * max(front_w, back_w * 0.85)) * smoothstep(0.54, 0.66, t)
 
             # Fold 5: soft vertical gravity pleats (non-negative outward crests!) from shoulders to undulating cloth hem
             t_vert = smoothstep(0.22, 0.98, t)
@@ -1081,27 +1021,21 @@ def build_hijab(
                 + 0.30 * math.cos(9.0 * th - 0.80)
                 + 0.14 * math.sin(13.0 * th + 0.30)
             )
-            flute = 1.0 + (0.036 if compact else 0.058) * t_vert * (0.50 + 0.50 * pleat_wave)
+            flute = 1.0 + 0.058 * t_vert * (0.50 + 0.50 * pleat_wave)
             dr = fold1 + fold2 + fold3 + fold4
             # Extra back clearance for seated stoop (Zainab) so dress back never touches tarha
-            back_pad = 0.0 if compact else (0.014 * scale * back_w * smoothstep(0.18, 0.48, t))
-            if compact and back_w > 0.0:
-                # Keep back neatly tucked against upper back so explorer backpack rests cleanly on top
-                ry_eff = ry - 0.012 * scale * (back_w ** 1.1) * smoothstep(0.22, 0.72, t)
-                dr *= (1.0 - 0.65 * back_w)
-            else:
-                ry_eff = ry
+            back_pad = 0.014 * scale * back_w * smoothstep(0.18, 0.48, t)
 
             drop = t * (drop_front * (front_w ** 1.18) + drop_back * (back_w ** 1.22)) * scale
             drop += s_slope * side_w * scale
-            drop += (0.007 if compact else 0.012) * scale * (t ** 1.45) * pleat_wave
+            drop += 0.012 * scale * (t ** 1.45) * pleat_wave
             if asymmetric_tail:
                 dth = (th + math.pi * 0.28 + math.pi) % math.tau - math.pi
                 drop += t * 0.088 * scale * math.exp(-(dth / 0.62) ** 2)
                 dr += 0.012 * scale * t * math.exp(-(dth / 0.45) ** 2)
             ring.append(bm_d.verts.new((
                 (rx * flute + dr * 0.58) * math.cos(th),
-                cy + (ry_eff * flute + dr + back_pad) * math.sin(th),
+                cy + (ry * flute + dr + back_pad) * math.sin(th),
                 z - drop + 0.24 * dr,
             )))
         d_rings.append(ring)
@@ -1441,10 +1375,7 @@ def _sample_torso_point(lm, p, z, angle_rad, pad):
     return Vector((rx * math.cos(angle_rad), cy + ry * math.sin(angle_rad), z))
 
 
-def build_backpack(
-    name, col, lm, p, leather_mat, bag_col, flap_col, metal_mat, brass_col, rig_obj,
-    robe_ease=0.022, over_hijab=False,
-):
+def build_backpack(name, col, lm, p, leather_mat, bag_col, flap_col, metal_mat, brass_col, rig_obj, robe_ease=0.022):
     """Build rounded storybook pebbled-leather satchel + straps + gleaming brass buckles."""
     scale = lm['height'] / 1.60
     sh_z = lm['sh_z']
@@ -1530,46 +1461,23 @@ def build_backpack(
 
     pad = robe_ease + 0.008 * scale
     z_crest = lm['neck_bot'].z - 0.005 * scale
-    bx_s, by_s, cy_s = torso_radii(lm, p, sh_z)
-    bx_c, by_c, cy_c = torso_radii(lm, p, lm['chest_z'])
     for s in (1.0, -1.0):
-        if over_hijab:
-            # Smooth continuous leather shoulder straps resting flush OVER the compact kids' hijab onto the dress
-            strap_pts = [
-                Vector((s * bag_w * 0.34, back_y + 0.010 * scale, z_mid + bag_h * 0.36)),
-                Vector((s * sh_x * 0.68, cy_s + by_s + 0.039 * scale, sh_z + 0.022 * scale)),
-                Vector((s * sh_x * 0.74, 0.002 * scale, sh_z + 0.036 * scale)),
-                Vector((s * sh_x * 0.76, cy_s - (by_s + 0.049 * scale), sh_z + 0.010 * scale)),
-                Vector((s * sh_x * 0.78, cy_c - (by_c + 0.049 * scale), lm['chest_z'] + 0.004 * scale)),
-                _sample_torso_point(lm, p, lm['chest_z'] - 0.044 * scale, -math.pi * 0.5 + s * 0.90, pad + 0.002 * scale),
-                _sample_torso_point(lm, p, lm['waist_z'] + 0.044 * scale, -math.pi * 0.5 + s * 1.24, pad),
-                _sample_torso_point(lm, p, lm['waist_z'] + 0.024 * scale, -math.pi * 0.5 + s * 1.58, pad - 0.003 * scale),
-                _sample_torso_point(lm, p, z_bot + 0.030 * scale, math.pi * 0.5 - s * 1.04, pad - 0.002 * scale),
-                Vector((s * bag_w * 0.36, back_y + 0.012 * scale, z_bot + 0.030 * scale)),
-            ]
-            # 1-pass Chaikin smoothing -> smooth curve over shoulders/hijab without extra tris
-            smooth_pts = [strap_pts[0]]
-            for a, b in zip(strap_pts[:-1], strap_pts[1:]):
-                smooth_pts.append(a.lerp(b, 0.25))
-                smooth_pts.append(a.lerp(b, 0.75))
-            smooth_pts.append(strap_pts[-1])
-        else:
-            strap_pts = [
-                Vector((s * bag_w * 0.32, back_y + 0.015 * scale, z_mid + bag_h * 0.38)),
-                _sample_torso_point(lm, p, sh_z + 0.010 * scale, math.pi * 0.5 - s * 0.72, pad),
-                Vector((s * sh_x * 0.58, 0.004 * scale, z_crest)),
-                _sample_torso_point(lm, p, sh_z + 0.015 * scale, -math.pi * 0.5 + s * 0.64, pad),
-                _sample_torso_point(lm, p, lm['chest_z'] + 0.020 * scale, -math.pi * 0.5 + s * 0.68, pad),
-                _sample_torso_point(lm, p, lm['chest_z'] - 0.030 * scale, -math.pi * 0.5 + s * 0.80, pad),
-                _sample_torso_point(lm, p, lm['waist_z'] + 0.050 * scale, -math.pi * 0.5 + s * 1.12, pad + 0.004 * scale),
-                _sample_torso_point(lm, p, lm['waist_z'] + 0.018 * scale, -math.pi * 0.5 + s * 1.52, pad + 0.005 * scale),
-                _sample_torso_point(lm, p, z_bot + 0.022 * scale, math.pi * 0.5 - s * 1.00, pad + 0.004 * scale),
-                Vector((s * bag_w * 0.38, back_y + 0.018 * scale, z_bot + 0.028 * scale)),
-            ]
-            smooth_pts = [strap_pts[0]]
-            for a, b in zip(strap_pts[:-1], strap_pts[1:]):
-                smooth_pts.append(a.lerp(b, 0.5))
-            smooth_pts.append(strap_pts[-1])
+        strap_pts = [
+            Vector((s * bag_w * 0.32, back_y + 0.015 * scale, z_mid + bag_h * 0.38)),
+            _sample_torso_point(lm, p, sh_z + 0.010 * scale, math.pi * 0.5 - s * 0.72, pad),
+            Vector((s * sh_x * 0.58, 0.004 * scale, z_crest)),
+            _sample_torso_point(lm, p, sh_z + 0.015 * scale, -math.pi * 0.5 + s * 0.64, pad),
+            _sample_torso_point(lm, p, lm['chest_z'] + 0.020 * scale, -math.pi * 0.5 + s * 0.68, pad),
+            _sample_torso_point(lm, p, lm['chest_z'] - 0.030 * scale, -math.pi * 0.5 + s * 0.80, pad),
+            _sample_torso_point(lm, p, lm['waist_z'] + 0.050 * scale, -math.pi * 0.5 + s * 1.12, pad + 0.004 * scale),
+            _sample_torso_point(lm, p, lm['waist_z'] + 0.018 * scale, -math.pi * 0.5 + s * 1.52, pad + 0.005 * scale),
+            _sample_torso_point(lm, p, z_bot + 0.022 * scale, math.pi * 0.5 - s * 1.00, pad + 0.004 * scale),
+            Vector((s * bag_w * 0.38, back_y + 0.018 * scale, z_bot + 0.028 * scale)),
+        ]
+        smooth_pts = [strap_pts[0]]
+        for a, b in zip(strap_pts[:-1], strap_pts[1:]):
+            smooth_pts.append(a.lerp(b, 0.5))
+        smooth_pts.append(strap_pts[-1])
         add_tube(bm_fl, smooth_pts, radius=(0.016 * scale, 0.0065 * scale), segs=6, closed_caps=True, ref_up=Vector((s, 0.0, 0.0)), metric_uv=True)
 
     flap_obj = bm_to_obj(bm_fl, name + '_straps', col, leather_mat, color=flap_col, ensure_uv=False)

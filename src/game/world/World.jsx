@@ -7,23 +7,21 @@ import { use, useMemo, useEffect, useLayoutEffect, useRef, useState, lazy, Suspe
 import * as THREE from 'three';
 import { useThree, useFrame } from '@react-three/fiber';
 import { Lighting } from '../lighting/Lighting.jsx';
-import { loadEnvironment, loadSkyTexture } from '../lighting/environmentMap.js';
-import { Terrain, prefetchTerrainTextures } from '../terrain/Terrain.jsx';
+import { loadEnvironment } from '../lighting/environmentMap.js';
+import { Terrain } from '../terrain/Terrain.jsx';
 import { buildTerrainGeometry } from '../terrain/terrainGeometry.js';
-import { Water, prefetchWaterNormal } from '../water/Water.jsx';
+import { Water } from '../water/Water.jsx';
 import { Vegetation } from '../vegetation/Vegetation.jsx';
 import { Built } from '../buildings/Buildings.jsx';
 import { buildVillage } from '../buildings/village.js';
 import { buildCanalScene } from './details.js';
 import { buildStorySets } from './storySets.js';
-import { loadEnvModels, loadAllEnvModels, setLoadProgress } from './envAssets.js';
+import { loadEnvModels, loadAllEnvModels } from './envAssets.js';
 import { syncBuildingShading } from '../shaders/buildingMaterial.js';
 import { syncPropShading } from '../shaders/propMaterial.js';
 import { Props } from './Props.jsx';
-import { Environment, skyResFor } from '../environment/Environment.jsx';
-import { Player, HERO_MODEL, savedHero } from '../characters/Player.jsx';
-import { prefetchGlb } from '../characters/glbRig.js';
-import { showTitleArt } from '../ui/ui.js';
+import { Environment } from '../environment/Environment.jsx';
+import { Player } from '../characters/Player.jsx';
 import { Blobs } from '../characters/Blobs.jsx';
 import { NPC } from '../npc/NPC.jsx';
 import { DialogueSystem } from '../components/DialogueSystem.jsx';
@@ -59,18 +57,6 @@ const loadData = () => (dataPromise ??= fetchRetry('./data/encounters.json').the
 let preTerrain = null;
 if (typeof window !== 'undefined') {
   loadEnvironment(); loadData(); loadEnvModels();
-  // What the first screen shows but doesn't wait for (title painting, ground, water and sky
-  // textures, the child's model) used to start only after the village was built — the line sat idle
-  // ~0.7 s on a phone. Now it starts the moment the world's own models are in, and downloads while
-  // the world is built and its shaders compile. Each goes through its own cached loader (no double fetch).
-  loadEnvModels().catch(() => {}).then(() => {
-    const { quality } = useGame.getState(), preset = PRESETS[quality];
-    showTitleArt();
-    prefetchTerrainTextures(quality, preset.shading ?? 'toon');
-    prefetchWaterNormal(preset);
-    loadEnvironment().then(env => loadSkyTexture(env.sun?.hdri, skyResFor(quality))).catch(() => {});
-    prefetchGlb(HERO_MODEL[savedHero() === 'girl' ? 'girl' : 'boy']);
-  });
   setTimeout(() => {
     const detail = useGame.getState().detail;
     try { preTerrain = { detail, data: buildTerrainGeometry(PRESETS[detail].terrainSeg) }; } catch (e) { console.warn('[terrain] prebuild', e); }
@@ -224,7 +210,6 @@ function GameSystem({ world, data }) {
     (async () => {
       const l = document.getElementById('loading'), msg = l?.querySelector('p');
       if (msg) msg.textContent = 'نجهّز كل شيء… · Getting everything ready…';
-      setLoadProgress(0.9);
       // compile every shader BEFORE the first frame. compileAsync uses KHR_parallel_shader_compile
       // where the driver has it, so the main thread (spinner, input) stays free meanwhile.
       const tc = performance.now();
@@ -252,7 +237,6 @@ function GameSystem({ world, data }) {
         check();
       });
       if (window.__game) window.__game.warmup = +(performance.now() - t0).toFixed(0);
-      setLoadProgress(1);
       l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900); trackReady();
       useGame.setState({ revealed: true });
     })();

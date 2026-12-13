@@ -213,8 +213,8 @@ class Animator:
         stride = 0.86 if run else 0.55
         robe = st.get('robe', False)
         raw_amp = math.degrees(math.asin(min(0.86, stride / max(0.3, 2.0 * self.leg_len))))
-        amp = raw_amp * ((0.60 if robe else 0.88) if run else (0.76 if robe else 0.92))
-        lean = (10.0 if robe else 12.0) if run else 3.5
+        amp = raw_amp * (0.88 if run else (0.76 if robe else 0.92))
+        lean = 12.0 if run else 3.5
 
         def pose(rig, t):
             self._arms_relaxed(out=0.20 if run else 0.22, elbow=52.0 if run else 18.0)
@@ -228,11 +228,11 @@ class Animator:
 
             for sd, sign in (('l', 1.0), ('r', -1.0)):
                 w = sign * ph
-                _rot(rig, f'thigh_{sd}', X, -amp * w - ((4.0 if robe else 9.0) if run else 1.5))
+                _rot(rig, f'thigh_{sd}', X, -amp * w - (9.0 if run else 1.5))
                 sw = max(0.0, -_sin(t, 1.0, 0.08 if sign > 0 else 0.58))
-                knee_max = (36.0 if robe else 82.0) if run else (34.0 if robe else 48.0)
-                _rot(rig, f'calf_{sd}', X, sw * knee_max + ((5.0 if robe else 10.0) if run else 4.0))
-                _rot(rig, f'foot_{sd}', X, -8.0 * w - ((4.0 if robe else 8.0) * sw if run else 2.0 * sw))
+                knee_max = 82.0 if run else (34.0 if robe else 48.0)
+                _rot(rig, f'calf_{sd}', X, sw * knee_max + (10.0 if run else 4.0))
+                _rot(rig, f'foot_{sd}', X, -8.0 * w - (8.0 * sw if run else 2.0 * sw))
 
                 arm_k = 0.30 if (sd == 'l' and st.get('staff')) else 1.0
                 arm_amp = (42.0 if run else 22.0) * arm_k

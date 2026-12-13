@@ -55,7 +55,7 @@ export const STR = {
     offline: 'تعذّر الاتصال بموقع Quran.com. تأكّد من الاتصال بالإنترنت ثم أعد المحاولة.', noAudio: 'لا يتوفّر تسجيل لهذا القارئ لهذه الآيات. جرّب قارئًا آخر من الإعدادات.',
     audioErr: 'تعذّر تشغيل التلاوة.', tapToPlay: 'اضغط «إعادة المحاولة» لتشغيل التلاوة.', retry: 'إعادة المحاولة', skip: 'تخطٍّ', reciting: 'القارئ',
     verse: 'الآية', of: 'من', tafsir: 'التفسير الميسّر', translation: 'Saheeh International', sources: 'المصادر', building: 'نبني العالم…', you: 'أنت',
-    voiceDl: 'نجهّز صوت الشخصيات العربي لأول مرة', voiceReady: 'صوت الشخصيات جاهز', voiceFail: 'تعذّر تحميل الصوت العربي — سيظهر الكلام مكتوبًا.', quality: 'جودة الرسوم', qAuto: 'تلقائي', qLite: 'خفيف جدًا · Lite',
+    voiceDl: 'نجهّز صوت الشخصيات العربي لأول مرة', voiceReady: 'صوت الشخصيات جاهز', voiceFail: 'تعذّر تحميل الصوت العربي — سيظهر الكلام مكتوبًا.', quality: 'جودة الرسوم', qLite: 'خفيف جدًا · Lite',
     install: 'ثبّت اللعبة', installTitle: 'ثبّت «رحلة مع القرآن» على جهازك', installText: 'تفتحها بلمسة من الشاشة الرئيسية، وتلعبها من غير إنترنت.', installNow: 'ثبّت الآن', installed: 'اللعبة متثبّتة على جهازك ✓', installRow: 'تثبيت اللعبة', iosHint: 'لتثبيت اللعبة: اضغط زر المشاركة ⬆︎ في Safari ثم «إضافة إلى الشاشة الرئيسية».', updateReady: 'تحديث جديد متاح — اضغط للتحديث', offlineReady: 'اللعبة جاهزة للّعب بدون إنترنت',
     dlAll: 'تنزيل كل القصص للّعب بدون إنترنت', dlBusy: 'جارٍ التنزيل…', dlDone: 'تم! كل القصص تعمل الآن بدون إنترنت', dlSome: 'تعذّر تنزيل بعض الملفات — حاول مرة أخرى وأنت متصل', dlNeedNet: 'تحتاج اتصالًا بالإنترنت للتنزيل', dlHint: 'الآيات والتلاوات من Quran.com لكل القصص (بضعة ميغابايت)',
     offlineVerse: 'هذه الآيات تحتاج اتصالًا بالإنترنت أول مرة. سنكمل القصة الآن، ويمكنك الاستماع إليها لاحقًا من دفتر المعرفة.', close: 'إغلاق', partOf: 'جزء من الآية', simple: 'شرح مبسّط', noVoice: 'لا يوجد صوت عربي مثبّت في المتصفح — سيظهر الكلام مكتوبًا.', showPath: 'إظهار الطريق إلى القصة التالية', combo: 'رائع!',
@@ -78,7 +78,7 @@ export const STR = {
     offline: 'Could not reach Quran.com. Check your internet connection and try again.', noAudio: 'This reciter has no recording for these verses. Try another reciter in Settings.',
     audioErr: 'The recitation could not be played.', tapToPlay: 'Press “Try again” to start the recitation.', retry: 'Try again', skip: 'Skip', reciting: 'Reciting',
     verse: 'Verse', of: 'of', tafsir: 'Tafsir al-Muyassar', translation: 'Saheeh International', sources: 'Sources', building: 'Building the world…', you: 'You',
-    voiceDl: 'Preparing the Arabic character voice (first time only)', voiceReady: 'Character voice ready', voiceFail: 'Could not load the Arabic voice — lines will show as text.', quality: 'Graphics quality', qAuto: 'Auto', qLite: 'Lite · خفيف جدًا',
+    voiceDl: 'Preparing the Arabic character voice (first time only)', voiceReady: 'Character voice ready', voiceFail: 'Could not load the Arabic voice — lines will show as text.', quality: 'Graphics quality', qLite: 'Lite · خفيف جدًا',
     install: 'Install the game', installTitle: 'Install Quran Journey on your device', installText: 'Open it with one tap from your home screen and play without internet.', installNow: 'Install now', installed: 'The game is installed on this device ✓', installRow: 'Install the game', iosHint: 'To install: tap the Share button ⬆︎ in Safari, then “Add to Home Screen”.', updateReady: 'A new version is ready — tap to update', offlineReady: 'The game is ready to play offline',
     dlAll: 'Download all stories for offline play', dlBusy: 'Downloading…', dlDone: 'Done! Every story now works offline', dlSome: 'Some files could not be downloaded — try again while online', dlNeedNet: 'You need the internet to download', dlHint: 'Verses and recitations from Quran.com for every story (a few MB)',
     offlineVerse: 'These verses need the internet the first time. The story continues now — you can listen to them later from the Journal.', close: 'Close', partOf: 'Part of verse', simple: 'Simple explanation', noVoice: 'No English voice installed — lines will show as text.', showPath: 'Show the path to the next story', combo: 'Great!',
@@ -101,7 +101,7 @@ export const STR = {
     offline: 'Не удалось связаться с Quran.com. Проверь подключение к интернету и попробуй ещё раз.', noAudio: 'У этого чтеца нет записи этих аятов. Выбери другого чтеца в настройках.',
     audioErr: 'Не удалось включить чтение Корана.', tapToPlay: 'Нажми «Попробовать ещё раз», чтобы включить чтение.', retry: 'Попробовать ещё раз', skip: 'Пропустить', reciting: 'Читает',
     verse: 'Аят', of: 'из', tafsir: 'Тафсир «аль-Муяссар»', translation: 'Перевод смыслов', sources: 'Источники', building: 'Строим мир…', you: 'Ты',
-    voiceDl: 'Готовим арабский голос персонажей (только в первый раз)', voiceReady: 'Голос персонажей готов', voiceFail: 'Не удалось загрузить арабский голос — реплики будут показаны текстом.', quality: 'Качество графики', qAuto: 'Авто', qLite: 'Облегчённое · Lite',
+    voiceDl: 'Готовим арабский голос персонажей (только в первый раз)', voiceReady: 'Голос персонажей готов', voiceFail: 'Не удалось загрузить арабский голос — реплики будут показаны текстом.', quality: 'Качество графики', qLite: 'Облегчённое · Lite',
     install: 'Установить игру', installTitle: 'Установи «Путешествие с Кораном» на своё устройство', installText: 'Открывай её одним касанием с главного экрана и играй без интернета.', installNow: 'Установить сейчас', installed: 'Игра установлена на это устройство ✓', installRow: 'Установить игру', iosHint: 'Чтобы установить: нажми кнопку «Поделиться» ⬆︎ в Safari, затем «На экран „Домой“».', updateReady: 'Доступна новая версия — нажми, чтобы обновить', offlineReady: 'Игра готова к игре без интернета',
     dlAll: 'Скачать все истории для игры без интернета', dlBusy: 'Скачиваем…', dlDone: 'Готово! Все истории теперь работают без интернета', dlSome: 'Некоторые файлы не скачались — попробуй ещё раз, когда будет интернет', dlNeedNet: 'Для скачивания нужен интернет', dlHint: 'Аяты и чтение Корана с Quran.com для всех историй (несколько МБ)',
     offlineVerse: 'В первый раз для этих аятов нужен интернет. История продолжается, а послушать их можно позже в Книге знаний.', close: 'Закрыть', partOf: 'Часть аята', simple: 'Простое объяснение', noVoice: 'Русский голос не установлен — реплики будут показаны текстом.', showPath: 'Показать дорогу к следующей истории', combo: 'Здорово!',
@@ -547,7 +547,7 @@ export class UI {
       <label>${si('star', 'coral')}<span class="lb">${esc(S.hero)}</span><select name="hero"><option value="boy">${esc(S.boy)}</option><option value="girl">${esc(S.girl)}</option></select></label>
       <label>${si('mic', 'teal')}<span class="lb">${esc(S.reciter)}</span><select name="reciter"><option value="${st.reciter}">…</option></select></label>
       <label>${si('medal', 'gold')}<span class="lb">${esc(S.difficulty)}</span><select name="difficulty">${DIFF_KEYS.map(d => `<option value="${d}">${esc(S[d])} · ${esc(S[d + 'Sub'])}</option>`).join('')}</select><small class="note">${esc(S.diffNote)}</small></label>
-      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"><option value="auto">${esc(S.qAuto)}</option><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>
+      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>
       <label class="row">${si('voice', 'teal')}<span class="lb">${esc(S.voice)}</span><input type="checkbox" name="voice"></label>
       <label class="row">${si('text', 'green')}<span class="lb">${esc(S.meaning)}</span><input type="checkbox" name="meaning"></label>
       <label class="row">${si('auto', 'sky')}<span class="lb">${esc(S.auto)}</span><input type="checkbox" name="auto"></label>
@@ -558,13 +558,13 @@ export class UI {
       ${pwa.supported ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
-    f.lang.value = st.lang; f.hero.value = st.hero === 'girl' ? 'girl' : 'boy'; f.quality.value = st.quality ?? 'auto'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
+    f.lang.value = st.lang; f.hero.value = st.hero === 'girl' ? 'girl' : 'boy'; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
     QuranService.getReciters().then(rs => {
       f.reciter.innerHTML = rs.map(r => `<option value="${r.id}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
       f.reciter.value = st.reciter;
     }).catch(e => { f.reciter.innerHTML = `<option value="${st.reciter}">${esc(e.message)}</option>`; });
     f.onchange = () => {
-      Object.assign(st, { lang: f.lang.value, hero: f.hero.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value, autoPicked: f.quality.value === 'auto' });
+      Object.assign(st, { lang: f.lang.value, hero: f.hero.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value });
       this.save.difficulty = f.difficulty.value;
       this.persist(); this.onSettings();
     };

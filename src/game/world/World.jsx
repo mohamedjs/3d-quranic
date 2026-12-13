@@ -21,7 +21,7 @@ import { syncBuildingShading } from '../shaders/buildingMaterial.js';
 import { syncPropShading } from '../shaders/propMaterial.js';
 import { Props } from './Props.jsx';
 import { Environment, skyResFor } from '../environment/Environment.jsx';
-import { Player } from '../characters/Player.jsx';
+import { Player, HERO_MODEL, savedHero } from '../characters/Player.jsx';
 import { prefetchGlb } from '../characters/glbRig.js';
 import { showTitleArt } from '../ui/ui.js';
 import { Blobs } from '../characters/Blobs.jsx';
@@ -69,7 +69,7 @@ if (typeof window !== 'undefined') {
     prefetchTerrainTextures(quality, preset.shading ?? 'toon');
     prefetchWaterNormal(preset);
     loadEnvironment().then(env => loadSkyTexture(env.sun?.hdri, skyResFor(quality))).catch(() => {});
-    prefetchGlb('models/player.glb');
+    prefetchGlb(HERO_MODEL[savedHero() === 'girl' ? 'girl' : 'boy']);
   });
   setTimeout(() => {
     const detail = useGame.getState().detail;

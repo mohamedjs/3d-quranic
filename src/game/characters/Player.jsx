@@ -9,8 +9,8 @@ import { CameraRig } from '../camera/CameraRig.js';
 import { refs } from '../systems/refs.js';
 import { LAYER_NO_REFLECT } from '../systems/layers.js';
 
-const HERO_MODEL = { boy: 'models/player.glb', girl: 'models/player_girl.glb' };
-const savedHero = () => { try { return JSON.parse(localStorage.getItem('quran-journey-v1'))?.settings?.hero; } catch { return null; } };
+export const HERO_MODEL = { boy: 'models/player.glb', girl: 'models/player_girl.glb' };
+export const savedHero = () => { try { return JSON.parse(localStorage.getItem('quran-journey-v1'))?.settings?.hero; } catch { return null; } };
 
 export function Player({ colliders }) {
   const { scene, camera, gl } = useThree();

@@ -179,6 +179,29 @@ CAST = {
         clips=['idle', 'walk', 'talk'],
         style=dict(energy=1.10, stoop=0.0, robe=True, arm_out=0.23),
     ),
+    'player_girl': dict(
+        label='Explorer Girl',
+        props=dict(
+            height=1.25, head_ratio=4.2, neck_frac=0.20, neck_ratio=0.35,
+            hip_frac=0.44, ankle_frac=0.056, shoulder_w=0.125, hip_w=0.070,
+            chest_d=0.072, belly_d=0.076, pelvis_d=0.076,
+            waist_ratio=0.76, chest_ratio=0.90, hip_full=1.02, belly_full=1.04, chest_full=0.96, belly_fwd=0.65,
+            arm_thick=0.92, hand_scale=0.96, leg_thick=0.96, foot_len=0.120, foot_w=1.00,
+        ),
+        skin='#D09369',
+        face=dict(
+            skin='#D09369', skull_w=0.97, skull_d=1.00, crown_h=1.02, jaw_taper=0.17, chin_drop=0.11,
+            cheek_full=0.16, eye_z=-0.05, eye_x=0.345, eye_w=0.242, eye_h=0.256, eye_tilt=0.04,
+            iris_r=0.61, iris_hi='#2A1308', iris_lo='#BC7638', iris_glow='#F5BE5E',
+            nose_z=-0.35, nose_len=0.145, nose_w=0.124, nose_lift=0.038,
+            mouth_z=-0.61, mouth_w=0.198, smile=0.078, lip_col='#CF6D5B', lip_alpha=0.41,
+            blush=0.45, blush_col='#EE7E6B', lash_thick=0.035, lashes=True,
+            brow_col='#4B2D1A', brow_thick=0.034, brow_gap=0.082, brow_arch=0.066, brow_tilt=-0.01,
+            ears=False,
+        ),
+        clips=['idle', 'walk', 'run', 'talk'],
+        style=dict(energy=1.25, arm_out=0.24, elbow=28.0, robe=True),
+    ),
 }
 
 
@@ -394,8 +417,38 @@ def _outfit_aunt(col, lm, p, F, M, rig_obj):
     return parts
 
 
+def _outfit_player_girl(col, lm, p, F, M, rig_obj):
+    sk = F['skin']
+    parts = []
+    parts.extend(B.build_forearms_and_hands('girl_arm', col, lm, p, M['skin'], sk, rig_obj, forearm_start=0.64))
+    sk_ft, sh_ft = B.build_ankles_and_feet(
+        'girl_ft', col, lm, p, M['skin'], sk, M['leather'], '#63381D', rig_obj, shoe_style='sandal', ankle_top=0.16
+    )
+    parts.extend(sk_ft)
+    parts.extend(sh_ft)
+
+    parts.extend(G.build_galabiya(
+        'girl_dress', col, lm, p, M['cotton'], '#F2E5C9', rig_obj,
+        hem_z=0.068, ease=0.022, skirt_flare=0.35, folds=0.038, waist_cinch=0.82,
+        sleeve_end=0.88, sleeve_r=0.046, sleeve_flare=0.014, collar_h=0.020,
+        trim_mat=M['hessian'], trim_color='#C06C69', trim_style='cuff_hem',
+        calf_follow=0.88, stride_ease=0.040, pelvis_lag=0.02, inner_lining=True,
+    ))
+    parts.extend(G.build_sash('girl_sash', col, lm, p, M['hessian'], '#DFA543', rig_obj, ease=0.027, height=0.052, tails=True, tail_side=1.0))
+    parts.extend(G.build_hijab(
+        'girl_hijab', col, lm, p, F, M['linen'], '#C06C69', rig_obj,
+        trim_mat=None, drop_front=0.105, drop_back=0.060, asymmetric_tail=False, bun_puff=0.0, compact=True,
+    ))
+    parts.extend(G.build_backpack(
+        'girl_bag', col, lm, p, M['leather'], '#9B5B30', '#63381D', M['metal'], '#F0BE59', rig_obj,
+        robe_ease=0.028, over_hijab=True,
+    ))
+    return parts
+
+
 OUTFITS = {
     'player': _outfit_player,
+    'player_girl': _outfit_player_girl,
     'farmer': _outfit_farmer,
     'grandma_zainab': _outfit_grandma_zainab,
     'grandma': _outfit_grandma,

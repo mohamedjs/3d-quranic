@@ -1,6 +1,8 @@
 // Ambience is synthesised (wind, water, birds, footsteps) so the game ships no audio files.
 // Character voices use the browser's speech synthesis. Quran recitation NEVER goes
 // through here — it is recorded audio played by recitation.js.
+import { isNativeApp } from '../../pwa/pwa.js';
+const REMOTE_VOICE = /^audio\/(de|fr)\//;   // played from the website in the Android app
 let ctx, master, amb, water, music, noiseBuf;
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
@@ -184,7 +186,10 @@ export const Voice = {
     const my0 = token, file = await this.recorded(text, who);
     if (my0 !== token) return false;                             // a newer line started meanwhile
     if (file) {
-      const ok = await this.clip('./' + file, 1, my0);
+      // The Android app is capped at 200 MB on Google Play, so its German and French voices are not
+      // bundled (tools/android-release.sh strips them) and play from the website instead.
+      const url = REMOTE_VOICE.test(file) && isNativeApp() ? 'https://3d-quranic.pages.dev/' + file : './' + file;
+      const ok = await this.clip(url, 1, my0);
       if (ok === true || my0 !== token) return ok === true;
       if (ok !== 'blocked' && voiceAudio.error == null) return false;   // stopped, not broken: no fallback
       /* missing / undecodable file, or autoplay blocked → fall back to TTS */

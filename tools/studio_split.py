@@ -95,14 +95,18 @@ def split(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
     x = load(take)
-    words = [w for sg in whisper(b['lang']).transcribe(x, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
+    pad = int(SR * 0.3)
+    xp = np.pad(x, (pad, pad))
+    words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
                                                        initial_prompt=' '.join(l['text'] for l in b['lines'])[:400])[0]
              for w in sg.words]
     hc, ht = [], []                                   # heard letters and their times
     for w in words:
         t = norm(w.word)
+        ws = max(0.0, w.start - 0.3)
+        we = max(ws, w.end - 0.3)
         for i, c in enumerate(t):
-            hc.append(c); ht.append(w.start + (w.end - w.start) * (i + .5) / len(t))
+            hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
     wc, wl = [], []                                   # wanted letters and their line index
     for li, L in enumerate(b['lines']):
         for c in norm(L['text']):
@@ -141,8 +145,8 @@ def cut(take, a0, a1, dst):
     byte rate in their header (96000 for 24 kHz mono 16-bit = twice the real one), so ffmpeg's input
     seek lands at 2·X — the file got another line's words, or nothing at all past half the take."""
     af = (f'atrim=start={a0}:end={a1},asetpts=PTS-STARTPTS,'
-          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
-          'silenceremove=start_periods=1:start_threshold=-45dB,areverse')
+          'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,'
+          'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse')
     # loudnorm runs as its own pass: chained after areverse it can hang ffmpeg forever on some pieces
     raw = Path(str(dst) + '.raw.wav')
     ff = ['ffmpeg', '-y', '-v', 'error', '-i']
@@ -164,7 +168,8 @@ def write_checked(b, take, res, per_line=False):
         cut(take, r['start'], r['end'], dst)
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(dst)],
                                    capture_output=True, text=True).stdout.strip() or 0)
-        seg, _ = whisper(b['lang']).transcribe(load(dst), language=b['lang'], beam_size=5, condition_on_previous_text=False)
+        xp = np.pad(load(dst), (int(SR * 0.3), int(SR * 0.3)))
+        seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False)
         r['heard'] = ''.join(sg.text for sg in seg).strip()
         r['score'], r['why'] = check(r['want'], r['heard'])
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')

@@ -22,3 +22,10 @@ Nothing may change it based on the device, FPS or a guess.
   applies High and survives a reload; nothing logs `[quality]` or switches levels by itself.
 - Commit only the files you changed on `feat/girl-player`, message "Graphics quality changes only from Settings". No push.
 Report the files changed and what you removed.
+
+## Also: preload the chosen hero
+`src/game/world/World.jsx` calls `prefetchGlb('models/player.glb')` early. Since the boy/girl choice
+(`save.settings.hero` in localStorage key `quran-journey-v1`), prefetch `models/player_girl.glb` when the saved hero
+is `'girl'`, else `models/player.glb`. Reuse the same mapping as `src/game/characters/Player.jsx` (export
+`HERO_MODEL` and `savedHero` from there or a tiny shared module) so `loadGlbRig` hits the prefetched bytes.
+Check in the dev server: with hero=girl saved, the Network panel fetches player_girl.glb once and not player.glb.

@@ -163,6 +163,7 @@ export class PlayerController {
     this.marker.visible = true; this.marker.scale.setScalar(1.4);
   }
   place(x, z, facing = 0) {
+    this.target = null; this.vel.set(0, 0, 0);
     this.pos.set(x, groundAt(x, z), z); this.facing = facing; this.yaw = facing + Math.PI;
     this.rig.root.position.copy(this.pos); this.rig.root.rotation.y = facing;
   }

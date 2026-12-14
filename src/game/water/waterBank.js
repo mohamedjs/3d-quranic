@@ -102,8 +102,12 @@ export function buildWaterBank(N = 1024) {
   return finalizeBank(N, data);
 }
 export function buildWaterBankAsync(N = 1024) {
-  if (bankCache.has(N)) return Promise.resolve(bankCache.get(N));
   if (bankPromises.has(N)) return bankPromises.get(N);
+  if (bankCache.has(N)) {
+    const p = Promise.resolve(bankCache.get(N));
+    bankPromises.set(N, p);
+    return p;
+  }
   const p = (async () => {
     const data = new Uint8Array(N * N * 4);
     const { step, o0, rzCol, angCol, rLim, cLim, oLim2 } = initBankCols(N);

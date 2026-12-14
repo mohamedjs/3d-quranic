@@ -314,15 +314,8 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
     if (replay) { player.enabled = false; await recite(replay, true); player.enabled = true; }
   }
-  // Neural Arabic voice for browsers without one (e.g. Chrome on Linux): download in the
-  // background, report progress, never block play.
-  let lastPct = -10;
-  Voice.onStatus = (st, pct, err) => {
-    if (st === 'download' && pct - lastPct >= 10) { lastPct = pct; if (mode === 'explore') ui.toast(`${S().voiceDl} · ${pct}%`, 2500); }
-    else if (st === 'ready' && lastPct >= 0) ui.toast(S().voiceReady, 3000);
-    else if (st === 'failed') ui.toast(`${S().voiceFail}${err ? ' (' + err + ')' : ''}`, 6000);
-  };
-  const prepareVoice = () => { if (save.settings.voice) Voice.prepare(save.settings.lang); };
+  Voice.onUnavailable = () => ui.voiceNotice(S().voiceUnavailable, 5000);
+  const prepareVoice = () => { if (save.settings.voice) Voice.prepare(); };
   // Story picker / world-map pin: make any story the target. A done one reopens for a replay; one
   // that isn't open yet becomes the target with its coins laid out, but still opens only with its
   // coin share. The trail, beacon, minimap, objective and 👣 all follow `target`.
@@ -394,7 +387,6 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
         if (newGame) persist();
         coins.load();
         applySettings({ skipLang: true });
-        window.speechSynthesis?.getVoices();
         if (player.touch && !save.seenStickHint) { setTimeout(() => ui.toast(S().controlsTouch, 7000), 1500); save.seenStickHint = save.seenHint = true; persist(); }
         else if (!save.seenHint) { setTimeout(() => ui.toast(S().controls, 6500), 1500); save.seenHint = true; persist(); }
         prepareVoice();

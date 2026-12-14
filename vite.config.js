@@ -9,7 +9,7 @@ const sha = (process.env.RAILWAY_GIT_COMMIT_SHA || process.env.GITHUB_SHA || pro
 
 // base './' so the built game runs from any sub-path (e.g. Apache at /old/3d-quranic/dist/)
 // Vendor code is split into long-lived chunks (three · react/r3f) that download in parallel
-// and stay cached across game updates; post-processing and the Piper voice are lazy chunks.
+// and stay cached across game updates; post-processing is a lazy chunk.
 // tools/vite-pwa.js emits the service worker (offline play) with this build's precache list.
 export default defineConfig({
   base: './',

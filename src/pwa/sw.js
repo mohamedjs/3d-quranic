@@ -10,8 +10,6 @@
  *   an audio/illustration that fails is fetched again at runtime.
  * · runtime: Quran API JSON (our /api/quran proxy or api.quran.com) → stale-while-revalidate; recitation mp3s → cache-first with
  *   Range support (a story played once works offline); Google Fonts → cached.
- * · never cached here: the Piper voice (~63 MB, the library keeps it in its own storage) and
- *   its onnxruntime / CDN files.
  * · updates: a new version installs in the background and WAITS; the page shows «تحديث جديد
  *   متاح» and sends SKIP_WAITING when the child taps it, then reloads. A running session is
  *   never switched under its feet.

@@ -75,7 +75,10 @@ export function Game() {
       dpr={dpr}
       gl={{ antialias: false, powerPreference: 'high-performance', stencil: false }}
       camera={{ fov: 50, near: 0.1, far: 1600, position: [0, 3, -64] }}
-      onCreated={({ gl }) => { gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping; }}
+      onCreated={({ gl }) => {
+        if (!import.meta.env.DEV) gl.debug.checkShaderErrors = false;
+        gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping;
+      }}
       fallback={<p className="nogl">This game needs WebGL 2 (3D graphics). Try Chrome, Edge, Firefox or Safari with hardware acceleration on. — تحتاج اللعبة إلى WebGL.</p>}
     >
       <FrameGovernor />

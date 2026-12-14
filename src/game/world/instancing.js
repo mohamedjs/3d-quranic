@@ -6,6 +6,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { toonMaterial } from '../shaders/toon.js';
 import { getFoliageAlbedo, registerFoliageMaterial } from './envAssets.js';
 import { LAYER_NO_REFLECT } from '../systems/layers.js';
+import { createTimeSlicer } from '../systems/yield.js';
 
 const _q = new THREE.Quaternion(), _e = new THREE.Euler(), _p = new THREE.Vector3(), _s = new THREE.Vector3();
 
@@ -86,7 +87,7 @@ export function instanceModels(assets, placements, { shadow = true, blocker = fa
       for (const m of s.far) { m.count = f; m.visible = f > 0; m.instanceMatrix.needsUpdate = true; }
     }
   }
-  return { group, update };
+  return { group, update, prewarm: async () => {} };
 }
 
 // Chunk-merged static models per cell × material:
@@ -185,26 +186,88 @@ function mergeModels(assets, placements, { shadow, blocker, chunk = 32, near = 2
   };
   const cam = new THREE.Vector3();
   const dist = c => Math.hypot(Math.max(c.x0 - cam.x, 0, cam.x - c.x0 - c.size), Math.max(c.z0 - cam.z, 0, cam.z - c.z0 - c.size));
-  let budget = 0;
-  const show = (cell, want) => {
-    if (want && !cell.built[want]) {
-      if (budget > 0 || !cell.shown) { budget--; cell.built[want] = build(cell, want); }   // never leave a hole
-      else return;                                                        // not built yet: keep what is shown a moment
-    }
+  const superList = [...supers.values()];
+
+  const setVis = (cell, want) => {
     if (want === cell.shown) return;
     for (const m of cell.built[cell.shown] ?? []) m.visible = false;
     for (const m of cell.built[want] ?? []) m.visible = true;
     cell.shown = want;
   };
-  function update(cameraPos, b = 2) {
-    cam.copy(cameraPos); budget = b;
-    for (const sup of supers.values()) {
+
+  // Collect desired (cell, tier, dist) tasks sorted nearest-first so close geometry builds first.
+  const collectNeeded = (pos) => {
+    cam.copy(pos);
+    const need = [];
+    for (const sup of superList) {
       const d = dist(sup);
-      if (d >= mid) { for (const c of sup.subs.values()) show(c, null); show(sup, d < far ? 'far' : null); continue; }
-      show(sup, null);
-      for (const c of sup.subs.values()) { const dc = dist(c); show(c, dc < near ? 'near' : dc < mid ? 'mid' : dc < far ? 'far' : null); }
+      if (d >= mid) {
+        for (const c of sup.subs.values()) setVis(c, null);
+        const want = d < far ? 'far' : null;
+        if (want && !sup.built[want]) need.push({ cell: sup, want, d });
+        else setVis(sup, want);
+        continue;
+      }
+      setVis(sup, null);
+      for (const c of sup.subs.values()) {
+        const dc = dist(c);
+        const want = dc < near ? 'near' : dc < mid ? 'mid' : dc < far ? 'far' : null;
+        if (want && !c.built[want]) need.push({ cell: c, want, d: dc });
+        else setVis(c, want);
+      }
+    }
+    if (need.length > 1) need.sort((a, b) => a.d - b.d);
+    return need;
+  };
+
+  // Time-budgeted per-frame update (default <= 5 ms): never bypasses budget when `!cell.shown`,
+  // so teleporting to SPAWN or walking to a new area never triggers a 140 ms synchronous merge spike.
+  function update(cameraPos, maxMs = 5) {
+    const need = collectNeeded(cameraPos);
+    if (!need.length) return;
+    const t0 = performance.now();
+    let builtCount = 0;
+    for (const { cell, want } of need) {
+      if (builtCount > 0 && performance.now() - t0 >= maxMs) break;
+      cell.built[want] = build(cell, want);
+      setVis(cell, want);
+      builtCount++;
     }
   }
+
+  // Cooperative async prewarm around `cameraPos`: yields every ~8 ms so initial mount and
+  // off-screen SPAWN prewarming never block input or animation frames.
+  async function prewarm(cameraPos, { signal, budgetMs = 8, showResult = true } = {}) {
+    cam.copy(cameraPos);
+    const need = [];
+    for (const sup of superList) {
+      const d = dist(sup);
+      if (d >= mid) {
+        const want = d < far ? 'far' : null;
+        if (want && !sup.built[want]) need.push({ cell: sup, want, d });
+        continue;
+      }
+      for (const c of sup.subs.values()) {
+        const dc = dist(c);
+        const want = dc < near ? 'near' : dc < mid ? 'mid' : dc < far ? 'far' : null;
+        if (want && !c.built[want]) need.push({ cell: c, want, d: dc });
+      }
+    }
+    need.sort((a, b) => a.d - b.d);
+    const slice = createTimeSlicer(budgetMs);
+    for (const { cell, want } of need) {
+      if (signal?.aborted) return;
+      if (!cell.built[want]) {
+        await slice();
+        if (signal?.aborted) return;
+        cell.built[want] = build(cell, want);
+      }
+    }
+    if (showResult && !signal?.aborted) {
+      collectNeeded(cameraPos);
+    }
+  }
+
   const dispose = () => { owned.forEach(g => g.dispose()); group.traverse(o => liteBlockers.delete(o)); };
-  return { group, update, dispose, merged: true };
+  return { group, update, prewarm, dispose, merged: true };
 }

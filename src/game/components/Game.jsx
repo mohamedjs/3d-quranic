@@ -24,46 +24,55 @@ class Boundary extends Component {
   componentDidCatch(e) { console.error(e); reportCrash(e, 'react'); showError(e?.message || String(e)); }
   render() { return this.state.failed ? null : this.props.children; }
 }
-addEventListener('error', e => { if (!isForeignError(e) && document.getElementById('loading')?.hidden === false) showError(e.message); });
-addEventListener('unhandledrejection', e => { if (document.getElementById('loading')?.hidden === false) showError(e.reason?.message || String(e.reason)); });
+const isLoadingScreen = () => { const l = document.getElementById('loading'); return !!l && !l.hidden && !l.classList.contains('gone'); };
+addEventListener('error', e => { if (!isForeignError(e) && isLoadingScreen()) showError(e.message); });
+addEventListener('unhandledrejection', e => { if (isLoadingScreen()) showError(e.reason?.message || String(e.reason)); });
 
 // Resolution: the chosen preset's scale, capped by the screen (and at 1.5 on phones).
+// On first launch only (default Lite, before the player picks a level in Settings), weak phones
+// (<=4 CPU cores or <=4 GB RAM) cap the starting DPR at 0.85 without changing the quality level.
 const DPR_CAP = isMobile() ? 1.5 : 2;
+const WEAK_DEVICE = typeof navigator !== 'undefined' && (
+  (navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 4) ||
+  (navigator.deviceMemory > 0 && navigator.deviceMemory <= 4)
+);
 function useDpr() {
   const preset = usePreset();
-  return Math.max(0.5, Math.min(window.devicePixelRatio || 1, preset.dpr, DPR_CAP));
+  const quality = useGame(s => s.quality);
+  const qualityPicked = useGame(s => s.qualityPicked);
+  const startCap = (!qualityPicked && quality === 'lite' && WEAK_DEVICE) ? Math.min(preset.dpr, 0.85) : preset.dpr;
+  return Math.max(0.5, Math.min(window.devicePixelRatio || 1, startCap, DPR_CAP));
 }
 
-// Menus and hidden tabs don't need 60 fps: while a panel covers the world the scene is only
-// redrawn ~12 times a second, and not at all in a background tab.
-// LITE caps the frame rate (preset.fps, 30): the scene renders on every other refresh of a
-// 60 Hz screen, which halves GPU + CPU work and keeps the phone cool; under the Quran overlay
-// (which covers the world) it drops to ~8 fps.
+// Menus and hidden tabs don't need full frame rate: while a full-screen overlay (title,
+// difficulty, Quran screen, panel) covers the world, render at ~8–10 fps across every tier
+// so the main thread stays free for taps. Nothing renders while hidden or before shader warm-up.
 function FrameGovernor() {
   const setFrameloop = useThree(s => s.setFrameloop), invalidate = useThree(s => s.invalidate);
-  const mode = useGame(s => s.mode), fps = usePreset().fps, warm = useGame(s => s.warm);
+  const mode = useGame(s => s.mode), fps = usePreset().fps, warm = useGame(s => s.warm), revealed = useGame(s => s.revealed);
   useEffect(() => {
-    let timer = 0, raf = 0;
-    const capped = hz => {
+    let raf = 0;
+    const capped = (hz, deferFirst = false) => {
       setFrameloop('demand');
-      let last = 0; const gap = 1000 / hz - 3;          // a little slack: a 60 Hz rAF lands every 16.7 ms
+      let last = deferFirst ? performance.now() : 0;
+      const gap = 1000 / hz - 3;          // a little slack: a 60 Hz rAF lands every 16.7 ms
       const loop = t => { raf = requestAnimationFrame(loop); if (t - last >= gap) { last = t; invalidate(); } };
       raf = requestAnimationFrame(loop);
     };
     const apply = () => {
-      clearInterval(timer); cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf);
       // until every shader is compiled (World → GameSystem), draw nothing: a frame drawn earlier
       // would link ~70 programs synchronously and freeze a phone for seconds
       if (document.hidden || !warm) { setFrameloop('never'); return; }
-      if (mode === 'panel') { setFrameloop('demand'); timer = setInterval(invalidate, fps ? 125 : 80); return; }
-      if (fps && mode === 'quran') { capped(8); return; }
-      if (fps) { capped(fps); return; }
+      if (mode === 'panel' || mode === 'quran') { capped(8, true); return; }
+      if (mode === 'title' && revealed) { capped(10, true); return; }
+      if (fps) { capped(fps, false); return; }
       setFrameloop('always');
     };
     apply();
     document.addEventListener('visibilitychange', apply);
-    return () => { clearInterval(timer); cancelAnimationFrame(raf); document.removeEventListener('visibilitychange', apply); };
-  }, [mode, fps, warm, setFrameloop, invalidate]);
+    return () => { cancelAnimationFrame(raf); document.removeEventListener('visibilitychange', apply); };
+  }, [mode, fps, warm, revealed, setFrameloop, invalidate]);
   return null;
 }
 
@@ -75,7 +84,10 @@ export function Game() {
       dpr={dpr}
       gl={{ antialias: false, powerPreference: 'high-performance', stencil: false }}
       camera={{ fov: 50, near: 0.1, far: 1600, position: [0, 3, -64] }}
-      onCreated={({ gl }) => { gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping; }}
+      onCreated={({ gl }) => {
+        if (!import.meta.env.DEV) gl.debug.checkShaderErrors = false;
+        gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping;
+      }}
       fallback={<p className="nogl">This game needs WebGL 2 (3D graphics). Try Chrome, Edge, Firefox or Safari with hardware acceleration on. — تحتاج اللعبة إلى WebGL.</p>}
     >
       <FrameGovernor />

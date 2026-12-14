@@ -92,13 +92,15 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   player.place(LOOKOUT.x, LOOKOUT.z, LOOKOUT.facing);   // title screen: on the hill, looking over the village
 
   // ---- UI + story ---------------------------------------------------------------------
-  const ui = new UI({ mapCanvas, data, save, persist, onSettings: applySettings });
+  const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => applySettings({ fromUser: !!opts?.qualityChanged }) });
   ui.prog = prog;
-  function applySettings() {
+  let lastLang = null;
+  function applySettings({ skipLang = false, fromUser = false } = {}) {
     if (refs.dialogue) refs.dialogue.autoAdvance = save.settings.auto !== false;
     Voice.enabled = save.settings.voice; Sound.setVolume(save.settings.volume); Sound.setMusic(save.settings.music);
-    useGame.getState().setQualitySetting(save.settings.quality);
-    ui.applyLang(); refreshNpcs(); updateObjective();
+    useGame.getState().setQualitySetting(save.settings.quality, fromUser);
+    if (!skipLang && save.settings.lang !== lastLang) { lastLang = save.settings.lang; ui.applyLang(); }
+    refreshNpcs(); updateObjective({ sync: false });
     if (mode !== 'title') prepareVoice();
   }
   const S = () => STR[save.settings.lang];
@@ -157,11 +159,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   }
   const lines = o => { const v = t(o); return Array.isArray(v) ? v : [v]; };
   const num = n => (save.settings.lang === 'ar' ? arDigits(n) : String(n));
-  function updateObjective() {
+  function updateObjective({ sync = false } = {}) {
     target = nextStory();
     if (!target) { ui.objective([S().explore, S().exploreSub]); return; }
     coins.want([target.enc.id], true);
-    coins.ensure(target.enc.id);
+    if (sync) coins.ensure(target.enc.id);
     if (target.state === 'gated') {
       const g = target.gate;
       ui.objective(g ? [`${S().gateObj}: ${num(g.have)} / ${num(g.need)} 🪙`, t(target.enc.title) || lines(target.enc.objective)[0]] : [S().gatePrep, t(target.enc.title)]);
@@ -286,9 +288,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     for (const m of npc.members) if (m.turns) m.rig.root.rotation.y = Math.atan2(player.pos.x - m.pos.x, player.pos.z - m.pos.z);
     const group = { setTalking(id) { for (const m of npc.members) m.rig.talking = m.id === id; player.rig.talking = id === 'player'; } };
     npc.marker.visible = false;                                   // refreshNpcs() restores it afterwards
+    refs.activeEncounterId = npc.enc.id;
     cine.frame(npc);
     try { await refs.dialogue.run(npc.enc, group); }
     catch (e) { console.error(e); ui.toast(e.message); }
+    finally { refs.activeEncounterId = null; }
     group.setTalking(null);
     cine.end(); ui.letterbox(false); ui.showHud(true);
     Sound.mode('explore'); timeTarget = 1;
@@ -310,15 +314,8 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
     if (replay) { player.enabled = false; await recite(replay, true); player.enabled = true; }
   }
-  // Neural Arabic voice for browsers without one (e.g. Chrome on Linux): download in the
-  // background, report progress, never block play.
-  let lastPct = -10;
-  Voice.onStatus = (st, pct, err) => {
-    if (st === 'download' && pct - lastPct >= 10) { lastPct = pct; if (mode === 'explore') ui.toast(`${S().voiceDl} · ${pct}%`, 2500); }
-    else if (st === 'ready' && lastPct >= 0) ui.toast(S().voiceReady, 3000);
-    else if (st === 'failed') ui.toast(`${S().voiceFail}${err ? ' (' + err + ')' : ''}`, 6000);
-  };
-  const prepareVoice = () => { if (save.settings.voice) Voice.prepare(save.settings.lang); };
+  Voice.onUnavailable = () => ui.voiceNotice(S().voiceUnavailable, 5000);
+  const prepareVoice = () => { if (save.settings.voice) Voice.prepare(); };
   // Story picker / world-map pin: make any story the target. A done one reopens for a replay; one
   // that isn't open yet becomes the target with its coins laid out, but still opens only with its
   // coin share. The trail, beacon, minimap, objective and 👣 all follow `target`.
@@ -328,8 +325,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     if (npc.state === 'locked' && !save.done.includes(id)) return;   // a locked story can't be picked: finish the ones before it first
     save.chosen = id; save.category = prog.catOf(id) ?? save.category; persist();
     coins.want([id], true);
-    coins.ensure(id);
-    refreshNpcs(); target = null; updateObjective();
+    refreshNpcs(); target = null; updateObjective({ sync: false });
     ui.toast(`${S().headingTo}: ${t(npc.enc.title)}`, 3000);
     narrate([npc.enc.narration]);
   }
@@ -371,20 +367,32 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   $('dock').onclick = e => { const b = e.target.closest('button'); if (b) panel(b.dataset.open); };
 
   // ---- title ------------------------------------------------------------------------------------
+  let starting = false;
   function begin(newGame, difficulty) {
-    if (newGame) { const st = save.settings; save = fresh(); save.settings = st; save.difficulty = DIFFICULTY[difficulty] ? difficulty : 'easy'; ui.save = save; persist(); target = null; }
-    coins.load();
-    player.place(...(save.pos ?? [SPAWN.x, SPAWN.z, 0]));
-    player.dist = THREE.MathUtils.clamp(+save.settings.zoom || ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX);
-    Sound.start(save.settings); primeAudio(); window.speechSynthesis?.getVoices();
-    applySettings(); refreshNpcs(); updateObjective();
+    // Keep the click handler minimal (<3 ms) so tapping Continue or Difficulty paints immediately;
+    // keep Sound.start() + primeAudio() synchronous inside the user gesture (iOS/Chrome autoplay),
+    // and defer teleport, shadow-map re-bake, HUD mount, coins reload, and voice warm-up until
+    // after the tap's first frame has painted.
+    if (starting || mode !== 'title') return;
+    starting = true;
+    if (newGame) { const st = save.settings; save = fresh(); save.settings = st; save.difficulty = DIFFICULTY[difficulty] ? difficulty : 'easy'; ui.save = save; target = null; }
+    Sound.start(save.settings); primeAudio();
     $('title').classList.add('gone'); setTimeout(() => { $('title').hidden = true; }, 1200);
-    rig.shot = null; player.yaw = player.facing + Math.PI; rig.snap(); player.enabled = true; setMode('explore');
-    ui.showHud(true); ui.setPoints();
-    if (player.touch && !save.seenStickHint) { setTimeout(() => ui.toast(S().controlsTouch, 7000), 1500); save.seenStickHint = save.seenHint = true; persist(); }
-    else if (!save.seenHint) { setTimeout(() => ui.toast(S().controls, 6500), 1500); save.seenHint = true; persist(); }
-    prepareVoice();
-    setTimeout(() => narrate([data.narrator?.intro, nextStory()?.enc.narration]), 1400);
+    requestAnimationFrame(() => setTimeout(() => {
+      player.place(...(save.pos ?? [SPAWN.x, SPAWN.z, 0]));
+      player.dist = THREE.MathUtils.clamp(+save.settings.zoom || ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX);
+      rig.shot = null; player.yaw = player.facing + Math.PI; rig.snap(); player.enabled = true; setMode('explore');
+      ui.showHud(true); ui.setPoints();
+      requestAnimationFrame(() => setTimeout(() => {
+        if (newGame) persist();
+        coins.load();
+        applySettings({ skipLang: true });
+        if (player.touch && !save.seenStickHint) { setTimeout(() => ui.toast(S().controlsTouch, 7000), 1500); save.seenStickHint = save.seenHint = true; persist(); }
+        else if (!save.seenHint) { setTimeout(() => ui.toast(S().controls, 6500), 1500); save.seenHint = true; persist(); }
+        prepareVoice();
+        setTimeout(() => narrate([data.narrator?.intro, nextStory()?.enc.narration]), 1400);
+      }, 0));
+    }, 0));
   }
   $('btn-continue').onclick = () => begin(false);
   // New Journey: pick the difficulty first (Easy 20 % · Medium 50 % · Hard 90 % of each story's coins)
@@ -392,6 +400,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   $('btn-settings').onclick = () => ui.settings(() => { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } location.reload(); });
   $('btn-continue').hidden = !(save.done.length || save.pos);
   document.querySelector('#reward .medal').innerHTML = MEDAL;
+  lastLang = save.settings.lang;
   ui.applyLang(); refreshNpcs();
   const titleShot = () => {
     const p = player.pos, f = new THREE.Vector3(Math.sin(player.facing), 0, Math.cos(player.facing)), s = new THREE.Vector3(f.z, 0, -f.x);
@@ -400,6 +409,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   rig.shot = titleShot(); rig.snap();
   setMode('title');
   initPWA({ S, toast: (text, ms) => ui.toast(text, ms), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
+  $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
 
   // ---- per frame --------------------------------------------------------------------------------
   const v3 = new THREE.Vector3();

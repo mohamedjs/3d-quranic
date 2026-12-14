@@ -3,13 +3,12 @@
 //   sw.js                 src/pwa/sw.js + the precache list (every file of THIS build + public/)
 //   manifest.webmanifest  (from public/, copied by Vite as usual)
 // All URLs are relative, so the same dist/ works at /old/3d-quranic/dist/ and on GitHub Pages
-// (/<repo>/). Piper TTS / onnxruntime chunks and the unused Draco copies bundled by three are
-// left out (Piper's 63 MB voice is never precached).
+// (/<repo>/). Unused Draco copies bundled by three are left out.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const SKIP = [/^assets\/(piper|ort|draco_)/, /^models\/README/, /^textures\/env\/(1024|2048)\//, /^textures\/v4\/(1024|2048)\//, /^models\/env\/.*_hi\.glb$/, /(^|\/)\.[^/]+$/, /\.map$/, /^_(headers|redirects)$/];   // Cloudflare Pages config & lazy High/Ultra env textures, never precached
+const SKIP = [/^assets\/draco_/, /^models\/README/, /^textures\/env\/(1024|2048)\//, /^textures\/v4\/(1024|2048)\//, /^models\/env\/.*_hi\.glb$/, /(^|\/)\.[^/]+$/, /\.map$/, /^_(headers|redirects)$/];   // Cloudflare Pages config & lazy High/Ultra env textures, never precached
 const OPTIONAL = [/^audio\/(?!manifest\.json)/, /^illustrations\//, /^icons\/(?!icon-192)/];   // fetched again at runtime if they fail
 // Voice lines of the first EARLY_STORIES stories (in play order: each category's 1st, 2nd, 3rd… story)
 // and the narrator are installed with the game; every other story's voice lines are `late`: the

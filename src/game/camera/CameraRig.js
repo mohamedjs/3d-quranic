@@ -17,7 +17,7 @@ const TOP_PITCH = 1.19;                       // ~68°: near top-down, still sho
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 const _right = new THREE.Vector3(), _back = new THREE.Vector3();
 
-const _goal = new THREE.Vector3(), _look = new THREE.Vector3(), _dir = new THREE.Vector3(), _ray = new THREE.Raycaster();
+const _goal = new THREE.Vector3(), _look = new THREE.Vector3(), _dir = new THREE.Vector3(), _ray = new THREE.Raycaster(), _hitBox = new THREE.Vector3();
 
 export class CameraRig {
   constructor(camera, player) {
@@ -60,10 +60,21 @@ export class CameraRig {
       // boom down to the roof would be far more jarring than the glimpse it hides.
       if ((this.blockers.length || liteBlockers.size) && dist < 16) {
         _ray.set(_look, _back); _ray.far = dist;
-        let list = this.blockers;
-        if (liteBlockers.size) { _lite.length = 0; for (const o of liteBlockers) if (o.visible) _lite.push(o); list = _lite.length ? this.blockers.concat(_lite) : list; }
-        const hit = _ray.intersectObjects(list, false)[0];
-        if (hit) dist = Math.max(1.2, hit.distance - 0.35);
+        _lite.length = 0;
+        // Pre-filter merged world-space liteBlockers by bounding box intersection with the short
+        // camera boom so frames in open streets skip triangle raycasting completely.
+        if (liteBlockers.size) {
+          for (const o of liteBlockers) {
+            if (!o.visible) continue;
+            const bb = o.geometry.boundingBox ?? (o.geometry.computeBoundingBox(), o.geometry.boundingBox);
+            if (_ray.ray.intersectBox(bb, _hitBox) && _hitBox.distanceToSquared(_look) <= dist * dist) _lite.push(o);
+          }
+        }
+        const list = _lite.length ? (this.blockers.length ? this.blockers.concat(_lite) : _lite) : this.blockers;
+        if (list.length) {
+          const hit = _ray.intersectObjects(list, false)[0];
+          if (hit) dist = Math.max(1.2, hit.distance - 0.35);
+        }
       }
       _goal.copy(_look).addScaledVector(_back, dist);
       w = 6.5;

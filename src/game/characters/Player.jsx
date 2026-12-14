@@ -26,12 +26,17 @@ export function Player({ colliders }) {
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
-    loadGlbRig('models/player.glb', 1.25).then(g => {
-      if (!g) return;
+    let alive = true;
+    loadGlbRig('models/player.glb', 1.25).then(async g => {
+      if (!g || !alive) return;
       g.root.position.copy(sys.ctl.rig.root.position); g.root.rotation.copy(sys.ctl.rig.root.rotation);
+      // Pre-compile skinned character shaders off-thread before swapping into the visible scene
+      try { if (gl.compileAsync) await gl.compileAsync(g.root, camera, scene); } catch { /* ignore */ }
+      if (!alive) return;
       sys.ctl.rig = g; setRig(g);
     }).catch(e => console.error('player.glb:', e));
-  }, [sys]);
+    return () => { alive = false; };
+  }, [sys, gl, camera, scene]);
 
   useFrame((_, dt) => {
     dt = Math.min(dt, 0.05); sys.t += dt;

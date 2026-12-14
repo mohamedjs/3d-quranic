@@ -4,13 +4,13 @@
 //  - High       : + half-res (0.5x) planar reflection RT (skips LAYER_NO_REFLECT & shadow re-render)
 //  - Ultra      : + full-res (1.0x) planar reflection RT + 2048^2 bank map
 // Also syncs the shared street-rill shader tier (`streamWaterTier`) and water normal map.
-import { useEffect, useMemo, useRef } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
 import {
   createWaterMaterial, bindWater, setWaterNormal, waterTime, streamWaterTier, WATER_TIERS,
 } from '../shaders/waterMaterial.js';
-import { buildWaterBank } from './waterBank.js';
+import { buildWaterBank, buildWaterBankAsync, getCachedWaterBank } from './waterBank.js';
 import { loadWaterNormal } from '../world/loaders.js';
 import { SIZE, WATER_Y, OASIS } from '../terrain/heightfield.js';
 import { useGame, usePreset } from '../systems/store.js';
@@ -62,8 +62,18 @@ export function Water({ clock }) {
   const bankRes = tier >= 4 ? 2048 : 1024;
   const norSize = tier >= 2 ? 1024 : 512;
 
-  const bank = useMemo(() => buildWaterBank(bankRes), [bankRes]);
-  const material = useMemo(() => bindWater(createWaterMaterial({ size: SIZE, mode: waterMode }), bank), [bank, waterMode]);
+  // Water bank is prebuilt asynchronously during load (1024); switching to Ultra (2048) builds
+  // asynchronously in yielding chunks while keeping the 1024 map bound until ready.
+  const [bank, setBank] = useState(() => getCachedWaterBank(bankRes) ?? getCachedWaterBank(1024) ?? buildWaterBank(1024));
+  useEffect(() => {
+    const hit = getCachedWaterBank(bankRes);
+    if (hit) { setBank(hit); return; }
+    let alive = true;
+    buildWaterBankAsync(bankRes).then(tex => { if (alive) setBank(tex); });
+    return () => { alive = false; };
+  }, [bankRes]);
+  const material = useMemo(() => bindWater(createWaterMaterial({ size: SIZE, mode: waterMode }), bank), [waterMode]); // eslint-disable-line react-hooks/exhaustive-deps
+  useLayoutEffect(() => { bindWater(material, bank); }, [material, bank]);
   const geometry = useMemo(() => new THREE.PlaneGeometry(SIZE, SIZE, 1, 1).rotateX(-Math.PI / 2), []);
   const meshRef = useRef();
   const mirrorCam = useMemo(() => {

@@ -21,6 +21,7 @@ Reply to Mohamed in Egyptian Arabic.
   - `store/play/`: the Google Play versions (for reference).
 - All game audio, including the German and French voices, is bundled in the app (works offline). The web build
   is about 250 MB; that is fine for the App Store.
+- Includes the INP/CLS speed work (self-hosted fonts) and recorded voices only — a notice shows if voices can't play.
 
 ## Rules
 - Never type Mohamed's Apple ID password or a 2FA code, and never accept agreements for him. When Xcode or App Store

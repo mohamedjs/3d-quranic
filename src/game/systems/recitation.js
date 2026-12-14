@@ -21,6 +21,8 @@ const PAUSE = '<svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg>';
 export function playRecitation({ from, to, words: part, meaning: note }, { reciter, lang, meaning, S }) {
   const R = document.getElementById('quran'), $ = s => R.querySelector(s);
   const text = $('.q-text'), msg = $('.q-msg'), toggle = $('.q-toggle');
+  const progBar = $('.q-progress i'), timeEl = $('.q-time');
+  let lastPlaying = null, lastTimeStr = '', lastPct = -1;
   R.hidden = false; R.dir = lang === 'ar' ? 'rtl' : 'ltr';
   requestAnimationFrame(() => R.classList.add('show'));
   msg.hidden = true; text.textContent = S.loading; text.classList.add('loading');
@@ -137,8 +139,9 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       raf = requestAnimationFrame(tick);
       const v = verses[i]; if (!v) return;
       const t = audio.currentTime * 1000, dur = audio.duration;
-      text.classList.toggle('playing', !audio.paused);
-      if (clip?.timed && !clip.over && !audio.paused && t >= clip.to) {   // end of the chosen words
+      const playing = !audio.paused;
+      if (playing !== lastPlaying) { lastPlaying = playing; text.classList.toggle('playing', playing); }
+      if (clip?.timed && !clip.over && playing && t >= clip.to) {   // end of the chosen words
         clip.over = true; audio.pause(); audio.onended?.();
       }
       if (v.timing.length) {
@@ -148,8 +151,10 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       }
       const f = clip?.timed ? Math.min(1, Math.max(0, (t - clip.from) / (clip.to - clip.from)))
         : isFinite(dur) && dur > 0 ? audio.currentTime / dur : 0;
-      $('.q-progress i').style.width = `${((i + f) / verses.length) * 100}%`;
-      $('.q-time').textContent = `${fmt(audio.currentTime)} / ${fmt(dur)}`;
+      const pct = Math.round(((i + f) / verses.length) * 500) / 5;   // 0.2% resolution avoids 60 Hz micro-layouts
+      if (pct !== lastPct) { lastPct = pct; progBar.style.width = `${pct}%`; }
+      const ts = `${fmt(audio.currentTime)} / ${fmt(dur)}`;
+      if (ts !== lastTimeStr) { lastTimeStr = ts; timeEl.textContent = ts; }
     }
 
     load();

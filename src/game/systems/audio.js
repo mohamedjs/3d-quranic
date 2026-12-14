@@ -141,10 +141,14 @@ export const Voice = {
     return mine.find(v => /google|natural|premium|online/i.test(v.name)) || mine[0] || null;
   },
   pick(lang) { return this.system(lang) || (PIPER_VOICE[lang] && piperState !== 'failed') ; },
-  // Start fetching the neural voice only when idle and after any active interaction cooldown,
-  // so importing Piper + ONNX Runtime WASM never contends with taps.
-  async prepare(lang) {
+  // Warm the recorded-voices manifest when idle. Piper neural TTS (~63 MB ONNX model whose
+  // _OrtCreateSession stalls the main thread for ~4.6 s on phones) is only loaded lazily on
+  // demand inside speak() if a line has no pre-recorded MP3 and no system voice — never eagerly,
+  // since all Arabic story lines ship pre-recorded in public/audio/manifest.json.
+  prepare() {
     this.warmManifest();
+  },
+  async loadPiper(lang) {
     if (!PIPER_VOICE[lang] || this.system(lang) || piperState !== 'idle') return;
     if (typeof navigator !== 'undefined' && navigator.onLine === false) return;   // offline: text only, try again next start
     piperState = 'loading';
@@ -228,6 +232,7 @@ export const Voice = {
         speechSynthesis.speak(u);
       });
     }
+    if (PIPER_VOICE[lang] && piperState === 'idle') { this.loadPiper(lang); return false; }
     if (piperState !== 'ready' || !PIPER_VOICE[lang]) return false;   // still downloading: text only
     // synthesise sentence by sentence; the next one renders while the current one plays
     // (never ++token here: that used to cancel whichever line was current by then)

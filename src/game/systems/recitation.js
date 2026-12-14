@@ -101,7 +101,7 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       if (b < v.words.length - 1) text.append(' …');
       else { const end = document.createElement('span'); end.className = 'ayah-end'; end.textContent = v.end; text.append(' ', end); }
       text.classList.toggle('whole', !v.timing.length);
-      text.classList.remove('enter'); void text.offsetWidth; text.classList.add('enter');
+      text.classList.remove('enter'); requestAnimationFrame(() => text.classList.add('enter'));
       $('.q-vno').textContent = clip ? `${S.partOf} ${v.verse}` : `${S.verse} ${v.verse} · ${k + 1} ${S.of} ${verses.length}`;
       [...$('.q-dots').children].forEach((d, n) => { d.className = n < k ? 'done' : n === k ? 'on' : ''; });
       const m = $('.q-meaning'), src = $('.q-src');

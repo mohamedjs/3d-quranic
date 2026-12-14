@@ -47,7 +47,7 @@ export class Story {
     $('.name small').textContent = this.t(w.role); $('.name b').textContent = this.t(w.name);
     box().dataset.speaker = id === 'player' ? 'player' : 'npc'; box().dataset.who = id;
     $('.name .portrait').innerHTML = portrait(id, w);
-    tag.classList.remove('swap'); void tag.offsetWidth; tag.classList.add('swap');
+    tag.classList.remove('swap'); requestAnimationFrame(() => tag.classList.add('swap'));
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
@@ -62,7 +62,7 @@ export class Story {
     if (!html) { el.classList.remove('show'); el.dataset.name = ''; return; }   // no painting/SVG for this scene (yet)
     el.dataset.name = name; el.hidden = false;
     el.innerHTML = html;
-    el.classList.remove('show'); void el.offsetWidth; el.classList.add('show');
+    el.classList.remove('show'); requestAnimationFrame(() => el.classList.add('show'));
   }
 
   // Types a line out; first tap finishes it, second tap continues.

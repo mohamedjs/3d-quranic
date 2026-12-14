@@ -223,7 +223,9 @@ export class UI {
     const o = $('objective'), key = `${lines[0]}|${lines[1] ?? ''}`;
     if (o.dataset.key === key) return;                        // unchanged: no pulse
     o.dataset.key = key; o.querySelector('b').textContent = lines[0]; o.querySelector('small').textContent = lines[1] ?? '';
-    o.classList.remove('pulse'); void o.offsetWidth; o.classList.add('pulse');
+    this._objBottom = 0;                                      // invalidate cached objective height
+    o.classList.remove('pulse');
+    requestAnimationFrame(() => o.classList.add('pulse'));    // re-trigger animation without forced reflow
   }
   setPoints() { $('points').querySelector('b').textContent = this.save.points; $('points').title = this.S.points; }
   talk(show) { $('talk').hidden = !show; }
@@ -235,7 +237,7 @@ export class UI {
   }
   // ---- coin pickups: a coin flies in an arc to the points pill, "+1" floats up ----------------
   fxHost() { return (this._fx ??= document.body.appendChild(Object.assign(document.createElement('div'), { id: 'fx' }))); }
-  bumpPoints() { const p = $('points'); p.classList.remove('bump'); void p.offsetWidth; p.classList.add('bump'); }
+  bumpPoints() { const p = $('points'); p.classList.remove('bump'); requestAnimationFrame(() => p.classList.add('bump')); }
   coinFly(sx, sy, big = false) {
     const host = this.fxHost(), el = (this._pool ??= []).pop() ?? document.createElement('i');
     el.className = big ? 'fly big' : 'fly'; host.append(el);
@@ -261,19 +263,24 @@ export class UI {
   }
   banner(small, big) {
     const b = $('banner'); b.querySelector('small').textContent = small; b.querySelector('b').textContent = big;
-    b.classList.remove('show'); void b.offsetWidth; b.classList.add('show');
+    b.classList.remove('show'); requestAnimationFrame(() => b.classList.add('show'));
     clearTimeout(this.bannerTimer); this.bannerTimer = setTimeout(() => b.classList.remove('show'), 3800);
   }
   bubble(text, screen) {
     const b = $('bubble');
     if (!text || !screen) { b.hidden = true; return; }
+    const changed = b.hidden || b.textContent !== text;
     if (b.textContent !== text) b.textContent = text;
     b.hidden = false;
-    // keep the whole bubble on screen (phones): slide it in and point the tail at the speaker
-    const half = Math.min(b.offsetWidth, innerWidth - 16) / 2 + 8, x = Math.min(Math.max(screen.x, half), innerWidth - half);
-    screen = { x: screen.x, y: Math.max(screen.y, $('objective').getBoundingClientRect().bottom + 10 + b.offsetHeight) };   // never under the objective chip
+    // Measure bubble and objective bounds only when text changes (avoids forced reflow every frame)
+    if (changed || !this._bubW) {
+      this._bubW = b.offsetWidth; this._bubH = b.offsetHeight;
+      this._objBottom = $('objective').getBoundingClientRect().bottom;
+    }
+    const half = Math.min(this._bubW, innerWidth - 16) / 2 + 8, x = Math.min(Math.max(screen.x, half), innerWidth - half);
+    const y = Math.max(screen.y, (this._objBottom || 72) + 10 + this._bubH);
     b.style.setProperty('--ax', `${Math.max(-half + 22, Math.min(half - 22, screen.x - x)).toFixed(0)}px`);
-    b.style.transform = `translate(${x}px, ${screen.y}px) translate(-50%, -100%)`;
+    b.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, -100%)`;
   }
   letterbox(on) { document.body.classList.toggle('cinema', on); }
   deep(on) { document.body.classList.toggle('deep', on); }

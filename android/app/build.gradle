@@ -10,10 +10,10 @@ android {
     namespace = "com.mohamedjs.rehla"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.mohamedjs.rehla"
+        applicationId "com.atharstudio.rehla"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 4          // +1 for every upload to Google Play
+        versionCode 1          // +1 for every upload to Google Play
         versionName "2.2.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {

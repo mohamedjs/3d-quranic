@@ -2,6 +2,6 @@
 <resources>
     <string name="app_name">رحلة مع القرآن</string>
     <string name="title_activity_main">رحلة مع القرآن</string>
-    <string name="package_name">com.mohamedjs.rehla</string>
-    <string name="custom_url_scheme">com.mohamedjs.rehla</string>
+    <string name="package_name">com.atharstudio.rehla</string>
+    <string name="custom_url_scheme">com.atharstudio.rehla</string>
 </resources>

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E3442"/>
+      <stop offset="30%" stop-color="#195261"/>
+      <stop offset="53%" stop-color="#DE8E44"/>
+      <stop offset="68%" stop-color="#F8CE74"/>
+      <stop offset="100%" stop-color="#A64D21"/>
+    </linearGradient>
+    <radialGradient id="sunGlowA" cx="50%" cy="51%" r="42%">
+      <stop offset="0%" stop-color="#FFF7CE" stop-opacity="0.96"/>
+      <stop offset="38%" stop-color="#F9CC6C" stop-opacity="0.54"/>
+      <stop offset="76%" stop-color="#E38E3D" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E38E3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duneFarA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0944B"/>
+      <stop offset="100%" stop-color="#AA5624"/>
+    </linearGradient>
+    <linearGradient id="duneMidA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C46B31"/>
+      <stop offset="100%" stop-color="#8A3D18"/>
+    </linearGradient>
+    <linearGradient id="duneFrontA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A451C"/>
+      <stop offset="100%" stop-color="#6B2A0F"/>
+    </linearGradient>
+    <linearGradient id="domeA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E0"/>
+      <stop offset="52%" stop-color="#F7CF79"/>
+      <stop offset="100%" stop-color="#D48932"/>
+    </linearGradient>
+    <linearGradient id="wallA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAE2B2"/>
+      <stop offset="100%" stop-color="#CC7D34"/>
+    </linearGradient>
+    <linearGradient id="pathA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8D2"/>
+      <stop offset="55%" stop-color="#FBD577"/>
+      <stop offset="100%" stop-color="#F0AE3E"/>
+    </linearGradient>
+    <linearGradient id="pageLeftA" x1="0" y1="0" x2="1" y2="0.18">
+      <stop offset="0%" stop-color="#FFFBF0"/>
+      <stop offset="72%" stop-color="#F9E9C6"/>
+      <stop offset="100%" stop-color="#DFB873"/>
+    </linearGradient>
+    <linearGradient id="pageRightA" x1="1" y1="0" x2="0" y2="0.18">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="72%" stop-color="#FAECC9"/>
+      <stop offset="100%" stop-color="#E3BC78"/>
+    </linearGradient>
+    <linearGradient id="coverA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECA83E"/>
+      <stop offset="100%" stop-color="#9A5114"/>
+    </linearGradient>
+    <linearGradient id="crescentA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9D6"/>
+      <stop offset="58%" stop-color="#FAD06B"/>
+      <stop offset="100%" stop-color="#DD952A"/>
+    </linearGradient>
+    <filter id="softShadowA" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#281005" flood-opacity="0.38"/>
+    </filter>
+    <mask id="crescentMaskA">
+      <rect width="1024" height="1024" fill="black"/>
+      <circle cx="494" cy="234" r="78" fill="white"/>
+      <circle cx="530" cy="214" r="63" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Full-bleed opaque warm desert-dusk background -->
+  <rect width="1024" height="1024" fill="url(#skyA)"/>
+  <circle cx="512" cy="520" r="420" fill="url(#sunGlowA)"/>
+
+  <!-- Subtle glowing light arcs behind the village -->
+  <circle cx="512" cy="510" r="235" fill="none" stroke="#FFF4CC" stroke-width="2.5" opacity="0.18"/>
+  <circle cx="512" cy="510" r="325" fill="none" stroke="#FFF4CC" stroke-width="1.5" opacity="0.11"/>
+
+  <!-- Luminous crescent & 4-point star (cleanly separated above dome) -->
+  <rect x="395" y="138" width="210" height="210" fill="url(#crescentA)" mask="url(#crescentMaskA)"/>
+  <path d="M578 184 L586 207 L609 215 L586 223 L578 246 L570 223 L547 215 L570 207 Z" fill="#FFF9DC"/>
+  <circle cx="408" cy="282" r="7" fill="#FFF4C8" opacity="0.72"/>
+  <circle cx="628" cy="272" r="6" fill="#FFF4C8" opacity="0.65"/>
+
+  <!-- Distant warm desert dunes (full bleed) -->
+  <path d="M0 554 Q230 486 512 520 Q794 486 1024 554 L1024 1024 L0 1024 Z" fill="url(#duneFarA)"/>
+
+  <!-- Sunlit oasis village silhouette (centered & chunky for 48px readability) -->
+  <g filter="url(#softShadowA)">
+    <!-- Left village mud-brick house -->
+    <rect x="348" y="482" width="82" height="62" rx="10" fill="url(#wallA)"/>
+    <path d="M366 482 Q389 448 412 482 Z" fill="url(#domeA)"/>
+    <path d="M377 544 L377 516 Q389 504 401 516 L401 544 Z" fill="#6F3618"/>
+
+    <!-- Right village mud-brick house -->
+    <rect x="594" y="482" width="82" height="62" rx="10" fill="url(#wallA)"/>
+    <path d="M612 482 Q635 448 658 482 Z" fill="url(#domeA)"/>
+    <path d="M623 544 L623 516 Q635 504 647 516 L647 544 Z" fill="#6F3618"/>
+
+    <!-- Twin oasis palms (warm green silhouettes framing the village) -->
+    <g fill="#447028">
+      <path d="M312 544 Q320 492 310 448 L322 448 Q334 492 326 544 Z" fill="#76421D"/>
+      <path d="M316 450 Q280 430 262 456 Q292 450 316 460 Z"/>
+      <path d="M316 450 Q288 410 268 422 Q298 430 318 452 Z"/>
+      <path d="M316 450 Q332 408 358 422 Q336 432 320 454 Z"/>
+      <path d="M316 450 Q348 432 364 456 Q338 450 318 460 Z"/>
+
+      <path d="M712 544 Q704 492 714 448 L702 448 Q690 492 698 544 Z" fill="#76421D"/>
+      <path d="M708 450 Q744 430 762 456 Q732 450 708 460 Z"/>
+      <path d="M708 450 Q736 410 756 422 Q726 430 706 452 Z"/>
+      <path d="M708 450 Q692 408 666 422 Q688 432 704 454 Z"/>
+      <path d="M708 450 Q676 432 660 456 Q686 450 706 460 Z"/>
+    </g>
+
+    <!-- Central Village Mosque Dome -->
+    <rect x="432" y="466" width="160" height="80" rx="14" fill="url(#wallA)"/>
+    <path d="M440 468 C440 388 478 366 512 350 C546 366 584 388 584 468 Z" fill="url(#domeA)"/>
+    <rect x="428" y="460" width="168" height="16" rx="8" fill="#FFF5D4"/>
+    <!-- Dome finial (clean gap below crescent) -->
+    <line x1="512" y1="352" x2="512" y2="332" stroke="#FFF5D0" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="512" cy="330" r="8" fill="#FFF5D0"/>
+    <!-- Warm lit arched mosque doorway -->
+    <path d="M484 546 L484 504 Q512 478 540 504 L540 546 Z" fill="#164351"/>
+    <path d="M494 546 L494 510 Q512 490 530 510 L530 546 Z" fill="#FDE5A2" opacity="0.82"/>
+  </g>
+
+  <!-- Midground desert slope -->
+  <path d="M0 546 Q260 520 512 544 Q764 520 1024 546 L1024 1024 L0 1024 Z" fill="url(#duneMidA)"/>
+
+  <!-- Subtle foreground rolling sand dune wave (adds warm depth below book) -->
+  <path d="M0 780 Q280 715 540 765 Q800 812 1024 745 L1024 1024 L0 1024 Z" fill="url(#duneFrontA)"/>
+
+  <!-- Graceful winding S-curve sunlit journey path from the open Quran to the village doorway -->
+  <path d="M495 544 L529 544 C534 562 562 574 558 598 C554 622 522 630 544 662 L462 662 C474 626 522 612 518 592 C514 574 494 562 495 544 Z" fill="url(#pathA)"/>
+  <path d="M506 544 L518 544 C522 564 542 576 538 598 C534 618 504 630 512 658 L488 658 C496 628 528 614 526 594 C524 576 506 564 506 544 Z" fill="#FFFCE8" opacity="0.72"/>
+
+  <!-- Sculptural Open Quran (tucked comfortably inside 80% safe circle) -->
+  <g filter="url(#softShadowA)">
+    <!-- Outer gold book cover -->
+    <path d="M236 634 Q368 606 512 666 Q656 606 788 634 L776 774 Q648 738 512 802 Q376 738 248 774 Z" fill="url(#coverA)"/>
+    <!-- Stacked page edges -->
+    <path d="M250 620 Q374 590 512 654 Q650 590 774 620 L764 754 Q642 718 512 782 Q382 718 260 754 Z" fill="#E9C786"/>
+    <!-- Left open ivory page -->
+    <path d="M262 606 Q380 574 512 642 L512 768 Q386 704 272 738 Z" fill="url(#pageLeftA)"/>
+    <!-- Right open ivory page -->
+    <path d="M762 606 Q644 574 512 642 L512 768 Q638 704 752 738 Z" fill="url(#pageRightA)"/>
+    <!-- Center spine highlight -->
+    <path d="M512 642 L512 772" stroke="#C58835" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+    <!-- Clean minimal page script strokes -->
+    <path d="M312 650 Q392 634 470 670" fill="none" stroke="#CFA15A" stroke-width="8" stroke-linecap="round" opacity="0.44"/>
+    <path d="M316 688 Q394 672 468 706" fill="none" stroke="#CFA15A" stroke-width="8" stroke-linecap="round" opacity="0.34"/>
+    <path d="M712 650 Q632 634 554 670" fill="none" stroke="#CFA15A" stroke-width="8" stroke-linecap="round" opacity="0.44"/>
+    <path d="M708 688 Q630 672 556 706" fill="none" stroke="#CFA15A" stroke-width="8" stroke-linecap="round" opacity="0.34"/>
+  </g>
+</svg>

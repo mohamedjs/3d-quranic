@@ -1,0 +1,152 @@
+# iPhone app: build and upload «رحلة مع القرآن» from the Mac
+
+Read this whole file first. You are the AI assistant on Mohamed's Mac. Your job: build the iOS app from this
+branch, run it on his iPhone, upload it to App Store Connect, fill in the App Store listing and send it for review.
+Reply to Mohamed in Egyptian Arabic.
+
+## What is already done (on the `ios` branch)
+- Capacitor 8 iOS project in `ios/App` (Swift Package Manager, no CocoaPods).
+- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **2.2.1**, build **1**.
+  iPhone only (`TARGETED_DEVICE_FAMILY = 1`), iOS 15+.
+- Display name «رحلة مع القرآن». `ITSAppUsesNonExemptEncryption = NO` is already in `Info.plist`.
+- New logo (option A: open Quran, path to a village, crescent): app icon
+  `ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png` (1024×1024, no transparency) and a new
+  splash (logo on cream `#f3e2c4`). Web icons in `public/icons/` are the same logo.
+- Telemetry sends `platform: 'ios-app'` on the iPhone (`src/telemetry.js`). The database migration
+  `supabase/migrations/20261214120000_play_events_ios_platform.sql` allows that value. Claude on Linux applies it to
+  the live database; you don't need to.
+- Store images in `store/`:
+  - `store/ios/01…06-1290x2796.png`: iPhone 6.9" screenshots (1290×2796), Arabic captions.
+  - `store/logo/`: `icon-1024-ios.png`, `logo.svg`, `logo-1024.png`, `logo-wordmark.png`.
+  - `store/play/`: the Google Play versions (for reference).
+- All game audio, including the German and French voices, is bundled in the app (works offline). The web build
+  is about 250 MB; that is fine for the App Store.
+
+## Rules
+- Never type Mohamed's Apple ID password or a 2FA code, and never accept agreements for him. When Xcode or App Store
+  Connect asks for a sign-in, a code, or agreement acceptance, stop and ask him to do it.
+- Don't change the bundle ID, the version, or the game code unless a build error forces you. If you must change code,
+  commit it on this `ios` branch with a clear message and push.
+- No music is ever added to anything.
+
+## 0. Check before you start (ask Mohamed if any is missing)
+1. The Apple Developer Program is **active** (he got the "Welcome to the Apple Developer Program" email). As of
+   2026-12-14 the enrollment was paid and pending.
+2. Xcode is installed (latest from the Mac App Store), opened once, and his Apple ID is added in
+   Xcode → Settings → Accounts.
+3. In App Store Connect → Business (Agreements), the **Free Apps** agreement is active. He accepts it himself.
+4. Node 20+ (`node -v`). If missing: `brew install node`.
+
+## 1. Get the code and build
+```bash
+git clone https://github.com/mohamedjs/3d-quranic.git   # or: cd into the existing clone and git fetch
+cd 3d-quranic
+git checkout ios && git pull
+npm ci
+npm run build
+npx cap sync ios
+npx cap open ios
+```
+`npx cap sync ios` copies `dist/` into `ios/App/App/public`. Run it again after every `npm run build`.
+
+## 2. Xcode settings (target **App**)
+- **Signing & Capabilities:** tick *Automatically manage signing*, Team = Mohamed's team (his name, Individual).
+  Bundle Identifier must stay `com.atharstudio.rehla`. If Xcode says the ID is taken by another team, stop and tell him.
+- **General:** Display Name «رحلة مع القرآن», Version `2.2.1`, Build `1`, iPhone only, iOS 15.0.
+  Device orientation: Portrait only, unless the game shows a problem (it is designed as a phone portrait game).
+- Check `AppIcon` in Assets shows the new logo (open Quran + village + crescent, warm sunset colours).
+
+## 3. Test on his iPhone (do not skip)
+Plug in the iPhone, trust the Mac, enable Developer Mode on the phone if asked (Settings → Privacy & Security →
+Developer Mode, the phone restarts). Select the iPhone as the run destination and press Run.
+Check, and tell Mohamed what you saw:
+1. The splash shows the new logo, then the game loads.
+2. Sound and voices play after the first tap (iOS blocks audio before a tap; that is expected).
+3. Play one full story (for example «أصحاب الفيل»): dialogue, the Sheikh's recitation, the quiz.
+4. Switch the language in Settings to English, then German, and hear one line in each.
+5. Turn on Airplane Mode, force-quit, reopen: the game must still start and a story must still play.
+6. Notch / Dynamic Island and the home bar don't cover buttons. Rotating the phone doesn't break the layout.
+If something fails, read the Xcode console, fix it in the web code (`src/`), rebuild (`npm run build && npx cap sync ios`),
+and test again.
+
+## 4. Upload the build
+1. Run destination: **Any iOS Device (arm64)**.
+2. Product → **Archive**. When it finishes, the Organizer opens.
+3. **Distribute App → App Store Connect → Upload**, keep the defaults (automatic signing, upload symbols).
+4. Wait for the email "The following build has completed processing" (5–30 min).
+If the upload says the app record doesn't exist, do step 5 first, then upload again.
+
+## 5. App Store Connect (https://appstoreconnect.apple.com), with Mohamed signed in
+**New App** (Apps → +):
+- Platform iOS. Name `رحلة مع القرآن` (if taken: `رحلة مع القرآن - قصص للأطفال`).
+- Primary language **Arabic**. Bundle ID `com.atharstudio.rehla` (pick it from the list; if missing, create it at
+  developer.apple.com → Identifiers, or upload the build once, which registers it). SKU `rehla-ios`. Full Access.
+
+**App Information**
+- Subtitle: `قصص القرآن للأطفال في قرية ثلاثية الأبعاد`
+- Category: Primary **Education**, Secondary **Games** (Educational). Do **not** pick the *Kids* category: the
+  app sends anonymous usage statistics, and the Kids category forbids that.
+- Content rights: the app contains no third-party content that needs rights (the recitation audio is licensed for
+  the game; ask Mohamed if Apple asks for proof).
+- Age rating questionnaire: everything **None / No**, except "Cartoon or Fantasy Violence": **Infrequent/Mild**
+  (stories mention battles and the army of the elephant, nothing is shown in a gory way). Result should be 4+ or 9+.
+  "Made for Kids": No.
+
+**Pricing and Availability:** Free, all countries.
+
+**App Privacy** (Privacy Policy URL `https://mohamedjs.github.io/3d-quranic/privacy.html`):
+"Do you or your third-party partners collect data?" **Yes**. Data types, all **not linked to the user** and **not
+used for tracking**, purpose **Analytics** only:
+- Location → Coarse Location
+- Usage Data → Product Interaction
+- Diagnostics → Crash Data, Other Diagnostic Data
+- Identifiers → Device ID
+This matches the Google Play data safety form.
+
+**Version 2.2.1 page**
+- Screenshots: upload `store/ios/01-1290x2796.png` … `06-1290x2796.png` in that order to the **6.9" iPhone** slot.
+- Promotional text: `قصص الأنبياء والصحابة بصوت الجدة وأهل القرية، والآيات بصوت القارئ، بخمس لغات.`
+- Description (Arabic):
+```
+رحلة مع القرآن… لعبة ثلاثية الأبعاد هادئة يتعرّف فيها أطفالنا على قصص القرآن الكريم بأسلوب قريب من قلوبهم.
+
+🌾 قرية ريفية يتجوّل فيها طفلك
+يمشي الطفل بين الحقول والنخيل والبيوت الطينية، ويقابل الجدة والجد وأهل القرية. يسألهم، فيحكون له القصة خطوة بخطوة، ثم يستمع إلى الآيات الكريمة بصوت القارئ.
+
+📚 قصص مختارة
+• قصص القرآن: أصحاب الفيل، وقصص من أسباب نزول الآيات
+• قصص الأنبياء: نوح، إبراهيم، موسى، يوسف، عيسى، ومحمد ﷺ
+• قصص الصحابة: أبو بكر، عمر، عثمان، وعلي رضي الله عنهم
+
+⭐ لماذا ستعجبكم؟
+• يتحرّك الطفل ويسأل ويختار بنفسه، فيتعلّم وهو يلعب
+• لكل شخصية صوتها المسجّل
+• أسئلة بعد كل قصة، وعملات تفتح قصصًا جديدة
+• خمس لغات بالأصوات: العربية والإنجليزية والروسية والألمانية والفرنسية
+• تعمل بدون إنترنت بعد التثبيت
+• بدون إعلانات وبدون مشتريات
+```
+- Keywords: `قرآن,قصص,أطفال,أنبياء,صحابة,إسلامي,تعليمي,Quran,stories,kids,Islamic,prophets`
+- Support URL and Marketing URL: `https://3d-quranic.pages.dev`
+- Copyright: `2026 Mohamed Mahmoud`
+- Build: pick build 1 (2.2.1) once it has processed. Export compliance is already answered (no encryption).
+- App Review Information: no sign-in needed. Contact: Mohamed's name, email and phone (he types them).
+  Notes:
+  `Offline 3D educational game for children: Quran stories told by village characters, then the verses are recited. No accounts, no ads, no purchases. Anonymous usage statistics only (no personal data).`
+
+## 6. TestFlight, then review
+1. TestFlight → Internal Testing → add Mohamed → install with the TestFlight app on his iPhone and play one story.
+2. If all good: on the version page press **Add for Review → Submit**.
+3. Review usually takes 1–3 days. Tell Mohamed the status.
+
+## 7. If Apple rejects
+Read the guideline number in the Resolution Center. Fix only that, rebuild with **Build 2** (same version 2.2.1),
+upload, reply in the Resolution Center, resubmit. Likely ones:
+- 4.2 (minimum functionality / "just a website"): reply that the game is fully offline, bundled 3D scenes, audio
+  and quizzes, not a web wrapper of a site.
+- 2.1 (crash or missing audio): test on a real device again, attach a short screen recording.
+- 5.1.1 (privacy): make sure the App Privacy answers above match.
+
+## When you finish
+Write a short report for Mohamed in Egyptian Arabic: what was uploaded, the TestFlight result, the review status,
+and anything you changed (with commit hashes). Push any code changes to the `ios` branch.

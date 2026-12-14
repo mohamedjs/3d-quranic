@@ -27,7 +27,7 @@ button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; }
 .ic { width: 1em; height: 1em; fill: currentColor; flex: none; display: block; }
 
 /* shared glass surface */
-.glass, #objective, #points, #talk, #toast, #dialogue .box, .choices button, #panel .sheet, #reward .card {
+.glass, #objective, #points, #talk, #toast, #voice-notice, #dialogue .box, .choices button, #panel .sheet, #reward .card {
   background: var(--glass); border: 1px solid var(--line); box-shadow: var(--glow);
 }
 /* gold pill button */
@@ -102,6 +102,9 @@ body.cinema #zoom { display: none; }
 #toast { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 20px); padding: 12px 22px; max-width: 90vw; text-align: center; background: var(--glass-2);
   border-radius: var(--r); z-index: 8; opacity: 0; transition: opacity .3s ease, transform .3s ease; pointer-events: none; font-size: 15px; }
 #toast.show { opacity: 1; transform: translate(-50%, 0); }
+#voice-notice { position: fixed; top: calc(var(--sa-t) + 14px); left: 50%; transform: translate(-50%, -14px); padding: 10px 20px; width: max-content; max-width: min(520px, calc(100vw - 24px)); text-align: center; background: var(--glass-2);
+  border-radius: var(--r); z-index: 15; opacity: 0; transition: opacity .3s ease, transform .3s ease; pointer-events: none; font-size: 14px; line-height: 1.45; }
+#voice-notice.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* ---- story illustration + dialogue ------------------------------------------ */
 #scene { position: fixed; left: 50%; top: 9vh; width: min(880px, 92vw); aspect-ratio: 16 / 7; transform: translateX(-50%); z-index: 6; border-radius: 18px; overflow: hidden;

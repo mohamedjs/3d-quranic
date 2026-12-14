@@ -314,6 +314,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
     if (replay) { player.enabled = false; await recite(replay, true); player.enabled = true; }
   }
+  Voice.onUnavailable = () => ui.voiceNotice(S().voiceUnavailable, 5000);
   const prepareVoice = () => { if (save.settings.voice) Voice.prepare(); };
   // Story picker / world-map pin: make any story the target. A done one reopens for a replay; one
   // that isn't open yet becomes the target with its coins laid out, but still opens only with its

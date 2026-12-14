@@ -586,10 +586,12 @@ export class UI {
       f.reciter.innerHTML = rs.map(r => `<option value="${r.id}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
       f.reciter.value = st.reciter;
     }).catch(e => { f.reciter.innerHTML = `<option value="${st.reciter}">${esc(e.message)}</option>`; });
-    f.onchange = () => {
+    f.onchange = e => {
+      const qualityChanged = e?.target?.name === 'quality';
       Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: f.quality.value });
+      if (qualityChanged) st.qualityPicked = true;
       this.save.difficulty = f.difficulty.value;
-      this.persist(); this.onSettings();
+      this.persist(); this.onSettings({ qualityChanged });
     };
     const ig = f.querySelector('.inst-go');
     if (ig) ig.onclick = async () => { if (!(await installApp()) && /iphone|ipad|ipod|macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 0) this.toast(S.iosHint, 9000); if (!canInstall()) ig.closest('.inst').remove(); };

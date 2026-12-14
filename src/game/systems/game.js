@@ -92,13 +92,13 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   player.place(LOOKOUT.x, LOOKOUT.z, LOOKOUT.facing);   // title screen: on the hill, looking over the village
 
   // ---- UI + story ---------------------------------------------------------------------
-  const ui = new UI({ mapCanvas, data, save, persist, onSettings: applySettings });
+  const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => applySettings({ fromUser: !!opts?.qualityChanged }) });
   ui.prog = prog;
   let lastLang = null;
-  function applySettings({ skipLang = false } = {}) {
+  function applySettings({ skipLang = false, fromUser = false } = {}) {
     if (refs.dialogue) refs.dialogue.autoAdvance = save.settings.auto !== false;
     Voice.enabled = save.settings.voice; Sound.setVolume(save.settings.volume); Sound.setMusic(save.settings.music);
-    useGame.getState().setQualitySetting(save.settings.quality);
+    useGame.getState().setQualitySetting(save.settings.quality, fromUser);
     if (!skipLang && save.settings.lang !== lastLang) { lastLang = save.settings.lang; ui.applyLang(); }
     refreshNpcs(); updateObjective({ sync: false });
     if (mode !== 'title') prepareVoice();
@@ -374,25 +374,32 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   $('dock').onclick = e => { const b = e.target.closest('button'); if (b) panel(b.dataset.open); };
 
   // ---- title ------------------------------------------------------------------------------------
+  let starting = false;
   function begin(newGame, difficulty) {
     // Keep the click handler minimal (<3 ms) so tapping Continue or Difficulty paints immediately;
-    // defer coins reload, settings sync, and voice warm-up to after the next frame.
+    // keep Sound.start() + primeAudio() synchronous inside the user gesture (iOS/Chrome autoplay),
+    // and defer teleport, shadow-map re-bake, HUD mount, coins reload, and voice warm-up until
+    // after the tap's first frame has painted.
+    if (starting || mode !== 'title') return;
+    starting = true;
     if (newGame) { const st = save.settings; save = fresh(); save.settings = st; save.difficulty = DIFFICULTY[difficulty] ? difficulty : 'easy'; ui.save = save; target = null; }
     Sound.start(save.settings); primeAudio();
     $('title').classList.add('gone'); setTimeout(() => { $('title').hidden = true; }, 1200);
-    player.place(...(save.pos ?? [SPAWN.x, SPAWN.z, 0]));
-    player.dist = THREE.MathUtils.clamp(+save.settings.zoom || ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX);
-    rig.shot = null; player.yaw = player.facing + Math.PI; rig.snap(); player.enabled = true; setMode('explore');
-    ui.showHud(true); ui.setPoints();
     requestAnimationFrame(() => setTimeout(() => {
-      if (newGame) persist();
-      coins.load();
-      applySettings({ skipLang: true });
-      window.speechSynthesis?.getVoices();
-      if (player.touch && !save.seenStickHint) { setTimeout(() => ui.toast(S().controlsTouch, 7000), 1500); save.seenStickHint = save.seenHint = true; persist(); }
-      else if (!save.seenHint) { setTimeout(() => ui.toast(S().controls, 6500), 1500); save.seenHint = true; persist(); }
-      prepareVoice();
-      setTimeout(() => narrate([data.narrator?.intro, nextStory()?.enc.narration]), 1400);
+      player.place(...(save.pos ?? [SPAWN.x, SPAWN.z, 0]));
+      player.dist = THREE.MathUtils.clamp(+save.settings.zoom || ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX);
+      rig.shot = null; player.yaw = player.facing + Math.PI; rig.snap(); player.enabled = true; setMode('explore');
+      ui.showHud(true); ui.setPoints();
+      requestAnimationFrame(() => setTimeout(() => {
+        if (newGame) persist();
+        coins.load();
+        applySettings({ skipLang: true });
+        window.speechSynthesis?.getVoices();
+        if (player.touch && !save.seenStickHint) { setTimeout(() => ui.toast(S().controlsTouch, 7000), 1500); save.seenStickHint = save.seenHint = true; persist(); }
+        else if (!save.seenHint) { setTimeout(() => ui.toast(S().controls, 6500), 1500); save.seenHint = true; persist(); }
+        prepareVoice();
+        setTimeout(() => narrate([data.narrator?.intro, nextStory()?.enc.narration]), 1400);
+      }, 0));
     }, 0));
   }
   $('btn-continue').onclick = () => begin(false);

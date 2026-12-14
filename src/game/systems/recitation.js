@@ -26,7 +26,9 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
   R.hidden = false; R.dir = lang === 'ar' ? 'rtl' : 'ltr';
   requestAnimationFrame(() => R.classList.add('show'));
   msg.hidden = true; text.textContent = S.loading; text.classList.add('loading');
-  $('.q-meaning').textContent = ''; $('.q-src').textContent = ''; $('.q-dots').innerHTML = ''; $('.q-progress i').style.width = '0';
+  $('.q-meaning').textContent = ''; $('.q-meaning').classList.remove('ready');
+  $('.q-src').textContent = ''; $('.q-src').classList.remove('ready');
+  $('.q-dots').innerHTML = ''; progBar.style.width = '0';
   for (const k of ['.q-surah', '.q-sub', '.q-vno', '.q-reciter']) $(k).textContent = '';   // nothing left over from the last recitation
   $('.q-time').textContent = '0:00';
   $('.q-retry').textContent = S.retry; $('.q-giveup').textContent = S.skip; $('.q-skip').title = S.skip;
@@ -107,11 +109,15 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       $('.q-vno').textContent = clip ? `${S.partOf} ${v.verse}` : `${S.verse} ${v.verse} · ${k + 1} ${S.of} ${verses.length}`;
       [...$('.q-dots').children].forEach((d, n) => { d.className = n < k ? 'done' : n === k ? 'on' : ''; });
       const m = $('.q-meaning'), src = $('.q-src');
-      m.textContent = ''; src.textContent = '';
+      const setMeaning = (txt, source) => {
+        m.textContent = txt; src.textContent = source;
+        m.classList.toggle('ready', !!txt); src.classList.toggle('ready', !!source);
+      };
+      setMeaning('', '');
       if (!meaning) return;
-      if (clip) { const t = note?.[lang] ?? (lang !== 'ar' ? note?.en : null) ?? note?.ar; if (t) { m.textContent = t; src.textContent = `${S.simple} · ${v.key}`; } lastWord = -1; return; }
-      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr') ? v.translationLocal || v.translation : v.translation; m.textContent = lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : `“${tx}”`; src.textContent = `${S.translation} · ${v.key}`; }
-      else QuranService.getTafsir(v.key).then(t => { if (verses[i] === v) { m.textContent = t.text; src.textContent = `${S.tafsir} · ${v.key}`; } }).catch(() => {});
+      if (clip) { const t = note?.[lang] ?? (lang !== 'ar' ? note?.en : null) ?? note?.ar; if (t) setMeaning(t, `${S.simple} · ${v.key}`); lastWord = -1; return; }
+      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr') ? v.translationLocal || v.translation : v.translation; setMeaning(lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : `“${tx}”`, `${S.translation} · ${v.key}`); }
+      else QuranService.getTafsir(v.key).then(t => { if (verses[i] === v) setMeaning(t.text, `${S.tafsir} · ${v.key}`); }).catch(() => {});
       lastWord = -1;
     }
 

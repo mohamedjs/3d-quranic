@@ -3,7 +3,7 @@
  *   self.__PRECACHE = [{ url, rev, size, core }]   (paths relative to this file)
  *   self.__VERSION  = '<hash of that list>'
  *
- * · precache: the app shell, JS/CSS chunks, story data, UI svgs, all models (+ Draco decoder),
+ * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
  *   illustrations and the recorded voice lines of the first stories; the other stories' voice lines
  *   (`late`) follow in the background once the game is ready (backfill). Files already cached with the same revision are
  *   kept across versions (an update only downloads what changed). Core files must all arrive;
@@ -195,7 +195,8 @@ self.addEventListener('fetch', e => {
       if (shell && (clean === scope.href || /\/(index\.html)?$/.test(clean))) { e.respondWith(fromShell(req, shell)); return; }
     }
     const entry = byUrl.get(clean);
-    if (entry) e.respondWith(fromShell(req, entry));
+    if (entry) { e.respondWith(fromShell(req, entry)); return; }
+    if (/\/fonts\/[^/]+\.woff2$/.test(url.pathname)) { e.respondWith(staleWhileRevalidate(req, FONTS)); return; }
     return;                                                    // anything else same-origin: the network as usual
   }
   if (req.method !== 'GET') return;

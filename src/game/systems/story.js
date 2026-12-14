@@ -65,18 +65,33 @@ export class Story {
     el.classList.remove('show'); requestAnimationFrame(() => el.classList.add('show'));
   }
 
+  // Keeps an invisible copy of the full line in the same grid cell so #dialogue .box starts at
+  // its final height on frame 0 and never grows/shifts line-by-line while typing out characters.
+  setLineText(full, typed) {
+    const el = $('.text');
+    let ghost = el.querySelector('.t-ghost'), live = el.querySelector('.t-live');
+    if (!ghost || !live) {
+      el.textContent = '';
+      ghost = document.createElement('span'); ghost.className = 't-ghost'; ghost.setAttribute('aria-hidden', 'true');
+      live = document.createElement('span'); live.className = 't-live';
+      el.append(ghost, live);
+    }
+    if (ghost.textContent !== full) ghost.textContent = full;
+    live.textContent = typed;
+  }
+
   // Types a line out; first tap finishes it, second tap continues.
   line(text, { wait = true } = {}) {
-    const el = $('.text'), next = $('.next');
+    const next = $('.next');
     this.stopLine?.();  // a hint may still be typing when the next line starts
     this.talk(true);
     const t0 = performance.now(), spoken = Voice.speak(text, this.lang(), this.voiceOf()); this.lastSpoken = spoken;
-    el.textContent = ''; next.hidden = true;
+    this.setLineText(text, ''); next.hidden = true;
     let n = 0, full = false, finished = false, autoTimer = 0;
     return new Promise(resolve => {
-      const timer = setInterval(() => { n += 2; el.textContent = text.slice(0, n); if (n >= text.length) complete(); }, 28);
+      const timer = setInterval(() => { n += 2; this.setLineText(text, text.slice(0, n)); if (n >= text.length) complete(); }, 28);
       this.stopLine = () => { clearInterval(timer); clearTimeout(autoTimer); off(); };
-      const complete = () => { clearInterval(timer); el.textContent = text; full = true; next.hidden = !wait; if (!wait) done(); };
+      const complete = () => { clearInterval(timer); this.setLineText(text, text); full = true; next.hidden = !wait; if (!wait) done(); };
       const done = () => { if (finished) return; finished = true; clearTimeout(autoTimer); off(); resolve(); };
       // Auto-advance: when the voice finishes (or, with no voice, after a comfortable reading
       // time) the dialogue moves on by itself. A tap still skips ahead at any moment.
@@ -132,7 +147,7 @@ export class Story {
     this.scene(step.scene);
     const asking = step.speaker === 'player', prompt = this.t(step);
     if (prompt && !asking) await this.line(prompt, { wait: false });
-    else { this.stopLine?.(); $('.text').textContent = prompt; $('.next').hidden = true; }
+    else { this.stopLine?.(); this.setLineText(prompt, prompt); $('.next').hidden = true; }
     // Auto-advance: after the prompt has been said, the child picks the first option himself,
     // so the conversation flows like a dialogue (quiz questions stay interactive).
     const auto = this.autoAdvance !== false

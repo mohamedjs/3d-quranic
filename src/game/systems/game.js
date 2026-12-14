@@ -417,6 +417,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   rig.shot = titleShot(); rig.snap();
   setMode('title');
   initPWA({ S, toast: (text, ms) => ui.toast(text, ms), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
+  $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
 
   // ---- per frame --------------------------------------------------------------------------------
   const v3 = new THREE.Vector3();

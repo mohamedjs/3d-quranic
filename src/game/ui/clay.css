@@ -19,8 +19,8 @@
   background: var(--c-bg); color: var(--c-ink); border: 0; box-shadow: var(--clay); backdrop-filter: none; -webkit-backdrop-filter: none;
 }
 #panel, #difficulty, #reward { --ink: var(--c-ink); --ink-dim: var(--c-dim); }
-#panel { background: rgba(60, 36, 12, .38); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
-#difficulty { background: rgba(60, 36, 12, .38); }
+#panel { background: rgba(38, 22, 8, .54); }
+#difficulty { background: rgba(38, 22, 8, .54); }
 #reward { background: radial-gradient(circle, rgba(255, 214, 140, .35), rgba(40, 24, 8, .75)); }
 
 /* clay buttons in colour */
@@ -53,7 +53,6 @@
 #dock button[data-open="settings"] { color: var(--c-violet-d); }
 #dock .ic, #zoom .ic { width: .82em; height: .82em; }
 #walk.on { color: #fff; background: var(--c-teal); box-shadow: var(--clay-color); animation: walkpulse 1.4s ease-in-out infinite; }
-@keyframes walkpulse { 50% { box-shadow: var(--clay-color), 0 0 0 8px rgba(61, 180, 167, .22); } }
 
 #talk { border-radius: 999px; color: var(--c-ink); }
 #talk kbd { color: #fff; background: var(--c-teal); box-shadow: var(--clay-color); font-family: Nunito, sans-serif; }
@@ -66,7 +65,7 @@ body.touch #talk kbd { font-size: 0; } body.touch #talk kbd::before { content: n
 #update { font-weight: 800; } #update::before { color: var(--c-teal-d); }
 
 /* joystick: a clay dish and a gold clay knob */
-#stick .base { background: rgba(255, 244, 226, .38); border: 0; box-shadow: inset 5px 6px 12px rgba(120, 76, 26, .3), inset -5px -5px 10px rgba(255, 255, 255, .5), 0 8px 18px -6px rgba(60, 35, 8, .45); }
+#stick .base { background: rgba(255, 244, 226, .48); border: 0; box-shadow: inset 5px 6px 10px rgba(120, 76, 26, .28), inset -4px -4px 8px rgba(255, 255, 255, .48), 0 6px 14px -4px rgba(60, 35, 8, .42); }
 #stick .base::before { background: conic-gradient(from -4deg, rgba(255, 255, 255, .7) 0 8deg, transparent 8deg 90deg, rgba(255, 255, 255, .7) 90deg 98deg, transparent 98deg 180deg, rgba(255, 255, 255, .7) 180deg 188deg, transparent 188deg 270deg, rgba(255, 255, 255, .7) 270deg 278deg, transparent 278deg); }
 #stick .base::after { border-color: rgba(255, 255, 255, .45); }
 #stick .knob { background: var(--c-gold); box-shadow: var(--clay-color); }
@@ -208,11 +207,11 @@ html[dir="rtl"] .settings input[type=checkbox]:checked::before { transform: tran
 .q-bar .q-toggle { background: var(--c-gold) !important; color: #4a2e05; box-shadow: var(--clay-color); }
 
 /* story illustration: a clay frame instead of the thin gold line */
-#scene { border: 0; border-radius: 30px; box-shadow: 0 0 0 7px var(--c-bg), 0 0 0 8px rgba(176, 116, 48, .25), 0 22px 44px -12px rgba(60, 35, 8, .6); }
+#scene { border: 0; border-radius: 30px; box-shadow: 0 0 0 7px var(--c-bg), 0 0 0 8px rgba(176, 116, 48, .25), 0 14px 26px -10px rgba(60, 35, 8, .55); }
 
 /* ---- install popup (src/pwa/pwa.js) + Settings row ------------------------------------------------ */
 #install-pop { position: fixed; z-index: 30; left: 50%; bottom: calc(var(--sa-b) + 20px); width: min(460px, calc(100vw - 24px)); display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px 14px;
-  padding: 18px 18px 18px 18px; border-radius: 30px; background: var(--c-bg); color: var(--c-ink); box-shadow: var(--clay), 0 20px 50px -10px rgba(40, 24, 8, .55);
+  padding: 18px 18px 18px 18px; border-radius: 30px; background: var(--c-bg); color: var(--c-ink); box-shadow: var(--clay), 0 14px 28px -8px rgba(40, 24, 8, .48);
   transform: translate(-50%, 30px) scale(.94); opacity: 0; transition: transform .35s cubic-bezier(.3, 1.5, .5, 1), opacity .25s; font-family: var(--ui); }
 #install-pop.show { transform: translate(-50%, 0) scale(1); opacity: 1; }
 #install-pop .app { width: 64px; height: 64px; border-radius: 18px; box-shadow: var(--clay-color); }

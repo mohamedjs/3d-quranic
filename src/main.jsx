@@ -3,6 +3,9 @@ import './game/ui/style.css';
 import './game/ui/clay.css';
 import './telemetry.js';       // anonymous play statistics (visits, crashes) — background only
 import './pwa/pwa.js';          // listens for beforeinstallprompt from the first moment
+import { initDevPerfObservers } from './perf.js';
+
+initDevPerfObservers();
 
 // Android app (Capacitor): the back button closes an open panel; on the map it sends the app
 // to the background instead of killing it, so progress and the loaded world stay.

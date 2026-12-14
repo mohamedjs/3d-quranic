@@ -212,7 +212,14 @@ export function loadEnvironment() {
   promise ??= Promise.all([
     fetch('./textures/v4/sky/sun.json')
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .catch(e => { console.warn('[env] sun.json unavailable, using fallback:', e?.message || e); return FALLBACK_SUN; }),
+      .catch(e => { console.warn('[env] sun.json unavailable, using fallback:', e?.message || e); return FALLBACK_SUN; })
+      .then(async sun => {
+        const safeSun = sun && Array.isArray(sun.gradient) ? sun : FALLBACK_SUN;
+        // Preload the 1k equirect sky texture alongside backdrop_hills.glb so getSkyPMREM
+        // bakes ONCE on first mount instead of baking procedurally and rebaking 400 ms later.
+        const skyTex1k = await loadSkyTexture(safeSun.hdri, '1k').catch(() => null);
+        return { safeSun, skyTex1k };
+      }),
     gltfLoader().loadAsync('./models/env/backdrop_hills.glb')
       .then(gltf => {
         let geo = null;
@@ -221,9 +228,11 @@ export function loadEnvironment() {
         return geo;
       })
       .catch(e => { console.warn('[env] backdrop_hills.glb unavailable:', e?.message || e); return null; }),
-  ]).then(([sun, backdropGeo]) => {
-    const safeSun = sun && Array.isArray(sun.gradient) ? sun : FALLBACK_SUN;
-    return { sunDir: clampSunDir(safeSun), sun: safeSun, backdropGeo };
-  });
+  ]).then(([{ safeSun, skyTex1k }, backdropGeo]) => ({
+    sunDir: clampSunDir(safeSun),
+    sun: safeSun,
+    skyTex1k,
+    backdropGeo,
+  }));
   return promise;
 }

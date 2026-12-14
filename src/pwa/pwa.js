@@ -105,6 +105,11 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
   });
 
   const register = async () => {
+    if (navigator.onLine === false && navigator.serviceWorker.controller) {
+      pwa.ready = true;
+      addEventListener('online', () => { register(); }, { once: true });
+      return;
+    }
     try {
       await waitUntilCalm(1800, 4000);
       const reg = await navigator.serviceWorker.register(new URL('sw.js', document.baseURI).href, { updateViaCache: 'none' });

@@ -89,6 +89,13 @@ export function registerFoliageMaterial(mat) {
   return mat;
 }
 
+async function canLoadLazyAsset(relUrl) {
+  if (typeof navigator === 'undefined' || navigator.onLine !== false) return true;
+  if (typeof caches === 'undefined') return false;
+  try { return Boolean(await caches.match(new URL(relUrl, document.baseURI).href)); }
+  catch { return false; }
+}
+
 // Lazy-load 1024px (Medium) or 2048px (High/Ultra) foliage albedo + normal maps on demand.
 // Lite/Low never touch 1024/2048 folders so mobile bandwidth & PWA core stay lean.
 export function upgradeFoliageAtlas(texRes = 512, maxAniso = 1) {
@@ -102,21 +109,29 @@ export function upgradeFoliageAtlas(texRes = 512, maxAniso = 1) {
   }
   loadedFoliageRes = texRes;
   const dir = `./textures/env/${texRes}`;
-  texLoader.load(`${dir}/foliage_albedo.webp`, tex => {
-    configureTex(tex, true, maxAniso);
-    const old = foliageAlbedo;
-    foliageAlbedo = tex;
-    for (const m of atlasMaterials) { m.map = tex; m.needsUpdate = true; }
-    if (old && old !== tex) old.dispose();
+  const albedoUrl = `${dir}/foliage_albedo.webp`;
+  const normalUrl = `${dir}/foliage_normal.webp`;
+  canLoadLazyAsset(albedoUrl).then(ok => {
+    if (!ok) return;
+    texLoader.load(albedoUrl, tex => {
+      configureTex(tex, true, maxAniso);
+      const old = foliageAlbedo;
+      foliageAlbedo = tex;
+      for (const m of atlasMaterials) { m.map = tex; m.needsUpdate = true; }
+      if (old && old !== tex) old.dispose();
+    }, undefined, () => {});
   });
-  texLoader.load(`${dir}/foliage_normal.webp`, tex => {
-    configureTex(tex, false, maxAniso);
-    const old = foliageNormal;
-    foliageNormal = tex;
-    for (const m of atlasMaterials) {
-      if (m.isMeshStandardMaterial) { m.normalMap = tex; m.needsUpdate = true; }
-    }
-    if (old && old !== tex) old.dispose();
+  canLoadLazyAsset(normalUrl).then(ok => {
+    if (!ok) return;
+    texLoader.load(normalUrl, tex => {
+      configureTex(tex, false, maxAniso);
+      const old = foliageNormal;
+      foliageNormal = tex;
+      for (const m of atlasMaterials) {
+        if (m.isMeshStandardMaterial) { m.normalMap = tex; m.needsUpdate = true; }
+      }
+      if (old && old !== tex) old.dispose();
+    }, undefined, () => {});
   });
 }
 
@@ -143,8 +158,18 @@ async function loadSet(names) {
   const slice = createTimeSlicer(8);
   let extractChain = Promise.resolve();
   await Promise.all(names.map(async name => {
-    const file = useHiProps && HI_PROP_MODELS.has(name) ? `${name}_hi` : name;
-    const gltf = await loader.loadAsync(`./models/env/${file}.glb`).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
+    const wantHi = useHiProps && HI_PROP_MODELS.has(name);
+    const file = wantHi ? `${name}_hi` : name;
+    let gltf;
+    try {
+      gltf = await loader.loadAsync(`./models/env/${file}.glb`);
+    } catch (e) {
+      if (wantHi) {
+        gltf = await loader.loadAsync(`./models/env/${name}.glb`).catch(e2 => { throw new Error(`models/env/${name}.glb: ${e2.message || e2}`); });
+      } else {
+        throw new Error(`models/env/${file}.glb: ${e.message || e}`);
+      }
+    }
     const job = extractChain.then(async () => {
       await slice();
       out[name] = extract(gltf.scene, name, initShading);

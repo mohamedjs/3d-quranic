@@ -13,14 +13,34 @@ export const queryQuality = (() => {
 })();
 
 // Start from the saved choice (same key as systems/game.js), else Lite.
-const savedSettings = (() => {
+const savedData = (() => {
   try {
-    return JSON.parse(localStorage.getItem('quran-journey-v1'))?.settings ?? null;
+    return JSON.parse(localStorage.getItem('quran-journey-v1')) ?? null;
   } catch { return null; }
 })();
+const savedSettings = savedData?.settings ?? null;
+export const savedInitialPos = Array.isArray(savedData?.pos) && savedData.pos.length >= 2 ? savedData.pos : null;
 const savedQuality = PRESETS[savedSettings?.quality] ? savedSettings.quality : null;
 const startLevel = queryQuality ?? savedQuality ?? 'lite';
 const initialPicked = Boolean(queryQuality || (savedQuality && savedQuality !== 'lite') || savedSettings?.qualityPicked);
+
+export const QUALITY_RELOAD_KEY = 'rehla-quality-reload';
+export const QUALITY_RELOAD_MODE_KEY = 'rehla-quality-reload-mode';
+
+export const qualityReloadState = (() => {
+  try {
+    const active = typeof sessionStorage !== 'undefined' && sessionStorage.getItem(QUALITY_RELOAD_KEY) === '1';
+    const fromTitle = active && sessionStorage.getItem(QUALITY_RELOAD_MODE_KEY) === 'title';
+    return { active, fromTitle };
+  } catch { return { active: false, fromTitle: false }; }
+})();
+
+export function clearQualityReloadFlag() {
+  try {
+    sessionStorage.removeItem(QUALITY_RELOAD_KEY);
+    sessionStorage.removeItem(QUALITY_RELOAD_MODE_KEY);
+  } catch { /* ignore */ }
+}
 
 export const useGame = create(set => ({
   mode: 'loading',             // loading | title | explore | dialogue | quran | panel
@@ -32,11 +52,11 @@ export const useGame = create(set => ({
   warm: false,                 // shaders compiled (in parallel, off the main thread): nothing is drawn before that
   revealed: false,             // loading screen gone (title visible): the plants load after this
   setMode: mode => set({ mode }),
-  setQualitySetting: (s, fromUser = false) => set(st => {
+  // Quality changes never rebuild live — they persist and reload cleanly. Keep quality/detail fixed for this session.
+  setQualitySetting: s => set(st => {
     const level = PRESETS[s] ? s : 'lite';
-    if (queryQuality) return {};
-    if (level === st.qualitySetting) return fromUser && !st.qualityPicked ? { qualityPicked: true } : {};
-    return { qualitySetting: level, quality: level, detail: level, ...(fromUser ? { qualityPicked: true } : {}) };
+    if (queryQuality || level === st.qualitySetting) return {};
+    return { qualitySetting: level };
   }),
 }));
 export const usePreset = () => useGame(s => PRESETS[s.quality]);

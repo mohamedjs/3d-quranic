@@ -106,7 +106,9 @@ export function Water({ clock }) {
 
   useEffect(() => {
     let alive = true;
-    loadWaterNormal(norSize, { anisotropy: norSize >= 1024 ? 4 : 1 }).then(tex => {
+    loadWaterNormal(norSize, { anisotropy: norSize >= 1024 ? 4 : 1 })
+      .catch(err => (norSize > 512 ? loadWaterNormal(512, { anisotropy: 1 }) : Promise.reject(err)))
+      .then(tex => {
       if (!alive) {
         if (wantNorRef.current !== norSize && activeNorRef.current?.tex !== tex) tex.dispose();
         return;

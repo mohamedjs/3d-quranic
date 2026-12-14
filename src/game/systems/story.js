@@ -3,7 +3,7 @@
 // the child's own lines; it defaults to enc.host. The name tag follows the speaker, the
 // speaking character plays its talk clip, and hooks.speaker(id) lets the camera follow.
 // A choice option may carry `reply` (one line or a list, each with an optional speaker).
-// Never gated on speech synthesis — every line waits for a tap, so a missing voice is harmless.
+// Never gated on voice audio — every line waits for a tap (or reading time), so a missing clip is harmless.
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
 import { portrait } from '../ui/ui.js';

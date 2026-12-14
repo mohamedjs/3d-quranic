@@ -64,14 +64,15 @@ export function Terrain({ data, onReady }) {
   useEffect(() => {
     let alive = true;
     const aniso = pbr ? 4 : 1;
-    const jobs = pbr
+    const loadSet = sz => (pbr
       ? Promise.all([
-        loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso }),
-        loadTextureArray(layerUrls(texSize, 'nor'),  { srgb: false, size: texSize, anisotropy: aniso }),
-        loadTextureArray(layerUrls(texSize, 'arm'),  { srgb: false, size: texSize, anisotropy: aniso }),
+        loadTextureArray(layerUrls(sz, 'diff'), { srgb: true, size: sz, anisotropy: aniso }),
+        loadTextureArray(layerUrls(sz, 'nor'),  { srgb: false, size: sz, anisotropy: aniso }),
+        loadTextureArray(layerUrls(sz, 'arm'),  { srgb: false, size: sz, anisotropy: aniso }),
       ]).then(([diff, nor, arm]) => ({ key: texKey, diff, nor, arm }))
-      : loadTextureArray(layerUrls(texSize, 'diff'), { srgb: true, size: texSize, anisotropy: aniso })
-        .then(diff => ({ key: texKey, diff, nor: null, arm: null }));
+      : loadTextureArray(layerUrls(sz, 'diff'), { srgb: true, size: sz, anisotropy: aniso })
+        .then(diff => ({ key: texKey, diff, nor: null, arm: null })));
+    const jobs = loadSet(texSize).catch(err => (texSize > 512 ? loadSet(512) : Promise.reject(err)));
 
     jobs.then(next => {
       if (!alive) {

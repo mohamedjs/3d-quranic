@@ -14,7 +14,7 @@ export async function withRetry(fn, tries = 4) {
   for (let i = 0; ; i++) {
     try { return await fn(); }
     catch (e) {
-      if (i >= tries - 1 || !RETRYABLE.test(String(e?.message ?? e))) throw e;
+      if (i >= tries - 1 || (typeof navigator !== 'undefined' && navigator.onLine === false) || !RETRYABLE.test(String(e?.message ?? e))) throw e;
       await sleep(800 * 2 ** i);
     }
   }

@@ -7,7 +7,7 @@ import { Sound, Voice } from './audio.js';
 import { primeAudio, playRecitation } from './recitation.js';
 import { DEFAULT_RECITER } from './quran.js';
 import { UI, STR, MEDAL, arDigits } from '../ui/ui.js';
-import { useGame } from './store.js';
+import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, qualityReloadState } from './store.js';
 import { refs } from './refs.js';
 import { wind } from '../shaders/wind.js';
 import { ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX } from '../camera/CameraRig.js';
@@ -40,9 +40,12 @@ const $ = id => document.getElementById(id);
 export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   let save = loadSave();
   const persist = () => { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch { /* not fatal */ } };
-  useGame.getState().setQualitySetting(save.settings.quality);   // no-op unless it differs
   const setMode = m => { mode = m; useGame.getState().setMode(m); };
-  let mode = 'title';
+  const resumeExplore = qualityReloadState.active && !qualityReloadState.fromTitle;
+  let mode = resumeExplore ? 'loading' : 'title';
+  let reloadingForQuality = false;
+  const canChangeQuality = () => !refs.activeEncounterId && mode !== 'dialogue' && mode !== 'quran'
+    && $('dialogue').hidden && $('quran').hidden && $('reward').hidden;
 
   // player, camera rig, NPCs and the dialogue runner are mounted by <Player/>, <NPC/> and
   // <DialogueSystem/>; this system drives the flow between them
@@ -89,16 +92,46 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     setTimeout(() => ui.toast(S().gateOpen, 3500), 250);
     ui.floatText(innerWidth / 2, innerHeight * 0.3, S().gateOpen, true);
   }
-  player.place(LOOKOUT.x, LOOKOUT.z, LOOKOUT.facing);   // title screen: on the hill, looking over the village
+  if (resumeExplore) {
+    player.place(...(save.pos ?? [SPAWN.x, SPAWN.z, 0]));
+    player.dist = THREE.MathUtils.clamp(+save.settings.zoom || ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX);
+    rig.shot = null; player.yaw = player.facing + Math.PI; rig.snap();
+    player.enabled = false;
+    setMode('loading');
+  } else {
+    player.place(LOOKOUT.x, LOOKOUT.z, LOOKOUT.facing);   // title screen: on the hill, looking over the village
+  }
 
   // ---- UI + story ---------------------------------------------------------------------
-  const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => applySettings({ fromUser: !!opts?.qualityChanged }) });
+  function triggerQualityReload() {
+    if (reloadingForQuality || !canChangeQuality()) return;
+    reloadingForQuality = true;
+    const fromTitle = mode === 'title';
+    Voice.cancel();
+    auto.stop();
+    if (!fromTitle) {
+      save.pos = [+player.pos.x.toFixed(2), +player.pos.z.toFixed(2), +player.facing.toFixed(2)];
+      rememberZoom();
+    }
+    persist();
+    try {
+      sessionStorage.setItem(QUALITY_RELOAD_KEY, '1');
+      if (fromTitle) sessionStorage.setItem(QUALITY_RELOAD_MODE_KEY, 'title');
+      else sessionStorage.removeItem(QUALITY_RELOAD_MODE_KEY);
+    } catch { /* private mode */ }
+    useGame.setState({ warm: false });
+    ui.showQualityReloadOverlay(save.settings.lang);
+    requestAnimationFrame(() => requestAnimationFrame(() => { location.reload(); }));
+  }
+  const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => {
+    if (opts?.qualityChanged) { triggerQualityReload(); return; }
+    applySettings();
+  } });
   ui.prog = prog;
   let lastLang = null;
-  function applySettings({ skipLang = false, fromUser = false } = {}) {
+  function applySettings({ skipLang = false } = {}) {
     if (refs.dialogue) refs.dialogue.autoAdvance = save.settings.auto !== false;
     Voice.enabled = save.settings.voice; Sound.setVolume(save.settings.volume); Sound.setMusic(save.settings.music);
-    useGame.getState().setQualitySetting(save.settings.quality, fromUser);
     if (!skipLang && save.settings.lang !== lastLang) { lastLang = save.settings.lang; ui.applyLang(); }
     refreshNpcs(); updateObjective({ sync: false });
     if (mode !== 'title') prepareVoice();
@@ -308,7 +341,8 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     let cat = null;
     if (kind === 'stories') await ui.stories(player, npcs, target?.enc.id ?? null, id => { pick = id; }, { prog, category: target ? prog.catOf(target.enc.id) : curCategory(), onCategory: c => { cat = c; } });
     if (kind === 'journal') await ui.journal(v => { replay = v; });
-    if (kind === 'settings') await ui.settings(resetProgress);
+    if (kind === 'settings') await ui.settings(resetProgress, { canChangeQuality: canChangeQuality() });
+    if (reloadingForQuality) return;
     setMode('explore'); player.enabled = true;
     if (pick) chooseStory(pick);
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
@@ -349,7 +383,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (mode === 'explore' && e.code === 'KeyJ') panel('journal');
     else if (mode === 'explore' && e.code === 'KeyK') panel('stories');
     else if (mode === 'explore' && e.code === 'KeyF' && !e.repeat) toggleWalk();
-    else if (mode === 'panel' && e.code === 'Escape') ui.closePanel?.();
+    else if (mode === 'panel' && !reloadingForQuality && e.code === 'Escape') ui.closePanel?.();
   });
   $('talk').onclick = () => nearNpc && startEncounter(nearNpc);
   // HUD zoom buttons: a tap steps, holding keeps zooming (smoothly, via the controller)
@@ -363,7 +397,12 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     b.addEventListener('contextmenu', e => e.preventDefault());
   }
   const rememberZoom = () => { save.settings.zoom = +player.dist.toFixed(2); };
-  addEventListener('pagehide', () => { if (mode !== 'title') { rememberZoom(); persist(); } });
+  addEventListener('pagehide', () => {
+    if (mode !== 'title' && mode !== 'loading' && !reloadingForQuality) {
+      save.pos = [+player.pos.x.toFixed(2), +player.pos.z.toFixed(2), +player.facing.toFixed(2)];
+      rememberZoom(); persist();
+    }
+  });
   $('dock').onclick = e => { const b = e.target.closest('button'); if (b) panel(b.dataset.open); };
 
   // ---- title ------------------------------------------------------------------------------------
@@ -397,7 +436,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   $('btn-continue').onclick = () => begin(false);
   // New Journey: pick the difficulty first (Easy 20 % · Medium 50 % · Hard 90 % of each story's coins)
   $('btn-new').onclick = () => ui.difficultyPicker(d => begin(true, d));
-  $('btn-settings').onclick = () => ui.settings(() => { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } location.reload(); });
+  $('btn-settings').onclick = () => ui.settings(() => { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } location.reload(); }, { canChangeQuality: canChangeQuality() });
   $('btn-continue').hidden = !(save.done.length || save.pos);
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;
@@ -406,10 +445,30 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     const p = player.pos, f = new THREE.Vector3(Math.sin(player.facing), 0, Math.cos(player.facing)), s = new THREE.Vector3(f.z, 0, -f.x);
     return { stiffness: 0.6, pos: p.clone().addScaledVector(f, -4.2).addScaledVector(s, -1.6).add(new THREE.Vector3(0, 1.55, 0)), look: p.clone().addScaledVector(f, 40).add(new THREE.Vector3(0, 5, 0)) };
   };
-  rig.shot = titleShot(); rig.snap();
-  setMode('title');
+  if (!resumeExplore) {
+    rig.shot = titleShot(); rig.snap();
+    setMode('title');
+  }
   initPWA({ S, toast: (text, ms) => ui.toast(text, ms), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
-  $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
+  if (!resumeExplore) $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
+
+  // Resume straight into explore after a quality-change reload (same spot, same story progress, no title flash).
+  function resumeAfterQualityReload() {
+    if (!resumeExplore || starting) return;
+    starting = true;
+    $('title').hidden = true;
+    player.enabled = true;
+    setMode('explore');
+    lastArea = areaAt(player.pos.x, player.pos.z) ?? null;
+    ui.showHud(true);
+    ui.setPoints();
+    ui.minimap(player, npcs, guide.mapRoute, guide.progress);
+    applySettings({ skipLang: true });
+    Sound.start(save.settings);
+    const unlockAudio = () => { Sound.start(save.settings); primeAudio(); };
+    addEventListener('pointerdown', unlockAudio, { once: true, capture: true });
+    addEventListener('keydown', unlockAudio, { once: true, capture: true });
+  }
 
   // ---- per frame --------------------------------------------------------------------------------
   const v3 = new THREE.Vector3();
@@ -478,6 +537,6 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
 
   refs.game = { recite, grant, speaker: id => cine.speaker(id), lang: () => save.settings.lang };
   window.__game = { THREE, player, npcs, camera, cameraRig: rig, startEncounter, chooseStory, panel, guide, coins, autowalk: auto, recite: step => recite(step, true), get target() { return target; }, get state() { return mode; }, save: () => save,
-    progress: prog, setDifficulty, switchCategory, begin, get goal() { return goal; }, balance: o => coins.balance(o), refreshNpcs };
-  return { tick };
+    progress: prog, setDifficulty, switchCategory, begin, get goal() { return goal; }, balance: o => coins.balance(o), refreshNpcs, canChangeQuality };
+  return { tick, resumeAfterQualityReload };
 }

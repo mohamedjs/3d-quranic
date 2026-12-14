@@ -17,6 +17,7 @@
 const PRECACHE = self.__PRECACHE || [];
 const VERSION = self.__VERSION || 'dev';
 const SHELL = 'qj-shell';                 // one cache; keys carry the revision: <url>?__rev=<rev>
+const HI_ASSETS = 'qj-hi-assets';         // runtime cache for lazy High/Ultra textures & _hi.glb props
 const API = 'qj-quran-api', AUDIO = 'qj-quran-audio', FONTS = 'qj-fonts', STAMPS = 'qj-quran-stamps';
 // Quran Foundation terms: Quran text, translations and recitation audio may be kept at most one week.
 // Each stored API reply / mp3 gets a timestamp (kept in STAMPS, since opaque responses can't carry
@@ -96,6 +97,7 @@ self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const cache = await caches.open(SHELL), keep = new Set(PRECACHE.map(keyFor));
     for (const r of await cache.keys()) if (!keep.has(r.url)) await cache.delete(r);   // files of old versions
+    await caches.delete(HI_ASSETS).catch(() => {});
     await pruneQuran().catch(() => {});
     await self.clients.claim();
     for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'SW_ACTIVE', version: VERSION });
@@ -136,6 +138,27 @@ async function fromShell(req, entry) {
   }
   if (req.method === 'HEAD') return new Response(null, { status: res.status, headers: res.headers });
   return ranged(req, res);
+}
+
+const HI_ASSET_RE = /\/(?:models\/env\/[^/]+_hi\.glb|textures\/(?:v4|env)\/(?:1024|2048)\/[^/]+)$/;
+function hiFallbackUrl(clean) {
+  if (/\/models\/env\/[^/]+_hi\.glb$/.test(clean)) return clean.replace(/_hi\.glb$/, '.glb');
+  return clean.replace(/(\/textures\/(?:v4|env)\/)(?:1024|2048)(\/)/, '$1512$2');
+}
+async function fromHiAsset(req, clean) {
+  const cache = await caches.open(HI_ASSETS);
+  const hit = await unredirect(await cache.match(clean));
+  if (hit) return req.method === 'HEAD' ? new Response(null, { status: hit.status, headers: hit.headers }) : hit;
+  try {
+    const net = await unredirect(await fetch(req));
+    if (net.ok) {
+      cache.put(clean, net.clone()).catch(() => {});
+      return net;
+    }
+  } catch { /* offline: fall back to precached base asset below */ }
+  const fb = byUrl.get(hiFallbackUrl(clean));
+  if (fb) return fromShell(req, fb);
+  return Response.error();
 }
 
 async function stamp(url) { (await caches.open(STAMPS)).put(url, new Response(String(Date.now()))); }
@@ -194,6 +217,7 @@ self.addEventListener('fetch', e => {
     }
     const entry = byUrl.get(clean);
     if (entry) { e.respondWith(fromShell(req, entry)); return; }
+    if (clean.startsWith(scope.href) && HI_ASSET_RE.test(url.pathname)) { e.respondWith(fromHiAsset(req, clean)); return; }
     if (/\/fonts\/[^/]+\.woff2$/.test(url.pathname)) { e.respondWith(staleWhileRevalidate(req, FONTS)); return; }
     return;                                                    // anything else same-origin: the network as usual
   }

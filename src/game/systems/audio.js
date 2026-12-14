@@ -1,33 +1,51 @@
 // Ambience is synthesised (wind, water, birds, footsteps) so the game ships no audio files.
 // Character voices use the browser's speech synthesis. Quran recitation NEVER goes
 // through here — it is recorded audio played by recitation.js.
-let ctx, master, amb, water, music, noiseBuf;
+import { waitUntilCalm, yieldToMain } from './yield.js';
+let ctx, master, amb, water, music, noiseBuf, ambStarted = false;
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
 export const Sound = {
   get ready() { return !!ctx; },
   start(settings) {
-    if (ctx) return;
+    if (ctx) { if (ctx.state === 'suspended') ctx.resume().catch(() => {}); return; }
+    // Keep only AudioContext creation + GainNode setup synchronous inside the tap gesture (<1 ms)
+    // so iOS/mobile unlocks audio without adding 50 ms of noise-buffer generation to INP.
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     master = ctx.createGain(); master.gain.value = settings.volume; master.connect(ctx.destination);
     amb = ctx.createGain(); amb.connect(master);
-    noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 3, ctx.sampleRate);
-    const d = noiseBuf.getChannelData(0); let last = 0;
-    for (let i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
-    // wind: brown noise, low-passed, slowly breathing
-    const wind = this.loop(), lp = ctx.createBiquadFilter(), wg = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
-    lp.type = 'lowpass'; lp.frequency.value = 380; wg.gain.value = 0.22; lfo.frequency.value = 0.07; lg.gain.value = 0.12;
-    lfo.connect(lg).connect(wg.gain); wind.connect(lp).connect(wg).connect(amb); lfo.start();
-    // flowing water: band-passed, faded in near the river and canals
-    const wsrc = this.loop(), bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 900; bp.Q.value = 0.6;
-    water = ctx.createGain(); water.gain.value = 0; wsrc.playbackRate.value = 3; wsrc.connect(bp).connect(water).connect(amb);
-    // optional soft pad (off by default)
+    water = ctx.createGain(); water.gain.value = 0; water.connect(amb);
     music = ctx.createGain(); music.gain.value = 0; music.connect(master);
-    const mf = ctx.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 700; mf.connect(music);
-    for (const f of [110, 164.81, 220.5]) { const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f; const g = ctx.createGain(); g.gain.value = 0.05; o.connect(g).connect(mf); o.start(); }
     this.setMusic(settings.music);
-    const birdLoop = () => { if (Math.random() < 0.55) this.chirp(); setTimeout(birdLoop, 600 + Math.random() * 2200); };
-    birdLoop();
+    if (ambStarted) return;
+    ambStarted = true;
+    const initialMusic = settings.music;
+    setTimeout(async () => {
+      if (!ctx) return;
+      const len = ctx.sampleRate * 3;
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const d = buf.getChannelData(0); let last = 0;
+      const chunk = 24000;
+      for (let i = 0; i < len; i++) {
+        if (i > 0 && i % chunk === 0) await yieldToMain();
+        last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02;
+        d[i] = last * 3.5;
+      }
+      noiseBuf = buf;
+      // wind: brown noise, low-passed, slowly breathing
+      const wind = this.loop(), lp = ctx.createBiquadFilter(), wg = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
+      lp.type = 'lowpass'; lp.frequency.value = 380; wg.gain.value = 0.22; lfo.frequency.value = 0.07; lg.gain.value = 0.12;
+      lfo.connect(lg).connect(wg.gain); wind.connect(lp).connect(wg).connect(amb); lfo.start();
+      // flowing water: band-passed, faded in near the river and canals
+      const wsrc = this.loop(), bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 900; bp.Q.value = 0.6;
+      wsrc.playbackRate.value = 3; wsrc.connect(bp).connect(water);
+      // optional soft pad (off by default)
+      const mf = ctx.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 700; mf.connect(music);
+      for (const f of [110, 164.81, 220.5]) { const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f; const g = ctx.createGain(); g.gain.value = 0.05; o.connect(g).connect(mf); o.start(); }
+      this.setMusic(this.musicOn ?? initialMusic);
+      const birdLoop = () => { if (Math.random() < 0.55) this.chirp(); setTimeout(birdLoop, 600 + Math.random() * 2200); };
+      birdLoop();
+    }, 0);
   },
   loop() { const s = ctx.createBufferSource(); s.buffer = noiseBuf; s.loop = true; s.start(); return s; },
   chirp() {
@@ -44,7 +62,7 @@ export const Sound = {
     o.connect(g).connect(p).connect(amb); o.start(t); o.stop(t + notes * 0.11 + 0.1);
   },
   step(surface) {
-    if (!ctx) return;
+    if (!ctx || !noiseBuf) return;
     const t = ctx.currentTime, s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
     s.buffer = noiseBuf; s.playbackRate.value = 4;
     f.type = 'bandpass'; f.frequency.value = { wood: 350, sand: 700, grass: 1400 }[surface] ?? 900; f.Q.value = 1.2;
@@ -123,13 +141,18 @@ export const Voice = {
     return mine.find(v => /google|natural|premium|online/i.test(v.name)) || mine[0] || null;
   },
   pick(lang) { return this.system(lang) || (PIPER_VOICE[lang] && piperState !== 'failed') ; },
-  // Start fetching the neural voice early (called once the player presses start).
+  // Start fetching the neural voice only when idle and after any active interaction cooldown,
+  // so importing Piper + ONNX Runtime WASM never contends with taps.
   async prepare(lang) {
+    this.warmManifest();
     if (!PIPER_VOICE[lang] || this.system(lang) || piperState !== 'idle') return;
     if (typeof navigator !== 'undefined' && navigator.onLine === false) return;   // offline: text only, try again next start
     piperState = 'loading';
     try {
+      await waitUntilCalm(1800, 3500);
+      if (this.system(lang) || (typeof navigator !== 'undefined' && navigator.onLine === false)) { piperState = 'idle'; return; }
       const { TtsSession } = await import('@mintplex-labs/piper-tts-web');
+      await waitUntilCalm(1500, 3000);
       piper = await TtsSession.create({
         voiceId: PIPER_VOICE[lang],
         progress: p => { if (p.total) this.onStatus?.('download', Math.round(p.loaded * 100 / p.total)); },
@@ -142,6 +165,12 @@ export const Voice = {
   // Recorded voice lines (public/audio/manifest.json: { "<exact text>": "audio/<file>" }),
   // made offline with tools/voice_lines.py + Habibi-TTS. Played first; TTS is the fallback.
   manifest: null,
+  warmManifest() {
+    if (this.manifest || typeof fetch === 'undefined') return;
+    waitUntilCalm(1200, 3000).then(() => {
+      if (!this.manifest) this.manifest = fetch('./audio/manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+    });
+  },
   // `who` ("<story>/<speaker>") picks that speaker's own take when two characters say the same
   // words (the build adds "<story>/<speaker>|<text>" keys for those); else the text alone.
   async recorded(text, who) {

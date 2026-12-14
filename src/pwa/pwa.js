@@ -2,6 +2,7 @@
 // install button on the title screen (Android/desktop Chrome) or an Add-to-Home-Screen hint
 // (iOS Safari), and "download every story for offline play" (Settings).
 import { QuranService, verseKeys } from '../game/systems/quran.js';
+import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
 
 const $ = id => document.getElementById(id);
 // inside the Android app (Capacitor) the files are already on the phone: no service worker, no install popup
@@ -93,8 +94,19 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
       if (!hadController && !asked) toast(S().offlineReady, 4000);        // first install: the whole game is now cached
     }
   });
+  // Pause background voice-line caching in the service worker for 2 s after any tap/key so
+  // background I/O and Cache Storage puts never contend with active player interactions.
+  let lastPauseSent = 0;
+  onUserInteraction(() => {
+    const now = performance.now();
+    if (now - lastPauseSent < 400) return;
+    lastPauseSent = now;
+    navigator.serviceWorker.controller?.postMessage({ type: 'PAUSE_BACKFILL', ms: 2000 });
+  });
+
   const register = async () => {
     try {
+      await waitUntilCalm(1800, 4000);
       const reg = await navigator.serviceWorker.register(new URL('sw.js', document.baseURI).href, { updateViaCache: 'none' });
       pwa.registration = reg;
       if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg);
@@ -103,15 +115,17 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
         w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(reg); });
       });
       if (navigator.serviceWorker.controller) pwa.ready = true;
-      // the later stories' voice lines download in the background; ask again on every visit in
-      // case the browser stopped the worker before it finished
-      navigator.serviceWorker.ready.then(r => r.active?.postMessage({ type: 'BACKFILL' })).catch(() => {});
+      // the later stories' voice lines download in the background one file at a time when idle;
+      // ask again on every visit in case the browser stopped the worker before it finished
+      waitUntilCalm(2000, 5000).then(() => {
+        navigator.serviceWorker.ready.then(r => r.active?.postMessage({ type: 'BACKFILL' })).catch(() => {});
+      });
       // look for a new version now and then (and when the app comes back to the foreground)
       setInterval(() => reg.update().catch(() => {}), 30 * 60e3);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
     } catch (e) { console.warn('service worker:', e); }
   };
-  // after the world is up, so the ~16 MB precache never competes with the first load
+  // after the world is up and idle, so precache never competes with load or taps
   setTimeout(register, delay);
 }
 

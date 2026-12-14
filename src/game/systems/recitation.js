@@ -1,6 +1,7 @@
 // The Quran experience: verse text, recorded recitation, word-by-word highlighting.
 // Text and audio come only from QuranService. Nothing here is spoken by TTS.
 import { QuranService } from './quran.js';
+import { waitUntilCalm } from './yield.js';
 
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
 export const audio = new Audio();
@@ -28,8 +29,8 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
   $('.q-time').textContent = '0:00';
   $('.q-retry').textContent = S.retry; $('.q-giveup').textContent = S.skip; $('.q-skip').title = S.skip;
 
-  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null;
-  const preloader = new Audio(); preloader.preload = 'auto';
+  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null, preloadToken = 0;
+  const preloader = new Audio(); preloader.preload = 'metadata';
 
   return new Promise(resolve => {
     const finish = () => {
@@ -121,7 +122,15 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
         if (audio.readyState >= 1) seek(); else audio.addEventListener('loadedmetadata', seek, { once: true });
       }
       audio.play().catch(e => fail(e.name === 'NotAllowedError' ? S.tapToPlay : `${S.audioErr} (${e.message})`));
-      const next = verses[k + 1]; if (next) preloader.src = next.audioUrl;
+      const next = verses[k + 1];
+      const myPreload = ++preloadToken;
+      if (next?.audioUrl) {
+        waitUntilCalm(1500, 3000).then(() => {
+          if (done || myPreload !== preloadToken) return;
+          preloader.preload = 'auto';
+          preloader.src = next.audioUrl;
+        });
+      }
     }
 
     function tick() {

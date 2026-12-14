@@ -26,7 +26,7 @@ import { Player } from '../characters/Player.jsx';
 import { Blobs } from '../characters/Blobs.jsx';
 import { NPC } from '../npc/NPC.jsx';
 import { DialogueSystem } from '../components/DialogueSystem.jsx';
-import { usePreset, useGame, useDetail } from '../systems/store.js';
+import { usePreset, useGame, useDetail, qualityReloadState, clearQualityReloadFlag } from '../systems/store.js';
 import { createGame } from '../systems/game.js';
 import { refs } from '../systems/refs.js';
 import { normalizeEncounters } from '../systems/cast.js';
@@ -41,7 +41,9 @@ const VILLAGE_DRESSING = new Set(['pot_plant', 'jar', 'jar_b', 'hay']);
 
 // Post-processing is its own chunk, fetched only on levels that use it. Without it (LOW) the
 // renderer does the neutral tone mapping itself, so colours stay the same.
-const Effects = lazy(() => import('../effects/Effects.jsx').then(m => ({ default: m.Effects })));
+let effectsPromise = null;
+const loadEffects = () => (effectsPromise ??= import('../effects/Effects.jsx').then(m => ({ default: m.Effects })));
+const Effects = lazy(loadEffects);
 function PostFX() {
   const post = usePreset().post, gl = useThree(s => s.gl);
   useLayoutEffect(() => { gl.toneMapping = post ? THREE.NoToneMapping : THREE.CustomToneMapping; }, [gl, post]);   // before the first frame (else every shader compiles twice)
@@ -63,9 +65,15 @@ const loadTerrain = detail => {
   }
   return terrainPromises.get(detail);
 };
+const eagerVeg = qualityReloadState.active && !qualityReloadState.fromTitle;
 if (typeof window !== 'undefined') {
   loadEnvironment(); loadData(); loadEnvModels();
   const detail = useGame.getState().detail;
+  if (PRESETS[detail]?.post) loadEffects();
+  if (eagerVeg) {
+    loadAllEnvModels();
+    refs.vegReady = new Promise(r => { refs.resolveVeg = r; });
+  }
   loadTerrain(detail);
   buildWaterBankAsync(1024);
 }
@@ -80,6 +88,10 @@ export function World() {
   // the plants' models arrive a moment later (<LateVegetation/> waits for them); from then on
   // every consumer gets the full set
   const [all, setAll] = useState(null);
+  // quality reload: the plants mount right after the world has committed (mounting them in the very
+  // first render made React throw that render away and build the whole village twice)
+  const [vegNow, setVegNow] = useState(false);
+  useEffect(() => { if (eagerVeg) setVegNow(true); }, []);
   const revealed = useGame(s => s.revealed);   // the title is on screen: now fetch and grow the plants
   const assets = all ?? core;
   refs.sunDir = env.sunDir;
@@ -163,8 +175,8 @@ export function World() {
       {!lite && <primitive object={world.canal.overlays} />}{/* puddles + footprints: not on LITE */}
       {lite && <Props assets={assets} placements={litePl} trackReady />}
       {world.lanterns.map((l, i) => <primitive key={'lantern' + i} object={l} />)}
-      {revealed && <Suspense fallback={null}>
-        <LateVegetation colliders={world.colliders} clearings={world.clearings} gardens={world.village.gardens} onTrees={lite ? setTreePl : null} onAssets={setAll} />
+      {(revealed || vegNow) && <Suspense fallback={null}>
+        <LateVegetation colliders={world.colliders} clearings={world.clearings} gardens={world.village.gardens} onTrees={lite ? setTreePl : null} onAssets={setAll} onDone={refs.resolveVeg} />
       </Suspense>}
       <Player colliders={world.colliders} />
       <Blobs />
@@ -181,22 +193,23 @@ export function World() {
 // village and the title never wait for it), then hands the full set back to <World/>.
 // It mounts hidden, its shaders compile in parallel (compileAsync), and only then is it shown,
 // so the plants appearing never stall a frame.
-function LateVegetation({ onAssets, ...props }) {
+function LateVegetation({ onAssets, onDone, ...props }) {
   const all = use(loadAllEnvModels());
   const gl = useThree(s => s.gl), camera = useThree(s => s.camera), scene = useThree(s => s.scene);
   const group = useRef(null), [shown, setShown] = useState(false), [vegReady, setVegReady] = useState(false);
   useLayoutEffect(() => { if (all) onAssets(all); }, [all, onAssets]);
   useEffect(() => {
-    if (!all || !vegReady) return;
+    if (!all) { onDone?.(); return; }
+    if (!vegReady) return;
     let alive = true;
     const frame = () => new Promise(r => requestAnimationFrame(r));
     (async () => {
       await frame();
       try { if (gl.compileAsync && group.current) await gl.compileAsync(group.current, camera, scene); } catch (e) { console.warn('[vegetation] compile', e); }
-      if (alive) setShown(true);
+      if (alive) { setShown(true); onDone?.(); }
     })();
     return () => { alive = false; };
-  }, [gl, camera, scene, all, vegReady]);
+  }, [gl, camera, scene, all, vegReady, onDone]);
   if (!all) return null;
   return <group ref={group} visible={shown}><Vegetation {...props} assets={all} onReady={() => setVegReady(true)} /></group>;
 }
@@ -214,11 +227,31 @@ function GameSystem({ world, data }) {
     let alive = true;
     (async () => {
       const l = document.getElementById('loading'), msg = l?.querySelector('p');
-      if (msg) msg.textContent = 'نجهّز كل شيء… · Getting everything ready…';
+      if (msg && !qualityReloadState.active) msg.textContent = 'نجهّز كل شيء… · Getting everything ready…';
       await yieldToMain();
       if (!alive) return;
       try { await refs.propsReady; } catch { /* ignore */ }
       if (!alive) return;
+      if (PRESETS[useGame.getState().quality]?.post) {
+        try { await loadEffects(); } catch { /* ignore */ }
+        if (!alive) return;
+      }
+      const resumingExplore = qualityReloadState.active && !qualityReloadState.fromTitle;
+      if (resumingExplore) {
+        if (refs.vegReady) {
+          try { await Promise.race([refs.vegReady, new Promise(r => setTimeout(r, 8000))]); } catch { /* ignore */ }
+          if (!alive) return;
+          // Let React commit shown vegetation and (on Lite) merged tree chunks before final propsReady/compile
+          await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+          if (!alive) return;
+          try { await refs.propsReady; } catch { /* ignore */ }
+          if (!alive) return;
+        }
+        const pos = window.__game?.save?.()?.pos;
+        const sx = pos ? pos[0] : SPAWN.x, sz = pos ? pos[1] : SPAWN.z;
+        try { await refs.prewarmProps?.(sx, sz, { budgetMs: 8 }); } catch { /* ignore */ }
+        if (!alive) return;
+      }
       await yieldToMain();
       // compile every shader BEFORE the first frame. compileAsync uses KHR_parallel_shader_compile
       // where the driver has it, so the main thread (spinner, input) stays free meanwhile.
@@ -245,16 +278,23 @@ function GameSystem({ world, data }) {
         check();
       });
       if (window.__game) window.__game.warmup = +(performance.now() - t0).toFixed(0);
+      if (qualityReloadState.active) {
+        if (resumingExplore) game.current?.resumeAfterQualityReload?.();
+        clearQualityReloadFlag();
+      }
+      l.style.transition = '';
       l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900); trackReady();
       useGame.setState({ revealed: true });
       // Prewarm SPAWN village chunks asynchronously during idle on #title so pressing
       // Continue / Easy never triggers a 140 ms chunk-merge spike on the first explore frame.
-      scheduleIdle(() => {
-        if (!alive) return;
-        const pos = window.__game?.save?.()?.pos;
-        const sx = pos ? pos[0] : SPAWN.x, sz = pos ? pos[1] : SPAWN.z;
-        refs.prewarmProps?.(sx, sz, { budgetMs: 6 });
-      }, 1500);
+      if (!resumingExplore) {
+        scheduleIdle(() => {
+          if (!alive) return;
+          const pos = window.__game?.save?.()?.pos;
+          const sx = pos ? pos[0] : SPAWN.x, sz = pos ? pos[1] : SPAWN.z;
+          refs.prewarmProps?.(sx, sz, { budgetMs: 6 });
+        }, 1500);
+      }
     })();
     return () => { alive = false; };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps

@@ -129,14 +129,15 @@ export function ensureBuildingTextures(shading = 'toon') {
     return;
   }
   const aniso = pbr ? 4 : 1;
-  const job = pbr
+  const loadSet = sz => (pbr
     ? Promise.all([
-      loadTextureArray(layerUrls(size, 'diff'), { srgb: true, size, anisotropy: aniso }),
-      loadTextureArray(layerUrls(size, 'nor'),  { srgb: false, size, anisotropy: aniso }),
-      loadTextureArray(layerUrls(size, 'arm'),  { srgb: false, size, anisotropy: aniso }),
+      loadTextureArray(layerUrls(sz, 'diff'), { srgb: true, size: sz, anisotropy: aniso }),
+      loadTextureArray(layerUrls(sz, 'nor'),  { srgb: false, size: sz, anisotropy: aniso }),
+      loadTextureArray(layerUrls(sz, 'arm'),  { srgb: false, size: sz, anisotropy: aniso }),
     ]).then(([diff, nor, arm]) => ({ key, diff, nor, arm }))
-    : loadTextureArray(layerUrls(size, 'diff'), { srgb: true, size, anisotropy: aniso })
-      .then(diff => ({ key, diff, nor: null, arm: null }));
+    : loadTextureArray(layerUrls(sz, 'diff'), { srgb: true, size: sz, anisotropy: aniso })
+      .then(diff => ({ key, diff, nor: null, arm: null })));
+  const job = loadSet(size).catch(err => (size > 512 ? loadSet(512) : Promise.reject(err)));
 
   job.then(next => {
     if (wantKey !== key) {

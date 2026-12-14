@@ -124,6 +124,24 @@
 <div id="loading"><div class="spin"></div><p>Building the world… · نبني العالم…</p></div>
 <noscript>This game needs JavaScript and WebGL.</noscript>
 <script>
+  try {
+    if (sessionStorage.getItem('rehla-quality-reload') === '1') {
+      var _saved = JSON.parse(localStorage.getItem('quran-journey-v1') || 'null');
+      var _lang = (_saved && _saved.settings && _saved.settings.lang) || 'ar';
+      var _qmsg = {
+        ar: 'بنغيّر جودة الرسوم… لحظة واحدة',
+        en: 'Changing the graphics… one moment',
+        ru: 'Меняем качество графики… секунду',
+        de: 'Grafik wird umgestellt … einen Moment',
+        fr: 'On change les graphismes… un instant',
+      };
+      var _useLang = _qmsg[_lang] ? _lang : 'ar';
+      document.documentElement.lang = _useLang;
+      document.documentElement.dir = _useLang === 'ar' ? 'rtl' : 'ltr';
+      var _lp = document.querySelector('#loading p');
+      if (_lp) _lp.textContent = _qmsg[_useLang];
+    }
+  } catch (e) {}
   // Apache serves this source page too; the playable build lives in dist/.
   addEventListener('DOMContentLoaded', () => {
     if (document.querySelector('script[src="/src/main.jsx"]') && !location.port && location.protocol !== 'file:') location.replace('dist/');

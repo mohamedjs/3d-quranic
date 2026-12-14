@@ -154,6 +154,7 @@ body.touch #talk kbd { font-size: 0; } body.touch #talk kbd::before { content: n
   box-shadow: var(--clay-well); }
 html[dir="rtl"] .settings select { padding: 11px 14px 11px 40px; background-position: left 12px center; }
 .settings select option { background: #fff; color: var(--c-ink); }
+.settings select:disabled { opacity: .55; cursor: not-allowed; }
 .settings input[type=range] { width: 100%; padding: 0; border: 0; background: none; accent-color: var(--c-teal); height: 26px; }
 /* switch */
 .settings input[type=checkbox] { appearance: none; -webkit-appearance: none; position: relative; width: 54px; height: 30px; margin: 0; border-radius: 999px; cursor: pointer;

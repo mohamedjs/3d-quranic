@@ -3,12 +3,14 @@ import { Suspense, Component, useEffect } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { World } from '../world/World.jsx';
-import { useGame, usePreset } from '../systems/store.js';
+import { useGame, usePreset, qualityReloadState, savedInitialPos, clearQualityReloadFlag } from '../systems/store.js';
+import { SPAWN } from '../terrain/heightfield.js';
 import { PRESETS, isMobile } from '../systems/quality.js';
 import { reportCrash, isForeignError } from '../../telemetry.js';
 
 // Any load/build failure is written, verbatim, on the loading screen — never a silent spinner.
 export function showError(msg) {
+  clearQualityReloadFlag();
   const l = document.getElementById('loading'); if (!l) return;
   l.hidden = false; l.classList.remove('gone');
   l.querySelector('.spin').hidden = true;
@@ -76,6 +78,10 @@ function FrameGovernor() {
   return null;
 }
 
+const INITIAL_CAMERA_POS = (qualityReloadState.active && !qualityReloadState.fromTitle)
+  ? [savedInitialPos?.[0] ?? SPAWN.x, 3, savedInitialPos?.[1] ?? SPAWN.z]
+  : [0, 3, -64];
+
 export function Game() {
   const dpr = useDpr();
   return (
@@ -83,7 +89,7 @@ export function Game() {
       shadows="percentage"
       dpr={dpr}
       gl={{ antialias: false, powerPreference: 'high-performance', stencil: false }}
-      camera={{ fov: 50, near: 0.1, far: 1600, position: [0, 3, -64] }}
+      camera={{ fov: 50, near: 0.1, far: 1600, position: INITIAL_CAMERA_POS }}
       onCreated={({ gl }) => {
         if (!import.meta.env.DEV) gl.debug.checkShaderErrors = false;
         gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping;

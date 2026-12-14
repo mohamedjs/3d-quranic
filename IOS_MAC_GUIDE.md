@@ -12,9 +12,8 @@ Reply to Mohamed in Egyptian Arabic.
 - New logo (option A: open Quran, path to a village, crescent): app icon
   `ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png` (1024×1024, no transparency) and a new
   splash (logo on cream `#f3e2c4`). Web icons in `public/icons/` are the same logo.
-- Telemetry sends `platform: 'ios-app'` on the iPhone (`src/telemetry.js`). The database migration
-  `supabase/migrations/20261214120000_play_events_ios_platform.sql` allows that value. Claude on Linux applies it to
-  the live database; you don't need to.
+- **The iPhone app sends no data at all**: `src/telemetry.js` turns telemetry off when
+  `Capacitor.getPlatform() === 'ios'`. So the App Store privacy answer is **Data Not Collected**. Don't change that.
 - Store images in `store/`:
   - `store/ios/01…06-1290x2796.png`: iPhone 6.9" screenshots (1290×2796), Arabic captions.
   - `store/logo/`: `icon-1024-ios.png`, `logo.svg`, `logo-1024.png`, `logo-wordmark.png`.
@@ -85,8 +84,8 @@ If the upload says the app record doesn't exist, do step 5 first, then upload ag
 
 **App Information**
 - Subtitle: `قصص القرآن للأطفال في قرية ثلاثية الأبعاد`
-- Category: Primary **Education**, Secondary **Games** (Educational). Do **not** pick the *Kids* category: the
-  app sends anonymous usage statistics, and the Kids category forbids that.
+- Category: Primary **Education**, Secondary **Games** (Educational). Not the *Kids* category for the first
+  release (Kids needs a parental gate before every outside link and extra review); Mohamed can decide later.
 - Content rights: the app contains no third-party content that needs rights (the recitation audio is licensed for
   the game; ask Mohamed if Apple asks for proof).
 - Age rating questionnaire: everything **None / No**, except "Cartoon or Fantasy Violence": **Infrequent/Mild**
@@ -96,13 +95,8 @@ If the upload says the app record doesn't exist, do step 5 first, then upload ag
 **Pricing and Availability:** Free, all countries.
 
 **App Privacy** (Privacy Policy URL `https://mohamedjs.github.io/3d-quranic/privacy.html`):
-"Do you or your third-party partners collect data?" **Yes**. Data types, all **not linked to the user** and **not
-used for tracking**, purpose **Analytics** only:
-- Location → Coarse Location
-- Usage Data → Product Interaction
-- Diagnostics → Crash Data, Other Diagnostic Data
-- Identifiers → Device ID
-This matches the Google Play data safety form.
+"Do you or your third-party partners collect data from this app?" **No** → **Data Not Collected** (the iPhone
+app has telemetry switched off). No tracking.
 
 **Version 2.2.1 page**
 - Screenshots: upload `store/ios/01-1290x2796.png` … `06-1290x2796.png` in that order to the **6.9" iPhone** slot.
@@ -133,7 +127,7 @@ This matches the Google Play data safety form.
 - Build: pick build 1 (2.2.1) once it has processed. Export compliance is already answered (no encryption).
 - App Review Information: no sign-in needed. Contact: Mohamed's name, email and phone (he types them).
   Notes:
-  `Offline 3D educational game for children: Quran stories told by village characters, then the verses are recited. No accounts, no ads, no purchases. Anonymous usage statistics only (no personal data).`
+  `Offline 3D educational game for children: Quran stories told by village characters, then the verses are recited. No accounts, no ads, no purchases, no data collected.`
 
 ## 6. TestFlight, then review
 1. TestFlight → Internal Testing → add Mohamed → install with the TestFlight app on his iPhone and play one story.

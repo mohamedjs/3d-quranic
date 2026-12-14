@@ -42,12 +42,29 @@ export class Story {
   }
   setSpeaker(id) {
     if (id === this.speaker) return;
+    const prevSide = this.speaker === 'player' ? 'player' : this.speaker ? 'npc' : null;
+    const nextSide = id === 'player' ? 'player' : 'npc';
     this.talk(false); this.speaker = id;
-    const w = this.who(id), tag = $('.name');
-    $('.name small').textContent = this.t(w.role); $('.name b').textContent = this.t(w.name);
-    box().dataset.speaker = id === 'player' ? 'player' : 'npc'; box().dataset.who = id;
-    $('.name .portrait').innerHTML = portrait(id, w);
-    tag.classList.remove('swap'); requestAnimationFrame(() => tag.classList.add('swap'));
+    const w = this.who(id);
+    box().dataset.speaker = nextSide; box().dataset.who = id;
+    let tag = $('.name');
+    // When the badge switches sides (NPC start <-> player end), replace the node cleanly so
+    // it fades in on the new side instead of shifting the same DOM node across the viewport (CLS).
+    if (prevSide && prevSide !== nextSide && tag) {
+      const fresh = document.createElement('div');
+      fresh.className = 'name swap';
+      fresh.innerHTML = `<span class="portrait"></span><span class="nm"><small></small><b></b></span>`;
+      tag.replaceWith(fresh);
+      tag = fresh;
+    } else if (tag) {
+      tag.classList.remove('swap');
+      requestAnimationFrame(() => tag.classList.add('swap'));
+    }
+    if (tag) {
+      tag.querySelector('small').textContent = this.t(w.role);
+      tag.querySelector('b').textContent = this.t(w.name);
+      tag.querySelector('.portrait').innerHTML = portrait(id, w);
+    }
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }

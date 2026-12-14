@@ -24,8 +24,9 @@ class Boundary extends Component {
   componentDidCatch(e) { console.error(e); reportCrash(e, 'react'); showError(e?.message || String(e)); }
   render() { return this.state.failed ? null : this.props.children; }
 }
-addEventListener('error', e => { if (!isForeignError(e) && document.getElementById('loading')?.hidden === false) showError(e.message); });
-addEventListener('unhandledrejection', e => { if (document.getElementById('loading')?.hidden === false) showError(e.reason?.message || String(e.reason)); });
+const isLoadingScreen = () => { const l = document.getElementById('loading'); return !!l && !l.hidden && !l.classList.contains('gone'); };
+addEventListener('error', e => { if (!isForeignError(e) && isLoadingScreen()) showError(e.message); });
+addEventListener('unhandledrejection', e => { if (isLoadingScreen()) showError(e.reason?.message || String(e.reason)); });
 
 // Resolution: the chosen preset's scale, capped by the screen (and at 1.5 on phones).
 // On first launch only (default Lite, before the player picks a level in Settings), weak phones

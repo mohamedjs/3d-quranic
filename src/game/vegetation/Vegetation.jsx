@@ -52,7 +52,7 @@ const tint = (r, spread = 0.16, warmR = 1.0, warmG = 1.0, warmB = 1.0) => {
 export function Vegetation({ colliders, clearings, assets, gardens = [], onTrees = null, onReady = null }) {
   const preset = usePreset(), detail = useDetail();
   const camera = useThree(s => s.camera);
-  const chunks = useRef([]), trees = useRef([]);
+  const chunks = useRef([]), trees = useRef(null);
   const [group, setGroup] = useState(null);
 
   // Lazy-upgrade shared WebP foliage atlas when running Medium (1024px) or High/Ultra (2048px)
@@ -495,7 +495,7 @@ export function Vegetation({ colliders, clearings, assets, gardens = [], onTrees
   const acc = useRef(1), focus = useRef(new THREE.Vector3());
   useFrame((_, dt) => {
     if ((acc.current += dt) < 0.25) return; acc.current = 0;
-    trees.current?.update(camera.position);
+    trees.current?.update?.(camera.position);
     const v = refs.view, z = v.zoom, f = focus.current;
     f.set(THREE.MathUtils.lerp(camera.position.x, v.x, z), 0, THREE.MathUtils.lerp(camera.position.z, v.z, z));
     const lim = {

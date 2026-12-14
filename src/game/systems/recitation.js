@@ -1,6 +1,7 @@
 // The Quran experience: verse text, recorded recitation, word-by-word highlighting.
 // Text and audio come only from QuranService. Nothing here is spoken by TTS.
 import { QuranService } from './quran.js';
+import { waitUntilCalm } from './yield.js';
 
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
 export const audio = new Audio();
@@ -20,16 +21,20 @@ const PAUSE = '<svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg>';
 export function playRecitation({ from, to, words: part, meaning: note }, { reciter, lang, meaning, S }) {
   const R = document.getElementById('quran'), $ = s => R.querySelector(s);
   const text = $('.q-text'), msg = $('.q-msg'), toggle = $('.q-toggle');
+  const progBar = $('.q-progress i'), timeEl = $('.q-time');
+  let lastPlaying = null, lastTimeStr = '', lastPct = -1;
   R.hidden = false; R.dir = lang === 'ar' ? 'rtl' : 'ltr';
   requestAnimationFrame(() => R.classList.add('show'));
   msg.hidden = true; text.textContent = S.loading; text.classList.add('loading');
-  $('.q-meaning').textContent = ''; $('.q-src').textContent = ''; $('.q-dots').innerHTML = ''; $('.q-progress i').style.width = '0';
+  $('.q-meaning').textContent = ''; $('.q-meaning').classList.remove('ready');
+  $('.q-src').textContent = ''; $('.q-src').classList.remove('ready');
+  $('.q-dots').innerHTML = ''; progBar.style.width = '0';
   for (const k of ['.q-surah', '.q-sub', '.q-vno', '.q-reciter']) $(k).textContent = '';   // nothing left over from the last recitation
   $('.q-time').textContent = '0:00';
   $('.q-retry').textContent = S.retry; $('.q-giveup').textContent = S.skip; $('.q-skip').title = S.skip;
 
-  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null;
-  const preloader = new Audio(); preloader.preload = 'auto';
+  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null, preloadToken = 0;
+  const preloader = new Audio(); preloader.preload = 'metadata';
 
   return new Promise(resolve => {
     const finish = () => {
@@ -100,15 +105,19 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       if (b < v.words.length - 1) text.append(' …');
       else { const end = document.createElement('span'); end.className = 'ayah-end'; end.textContent = v.end; text.append(' ', end); }
       text.classList.toggle('whole', !v.timing.length);
-      text.classList.remove('enter'); void text.offsetWidth; text.classList.add('enter');
+      text.classList.remove('enter'); requestAnimationFrame(() => text.classList.add('enter'));
       $('.q-vno').textContent = clip ? `${S.partOf} ${v.verse}` : `${S.verse} ${v.verse} · ${k + 1} ${S.of} ${verses.length}`;
       [...$('.q-dots').children].forEach((d, n) => { d.className = n < k ? 'done' : n === k ? 'on' : ''; });
       const m = $('.q-meaning'), src = $('.q-src');
-      m.textContent = ''; src.textContent = '';
+      const setMeaning = (txt, source) => {
+        m.textContent = txt; src.textContent = source;
+        m.classList.toggle('ready', !!txt); src.classList.toggle('ready', !!source);
+      };
+      setMeaning('', '');
       if (!meaning) return;
-      if (clip) { const t = note?.[lang] ?? (lang !== 'ar' ? note?.en : null) ?? note?.ar; if (t) { m.textContent = t; src.textContent = `${S.simple} · ${v.key}`; } lastWord = -1; return; }
-      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr') ? v.translationLocal || v.translation : v.translation; m.textContent = lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : `“${tx}”`; src.textContent = `${S.translation} · ${v.key}`; }
-      else QuranService.getTafsir(v.key).then(t => { if (verses[i] === v) { m.textContent = t.text; src.textContent = `${S.tafsir} · ${v.key}`; } }).catch(() => {});
+      if (clip) { const t = note?.[lang] ?? (lang !== 'ar' ? note?.en : null) ?? note?.ar; if (t) setMeaning(t, `${S.simple} · ${v.key}`); lastWord = -1; return; }
+      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr') ? v.translationLocal || v.translation : v.translation; setMeaning(lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : `“${tx}”`, `${S.translation} · ${v.key}`); }
+      else QuranService.getTafsir(v.key).then(t => { if (verses[i] === v) setMeaning(t.text, `${S.tafsir} · ${v.key}`); }).catch(() => {});
       lastWord = -1;
     }
 
@@ -121,15 +130,24 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
         if (audio.readyState >= 1) seek(); else audio.addEventListener('loadedmetadata', seek, { once: true });
       }
       audio.play().catch(e => fail(e.name === 'NotAllowedError' ? S.tapToPlay : `${S.audioErr} (${e.message})`));
-      const next = verses[k + 1]; if (next) preloader.src = next.audioUrl;
+      const next = verses[k + 1];
+      const myPreload = ++preloadToken;
+      if (next?.audioUrl) {
+        waitUntilCalm(1500, 3000).then(() => {
+          if (done || myPreload !== preloadToken) return;
+          preloader.preload = 'auto';
+          preloader.src = next.audioUrl;
+        });
+      }
     }
 
     function tick() {
       raf = requestAnimationFrame(tick);
       const v = verses[i]; if (!v) return;
       const t = audio.currentTime * 1000, dur = audio.duration;
-      text.classList.toggle('playing', !audio.paused);
-      if (clip?.timed && !clip.over && !audio.paused && t >= clip.to) {   // end of the chosen words
+      const playing = !audio.paused;
+      if (playing !== lastPlaying) { lastPlaying = playing; text.classList.toggle('playing', playing); }
+      if (clip?.timed && !clip.over && playing && t >= clip.to) {   // end of the chosen words
         clip.over = true; audio.pause(); audio.onended?.();
       }
       if (v.timing.length) {
@@ -139,8 +157,10 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       }
       const f = clip?.timed ? Math.min(1, Math.max(0, (t - clip.from) / (clip.to - clip.from)))
         : isFinite(dur) && dur > 0 ? audio.currentTime / dur : 0;
-      $('.q-progress i').style.width = `${((i + f) / verses.length) * 100}%`;
-      $('.q-time').textContent = `${fmt(audio.currentTime)} / ${fmt(dur)}`;
+      const pct = Math.round(((i + f) / verses.length) * 500) / 5;   // 0.2% resolution avoids 60 Hz micro-layouts
+      if (pct !== lastPct) { lastPct = pct; progBar.style.width = `${pct}%`; }
+      const ts = `${fmt(audio.currentTime)} / ${fmt(dur)}`;
+      if (ts !== lastTimeStr) { lastTimeStr = ts; timeEl.textContent = ts; }
     }
 
     load();

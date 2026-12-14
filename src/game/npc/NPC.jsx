@@ -1,15 +1,26 @@
 // <NPC encounter/>: a storyteller from encounters.json — rig (procedural or GLB), floating
 // marker, optional camel. Idle breathing/gestures run here; proximity, greeting and the
 // talk trigger live in the game system, which reads refs.npcs.
-import { useMemo, useState, useLayoutEffect } from 'react';
+import { useMemo, useState, useLayoutEffect, useRef } from 'react';
 import * as THREE from 'three';
-import { useFrame } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import { makeElder, makeCamel } from '../characters/procedural.js';
 import { loadGlbRig } from '../characters/glbRig.js';
 import { groundAt } from '../terrain/heightfield.js';
 import { refs } from '../systems/refs.js';
 import { useGame } from '../systems/store.js';
 import { PRESETS } from '../systems/quality.js';
+import { waitUntilCalm } from '../systems/yield.js';
+
+// Serialize background NPC GLB loads one at a time (paused during taps) so entering dialogue
+// or walking into the village never parses/uploads 10+ skinned characters in one frame.
+let npcQueue = Promise.resolve();
+function enqueueNpcLoad(fn, urgent = false) {
+  if (urgent) return fn();
+  const next = npcQueue.then(() => waitUntilCalm(1200, 2500)).then(fn);
+  npcQueue = next.catch(() => {});
+  return next;
+}
 
 function markerTexture(glyph, bg) {
   const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
@@ -46,6 +57,8 @@ function placeMember(m, rig, kind) {
 
 export function NPC({ encounter }) {
   const [, setVersion] = useState(0);
+  const { gl, camera, scene } = useThree();
+  const aliveRef = useRef(true);
   const npc = useMemo(() => {
     const members = encounter.characters.map(def => {
       const m = { id: def.id, def };
@@ -65,18 +78,27 @@ export function NPC({ encounter }) {
     return { enc: encounter, members, host, get rig() { return host.rig; }, marker, camels, x, z, baseYaw: host.def.facing, state: 'locked', greeted: 0 };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  useLayoutEffect(() => { refs.npcs.push(npc); return () => { refs.npcs = refs.npcs.filter(n => n !== npc); }; }, [npc]);
+  useLayoutEffect(() => {
+    aliveRef.current = true;
+    refs.npcs.push(npc);
+    return () => { aliveRef.current = false; refs.npcs = refs.npcs.filter(n => n !== npc); };
+  }, [npc]);
   // The GLB is fetched when the child (or the camera) first comes within draw distance + 60 m:
-  // a far storyteller costs nothing at start-up (LITE on an old phone loads only who is near).
-  const loadMember = m => {
-      if (!m.def.model || m.loading) return;
-      m.loading = true;
-      loadGlbRig(m.def.model, m.def.look?.height ?? 1.72).then(g => {
-        if (!g) return;
-        const yaw = m.rig.root.rotation.y;
-        placeMember(m, g, 'glb'); if (m.turns) g.root.rotation.y = yaw;
-        setVersion(v => v + 1);
-      }).catch(e => console.error(m.def.model, e));
+  // serialized one at a time when idle, and pre-compiled with compileAsync before swapping in
+  // so no new skinned character ever triggers a synchronous gl.linkProgram frame stall.
+  const loadMember = (m, urgent = false) => {
+    if (!m.def.model || m.loading) return;
+    m.loading = true;
+    enqueueNpcLoad(async () => {
+      if (!aliveRef.current) return;
+      const g = await loadGlbRig(m.def.model, m.def.look?.height ?? 1.72);
+      if (!g || !aliveRef.current) return;
+      const yaw = m.rig.root.rotation.y;
+      placeMember(m, g, 'glb'); if (m.turns) g.root.rotation.y = yaw;
+      try { if (gl.compileAsync) await gl.compileAsync(g.root, camera, scene); } catch { /* ignore */ }
+      if (!aliveRef.current) return;
+      setVersion(v => v + 1);
+    }, urgent).catch(e => console.error(m.def.model, e));
   };
 
   // Skinned characters skip three's frustum culling (their bounds move with the pose), so
@@ -89,9 +111,10 @@ export function NPC({ encounter }) {
     _m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); _fr.setFromProjectionMatrix(_m);
     let anyShown = false;
     const mode = useGame.getState().mode;
+    const activeDialogue = mode === 'dialogue' && refs.activeEncounterId === encounter.id;
     for (const m of npc.members) {
       const root = m.rig.root, d = camera.position.distanceTo(root.position);
-      if (!m.loading && (d < preset.npcDist + refs.view.dist + 60 || mode === 'dialogue')) loadMember(m);
+      if (!m.loading && (activeDialogue || (mode !== 'title' && d < preset.npcDist + refs.view.dist + 60))) loadMember(m, activeDialogue);
       _s.center.set(root.position.x, root.position.y + 1, root.position.z); _s.radius = 3.5;
       const show = d < preset.npcDist + refs.view.dist && _fr.intersectsSphere(_s);   // zoomed out: still shown round the child
       root.visible = show; anyShown ||= show;

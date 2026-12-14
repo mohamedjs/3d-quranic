@@ -1,6 +1,7 @@
 // Heightfield: one analytic height function drives the terrain mesh, the minimap,
 // vegetation placement and gameplay ground height — what you see is what you walk on.
 import * as THREE from 'three';
+import { createTimeSlicer } from '../systems/yield.js';
 
 export const SIZE = 520, HALF = SIZE / 2, WATER_Y = -0.5;
 
@@ -298,6 +299,103 @@ export function bakeTerrainMaps(res = 1024) {
       }
 
       // A: desert biome factor (reuses precomputed rz, dO, and low-freq noise grid)
+      let des = 0;
+      if (x > 50 || x < -105 || z < -75) {
+        const nv = sampleN(x, z);
+        des = smooth(72, 122, x + nv);
+        if (x < -105) des = Math.max(des, smooth(-130, -178, x + nv * 0.6) * smooth(24, 42, dO));
+        if (z < -75) {
+          const lx = x - LOOKOUT.x, lz = z - LOOKOUT.z;
+          des = Math.max(des, smooth(-95, -148, z + nv * 0.6) * smooth(34, 56, Math.sqrt(lx * lx + lz * lz)) * 0.72);
+        }
+        if (des > 0) des *= smooth(10, 22, dzR) * smooth(OASIS.r + 4, OASIS.r + 18, dO);
+      }
+
+      data[idx]     = pm2 >= 64 ? 255 : Math.round(pd * scale);
+      data[idx + 1] = Math.round(wd * scale);
+      data[idx + 2] = fm;
+      data[idx + 3] = Math.round(des * 255);
+    }
+  }
+  return data;
+}
+
+// Cooperative async version of bakeTerrainMaps: identical output, yields every ~8 ms so
+// taps on the loading screen stay responsive on weak phones.
+export async function bakeTerrainMapsAsync(res = 1024) {
+  const data = new Uint8Array(res * res * 4), step = SIZE / res, o = -HALF + 0.5 * step, scale = 255 / 8;
+  const prep = list => list.map(([[ax, az], [bx, bz]]) => {
+    const dx = bx - ax, dz = bz - az;
+    return [ax, az, dx, dz, 1 / (dx * dx + dz * dz), Math.min(ax, bx) - 10, Math.max(ax, bx) + 10, Math.min(az, bz) - 10, Math.max(az, bz) + 10];
+  });
+  const psegs = prep(SEGS), csegs = prep(CSEGS);
+  const rzCol = new Float32Array(res);
+  for (let c = 0; c < res; c++) rzCol[c] = riverZ(o + c * step);
+  const ng = 128, ng1 = ng + 1, nGrid = new Float32Array(ng1 * ng1), nStep = SIZE / ng;
+  const slice = createTimeSlicer(8);
+  for (let gr = 0; gr <= ng; gr++) {
+    if ((gr & 15) === 0) await slice();
+    const gz = -HALF + gr * nStep;
+    for (let gc = 0; gc <= ng; gc++) nGrid[gr * ng1 + gc] = fbm((-HALF + gc * nStep) * 0.022, gz * 0.022, 3) * 16;
+  }
+  const sampleN = (x, z) => {
+    const gx = clamp((x + HALF) / nStep, 0, ng - 1e-4), gz = clamp((z + HALF) / nStep, 0, ng - 1e-4);
+    const ix = gx | 0, iz = gz | 0, fx = gx - ix, fz = gz - iz, p = iz * ng1 + ix;
+    return lerp(lerp(nGrid[p], nGrid[p + 1], fx), lerp(nGrid[p + ng1], nGrid[p + ng1 + 1], fx), fz);
+  };
+
+  for (let r = 0; r < res; r++) {
+    if ((r & 15) === 0) await slice();
+    const z = o + r * step, row = r * res;
+    const pAct = [], cAct = [];
+    for (let s = 0; s < psegs.length; s++) if (z >= psegs[s][7] && z <= psegs[s][8]) pAct.push(psegs[s]);
+    for (let s = 0; s < csegs.length; s++) if (z >= csegs[s][7] && z <= csegs[s][8]) cAct.push(csegs[s]);
+    const inFieldZ = z >= -150 && z <= 150 && z < 126;
+    const zSmooth = smooth(118, 150, z);
+    const inCanalZ = z > 15;
+    for (let c = 0; c < res; c++) {
+      const x = o + c * step, idx = (row + c) * 4;
+      let pm2 = 64;
+      for (let s = 0; s < pAct.length; s++) {
+        const g = pAct[s];
+        if (x < g[5] || x > g[6]) continue;
+        let t = ((x - g[0]) * g[2] + (z - g[1]) * g[3]) * g[4];
+        if (t < 0) t = 0; else if (t > 1) t = 1;
+        const px = x - g[0] - g[2] * t, pz = z - g[1] - g[3] * t, d2 = px * px + pz * pz;
+        if (d2 < pm2) pm2 = d2;
+      }
+      const pd = pm2 >= 64 ? 8 : Math.sqrt(pm2);
+
+      const rz = rzCol[c], dzR = Math.abs(z - rz);
+      let cm2 = 100;
+      for (let s = 0; s < cAct.length; s++) {
+        const g = cAct[s];
+        if (x < g[5] || x > g[6]) continue;
+        let t = ((x - g[0]) * g[2] + (z - g[1]) * g[3]) * g[4];
+        if (t < 0) t = 0; else if (t > 1) t = 1;
+        const px = x - g[0] - g[2] * t, pz = z - g[1] - g[3] * t, d2 = px * px + pz * pz;
+        if (d2 < cm2) cm2 = d2;
+      }
+      const cd = cm2 >= 100 ? 10 : Math.sqrt(cm2);
+      const ox = x - OASIS.x, oz = z - OASIS.z, dO2 = ox * ox + oz * oz, dO = Math.sqrt(dO2);
+      let wd = Math.min(dzR - 6, dO - OASIS.r, cd - 1.5);
+      if (inCanalZ && z < rz) {
+        for (let k = 0; k < CANALS.length; k++) {
+          const d = Math.abs(x - CANALS[k]) - 1;
+          if (d < wd) wd = d;
+        }
+      }
+      if (wd < 0) wd = 0; else if (wd > 8) wd = 8;
+
+      let fm = 0;
+      if (inFieldZ && x >= -205 && x <= 205 && pd >= 3.2 && cd >= 3.6 && dzR >= 11 && dO2 >= 1764) {
+        const ax = x < 0 ? -x : x, az = z < 0 ? -z : z;
+        const rx = x - RUINS.x, rzd = z - RUINS.z, lx = x - LOOKOUT.x, lz = z - LOOKOUT.z;
+        if (x * x + z * z >= 2116 && !(ax < 16 && z > -60 && z < -8)
+          && rx * rx + rzd * rzd >= 1764 && lx * lx + lz * lz >= 900
+          && Math.max(zSmooth, smooth(170, 200, ax > az ? ax : az)) <= 0.2) fm = 255;
+      }
+
       let des = 0;
       if (x > 50 || x < -105 || z < -75) {
         const nv = sampleN(x, z);

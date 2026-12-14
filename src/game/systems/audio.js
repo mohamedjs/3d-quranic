@@ -1,35 +1,53 @@
 // Ambience is synthesised (wind, water, birds, footsteps) so the game ships no audio files.
-// Character voices use the browser's speech synthesis. Quran recitation NEVER goes
+// Character voices play pre-recorded mp3s from public/audio/manifest.json. Quran recitation NEVER goes
 // through here — it is recorded audio played by recitation.js.
 import { isNativeApp } from '../../pwa/pwa.js';
+import { waitUntilCalm, yieldToMain } from './yield.js';
 const REMOTE_VOICE = /^audio\/(de|fr)\//;   // played from the website in the Android app
-let ctx, master, amb, water, music, noiseBuf;
+let ctx, master, amb, water, music, noiseBuf, ambStarted = false;
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
 export const Sound = {
   get ready() { return !!ctx; },
   start(settings) {
-    if (ctx) return;
+    if (ctx) { if (ctx.state === 'suspended') ctx.resume().catch(() => {}); return; }
+    // Keep only AudioContext creation + GainNode setup synchronous inside the tap gesture (<1 ms)
+    // so iOS/mobile unlocks audio without adding 50 ms of noise-buffer generation to INP.
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     master = ctx.createGain(); master.gain.value = settings.volume; master.connect(ctx.destination);
     amb = ctx.createGain(); amb.connect(master);
-    noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 3, ctx.sampleRate);
-    const d = noiseBuf.getChannelData(0); let last = 0;
-    for (let i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
-    // wind: brown noise, low-passed, slowly breathing
-    const wind = this.loop(), lp = ctx.createBiquadFilter(), wg = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
-    lp.type = 'lowpass'; lp.frequency.value = 380; wg.gain.value = 0.22; lfo.frequency.value = 0.07; lg.gain.value = 0.12;
-    lfo.connect(lg).connect(wg.gain); wind.connect(lp).connect(wg).connect(amb); lfo.start();
-    // flowing water: band-passed, faded in near the river and canals
-    const wsrc = this.loop(), bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 900; bp.Q.value = 0.6;
-    water = ctx.createGain(); water.gain.value = 0; wsrc.playbackRate.value = 3; wsrc.connect(bp).connect(water).connect(amb);
-    // optional soft pad (off by default)
+    water = ctx.createGain(); water.gain.value = 0; water.connect(amb);
     music = ctx.createGain(); music.gain.value = 0; music.connect(master);
-    const mf = ctx.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 700; mf.connect(music);
-    for (const f of [110, 164.81, 220.5]) { const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f; const g = ctx.createGain(); g.gain.value = 0.05; o.connect(g).connect(mf); o.start(); }
     this.setMusic(settings.music);
-    const birdLoop = () => { if (Math.random() < 0.55) this.chirp(); setTimeout(birdLoop, 600 + Math.random() * 2200); };
-    birdLoop();
+    if (ambStarted) return;
+    ambStarted = true;
+    const initialMusic = settings.music;
+    setTimeout(async () => {
+      if (!ctx) return;
+      const len = ctx.sampleRate * 3;
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const d = buf.getChannelData(0); let last = 0;
+      const chunk = 24000;
+      for (let i = 0; i < len; i++) {
+        if (i > 0 && i % chunk === 0) await yieldToMain();
+        last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02;
+        d[i] = last * 3.5;
+      }
+      noiseBuf = buf;
+      // wind: brown noise, low-passed, slowly breathing
+      const wind = this.loop(), lp = ctx.createBiquadFilter(), wg = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
+      lp.type = 'lowpass'; lp.frequency.value = 380; wg.gain.value = 0.22; lfo.frequency.value = 0.07; lg.gain.value = 0.12;
+      lfo.connect(lg).connect(wg.gain); wind.connect(lp).connect(wg).connect(amb); lfo.start();
+      // flowing water: band-passed, faded in near the river and canals
+      const wsrc = this.loop(), bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 900; bp.Q.value = 0.6;
+      wsrc.playbackRate.value = 3; wsrc.connect(bp).connect(water);
+      // optional soft pad (off by default)
+      const mf = ctx.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 700; mf.connect(music);
+      for (const f of [110, 164.81, 220.5]) { const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f; const g = ctx.createGain(); g.gain.value = 0.05; o.connect(g).connect(mf); o.start(); }
+      this.setMusic(this.musicOn ?? initialMusic);
+      const birdLoop = () => { if (Math.random() < 0.55) this.chirp(); setTimeout(birdLoop, 600 + Math.random() * 2200); };
+      birdLoop();
+    }, 0);
   },
   loop() { const s = ctx.createBufferSource(); s.buffer = noiseBuf; s.loop = true; s.start(); return s; },
   chirp() {
@@ -46,7 +64,7 @@ export const Sound = {
     o.connect(g).connect(p).connect(amb); o.start(t); o.stop(t + notes * 0.11 + 0.1);
   },
   step(surface) {
-    if (!ctx) return;
+    if (!ctx || !noiseBuf) return;
     const t = ctx.currentTime, s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
     s.buffer = noiseBuf; s.playbackRate.value = 4;
     f.type = 'bandpass'; f.frequency.value = { wood: 350, sand: 700, grass: 1400 }[surface] ?? 900; f.Q.value = 1.2;
@@ -105,56 +123,67 @@ export const Sound = {
   setMusic(on) { this.musicOn = on; if (ctx) music.gain.setTargetAtTime(on ? 0.5 : 0, ctx.currentTime, 0.5); },
 };
 
-// Character voices (never Quran). Order of preference:
-//  1. a good installed system voice for the language (Windows/macOS/Android usually have one)
-//  2. for Arabic: Piper neural TTS running in the page (ar_JO-kareem), downloaded once
-//     (~63 MB) into the browser's private storage — this is what makes Linux Chrome talk,
-//     since it ships no Arabic voice and speech-dispatcher only offers robotic eSpeak
-//  3. nothing: the dialogue box always shows the text, so the game never waits on speech
-const PIPER_VOICE = { ar: 'ar_JO-kareem-medium' };
+// Character voices (never Quran): play only pre-recorded mp3 clips listed in
+// public/audio/manifest.json (per language). Never fall back to synthetic TTS —
+// if the manifest or a clip cannot load or play, warn once and let text continue.
 const voiceAudio = new Audio();   // separate element: recitation has its own, they never mix
-let piper = null, piperState = 'idle', token = 0;
-const sentences = t => t.match(/[^.!?؟،,:«»"“”]+[.!?؟،,:«»"“”]*/g)?.map(x => x.trim()).filter(Boolean) ?? [t];
+const MEDIA_ERR = { 1: 'MEDIA_ERR_ABORTED', 2: 'MEDIA_ERR_NETWORK', 3: 'MEDIA_ERR_DECODE', 4: 'MEDIA_ERR_SRC_NOT_SUPPORTED' };
+let token = 0;
 
 export const Voice = {
   enabled: true,
-  onStatus: null,                     // (state, percent) → UI toast
-  system(lang) {
-    const vs = window.speechSynthesis?.getVoices() ?? [];
-    const mine = vs.filter(v => v.lang.toLowerCase().startsWith(lang) && !/espeak/i.test(v.name));
-    return mine.find(v => /google|natural|premium|online/i.test(v.name)) || mine[0] || null;
-  },
-  pick(lang) { return this.system(lang) || (PIPER_VOICE[lang] && piperState !== 'failed') ; },
-  // Start fetching the neural voice early (called once the player presses start).
-  async prepare(lang) {
-    if (!PIPER_VOICE[lang] || this.system(lang) || piperState !== 'idle') return;
-    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;   // offline: text only, try again next start
-    piperState = 'loading';
-    try {
-      const { TtsSession } = await import('@mintplex-labs/piper-tts-web');
-      piper = await TtsSession.create({
-        voiceId: PIPER_VOICE[lang],
-        progress: p => { if (p.total) this.onStatus?.('download', Math.round(p.loaded * 100 / p.total)); },
-      });
-      piperState = 'ready'; this.onStatus?.('ready', 100);
-    } catch (e) {
-      piperState = 'failed'; console.error('Piper TTS:', e); this.onStatus?.('failed', 0, e.message);
-    }
-  },
-  // Recorded voice lines (public/audio/manifest.json: { "<exact text>": "audio/<file>" }),
-  // made offline with tools/voice_lines.py + Habibi-TTS. Played first; TTS is the fallback.
+  onUnavailable: null,            // () => void — fired at most once per session
+  _notified: false,
+  _warming: false,
   manifest: null,
+  manifestFailed: false,
+  _notifyUnavailable(reason) {
+    console.warn('[voice]', reason);
+    if (!this.enabled || this._notified) return;
+    this._notified = true;
+    this.onUnavailable?.();
+  },
+  loadManifest() {
+    if (this.manifest) return this.manifest;
+    this.manifest = fetch('./audio/manifest.json')
+      .then(r => {
+        if (!r.ok) throw new Error(`manifest HTTP ${r.status}`);
+        return r.json();
+      })
+      .then(data => {
+        if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('invalid manifest');
+        return data;
+      })
+      .catch(e => {
+        this.manifestFailed = true;
+        this._notifyUnavailable(`manifest failed to load: ${e?.message || e}`);
+        return {};
+      });
+    return this.manifest;
+  },
+  // Warm the recorded-voices manifest when idle so it never competes with taps.
+  prepare() {
+    this.warmManifest();
+  },
+  warmManifest() {
+    if (this.manifest || this._warming || typeof fetch === 'undefined') return;
+    this._warming = true;
+    waitUntilCalm(1200, 3000).then(() => {
+      if (!this.manifest) this.loadManifest();
+    });
+  },
   // `who` ("<story>/<speaker>") picks that speaker's own take when two characters say the same
   // words (the build adds "<story>/<speaker>|<text>" keys for those); else the text alone.
   async recorded(text, who) {
-    if (!this.manifest) this.manifest = fetch('./audio/manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}));
-    const m = await this.manifest, own = who && m[who + '|' + text];
+    const m = await this.loadManifest(), own = who && m[who + '|' + text];
     return (typeof own === 'string' && own) || (typeof m[text] === 'string' && m[text]) || null;
   },
-  // Plays one clip on the voice element. Resolves true when it played to its end, false when it
-  // was cut off (a newer line, cancel) or failed. Only events of THIS clip count: the `pause` that
-  // cancel() queued for the previous clip arrives before this clip's `playing` and is ignored, so
-  // it can no longer end the new line early.
+  // Plays one clip on the voice element. Resolves { ok: true } when it played to its end,
+  // { ok: false, cancelled: true } when cut off by a newer line/cancel,
+  // { ok: false, blocked: true } when blocked by browser autoplay policy, or
+  // { ok: false, reason } on network/404/decode/play failure.
+  // Only events of THIS clip count: the `pause` that cancel() queued for the previous clip
+  // arrives before this clip's `playing` and is ignored, so it cannot end the new line early.
   clip(url, rate, my) {
     return new Promise(resolve => {
       let started = false, settled = false;
@@ -164,61 +193,49 @@ export const Voice = {
         voiceAudio.removeEventListener('ended', onEnded); voiceAudio.removeEventListener('error', onError);
         resolve(v);
       };
-      const onPlaying = () => { started = true; if (my !== token) end(false); };
+      const onPlaying = () => { started = true; if (my !== token) end({ ok: false, cancelled: true }); };
       // a clip that reaches its end fires `pause` (with .ended set) right before `ended`
-      const onPause = () => { if (started || my !== token) end(voiceAudio.ended && my === token); };
-      const onEnded = () => end(my === token);
-      const onError = () => end(false);
+      const onPause = () => {
+        if (started || my !== token) end(voiceAudio.ended && my === token ? { ok: true } : { ok: false, cancelled: true });
+      };
+      const onEnded = () => end(my === token ? { ok: true } : { ok: false, cancelled: true });
+      const onError = () => {
+        if (my !== token) { end({ ok: false, cancelled: true }); return; }
+        const err = voiceAudio.error;
+        const detail = err ? `${MEDIA_ERR[err.code] || 'MEDIA_ERR_' + err.code}${err.message ? ': ' + err.message : ''}` : 'audio error';
+        end({ ok: false, reason: `failed to load/decode ${url} (${detail})` });
+      };
       voiceAudio.addEventListener('playing', onPlaying); voiceAudio.addEventListener('pause', onPause);
       voiceAudio.addEventListener('ended', onEnded); voiceAudio.addEventListener('error', onError);
       voiceAudio.src = url; voiceAudio.playbackRate = rate;
-      voiceAudio.play().catch(e => end(e?.name === 'NotAllowedError' ? 'blocked' : false));
+      voiceAudio.play().catch(e => {
+        if (my !== token) { end({ ok: false, cancelled: true }); return; }
+        if (e?.name === 'NotAllowedError') { end({ ok: false, blocked: true }); return; }
+        end({ ok: false, reason: `play() rejected for ${url} (${e?.name || 'Error'}: ${e?.message || e})` });
+      });
     });
   },
-  // Resolves when the line has been spoken: true = a voice played to the end,
-  // false = nothing was voiced (disabled, still downloading, blocked, or interrupted).
-  // Every await is followed by a token check: a line that was interrupted while its clip was
-  // still loading must NEVER fall back to speech synthesis — that used to read the old line
-  // aloud (and, with Piper, take over the voice element) while the box showed the new one.
+  // Resolves when the line has been spoken: true = recorded clip played to the end,
+  // false = nothing was voiced (disabled, blocked by autoplay, missing/failed, or interrupted).
   async speak(text, lang, who) {
     this.cancel();
-    if (!this.enabled) return false;
+    if (!this.enabled || !text) return false;
     const my0 = token, file = await this.recorded(text, who);
     if (my0 !== token) return false;                             // a newer line started meanwhile
-    if (file) {
-      // The Android app is capped at 200 MB on Google Play, so its German and French voices are not
-      // bundled (tools/android-release.sh strips them) and play from the website instead.
-      const url = REMOTE_VOICE.test(file) && isNativeApp() ? 'https://3d-quranic.pages.dev/' + file : './' + file;
-      const ok = await this.clip(url, 1, my0);
-      if (ok === true || my0 !== token) return ok === true;
-      if (ok !== 'blocked' && voiceAudio.error == null) return false;   // stopped, not broken: no fallback
-      /* missing / undecodable file, or autoplay blocked → fall back to TTS */
+    if (!file) {
+      this._notifyUnavailable(this.manifestFailed
+        ? `manifest unavailable for line (${who || lang || 'unknown'})`
+        : `missing from manifest (${who || lang || 'unknown'}): ${text.slice(0, 60)}`);
+      return false;
     }
-    const clean = text.replace(/ﷺ/g, lang === 'ar' ? 'صلى الله عليه وسلم' : lang === 'ru' ? 'мир ему' : lang === 'de' ? 'Friede sei mit ihm' : lang === 'fr' ? 'paix et salut sur lui' : 'peace be upon him');
-    const v = this.system(lang);
-    if (v && window.speechSynthesis) {
-      const u = new SpeechSynthesisUtterance(clean); u.voice = v; u.lang = v.lang; u.rate = 0.92;
-      const my = token;
-      return new Promise(r => {
-        u.onend = () => r(my === token); u.onerror = () => r(false);
-        speechSynthesis.speak(u);
-      });
-    }
-    if (piperState !== 'ready' || !PIPER_VOICE[lang]) return false;   // still downloading: text only
-    // synthesise sentence by sentence; the next one renders while the current one plays
-    // (never ++token here: that used to cancel whichever line was current by then)
-    const my = token, parts = sentences(clean);
-    let next = piper.predict(parts[0]);
-    for (let i = 0; i < parts.length; i++) {
-      let wav; try { wav = await next; } catch (e) { console.error('Piper TTS:', e); return false; }
-      if (my !== token) return false;
-      if (i + 1 < parts.length) next = piper.predict(parts[i + 1]);
-      const url = URL.createObjectURL(wav);
-      const ok = await this.clip(url, 0.95, my);
-      URL.revokeObjectURL(url);
-      if (my !== token || ok !== true) return false;
-    }
-    return true;
+    // The Android app is capped at 200 MB on Google Play, so its German and French voices are not
+    // bundled (tools/android-release.sh strips them) and play from the website instead.
+    const url = REMOTE_VOICE.test(file) && isNativeApp() ? 'https://3d-quranic.pages.dev/' + file : './' + file;
+    const res = await this.clip(url, 1, my0);
+    if (res.ok) return true;
+    if (my0 !== token || res.cancelled || res.blocked) return false;
+    this._notifyUnavailable(res.reason || `failed to play ${file}`);
+    return false;
   },
-  cancel() { token++; window.speechSynthesis?.cancel(); voiceAudio.pause(); },
+  cancel() { token++; voiceAudio.pause(); },
 };

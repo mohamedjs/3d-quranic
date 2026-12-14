@@ -3,15 +3,13 @@
  *   self.__PRECACHE = [{ url, rev, size, core }]   (paths relative to this file)
  *   self.__VERSION  = '<hash of that list>'
  *
- * · precache: the app shell, JS/CSS chunks, story data, UI svgs, all models (+ Draco decoder),
+ * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
  *   illustrations and the recorded voice lines of the first stories; the other stories' voice lines
  *   (`late`) follow in the background once the game is ready (backfill). Files already cached with the same revision are
  *   kept across versions (an update only downloads what changed). Core files must all arrive;
  *   an audio/illustration that fails is fetched again at runtime.
  * · runtime: Quran API JSON (our /api/quran proxy or api.quran.com) → stale-while-revalidate; recitation mp3s → cache-first with
  *   Range support (a story played once works offline); Google Fonts → cached.
- * · never cached here: the Piper voice (~63 MB, the library keeps it in its own storage) and
- *   its onnxruntime / CDN files.
  * · updates: a new version installs in the background and WAITS; the page shows «تحديث جديد
  *   متاح» and sends SKIP_WAITING when the child taps it, then reloads. A running session is
  *   never switched under its feet.
@@ -51,32 +49,36 @@ async function precache() {
       } catch (err) { failed.push(e); }
     }
   };
-  await Promise.all(Array.from({ length: 6 }, worker));
+  // Keep concurrency modest (2) so initial precache does not starve mobile main-thread I/O.
+  await Promise.all(Array.from({ length: 2 }, worker));
   const core = failed.filter(e => e.core);
   if (core.length) throw new Error('precache failed: ' + core.map(e => e.url).join(', '));
 }
 
-// The voice lines of the later stories (`late`) are fetched after the worker is active, three at a
-// time, while the child is already playing. A line needed before it arrives is fetched on demand
-// (fromShell) and kept. Started on activation and again whenever a page asks (BACKFILL), so a
-// worker that the browser stopped half-way picks up where it left off.
-let backfilling = null;
+// The voice lines of the later stories (`late`) are fetched ONE file at a time after the worker
+// is active, pausing whenever the page reports user interaction (`PAUSE_BACKFILL`) so background
+// voice downloads never compete with taps, dialogue or recitation.
+let backfilling = null, pausedUntil = 0;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function waitIfPaused() {
+  while (Date.now() < pausedUntil) {
+    await sleep(Math.min(pausedUntil - Date.now() + 50, 2500));
+  }
+}
 function backfill() {
   if (backfilling) return backfilling;
   backfilling = (async () => {
     const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
     const todo = PRECACHE.filter(e => e.late && !have.has(keyFor(e)));
-    let i = 0;
-    const worker = async () => {
-      while (i < todo.length) {
-        const e = todo[i++];
-        try {
-          const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
-          if (r.ok) await cache.put(keyFor(e), await unredirect(r));
-        } catch (err) { /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
-      }
-    };
-    await Promise.all(Array.from({ length: 3 }, worker));
+    for (let i = 0; i < todo.length; i++) {
+      await waitIfPaused();
+      const e = todo[i];
+      try {
+        const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
+        if (r.ok) await cache.put(keyFor(e), await unredirect(r));
+      } catch (err) { /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
+      await sleep(80);
+    }
   })().finally(() => { backfilling = null; });
   return backfilling;
 }
@@ -103,6 +105,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('message', e => {
   if (e.data?.type === 'SKIP_WAITING') self.skipWaiting();
   if (e.data?.type === 'BACKFILL') e.waitUntil(backfill());
+  if (e.data?.type === 'PAUSE_BACKFILL') pausedUntil = Math.max(pausedUntil, Date.now() + (e.data.ms || 2000));
   if (e.data?.type === 'VERSION') e.source?.postMessage({ type: 'VERSION', version: VERSION, files: PRECACHE.length });
 });
 
@@ -190,7 +193,8 @@ self.addEventListener('fetch', e => {
       if (shell && (clean === scope.href || /\/(index\.html)?$/.test(clean))) { e.respondWith(fromShell(req, shell)); return; }
     }
     const entry = byUrl.get(clean);
-    if (entry) e.respondWith(fromShell(req, entry));
+    if (entry) { e.respondWith(fromShell(req, entry)); return; }
+    if (/\/fonts\/[^/]+\.woff2$/.test(url.pathname)) { e.respondWith(staleWhileRevalidate(req, FONTS)); return; }
     return;                                                    // anything else same-origin: the network as usual
   }
   if (req.method !== 'GET') return;

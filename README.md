@@ -181,7 +181,7 @@ The shadow map (Low and up) is also redrawn whenever the child moves, so their o
 lags. Grass, flowers, crops, reeds and bushes are chunked (24 m) and thinned toward their draw
 distance (instances are shuffled, so drawing the first N is an even thinning). Draw distances
 are measured from what the camera frames and stretch (thinner) as it zooms out; the shadow box
-grows with the zoom. Voice (Piper / onnxruntime) and post-processing are lazy chunks; three and
+grows with the zoom. Post-processing is a lazy chunk; three and
 React are separate cached chunks. All GLBs go through one loader with one local Draco decoder;
 a storyteller's GLB is only fetched when the camera first comes within draw distance + 60 m.
 Google Fonts load without blocking the first paint.
@@ -200,8 +200,6 @@ The build is an installable Progressive Web App that works without internet:
   here). It precaches the shell, JS/CSS, `data/encounters.json`, UI svgs, every model + the Draco
   decoder, the illustrations and the recorded voice lines — **~15 MB (337 files; 4.8 MB core)**,
   see `dist/precache-report.json`. Files keep their cache entry across versions when unchanged.
-  Not precached: the Piper voice (63 MB, Piper keeps it itself; it is not even requested offline)
-  and the Piper/onnxruntime chunks.
 - Quran.com: API JSON is stale-while-revalidate, recitation mp3s cache-first with byte-range
   support — any story played once works offline. **Settings → «تنزيل كل القصص للّعب بدون
   إنترنت»** fetches (3 at a time, with a progress bar) only what the stories use: 5 chapters,

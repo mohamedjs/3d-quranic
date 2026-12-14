@@ -120,12 +120,16 @@ export function Environment({ env }) {
   const hiSky = quality === 'high' || quality === 'ultra';
   const skyRes = hiSky ? '2k' : '1k';
 
-  const [skyTex, setSkyTex] = useState({ res: null, tex: null });
+  const [skyTex, setSkyTex] = useState(() => ({ res: env.skyTex1k ? '1k' : null, tex: env.skyTex1k ?? null }));
   useEffect(() => {
+    if (skyRes === '1k' && env.skyTex1k) {
+      setSkyTex(prev => (prev.res === '1k' && prev.tex === env.skyTex1k ? prev : { res: '1k', tex: env.skyTex1k }));
+      return;
+    }
     let alive = true;
     loadSkyTexture(env.sun?.hdri, skyRes).then(tex => { if (alive) setSkyTex({ res: skyRes, tex }); });
     return () => { alive = false; };
-  }, [env.sun?.hdri, skyRes]);
+  }, [env.sun?.hdri, env.skyTex1k, skyRes]);
 
   const palette = useMemo(() => derivePalette(env.sun), [env.sun]);
   const hiMap = hiSky && skyTex.res === '2k' ? skyTex.tex : null;

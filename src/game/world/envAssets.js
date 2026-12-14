@@ -14,6 +14,7 @@ import { TOON } from '../shaders/toonPalette.js';
 import { toonStreamWaterMaterial } from '../shaders/waterMaterial.js';
 import { PRESETS } from '../systems/quality.js';
 import { useGame } from '../systems/store.js';
+import { createTimeSlicer } from '../systems/yield.js';
 
 export const ENV_MODELS = [
   'house_a', 'house_b', 'house_c', 'house_d', 'house_e', 'house_f', 'mastaba',
@@ -137,10 +138,19 @@ async function loadSet(names) {
   const useHiProps = initTier === 'high' || initTier === 'ultra';
   const loader = gltfLoader();
   const out = {};
+  // Fetch all GLBs in parallel, then serialize CPU geometry extraction through a ~8 ms
+  // cooperative queue so 30+ completions in one tick never form a >100 ms long task.
+  const slice = createTimeSlicer(8);
+  let extractChain = Promise.resolve();
   await Promise.all(names.map(async name => {
     const file = useHiProps && HI_PROP_MODELS.has(name) ? `${name}_hi` : name;
     const gltf = await loader.loadAsync(`./models/env/${file}.glb`).catch(e => { throw new Error(`models/env/${file}.glb: ${e.message || e}`); });
-    out[name] = extract(gltf.scene, name, initShading);
+    const job = extractChain.then(async () => {
+      await slice();
+      out[name] = extract(gltf.scene, name, initShading);
+    });
+    extractChain = job.catch(() => {});
+    await job;
   }));
   return out;
 }

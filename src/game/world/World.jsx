@@ -27,6 +27,7 @@ import { Blobs } from '../characters/Blobs.jsx';
 import { NPC } from '../npc/NPC.jsx';
 import { DialogueSystem } from '../components/DialogueSystem.jsx';
 import { clearBootMarker } from '../systems/qualityGuard.js';
+import { isIntroActive, notifyIntroGameReady } from '../systems/intro.js';
 import { usePreset, useGame, useDetail, qualityReloadState, clearQualityReloadFlag } from '../systems/store.js';
 import { createGame } from '../systems/game.js';
 import { refs } from '../systems/refs.js';
@@ -284,8 +285,16 @@ function GameSystem({ world, data }) {
         clearQualityReloadFlag();
       }
       clearBootMarker();   // this boot reached «ready»: not a crash
-      l.style.transition = '';
-      l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900); trackReady();
+      if (isIntroActive()) {
+        l.style.transition = 'none';
+        l.classList.add('gone');
+        l.hidden = true;
+        notifyIntroGameReady();
+      } else {
+        l.style.transition = '';
+        l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900);
+      }
+      trackReady();
       useGame.setState({ revealed: true });
       game.current?.notifyReady?.();
       // Prewarm SPAWN village chunks asynchronously during idle on #title so pressing

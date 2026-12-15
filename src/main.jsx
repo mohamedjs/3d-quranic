@@ -4,7 +4,9 @@ import './game/ui/clay.css';
 import './telemetry.js';       // anonymous play statistics (visits, crashes) — background only
 import './pwa/pwa.js';          // listens for beforeinstallprompt from the first moment
 import { initDevPerfObservers } from './perf.js';
+import { initIntro } from './game/systems/intro.js';
 
+initIntro();
 initDevPerfObservers();
 
 // Android app (Capacitor): the back button closes an open panel; on the map it sends the app

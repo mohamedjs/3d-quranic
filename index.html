@@ -44,6 +44,10 @@
 @font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/tajawal-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/tajawal-800-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
 @font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/tajawal-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+#intro{position:fixed;inset:0;z-index:60;background:#f3e2c4;overflow:hidden;opacity:1;transition:opacity .3s ease;cursor:pointer;touch-action:manipulation}
+#intro.gone{opacity:0;pointer-events:none}
+#intro[hidden]{display:none}
+#intro video{width:100%;height:100%;object-fit:cover;display:block}
 </style>
 </head>
 <body>
@@ -122,10 +126,12 @@
   <p class="credit">Quran data provided by <a href="https://quran.foundation/" target="_blank" rel="noopener">Quran Foundation</a> (Quran.com) · Reciter: Mohamed Siddiq al-Minshawi · Translations: Saheeh International (English), Elmir Kuliev (Russian), Frank Bubenheim &amp; Nadeem Elyas (German), Muhammad Hamidullah (French) · Tafsir al-Muyassar · Character voices: Habibi-TTS (Arabic) · OmniVoice (English &amp; Russian) · Environment assets: Poly Haven (CC0)</p>
 </div>
 <div id="loading"><div class="spin"></div><p>Building the world… · نبني العالم…</p></div>
+<div id="intro" hidden aria-hidden="true"></div>
 <noscript>This game needs JavaScript and WebGL.</noscript>
 <script>
   try {
-    if (sessionStorage.getItem('rehla-quality-reload') === '1') {
+    var _isQualityReload = sessionStorage.getItem('rehla-quality-reload') === '1';
+    if (_isQualityReload) {
       var _saved = JSON.parse(localStorage.getItem('quran-journey-v1') || 'null');
       var _lang = (_saved && _saved.settings && _saved.settings.lang) || 'ar';
       var _qmsg = {
@@ -140,6 +146,71 @@
       document.documentElement.dir = _useLang === 'ar' ? 'rtl' : 'ltr';
       var _lp = document.querySelector('#loading p');
       if (_lp) _lp.textContent = _qmsg[_useLang];
+    } else if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) {
+      (function () {
+        var el = document.getElementById('intro');
+        if (!el) return;
+        var active = true, videoDone = false, gameReady = false, dismissed = false, started = false;
+        var stallTimer = 0, hideTimer = 0;
+        var v = document.createElement('video');
+        v.id = 'intro-video';
+        v.muted = true; v.defaultMuted = true; v.autoplay = true; v.playsInline = true;
+        v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+        v.setAttribute('muted', ''); v.setAttribute('autoplay', '');
+        v.preload = 'auto';
+        v.poster = 'intro/intro-poster.jpg';
+        var s1 = document.createElement('source'); s1.src = 'intro/intro.mp4'; s1.type = 'video/mp4';
+        var s2 = document.createElement('source'); s2.src = 'intro/intro.webm'; s2.type = 'video/webm';
+        v.appendChild(s1); v.appendChild(s2);
+        function hideSplash() {
+          try { window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.SplashScreen && window.Capacitor.Plugins.SplashScreen.hide().catch(function(){}); } catch (e) {}
+        }
+        function cleanup() {
+          clearTimeout(stallTimer); clearTimeout(hideTimer);
+          try { v.pause(); v.removeAttribute('src'); v.innerHTML = ''; v.load(); } catch (e) {}
+        }
+        function dismiss(fade) {
+          if (dismissed) return;
+          dismissed = true; active = false;
+          clearTimeout(stallTimer);
+          el.removeEventListener('pointerdown', onSkip);
+          el.removeEventListener('click', onSkip);
+          window.removeEventListener('keydown', onKey);
+          if (fade) {
+            el.classList.add('gone');
+            hideTimer = setTimeout(function () { el.hidden = true; cleanup(); }, 320);
+          } else {
+            el.hidden = true; el.classList.add('gone'); cleanup();
+          }
+        }
+        function maybeFinish() { if (videoDone && gameReady && !dismissed) dismiss(true); }
+        function onSkip(e) { if (e && e.cancelable) e.preventDefault(); dismiss(true); }
+        function onKey(e) { if (e.code === 'Escape' || e.code === 'Space' || e.code === 'Enter') dismiss(true); }
+        v.addEventListener('loadeddata', hideSplash, { once: true });
+        v.addEventListener('playing', function () { started = true; clearTimeout(stallTimer); hideSplash(); }, { once: true });
+        v.addEventListener('ended', function () { videoDone = true; maybeFinish(); }, { once: true });
+        var failed = 0;
+        function onSrcErr() { if (++failed >= 2) dismiss(false); }
+        s1.addEventListener('error', onSrcErr);
+        s2.addEventListener('error', onSrcErr);
+        v.addEventListener('error', function () { dismiss(false); });
+        el.appendChild(v);
+        el.hidden = false;
+        el.addEventListener('pointerdown', onSkip);
+        el.addEventListener('click', onSkip);
+        window.addEventListener('keydown', onKey);
+        stallTimer = setTimeout(function () { if (!started && !videoDone && !dismissed) dismiss(false); }, 2500);
+        try {
+          var pr = v.play();
+          if (pr && pr.catch) pr.catch(function () { if (!started && !videoDone) dismiss(false); });
+        } catch (e) { dismiss(false); }
+        window.__rehlaIntro = {
+          isActive: function () { return active && !dismissed; },
+          onGameReady: function () { gameReady = true; maybeFinish(); },
+          dismissImmediate: function () { dismiss(false); },
+          skip: function () { dismiss(true); }
+        };
+      })();
     }
   } catch (e) {}
   // Apache serves this source page too; the playable build lives in dist/.

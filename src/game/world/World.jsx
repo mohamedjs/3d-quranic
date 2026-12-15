@@ -26,6 +26,7 @@ import { Player } from '../characters/Player.jsx';
 import { Blobs } from '../characters/Blobs.jsx';
 import { NPC } from '../npc/NPC.jsx';
 import { DialogueSystem } from '../components/DialogueSystem.jsx';
+import { clearBootMarker } from '../systems/qualityGuard.js';
 import { usePreset, useGame, useDetail, qualityReloadState, clearQualityReloadFlag } from '../systems/store.js';
 import { createGame } from '../systems/game.js';
 import { refs } from '../systems/refs.js';
@@ -282,9 +283,11 @@ function GameSystem({ world, data }) {
         if (resumingExplore) game.current?.resumeAfterQualityReload?.();
         clearQualityReloadFlag();
       }
+      clearBootMarker();   // this boot reached «ready»: not a crash
       l.style.transition = '';
       l.classList.add('gone'); setTimeout(() => { l.hidden = true; }, 900); trackReady();
       useGame.setState({ revealed: true });
+      game.current?.notifyReady?.();
       // Prewarm SPAWN village chunks asynchronously during idle on #title so pressing
       // Continue / Easy never triggers a 140 ms chunk-merge spike on the first explore frame.
       if (!resumingExplore) {

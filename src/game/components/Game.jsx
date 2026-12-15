@@ -3,7 +3,8 @@ import { Suspense, Component, useEffect } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { World } from '../world/World.jsx';
-import { useGame, usePreset, qualityReloadState, savedInitialPos, clearQualityReloadFlag } from '../systems/store.js';
+import { stepDownSaved, clearBootMarker, mayReloadForContext } from '../systems/qualityGuard.js';
+import { useGame, usePreset, queryQuality, qualityReloadState, savedInitialPos, clearQualityReloadFlag } from '../systems/store.js';
 import { SPAWN } from '../terrain/heightfield.js';
 import { PRESETS, isMobile } from '../systems/quality.js';
 import { reportCrash, isForeignError } from '../../telemetry.js';
@@ -92,6 +93,13 @@ export function Game() {
       camera={{ fov: 50, near: 0.1, far: 1600, position: INITIAL_CAMERA_POS }}
       onCreated={({ gl }) => {
         if (!import.meta.env.DEV) gl.debug.checkShaderErrors = false;
+        gl.domElement.addEventListener('webglcontextlost', e => {
+          e.preventDefault();
+          if (window.__gameContextLost) { window.__gameContextLost(); return; }
+          // lost before the game object exists: step the saved level down and reload once
+          if (queryQuality || !mayReloadForContext()) return;
+          stepDownSaved(useGame.getState().quality); clearBootMarker(); location.reload();
+        });
         gl.toneMapping = PRESETS[useGame.getState().quality]?.post === false ? THREE.CustomToneMapping : THREE.NoToneMapping;
       }}
       fallback={<p className="nogl">This game needs WebGL 2 (3D graphics). Try Chrome, Edge, Firefox or Safari with hardware acceleration on. — تحتاج اللعبة إلى WebGL.</p>}

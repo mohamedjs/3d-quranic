@@ -51,6 +51,7 @@ export const STR = {
     verse: 'الآية', of: 'من', tafsir: 'التفسير الميسّر', translation: 'Saheeh International', sources: 'المصادر', building: 'نبني العالم…', you: 'أنت',
     voiceUnavailable: 'الصوت مش شغّال دلوقتي، تقدر تكمّل القصة بالقراءة.', quality: 'جودة الرسوم', qLite: 'خفيف جدًا · Lite',
     changingQuality: 'بنغيّر جودة الرسوم… لحظة واحدة', qualityStoryHint: 'يمكن تغيير جودة الرسوم بعد انتهاء القصة',
+    guardToast: 'الجودة دي تقيلة على جهازك، رجّعناها لـ {level}.',
     install: 'ثبّت اللعبة', installTitle: 'ثبّت «رحلة مع القرآن» على جهازك', installText: 'تفتحها بلمسة من الشاشة الرئيسية، وتلعبها من غير إنترنت.', installNow: 'ثبّت الآن', installed: 'اللعبة متثبّتة على جهازك ✓', installRow: 'تثبيت اللعبة', iosHint: 'لتثبيت اللعبة: اضغط زر المشاركة ⬆︎ في Safari ثم «إضافة إلى الشاشة الرئيسية».', updateReady: 'تحديث جديد متاح — اضغط للتحديث', offlineReady: 'اللعبة جاهزة للّعب بدون إنترنت',
     dlAll: 'تنزيل كل القصص للّعب بدون إنترنت', dlBusy: 'جارٍ التنزيل…', dlDone: 'تم! كل القصص تعمل الآن بدون إنترنت', dlSome: 'تعذّر تنزيل بعض الملفات — حاول مرة أخرى وأنت متصل', dlNeedNet: 'تحتاج اتصالًا بالإنترنت للتنزيل', dlHint: 'الآيات والتلاوات من Quran.com لكل القصص (بضعة ميغابايت)',
     offlineVerse: 'هذه الآيات تحتاج اتصالًا بالإنترنت أول مرة. سنكمل القصة الآن، ويمكنك الاستماع إليها لاحقًا من دفتر المعرفة.', close: 'إغلاق', partOf: 'جزء من الآية', simple: 'شرح مبسّط', showPath: 'إظهار الطريق إلى القصة التالية', combo: 'رائع!',
@@ -74,6 +75,7 @@ export const STR = {
     verse: 'Verse', of: 'of', tafsir: 'Tafsir al-Muyassar', translation: 'Saheeh International', sources: 'Sources', building: 'Building the world…', you: 'You',
     voiceUnavailable: "Voices aren't playing right now — you can keep reading the story.", quality: 'Graphics quality', qLite: 'Lite · خفيف جدًا',
     changingQuality: 'Changing the graphics… one moment', qualityStoryHint: 'Finish the story first to change graphics quality',
+    guardToast: 'That quality is too heavy for this device — switched back to {level}.',
     install: 'Install the game', installTitle: 'Install Quran Journey on your device', installText: 'Open it with one tap from your home screen and play without internet.', installNow: 'Install now', installed: 'The game is installed on this device ✓', installRow: 'Install the game', iosHint: 'To install: tap the Share button ⬆︎ in Safari, then “Add to Home Screen”.', updateReady: 'A new version is ready — tap to update', offlineReady: 'The game is ready to play offline',
     dlAll: 'Download all stories for offline play', dlBusy: 'Downloading…', dlDone: 'Done! Every story now works offline', dlSome: 'Some files could not be downloaded — try again while online', dlNeedNet: 'You need the internet to download', dlHint: 'Verses and recitations from Quran.com for every story (a few MB)',
     offlineVerse: 'These verses need the internet the first time. The story continues now — you can listen to them later from the Journal.', close: 'Close', partOf: 'Part of verse', simple: 'Simple explanation', showPath: 'Show the path to the next story', combo: 'Great!',
@@ -97,6 +99,7 @@ export const STR = {
     verse: 'Аят', of: 'из', tafsir: 'Тафсир «аль-Муяссар»', translation: 'Перевод смыслов', sources: 'Источники', building: 'Строим мир…', you: 'Ты',
     voiceUnavailable: 'Озвучка сейчас не работает — можно читать историю дальше.', quality: 'Качество графики', qLite: 'Облегчённое · Lite',
     changingQuality: 'Меняем качество графики… секунду', qualityStoryHint: 'Изменить качество графики можно после окончания истории',
+    guardToast: 'Это качество слишком тяжёлое для устройства — вернули {level}.',
     install: 'Установить игру', installTitle: 'Установи «Путешествие с Кораном» на своё устройство', installText: 'Открывай её одним касанием с главного экрана и играй без интернета.', installNow: 'Установить сейчас', installed: 'Игра установлена на это устройство ✓', installRow: 'Установить игру', iosHint: 'Чтобы установить: нажми кнопку «Поделиться» ⬆︎ в Safari, затем «На экран „Домой“».', updateReady: 'Доступна новая версия — нажми, чтобы обновить', offlineReady: 'Игра готова к игре без интернета',
     dlAll: 'Скачать все истории для игры без интернета', dlBusy: 'Скачиваем…', dlDone: 'Готово! Все истории теперь работают без интернета', dlSome: 'Некоторые файлы не скачались — попробуй ещё раз, когда будет интернет', dlNeedNet: 'Для скачивания нужен интернет', dlHint: 'Аяты и чтение Корана с Quran.com для всех историй (несколько МБ)',
     offlineVerse: 'В первый раз для этих аятов нужен интернет. История продолжается, а послушать их можно позже в Книге знаний.', close: 'Закрыть', partOf: 'Часть аята', simple: 'Простое объяснение', showPath: 'Показать дорогу к следующей истории', combo: 'Здорово!',
@@ -120,6 +123,7 @@ export const STR = {
     verse: 'Vers', of: 'von', tafsir: 'Tafsir al-Muyassar', translation: 'Bedeutung (Bubenheim & Elyas)', sources: 'Quellen', building: 'Die Welt wird aufgebaut…', you: 'Du',
     voiceUnavailable: 'Die Stimmen spielen gerade nicht – du kannst die Geschichte weiterlesen.', quality: 'Grafikqualität', qLite: 'Sehr leicht · Lite',
     changingQuality: 'Grafik wird umgestellt … einen Moment', qualityStoryHint: 'Grafikqualität kann nach der Geschichte geändert werden',
+    guardToast: 'Diese Qualität ist zu schwer für dieses Gerät – zurück auf {level}.',
     install: 'Spiel installieren', installTitle: 'Installiere „Reise mit dem Koran“ auf deinem Gerät', installText: 'Öffne es mit einem Tipp vom Startbildschirm und spiele ohne Internet.', installNow: 'Jetzt installieren', installed: 'Das Spiel ist auf diesem Gerät installiert ✓', installRow: 'Spiel installieren', iosHint: 'Zum Installieren: Tippe in Safari auf „Teilen“ ⬆︎ und dann auf „Zum Home-Bildschirm“.', updateReady: 'Eine neue Version ist da — tippe zum Aktualisieren', offlineReady: 'Das Spiel funktioniert jetzt auch ohne Internet',
     dlAll: 'Alle Geschichten für das Spielen ohne Internet herunterladen', dlBusy: 'Wird heruntergeladen…', dlDone: 'Fertig! Alle Geschichten funktionieren jetzt ohne Internet', dlSome: 'Einige Dateien konnten nicht geladen werden — versuche es mit Internet noch einmal', dlNeedNet: 'Zum Herunterladen brauchst du Internet', dlHint: 'Verse und Rezitationen von Quran.com für alle Geschichten (einige MB)',
     offlineVerse: 'Diese Verse brauchen beim ersten Mal Internet. Die Geschichte geht jetzt weiter — anhören kannst du sie später im Wissensbuch.', close: 'Schließen', partOf: 'Teil des Verses', simple: 'Einfach erklärt', showPath: 'Weg zur nächsten Geschichte zeigen', combo: 'Super!',
@@ -143,6 +147,7 @@ export const STR = {
     verse: 'Verset', of: 'sur', tafsir: 'Tafsir al-Muyassar', translation: 'Sens (Hamidullah)', sources: 'Sources', building: 'Construction du monde…', you: 'Toi',
     voiceUnavailable: 'Les voix ne fonctionnent pas pour le moment — tu peux continuer à lire l’histoire.', quality: 'Qualité graphique', qLite: 'Très léger · Lite',
     changingQuality: 'On change les graphismes… un instant', qualityStoryHint: 'Termine l’histoire avant de changer la qualité graphique',
+    guardToast: 'Cette qualité est trop lourde pour cet appareil — retour à {level}.',
     install: 'Installer le jeu', installTitle: 'Installe « Voyage avec le Coran » sur ton appareil', installText: 'Ouvre-le d’un geste depuis l’écran d’accueil et joue sans Internet.', installNow: 'Installer maintenant', installed: 'Le jeu est installé sur cet appareil ✓', installRow: 'Installer le jeu', iosHint: 'Pour installer : touche le bouton Partager ⬆︎ dans Safari, puis « Sur l’écran d’accueil ».', updateReady: 'Une nouvelle version est prête — touche pour mettre à jour', offlineReady: 'Le jeu fonctionne maintenant sans Internet',
     dlAll: 'Télécharger toutes les histoires pour jouer sans Internet', dlBusy: 'Téléchargement…', dlDone: 'C’est fait ! Toutes les histoires fonctionnent sans Internet', dlSome: 'Certains fichiers n’ont pas pu être téléchargés — réessaie avec Internet', dlNeedNet: 'Il faut Internet pour télécharger', dlHint: 'Versets et récitations de Quran.com pour toutes les histoires (quelques Mo)',
     offlineVerse: 'Ces versets ont besoin d’Internet la première fois. L’histoire continue maintenant — tu pourras les écouter plus tard dans le Livre du savoir.', close: 'Fermer', partOf: 'Partie du verset', simple: 'Explication simple', showPath: 'Montrer le chemin vers la prochaine histoire', combo: 'Bravo !',
@@ -261,6 +266,10 @@ export class UI {
     const at = (dy, s) => `translate(${sx.toFixed(1)}px, ${(sy + dy).toFixed(1)}px) translate(-50%, -50%) scale(${s})`;
     el.animate([{ transform: at(0, 0.5), opacity: 0 }, { transform: at(-14, 1.15), opacity: 1, offset: 0.2 }, { transform: at(-56, 1), opacity: 0 }],
       { duration: big ? 1300 : 900, easing: 'ease-out' }).onfinish = () => el.remove();
+  }
+  guardToast(level) {
+    const L = { lite: 'Lite', low: 'Low', medium: 'Medium', high: 'High', ultra: 'Ultra' }[level] ?? level;
+    this.toast(STR[this.save.settings.lang ?? 'ar'].guardToast.replace('{level}', L), 6000);
   }
   toast(text, ms = 3200) {
     const t = $('toast'); t.textContent = text; t.classList.add('show');

@@ -171,7 +171,9 @@ export function initIntro() {
   if (isQualityReload) return;
 
   const isNative = !!window.Capacitor?.isNativePlatform?.();
-  const isDevFlag = import.meta.env.DEV && new URLSearchParams(location.search).get('intro') === '1';
+  // ?intro=1 shows it on the web too, but only in dev and on preview deployments, never on the live site
+  const isPreviewHost = location.hostname !== '3d-quranic.pages.dev';
+  const isDevFlag = (import.meta.env.DEV || isPreviewHost) && new URLSearchParams(location.search).get('intro') === '1';
   if (isNative || isDevFlag) {
     startIntro();
   }

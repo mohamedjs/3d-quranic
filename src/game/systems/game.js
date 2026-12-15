@@ -7,14 +7,15 @@ import { Sound, Voice } from './audio.js';
 import { primeAudio, playRecitation } from './recitation.js';
 import { DEFAULT_RECITER } from './quran.js';
 import { UI, STR, MEDAL, arDigits } from '../ui/ui.js';
-import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, qualityReloadState } from './store.js';
+import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, qualityReloadState, qualityStepped, queryQuality } from './store.js';
+import { clearBootMarker, mayReloadForContext } from './qualityGuard.js';
 import { refs } from './refs.js';
 import { wind } from '../shaders/wind.js';
 import { ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX } from '../camera/CameraRig.js';
 import { createGuide } from './guide.js';
 import { createCoins } from '../world/coins.js';
 import { createAutowalk } from './autowalk.js';
-import { PRESETS } from './quality.js';
+import { PRESETS, LEVELS } from './quality.js';
 import { trackStory, trackStart } from '../../telemetry.js';
 import { initPWA } from '../../pwa/pwa.js';
 import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
@@ -103,16 +104,17 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   }
 
   // ---- UI + story ---------------------------------------------------------------------
-  function triggerQualityReload() {
-    if (reloadingForQuality || !canChangeQuality()) return;
+  function triggerQualityReload(force = false) {
+    if (reloadingForQuality || (!force && !canChangeQuality())) return;
     reloadingForQuality = true;
-    const fromTitle = mode === 'title';
+    const fromTitle = mode === 'title' || (mode === 'loading' && !resumeExplore);
     Voice.cancel();
     auto.stop();
-    if (!fromTitle) {
+    if (!fromTitle && mode !== 'loading') {
       save.pos = [+player.pos.x.toFixed(2), +player.pos.z.toFixed(2), +player.facing.toFixed(2)];
       rememberZoom();
     }
+    clearBootMarker();
     persist();
     try {
       sessionStorage.setItem(QUALITY_RELOAD_KEY, '1');
@@ -538,5 +540,14 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   refs.game = { recite, grant, speaker: id => cine.speaker(id), lang: () => save.settings.lang };
   window.__game = { THREE, player, npcs, camera, cameraRig: rig, startEncounter, chooseStory, panel, guide, coins, autowalk: auto, recite: step => recite(step, true), get target() { return target; }, get state() { return mode; }, save: () => save,
     progress: prog, setDifficulty, switchCategory, begin, get goal() { return goal; }, balance: o => coins.balance(o), refreshNpcs, canChangeQuality };
-  return { tick, resumeAfterQualityReload };
+  // WebGL context lost: this level is too heavy. Step one down, persist it and reload once (never twice in 10 s).
+  function contextLost() {
+    if (queryQuality || !mayReloadForContext()) return;
+    const cur = save.settings.quality ?? 'lite';
+    if (cur !== 'lite') { save.settings.quality = LEVELS[LEVELS.indexOf(cur) - 1]; save.settings.qualityPicked = true; }
+    triggerQualityReload(true);
+  }
+  window.__gameContextLost = contextLost;
+  const notifyReady = () => { if (qualityStepped) ui.guardToast(qualityStepped.to); };   // once, after the loading screen is gone
+  return { tick, resumeAfterQualityReload, notifyReady };
 }

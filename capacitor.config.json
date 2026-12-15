@@ -10,6 +10,6 @@
     "webContentsDebuggingEnabled": false
   },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 0, "launchAutoHide": true, "backgroundColor": "#f3e2c4" }
+    "SplashScreen": { "launchShowDuration": 1500, "launchAutoHide": true, "launchFadeOutDuration": 200, "backgroundColor": "#f3e2c4" }
   }
 }

@@ -67,6 +67,7 @@ Check, and tell Mohamed what you saw:
 5. Turn on Airplane Mode, force-quit, reopen: the game must still start and a story must still play.
 6. Notch / Dynamic Island and the home bar don't cover buttons. Rotating the phone doesn't break the layout.
 7. Settings → change graphics quality: a loading screen «بنغيّر جودة الرسوم…» shows, the app reloads and comes back at the same spot.
+8. First launch: the native splash (logo) shows for an instant, then the intro video (villagers gather around the circle, the name appears) plays with no white gap and fades into the title; a tap skips it.
 If something fails, read the Xcode console, fix it in the web code (`src/`), rebuild (`npm run build && npx cap sync ios`),
 and test again.
 

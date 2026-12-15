@@ -30,7 +30,8 @@ export function bootGuard(queryQuality) {
     localStorage.removeItem(BOOT_KEY);
     if (raw && !queryQuality) {
       const m = JSON.parse(raw), saved = readSave()?.settings?.quality;
-      if (m?.level && m.level === saved) stepped = stepDownSaved(m.level);
+      // only a recent marker means a crash/reload loop; an old one is a tab closed while loading
+      if (m?.level && m.level === saved && Date.now() - (+m.t || 0) < 180000) stepped = stepDownSaved(m.level);
     }
   } catch { /* ignore */ }
   const level = readSave()?.settings?.quality;

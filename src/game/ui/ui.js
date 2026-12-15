@@ -4,6 +4,7 @@ import { QuranService, setQuranLang } from '../systems/quran.js';
 import { PAINTED, illustrationURL } from './scenes.js';
 import { pwa, downloadAllStories, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
+import { isMobile } from '../systems/quality.js';
 
 // ---- UI kit assets (public/ui) -------------------------------------------------------------
 // The icon + ornament sprites are injected inline so <use href="#i-…"> works everywhere and
@@ -601,7 +602,7 @@ export class UI {
       <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option><option value="de">Deutsch</option><option value="fr">Français</option></select></label>
       <label>${si('mic', 'teal')}<span class="lb">${esc(S.reciter)}</span><select name="reciter"><option value="${st.reciter}">…</option></select></label>
       <label>${si('medal', 'gold')}<span class="lb">${esc(S.difficulty)}</span><select name="difficulty">${DIFF_KEYS.map(d => `<option value="${d}">${esc(S[d])} · ${esc(S[d + 'Sub'])}</option>`).join('')}</select><small class="note">${esc(S.diffNote)}</small></label>
-      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"${canChangeQuality ? '' : ' disabled'}><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select>${canChangeQuality ? '' : `<small class="note">${esc(S.qualityStoryHint)}</small>`}</label>
+      <label>${si('quality', 'violet')}<span class="lb">${esc(S.quality)}</span><select name="quality"${canChangeQuality ? '' : ' disabled'}><option value="lite">${esc(S.qLite)}</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option>${isMobile() ? '' : '<option value="ultra">Ultra</option>'}</select>${canChangeQuality ? '' : `<small class="note">${esc(S.qualityStoryHint)}</small>`}</label>
       <label class="row">${si('voice', 'teal')}<span class="lb">${esc(S.voice)}</span><input type="checkbox" name="voice"></label>
       <label class="row">${si('text', 'green')}<span class="lb">${esc(S.meaning)}</span><input type="checkbox" name="meaning"></label>
       <label class="row">${si('auto', 'sky')}<span class="lb">${esc(S.auto)}</span><input type="checkbox" name="auto"></label>

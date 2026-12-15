@@ -2,7 +2,7 @@
 // when the loading screen hides; if it is still there on the next start, that boot never finished
 // (tab / WebView renderer crashed, context lost), so the saved level steps one down, persisted
 // before anything is built. Lite is the floor. A `?q=` URL override is never touched.
-import { LEVELS } from './quality.js';
+import { LEVELS, isMobile } from './quality.js';
 
 const SAVE_KEY = 'quran-journey-v1';
 const BOOT_KEY = 'rehla-quality-boot';
@@ -51,4 +51,16 @@ export function mayReloadForContext() {
     sessionStorage.setItem(CTX_KEY, String(Date.now()));
     return true;
   } catch { return false; }
+}
+
+// Ultra is for desktops only: on phones and tablets (web, Android and iOS apps) a saved Ultra becomes High,
+// persisted before anything is built. Runs once at module load (store.js), before startLevel is read.
+export function clampUltraOnMobile(queryQuality) {
+  try {
+    if (queryQuality || !isMobile()) return;
+    const s = readSave();
+    if (s?.settings?.quality !== 'ultra') return;
+    s.settings.quality = 'high';
+    localStorage.setItem(SAVE_KEY, JSON.stringify(s));
+  } catch { /* ignore */ }
 }

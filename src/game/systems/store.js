@@ -2,7 +2,7 @@
 // Quality starts on Lite and only changes when the player picks another level in Settings.
 import { create } from 'zustand';
 import { PRESETS } from './quality.js';
-import { bootGuard } from './qualityGuard.js';
+import { bootGuard, clampUltraOnMobile } from './qualityGuard.js';
 
 // Optional URL override (`?q=lite|low|medium|high|ultra`) for QA/tier captures so the
 // world builds once at the requested tier without localStorage overwriting it on boot.
@@ -15,6 +15,7 @@ export const queryQuality = (() => {
 
 // Start from the saved choice (same key as systems/game.js), else Lite. The boot guard runs first: a previous
 // boot that never reached «ready» steps the saved level one down before it is read (see qualityGuard.js).
+clampUltraOnMobile(queryQuality);
 export const qualityStepped = bootGuard(queryQuality);
 const savedData = (() => {
   try {

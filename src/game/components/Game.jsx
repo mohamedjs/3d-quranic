@@ -4,6 +4,7 @@ import { Canvas, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { World } from '../world/World.jsx';
 import { stepDownSaved, clearBootMarker, mayReloadForContext } from '../systems/qualityGuard.js';
+import { dismissIntroImmediate } from '../systems/intro.js';
 import { useGame, usePreset, queryQuality, qualityReloadState, savedInitialPos, clearQualityReloadFlag } from '../systems/store.js';
 import { SPAWN } from '../terrain/heightfield.js';
 import { PRESETS, isMobile } from '../systems/quality.js';
@@ -12,6 +13,7 @@ import { reportCrash, isForeignError } from '../../telemetry.js';
 // Any load/build failure is written, verbatim, on the loading screen — never a silent spinner.
 export function showError(msg) {
   clearQualityReloadFlag();
+  dismissIntroImmediate();
   const l = document.getElementById('loading'); if (!l) return;
   l.hidden = false; l.classList.remove('gone');
   l.querySelector('.spin').hidden = true;

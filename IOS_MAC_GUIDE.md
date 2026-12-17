@@ -6,7 +6,7 @@ Reply to Mohamed in Egyptian Arabic.
 
 ## What is already done (on the `ios` branch)
 - Capacitor 8 iOS project in `ios/App` (Swift Package Manager, no CocoaPods).
-- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.0**, build **1**.
+- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.1**, build **1** (1.0.0 is live on the App Store since 2026-12-17).
   iPhone only (`TARGETED_DEVICE_FAMILY = 1`), iOS 15+.
 - Display name «رحلة مع القرآن». `ITSAppUsesNonExemptEncryption = NO` is already in `Info.plist`.
 - New logo (option A: open Quran, path to a village, crescent): app icon
@@ -52,7 +52,7 @@ npx cap open ios
 ## 2. Xcode settings (target **App**)
 - **Signing & Capabilities:** tick *Automatically manage signing*, Team = Mohamed's team (his name, Individual).
   Bundle Identifier must stay `com.atharstudio.rehla`. If Xcode says the ID is taken by another team, stop and tell him.
-- **General:** Display Name «رحلة مع القرآن», Version `1.0.0`, Build `1`, iPhone only, iOS 15.0.
+- **General:** Display Name «رحلة مع القرآن», Version `1.0.1`, Build `1`, iPhone only, iOS 15.0.
   Device orientation: Portrait only, unless the game shows a problem (it is designed as a phone portrait game).
 - Check `AppIcon` in Assets shows the new logo (open Quran + village + crescent, warm sunset colours).
 
@@ -120,7 +120,7 @@ app has telemetry switched off). No tracking.
 • لكل شخصية صوتها المسجّل
 • أسئلة بعد كل قصة، وعملات تفتح قصصًا جديدة
 • خمس لغات بالأصوات: العربية والإنجليزية والروسية والألمانية والفرنسية
-• تعمل بدون إنترنت بعد التثبيت
+• القصص تعمل بدون إنترنت، والاستماع إلى الآيات يحتاج إلى اتصال
 • بدون إعلانات وبدون مشتريات
 ```
 - Keywords: `قرآن,قصص,أطفال,أنبياء,صحابة,إسلامي,تعليمي,Quran,stories,kids,Islamic,prophets`
@@ -129,7 +129,7 @@ app has telemetry switched off). No tracking.
 - Build: pick build 1 (1.0.0) once it has processed. Export compliance is already answered (no encryption).
 - App Review Information: no sign-in needed. Contact: Mohamed's name, email and phone (he types them).
   Notes:
-  `Offline 3D educational game for children: Quran stories told by village characters, then the verses are recited. No accounts, no ads, no purchases, no data collected.`
+  the answers in `store/ios/app-review-reply.md` (verses need internet; do not call the app fully offline).
 
 ## 6. TestFlight, then review
 1. TestFlight → Internal Testing → add Mohamed → install with the TestFlight app on his iPhone and play one story.

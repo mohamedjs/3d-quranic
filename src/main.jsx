@@ -5,6 +5,7 @@ import './telemetry.js';       // anonymous play statistics (visits, crashes) â€
 import './pwa/pwa.js';          // listens for beforeinstallprompt from the first moment
 import { initDevPerfObservers } from './perf.js';
 import { initIntro } from './game/systems/intro.js';
+import { restoreSave } from './game/systems/saveBackup.js';
 
 initIntro();
 initDevPerfObservers();
@@ -19,7 +20,8 @@ if (window.Capacitor?.isNativePlatform?.()) {
 }
 
 const msg = document.querySelector('#loading p');
-import('./game/components/Game.jsx')
+// the save is read while the game chunk loads, so a lost one must be back before that
+restoreSave().then(() => import('./game/components/Game.jsx'))
   .then(({ Game }) => {
     createRoot(document.getElementById('root')).render(<Game />);
   })

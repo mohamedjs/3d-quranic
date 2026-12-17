@@ -45,3 +45,9 @@ Simulator WebGL is software-rendered, so a low frame rate there is normal; judge
 ### Real iPhone / TestFlight (needs the Apple Developer account)
 Target App → Signing & Capabilities → Team = Mohamed's team, "Automatically manage signing". Then Run on the
 iPhone with a cable, or Product → Archive → Distribute App → App Store Connect → Upload.
+
+### Background sound and saved progress (docs/024)
+- Start a story, go to the Home Screen while a character talks and again during the recitation: all sound stops at
+  once; coming back continues from the same place. Same with the side button (lock).
+- Play a little, run the app again from Xcode (that is an update): «متابعة الرحلة» is there with the same progress.
+- `PrivacyInfo.xcprivacy` (UserDefaults, CA92.1) is in the App target: `@capacitor/preferences` needs it.

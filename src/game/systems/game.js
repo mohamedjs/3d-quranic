@@ -18,6 +18,8 @@ import { createAutowalk } from './autowalk.js';
 import { PRESETS, LEVELS } from './quality.js';
 import { trackStory, trackStart } from '../../telemetry.js';
 import { initPWA } from '../../pwa/pwa.js';
+import { onAway } from './appAway.js';
+import { backupSave, clearBackup } from './saveBackup.js';
 import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 
 const SAVE_KEY = 'quran-journey-v1';
@@ -399,12 +401,17 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     b.addEventListener('contextmenu', e => e.preventDefault());
   }
   const rememberZoom = () => { save.settings.zoom = +player.dist.toFixed(2); };
-  addEventListener('pagehide', () => {
+  let wiping = false;
+  const saveNow = () => {
+    if (wiping) return;
     if (mode !== 'title' && mode !== 'loading' && !reloadingForQuality) {
       save.pos = [+player.pos.x.toFixed(2), +player.pos.z.toFixed(2), +player.facing.toFixed(2)];
       rememberZoom(); persist();
     }
-  });
+    backupSave();
+  };
+  addEventListener('pagehide', saveNow);
+  onAway(away => { if (away) saveNow(); });   // a phone may close a background app without any other warning
   $('dock').onclick = e => { const b = e.target.closest('button'); if (b) panel(b.dataset.open); };
 
   // ---- title ------------------------------------------------------------------------------------
@@ -438,7 +445,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   $('btn-continue').onclick = () => begin(false);
   // New Journey: pick the difficulty first (Easy 20 % · Medium 50 % · Hard 90 % of each story's coins)
   $('btn-new').onclick = () => ui.difficultyPicker(d => begin(true, d));
-  $('btn-settings').onclick = () => ui.settings(() => { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } location.reload(); }, { canChangeQuality: canChangeQuality() });
+  $('btn-settings').onclick = () => ui.settings(() => { wiping = true; try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } clearBackup().then(() => location.reload()); }, { canChangeQuality: canChangeQuality() });
   $('btn-continue').hidden = !(save.done.length || save.pos);
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;
@@ -474,7 +481,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
 
   // ---- per frame --------------------------------------------------------------------------------
   const v3 = new THREE.Vector3();
-  let lastArea = null, saveTimer = 0, miniTimer = 0, now = 0, goal = null;
+  let lastArea = null, saveTimer = 0, backupTimer = 0, miniTimer = 0, now = 0, goal = null;
   const areaAt = (x, z) => data.areas.find(a => Math.hypot(a.x - x, a.z - z) < a.r);
 
   function tick(dt) {
@@ -533,6 +540,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
       lastArea = area ?? lastArea;
       if ((miniTimer += dt) > 0.05) { miniTimer = 0; ui.minimap(player, npcs, guide.mapRoute, guide.progress); }
       if ((saveTimer += dt) > 4) { saveTimer = 0; save.pos = [+player.pos.x.toFixed(1), +player.pos.z.toFixed(1), +player.facing.toFixed(2)]; rememberZoom(); persist(); updateObjective(); }
+      if ((backupTimer += dt) > 15) { backupTimer = 0; backupSave(); }
       Sound.setWater(waterDist(player.pos.x, player.pos.z));
     }
   }

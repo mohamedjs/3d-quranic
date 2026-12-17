@@ -2,6 +2,7 @@
 // Text and audio come only from QuranService. Nothing here is spoken by TTS.
 import { QuranService } from './quran.js';
 import { waitUntilCalm } from './yield.js';
+import { isAway, onAway, whenBack } from './appAway.js';
 
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
 export const audio = new Audio();
@@ -33,16 +34,21 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
   $('.q-time').textContent = '0:00';
   $('.q-retry').textContent = S.retry; $('.q-giveup').textContent = S.skip; $('.q-skip').title = S.skip;
 
-  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null, preloadToken = 0;
+  let verses = [], i = 0, raf = 0, done = false, spans = [], lastWord = -1, clip = null, preloadToken = 0, playSeq = 0, held = false;
   const preloader = new Audio(); preloader.preload = 'metadata';
 
   return new Promise(resolve => {
     const finish = () => {
-      if (done) return; done = true;
+      if (done) return; done = true; offAway();
       clearTimeout(autoGo); cancelAnimationFrame(raf); audio.pause(); audio.onended = audio.onerror = audio.onplay = audio.onpause = null;
       R.classList.remove('show'); setTimeout(() => { R.hidden = true; resolve(); }, 700);
     };
     let autoGo = 0;
+    // in the background the recitation stops; it goes on from the same word on return, unless the child had paused it
+    const offAway = onAway(away => {
+      if (away) { if (!audio.paused) { held = true; audio.pause(); } }
+      else if (held) { held = false; audio.play().catch(() => {}); }
+    });
     const fail = m => { audio.pause(); msg.hidden = false; msg.classList.remove('soft'); msg.querySelector('p').textContent = m; $('.q-giveup').textContent = S.skip; };
     // Offline and this story's verses were never played / downloaded: say so kindly and let the
     // story go on by itself (the Journal replays them later); «try again» stays for when the
@@ -122,6 +128,8 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
     }
 
     function playVerse(k) {
+      const seq = ++playSeq; held = false;
+      if (isAway()) { whenBack().then(() => { if (!done && seq === playSeq) playVerse(k); }); return; }
       i = k; render(k); msg.hidden = true;
       audio.src = verses[k].audioUrl; audio.currentTime = 0;
       if (clip?.timed) {
@@ -129,7 +137,7 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
         const seek = () => { audio.currentTime = clip.from / 1000; };
         if (audio.readyState >= 1) seek(); else audio.addEventListener('loadedmetadata', seek, { once: true });
       }
-      audio.play().catch(e => fail(e.name === 'NotAllowedError' ? S.tapToPlay : `${S.audioErr} (${e.message})`));
+      audio.play().catch(e => e.name !== 'AbortError' && fail(e.name === 'NotAllowedError' ? S.tapToPlay : `${S.audioErr} (${e.message})`));
       const next = verses[k + 1];
       const myPreload = ++preloadToken;
       if (next?.audioUrl) {

@@ -6,6 +6,7 @@
 // Never gated on voice audio — every line waits for a tap (or reading time), so a missing clip is harmless.
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
+import { whenBack } from './appAway.js';
 import { portrait } from '../ui/ui.js';
 
 const box = () => document.getElementById('dialogue');
@@ -117,7 +118,7 @@ export class Story {
         spoken.then(voiced => {
           if (finished) return;
           const left = voiced ? 650 : Math.max(0, readMs - (performance.now() - t0));
-          autoTimer = setTimeout(() => { if (finished) return; if (!full) complete(); this.talk(false); done(); }, left);
+          autoTimer = setTimeout(() => whenBack().then(() => { if (finished) return; if (!full) complete(); this.talk(false); done(); }), left);   // never moves on in the background
         });
       }
       const advance = e => {

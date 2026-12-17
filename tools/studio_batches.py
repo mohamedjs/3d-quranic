@@ -3,6 +3,7 @@
 
     python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
     python3 tools/studio_batches.py --lang=de --studio=tools/voice_studio_de   # one language into its own studio folder
+    python3 tools/studio_batches.py --girl     # the girl hero's Arabic lines (tools/voice_lines_girl.json) → tools/voice_studio_girl
 
 One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characters, read in ONE voice.
 → tools/voice_studio/batches.json   [{id, lang, enc, speaker, voice, style, lines:[{id, text}], text}]
@@ -15,8 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 import sys
 ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
-OUT = ROOT / (ARG('studio') or 'tools/voice_studio')
-LANGS = ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
+GIRL = '--girl' in sys.argv
+OUT = ROOT / (ARG('studio') or ('tools/voice_studio_girl' if GIRL else 'tools/voice_studio'))
+LANGS = ['ar'] if GIRL else ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
 MAX_LINES, MAX_CHARS = 12, 1100
 voices = json.loads((ROOT / 'tools/voices_gemini.json').read_text())
 manifest = json.loads((ROOT / 'public/audio/manifest.json').read_text())
@@ -50,7 +52,7 @@ def spoken(text, lang):
 
 batches = []
 for lang in LANGS:
-    f = 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
+    f = 'voice_lines_girl.json' if GIRL else 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
     lines = json.loads((ROOT / 'tools' / f).read_text())
     if lang != 'ar':
         lines = [L for L in lines if L['text'] not in manifest]

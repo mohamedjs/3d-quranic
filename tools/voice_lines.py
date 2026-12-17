@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Collect every Arabic dialogue line the game speaks (Voice.speak) with its speaker.
-   → tools/voice_lines.json  [{id, enc, speaker, text}]   (deduplicated by speaker+text)"""
+   → tools/voice_lines.json  [{id, enc, speaker, text}]   (deduplicated by speaker+text)
+   Arabic also → tools/voice_lines_girl.json: the child's ("player") lines for the girl hero, speaker
+   "player-girl", in the feminine where src/game/systems/girlLines.js says so."""
 import json, hashlib, os, re, sys
 L = sys.argv[1] if len(sys.argv) > 1 else "ar"   # ar | en | ru
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,5 +49,16 @@ for k in ('intro', 'next'):
 for e in data['encounters']:
     add('narrator', 'narrator', e.get('narration', {}).get(L))
 json.dump(out, open(os.path.join(ROOT, 'tools/voice_lines.json' if L == 'ar' else f'tools/voice_lines_{L}.json'), 'w'), ensure_ascii=False, indent=0)
+if L == 'ar':   # the girl hero: same lines as the boy, her own words where Arabic needs the feminine
+    js = open(os.path.join(ROOT, 'src/game/systems/girlLines.js'), encoding='utf-8').read()
+    fem = dict(re.findall(r"^\s*'([^']+)':\s*'([^']+)',?\s*$", js, re.M))
+    girl = []
+    for x in out:
+        if x['speaker'] != 'player': continue
+        t = fem.get(x['text'], x['text'])
+        h = hashlib.sha1(t.encode()).hexdigest()[:10]
+        girl.append({'id': f"{x['enc']}/player-girl-{h}", 'enc': x['enc'], 'speaker': 'player-girl', 'text': t})
+    json.dump(girl, open(os.path.join(ROOT, 'tools/voice_lines_girl.json'), 'w'), ensure_ascii=False, indent=0)
+    print('girl:', len(girl), 'lines,', sum(t != x for t, x in fem.items()), 'in the feminine')
 from collections import Counter
 print(len(out), Counter(x['speaker'] for x in out), sum(len(x['text']) for x in out), 'chars')

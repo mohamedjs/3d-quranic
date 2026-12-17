@@ -6,7 +6,8 @@
 // Never gated on voice audio — every line waits for a tap (or reading time), so a missing clip is harmless.
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
-import { portrait } from '../ui/ui.js';
+import { portrait, heroLook } from '../ui/ui.js';
+import { GIRL_AR } from './girlLines.js';
 
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
@@ -15,7 +16,10 @@ const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, 
 
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
-  t(o) { const l = this.lang(); return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; }
+  t(o) {
+    const l = this.lang(), text = o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? '';
+    return l === 'ar' && heroLook() === 'girl' ? GIRL_AR[text] ?? text : text;   // the girl's own words in the feminine
+  }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player
   async run(enc, group) {
@@ -68,8 +72,14 @@ export class Story {
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
-  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
-  voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
+  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's).
+  // The girl hero speaks with her own takes ("<story>/player-girl"); audio.js falls back to the boy's take
+  // for a line she has no recording of yet (other languages).
+  voiceOf() {
+    if (!this.enc || !this.speaker) return undefined;
+    const sp = this.speaker === 'grandma' ? 'zainab' : this.speaker === 'player' && heroLook() === 'girl' ? 'player-girl' : this.speaker;
+    return `${this.enc.id}/${sp}`;
+  }
 
   scene(name) {
     const el = document.getElementById('scene');

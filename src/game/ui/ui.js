@@ -23,6 +23,7 @@ const PORTRAITS = ['grandma', 'farmer', 'player'];
 // The child's own portrait follows the boy / girl choice (save.settings.hero).
 let hero = 'boy';
 export const setHeroLook = h => { hero = h === 'girl' ? 'girl' : 'boy'; };
+export const heroLook = () => hero;
 export function portrait(id, who) {
   const hw = who?.look?.headwear;
   let p = PORTRAITS.includes(id) ? id : hw === 'hijab' ? 'grandma' : hw === 'turban' ? 'farmer' : 'default';

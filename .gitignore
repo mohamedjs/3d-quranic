@@ -52,3 +52,9 @@ tools/voice_studio_fr/record.log
 tools/voice_studio_fr/report.json
 tools/voice_studio_*/rec.out
 tools/voice_studio*/takes_imported_*/
+tools/voice_studio_girl/takes/
+tools/voice_studio_girl/lines/
+tools/voice_studio_girl/node_modules/
+tools/voice_studio_girl/takes_rejected/
+tools/voice_studio_girl/record.log
+tools/voice_studio_girl/report.json

@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "ar__people-of-the-elephant__player-girl__01",
+  "lang": "ar",
+  "enc": "people-of-the-elephant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "people-of-the-elephant/player-girl-9fcdbd4edd",
+    "text": "لا، احكيا لي من فضلكما!"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-3c82e4c9ac",
+    "text": "سمعتُ عن فيلٍ كبير… لكن ما القصة؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-7983631745",
+    "text": "يا جدّي، سمعتُ اسم «أبرهة». مَن هو أبرهة؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-626f24b52f",
+    "text": "ولماذا أراد أن يهدم الكعبة؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-2224d11ec2",
+    "text": "وماذا قال عبد المطّلب لأبرهة؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-803692cad8",
+    "text": "وماذا فعل الفيل لمّا وجّهوه نحو مكة؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-ea5078782a",
+    "text": "وما هي الطير الأبابيل يا جدّتي؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-d6643f656f",
+    "text": "وما معنى «كعصفٍ مأكول»؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-9b9a6245e8",
+    "text": "ومتى وُلد النبي صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "people-of-the-elephant/player-girl-6346a54cac",
+    "text": "سأتذكّر دائمًا: الله أقوى من كل شيء!"
+   }
+  ],
+  "text": "لا، احكيا لي من فضلكما!\n\nسمعتُ عن فيلٍ كبير… لكن ما القصة؟\n\nيا جدّي، سمعتُ اسم «أبرهة». مَن هو أبرهة؟\n\nولماذا أراد أن يهدم الكعبة؟\n\nوماذا قال عبد المطّلب لأبرهة؟\n\nوماذا فعل الفيل لمّا وجّهوه نحو مكة؟\n\nوما هي الطير الأبابيل يا جدّتي؟\n\nوما معنى «كعصفٍ مأكول»؟\n\nومتى وُلد النبي صلى الله عليه وسلم؟\n\nسأتذكّر دائمًا: الله أقوى من كل شيء!"
+ },
+ {
+  "id": "ar__quraysh-journeys__player-girl__01",
+  "lang": "ar",
+  "enc": "quraysh-journeys",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "quraysh-journeys/player-girl-81ee8ae187",
+    "text": "نعم!"
+   },
+   {
+    "id": "quraysh-journeys/player-girl-869a95ecf5",
+    "text": "إلى أين كانوا يسافرون؟"
+   }
+  ],
+  "text": "نعم!\n\nإلى أين كانوا يسافرون؟"
+ },
+ {
+  "id": "ar__yusuf-dream__player-girl__01",
+  "lang": "ar",
+  "enc": "yusuf-dream",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "yusuf-dream/player-girl-29ecc413c7",
+    "text": "نعم، أحيانًا!"
+   },
+   {
+    "id": "yusuf-dream/player-girl-5e8f0b62d5",
+    "text": "لا، أنساها"
+   }
+  ],
+  "text": "نعم، أحيانًا!\n\nلا، أنساها"
+ },
+ {
+  "id": "ar__threads-of-dawn__player-girl__01",
+  "lang": "ar",
+  "enc": "threads-of-dawn",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "threads-of-dawn/player-girl-adcf12c14c",
+    "text": "نعم يا جدّتي، احكي لي!"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-976e3cb957",
+    "text": "خيوط؟ مثل خيوط الخياطة؟"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-3ca8ab13f4",
+    "text": "وماذا فعل الناس لمّا سمعوا هذه الآية؟"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-2921d502d7",
+    "text": "خيطٌ حقيقي في رِجله؟ وهل كان يراه في الظلام؟"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-346ff8ae18",
+    "text": "وكيف عرفوا المعنى الصحيح؟"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-4f5aa6700a",
+    "text": "إذن متى نتوقّف عن السحور؟"
+   },
+   {
+    "id": "threads-of-dawn/player-girl-8d3ae932fc",
+    "text": "سأنظر إلى الأفق عند الفجر لأرى الخيط الأبيض!"
+   }
+  ],
+  "text": "نعم يا جدّتي، احكي لي!\n\nخيوط؟ مثل خيوط الخياطة؟\n\nوماذا فعل الناس لمّا سمعوا هذه الآية؟\n\nخيطٌ حقيقي في رِجله؟ وهل كان يراه في الظلام؟\n\nوكيف عرفوا المعنى الصحيح؟\n\nإذن متى نتوقّف عن السحور؟\n\nسأنظر إلى الأفق عند الفجر لأرى الخيط الأبيض!"
+ },
+ {
+  "id": "ar__qays-the-fasting-farmer__player-girl__01",
+  "lang": "ar",
+  "enc": "qays-the-fasting-farmer",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "qays-the-fasting-farmer/player-girl-d22ee38f19",
+    "text": "نعم يا جدّي، احكِ لي!"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-44be6a4067",
+    "text": "فلاحٌ صائم؟ مثلك يا جدّي؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-7069eb1353",
+    "text": "ما هو ذلك الحكم يا جدّي؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-dae69de51f",
+    "text": "ومَن هو الفلاح الصائم؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-03ff6feb05",
+    "text": "وماذا حدث لمّا جاء وقت الإفطار؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-f647b739d6",
+    "text": "يا مسكين! وهل بقي صائمًا إلى اليوم التالي؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/player-girl-dde1ab461a",
+    "text": "الحمد لله أنّ الله رحيمٌ بنا!"
+   }
+  ],
+  "text": "نعم يا جدّي، احكِ لي!\n\nفلاحٌ صائم؟ مثلك يا جدّي؟\n\nما هو ذلك الحكم يا جدّي؟\n\nومَن هو الفلاح الصائم؟\n\nوماذا حدث لمّا جاء وقت الإفطار؟\n\nيا مسكين! وهل بقي صائمًا إلى اليوم التالي؟\n\nالحمد لله أنّ الله رحيمٌ بنا!"
+ },
+ {
+  "id": "ar__best-dates__player-girl__01",
+  "lang": "ar",
+  "enc": "best-dates",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "best-dates/player-girl-d6ae59aa4e",
+    "text": "لا، ما هو؟"
+   },
+   {
+    "id": "best-dates/player-girl-e535b80f03",
+    "text": "عنقود التمر!"
+   },
+   {
+    "id": "best-dates/player-girl-63ff8f4283",
+    "text": "وماذا كانوا يفعلون بتمرهم؟"
+   },
+   {
+    "id": "best-dates/player-girl-9570d8b302",
+    "text": "ما أجمل هذا! وهل كانت كلّ العذوق طيّبة؟"
+   },
+   {
+    "id": "best-dates/player-girl-bcc8ea39bb",
+    "text": "وماذا أنزل الله في ذلك؟"
+   },
+   {
+    "id": "best-dates/player-girl-a2e8dbdce8",
+    "text": "وماذا قال البراء بعد ذلك؟"
+   },
+   {
+    "id": "best-dates/player-girl-0bd054682f",
+    "text": "سأختار أجمل عِذقٍ وأُعطيه لمن يحتاج!"
+   }
+  ],
+  "text": "لا، ما هو؟\n\nعنقود التمر!\n\nوماذا كانوا يفعلون بتمرهم؟\n\nما أجمل هذا! وهل كانت كلّ العذوق طيّبة؟\n\nوماذا أنزل الله في ذلك؟\n\nوماذا قال البراء بعد ذلك؟\n\nسأختار أجمل عِذقٍ وأُعطيه لمن يحتاج!"
+ },
+ {
+  "id": "ar__houses-by-their-doors__player-girl__01",
+  "lang": "ar",
+  "enc": "houses-by-their-doors",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "houses-by-their-doors/player-girl-817b80d62b",
+    "text": "من الباب طبعًا!"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-8d6c91e1ea",
+    "text": "من النافذة!"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-a50308bd4d",
+    "text": "لا يدخلون من الباب؟ ومتى كان ذلك؟"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-41a1a2749c",
+    "text": "وماذا حدث بعد ذلك؟"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-3cf3e42a1c",
+    "text": "وماذا أنزل الله؟"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-db45bd15e1",
+    "text": "إذن ما هو البِرّ الحقيقي؟"
+   },
+   {
+    "id": "houses-by-their-doors/player-girl-bb222e5f2b",
+    "text": "من اليوم سأدخل من الباب، وأقول: بسم الله!"
+   }
+  ],
+  "text": "من الباب طبعًا!\n\nمن النافذة!\n\nلا يدخلون من الباب؟ ومتى كان ذلك؟\n\nوماذا حدث بعد ذلك؟\n\nوماذا أنزل الله؟\n\nإذن ما هو البِرّ الحقيقي؟\n\nمن اليوم سأدخل من الباب، وأقول: بسم الله!"
+ },
+ {
+  "id": "ar__the-new-qibla__player-girl__01",
+  "lang": "ar",
+  "enc": "the-new-qibla",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "the-new-qibla/player-girl-aaafcad0a8",
+    "text": "نحو الكعبة في مكة!"
+   },
+   {
+    "id": "the-new-qibla/player-girl-1b5df63956",
+    "text": "لا أعرف…"
+   },
+   {
+    "id": "the-new-qibla/player-girl-851cd4d773",
+    "text": "نحو أيّ جهةٍ كانوا يصلّون؟"
+   },
+   {
+    "id": "the-new-qibla/player-girl-b1bed4d78a",
+    "text": "وأيّ قبلةٍ كان يحبّ النبيّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "the-new-qibla/player-girl-f96e25319a",
+    "text": "وكيف عرف الناس أنّ القِبلة تغيّرت؟"
+   },
+   {
+    "id": "the-new-qibla/player-girl-e74138618a",
+    "text": "وماذا فعلوا وهم في صلاتهم؟"
+   },
+   {
+    "id": "the-new-qibla/player-girl-2bb9da3572",
+    "text": "وماذا عن صلاة الذين ماتوا قبل أن تتغيّر القِبلة؟"
+   },
+   {
+    "id": "the-new-qibla/player-girl-e0d82833f8",
+    "text": "إذا صلّيتُ سأتّجه نحو الكعبة، وأسارع إلى طاعة الله!"
+   }
+  ],
+  "text": "نحو الكعبة في مكة!\n\nلا أعرف…\n\nنحو أيّ جهةٍ كانوا يصلّون؟\n\nوأيّ قبلةٍ كان يحبّ النبيّ صلى الله عليه وسلم؟\n\nوكيف عرف الناس أنّ القِبلة تغيّرت؟\n\nوماذا فعلوا وهم في صلاتهم؟\n\nوماذا عن صلاة الذين ماتوا قبل أن تتغيّر القِبلة؟\n\nإذا صلّيتُ سأتّجه نحو الكعبة، وأسارع إلى طاعة الله!"
+ },
+ {
+  "id": "ar__the-guest-and-the-lamp__player-girl__01",
+  "lang": "ar",
+  "enc": "the-guest-and-the-lamp",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "the-guest-and-the-lamp/player-girl-28bd63c505",
+    "text": "لا! لماذا؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-3afe1941b7",
+    "text": "لكي يناموا؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-6230bc0a5d",
+    "text": "ما معهم إلا الماء؟! فماذا فعل النبيّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-1f4bcd2689",
+    "text": "وهل كان عندهم طعامٌ كثير؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-c1b6279674",
+    "text": "يا الله! وماذا فعلا؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-a2a04a6998",
+    "text": "ولماذا أُطفئ السراج؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-e010ae7370",
+    "text": "وهما… ماذا أكلا؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-deea9590d2",
+    "text": "وماذا حدث في الصباح؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/player-girl-5119314e13",
+    "text": "سأشارك طعامي مع ضيوفنا وأصدقائي!"
+   }
+  ],
+  "text": "لا! لماذا؟\n\nلكي يناموا؟\n\nما معهم إلا الماء؟! فماذا فعل النبيّ صلى الله عليه وسلم؟\n\nوهل كان عندهم طعامٌ كثير؟\n\nيا الله! وماذا فعلا؟\n\nولماذا أُطفئ السراج؟\n\nوهما… ماذا أكلا؟\n\nوماذا حدث في الصباح؟\n\nسأشارك طعامي مع ضيوفنا وأصدقائي!"
+ },
+ {
+  "id": "ar__companions-of-the-cave__player-girl__01",
+  "lang": "ar",
+  "enc": "companions-of-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "companions-of-the-cave/player-girl-3e4174fd5b",
+    "text": "شبابٌ ناموا في كهفٍ سنين طويلة!"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-b0a11a8ee3",
+    "text": "لا، احكِ لي يا شيخ!"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-4ec7411c9b",
+    "text": "لماذا ذهبوا إلى الكهف؟"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-4d0c4413c7",
+    "text": "وماذا قالوا حين دخلوا الكهف؟"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-e7695a8d0c",
+    "text": "وماذا فعل الله ليحفظهم داخل الكهف؟"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-aea4e8c1dc",
+    "text": "كم سنةً ناموا؟ وكم كان عددهم؟"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-b64f1136e8",
+    "text": "وماذا حدث حين استيقظوا؟"
+   },
+   {
+    "id": "companions-of-the-cave/player-girl-78b987b65e",
+    "text": "ربّنا آتنا من لدنك رحمةً وهيّئ لنا من أمرنا رشدًا! سأتمسّك بإيماني دائمًا."
+   }
+  ],
+  "text": "شبابٌ ناموا في كهفٍ سنين طويلة!\n\nلا، احكِ لي يا شيخ!\n\nلماذا ذهبوا إلى الكهف؟\n\nوماذا قالوا حين دخلوا الكهف؟\n\nوماذا فعل الله ليحفظهم داخل الكهف؟\n\nكم سنةً ناموا؟ وكم كان عددهم؟\n\nوماذا حدث حين استيقظوا؟\n\nربّنا آتنا من لدنك رحمةً وهيّئ لنا من أمرنا رشدًا! سأتمسّك بإيماني دائمًا."
+ },
+ {
+  "id": "ar__luqman-wisdom__player-girl__01",
+  "lang": "ar",
+  "enc": "luqman-wisdom",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "luqman-wisdom/player-girl-811cbb1c5a",
+    "text": "أن نقول ونفعل الصواب بلطفٍ في وقته؟"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-39e2f0af72",
+    "text": "لا، علّماني!"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-76aba203b2",
+    "text": "بماذا بدأ لقمان وصيّته لابنه؟"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-65bbf5b9ae",
+    "text": "وماذا أوصاه عن الصلاة والصبر؟"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-84b1acb15c",
+    "text": "وماذا قال له عن التواضع ومعاملة الناس؟"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-01f6fa7361",
+    "text": "وكيف أوصاه أن يمشي ويتكلّم؟"
+   },
+   {
+    "id": "luqman-wisdom/player-girl-daf70fff67",
+    "text": "سأصلّي، وأبرّ والديّ، وأمشي بتواضع، وأتكلّم بصوتٍ هادئٍ لطيف!"
+   }
+  ],
+  "text": "أن نقول ونفعل الصواب بلطفٍ في وقته؟\n\nلا، علّماني!\n\nبماذا بدأ لقمان وصيّته لابنه؟\n\nوماذا أوصاه عن الصلاة والصبر؟\n\nوماذا قال له عن التواضع ومعاملة الناس؟\n\nوكيف أوصاه أن يمشي ويتكلّم؟\n\nسأصلّي، وأبرّ والديّ، وأمشي بتواضع، وأتكلّم بصوتٍ هادئٍ لطيف!"
+ },
+ {
+  "id": "ar__abu-bakr-the-cave__player-girl__01",
+  "lang": "ar",
+  "enc": "abu-bakr-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "abu-bakr-the-cave/player-girl-ccb06ea6ba",
+    "text": "أبو بكر الصدّيق؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-48221e1d63",
+    "text": "لا، مَن هو؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-eda30e3af4",
+    "text": "ولماذا سُمّي «الصدّيق»؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-05e2f4bde3",
+    "text": "ولماذا خرج النبيّ صلى الله عليه وسلم من مكة؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-aa55e583c1",
+    "text": "وكيف استعدّ أبو بكر للرحلة؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-71af157b2e",
+    "text": "وأين اختبآ؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-7a670dd981",
+    "text": "وهل جاء أحدٌ يبحث عنهما؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-9fd1863a26",
+    "text": "وهل وصلا إلى المدينة؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/player-girl-24df190173",
+    "text": "إذا خفتُ سأتذكّر: إنّ الله معنا!"
+   }
+  ],
+  "text": "أبو بكر الصدّيق؟\n\nلا، مَن هو؟\n\nولماذا سُمّي «الصدّيق»؟\n\nولماذا خرج النبيّ صلى الله عليه وسلم من مكة؟\n\nوكيف استعدّ أبو بكر للرحلة؟\n\nوأين اختبآ؟\n\nوهل جاء أحدٌ يبحث عنهما؟\n\nوهل وصلا إلى المدينة؟\n\nإذا خفتُ سأتذكّر: إنّ الله معنا!"
+ },
+ {
+  "id": "ar__umar-and-the-widow__player-girl__01",
+  "lang": "ar",
+  "enc": "umar-and-the-widow",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "umar-and-the-widow/player-girl-309adbf35b",
+    "text": "صاحبُ النبيّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-142ab6d698",
+    "text": "وكيف كان مع الناس؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-effae53d45",
+    "text": "وماذا حدث في السوق؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-02fc21dbac",
+    "text": "وهل تركها عمر ومضى؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-dd3332dce4",
+    "text": "ألم يقل له أحدٌ إنّه أعطاها كثيرًا؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-15f4407d73",
+    "text": "ولماذا اهتمّ عمر بها كلَّ هذا الاهتمام؟"
+   },
+   {
+    "id": "umar-and-the-widow/player-girl-df959ea26a",
+    "text": "سأساعد مَن يحتاج، وأكون رحيمةً بالأيتام!"
+   }
+  ],
+  "text": "صاحبُ النبيّ صلى الله عليه وسلم؟\n\nوكيف كان مع الناس؟\n\nوماذا حدث في السوق؟\n\nوهل تركها عمر ومضى؟\n\nألم يقل له أحدٌ إنّه أعطاها كثيرًا؟\n\nولماذا اهتمّ عمر بها كلَّ هذا الاهتمام؟\n\nسأساعد مَن يحتاج، وأكون رحيمةً بالأيتام!"
+ },
+ {
+  "id": "ar__uthman-and-the-well__player-girl__01",
+  "lang": "ar",
+  "enc": "uthman-and-the-well",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uthman-and-the-well/player-girl-3d38f96ae4",
+    "text": "لا يا جدّي، ما قصتها؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-9083700aec",
+    "text": "بئرٌ في المدينة؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-5c44f320d4",
+    "text": "ولماذا كانت هذه البئر مهمّة؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-bdfa15ed8d",
+    "text": "وماذا قال النبيّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-acb5df7a27",
+    "text": "ومَن اشتراها؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-b15ad36cd8",
+    "text": "هل كان عثمان كريمًا في أشياء أخرى؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-3f3f676928",
+    "text": "وكيف يكبر أجرُ الصدقة يا جدّي؟"
+   },
+   {
+    "id": "uthman-and-the-well/player-girl-5c2a057dfa",
+    "text": "سأسقي العطشان، وأشارك ما عندي!"
+   }
+  ],
+  "text": "لا يا جدّي، ما قصتها؟\n\nبئرٌ في المدينة؟\n\nولماذا كانت هذه البئر مهمّة؟\n\nوماذا قال النبيّ صلى الله عليه وسلم؟\n\nومَن اشتراها؟\n\nهل كان عثمان كريمًا في أشياء أخرى؟\n\nوكيف يكبر أجرُ الصدقة يا جدّي؟\n\nسأسقي العطشان، وأشارك ما عندي!"
+ },
+ {
+  "id": "ar__ali-and-the-trusts__player-girl__01",
+  "lang": "ar",
+  "enc": "ali-and-the-trusts",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ali-and-the-trusts/player-girl-3c82b76332",
+    "text": "نعم، أحفظها وأردّها كما هي!"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-522ee5c060",
+    "text": "أحتفظ بها لنفسي؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-c31ffd17ab",
+    "text": "مَن هو عليّ بن أبي طالب؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-43f042918c",
+    "text": "وماذا كان يلقّب أهلُ مكة النبيَّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-d1b3c6431e",
+    "text": "وماذا حدث ليلةَ الهجرة؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-bbfb5e9578",
+    "text": "ألم يخف عليّ؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-1070304df2",
+    "text": "وماذا حدث للودائع التي عند النبيّ صلى الله عليه وسلم؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-0dcfd9b1af",
+    "text": "حتى الذين آذَوه؟ ردّ إليهم أشياءهم؟"
+   },
+   {
+    "id": "ali-and-the-trusts/player-girl-d1498912a1",
+    "text": "سأحفظ الأمانة وأردّها دائمًا!"
+   }
+  ],
+  "text": "نعم، أحفظها وأردّها كما هي!\n\nأحتفظ بها لنفسي؟\n\nمَن هو عليّ بن أبي طالب؟\n\nوماذا كان يلقّب أهلُ مكة النبيَّ صلى الله عليه وسلم؟\n\nوماذا حدث ليلةَ الهجرة؟\n\nألم يخف عليّ؟\n\nوماذا حدث للودائع التي عند النبيّ صلى الله عليه وسلم؟\n\nحتى الذين آذَوه؟ ردّ إليهم أشياءهم؟\n\nسأحفظ الأمانة وأردّها دائمًا!"
+ },
+ {
+  "id": "ar__nuh-and-the-ark__player-girl__01",
+  "lang": "ar",
+  "enc": "nuh-and-the-ark",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "nuh-and-the-ark/player-girl-f2b35e48fb",
+    "text": "نبيٌّ صنع سفينة؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-35700a9ca0",
+    "text": "لا، احكيا لي!"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-7196315106",
+    "text": "ولماذا أرسله الله؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-ebd14cabaa",
+    "text": "كلّ هذه السنين؟! وهل آمنوا به؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-cb2f009971",
+    "text": "وماذا أمره الله أن يفعل؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-d334beabb6",
+    "text": "وماذا ركب معه في السفينة؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-216f77db39",
+    "text": "وأين وقفت السفينة؟"
+   },
+   {
+    "id": "nuh-and-the-ark/player-girl-4aa590dc20",
+    "text": "سأقول «بسم الله»، وأصبر على الخير مثل نوح عليه السلام!"
+   }
+  ],
+  "text": "نبيٌّ صنع سفينة؟\n\nلا، احكيا لي!\n\nولماذا أرسله الله؟\n\nكلّ هذه السنين؟! وهل آمنوا به؟\n\nوماذا أمره الله أن يفعل؟\n\nوماذا ركب معه في السفينة؟\n\nوأين وقفت السفينة؟\n\nسأقول «بسم الله»، وأصبر على الخير مثل نوح عليه السلام!"
+ },
+ {
+  "id": "ar__ibrahim-and-the-fire__player-girl__01",
+  "lang": "ar",
+  "enc": "ibrahim-and-the-fire",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ibrahim-and-the-fire/player-girl-092cd43595",
+    "text": "أصنامًا؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-2ca2935381",
+    "text": "لا، ماذا؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-cae49db423",
+    "text": "وماذا قال لهم إبراهيم؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-9f5630661e",
+    "text": "وهل سمعوا كلامه؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-53b95e5005",
+    "text": "ولماذا ترك الصنم الكبير؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-bf524c0741",
+    "text": "وهل آمنوا بعد ذلك؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-140e3df5d5",
+    "text": "وماذا فعلت النار؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/player-girl-4c3fea57e2",
+    "text": "حسبُنا اللهُ ونعم الوكيل!"
+   }
+  ],
+  "text": "أصنامًا؟\n\nلا، ماذا؟\n\nوماذا قال لهم إبراهيم؟\n\nوهل سمعوا كلامه؟\n\nولماذا ترك الصنم الكبير؟\n\nوهل آمنوا بعد ذلك؟\n\nوماذا فعلت النار؟\n\nحسبُنا اللهُ ونعم الوكيل!"
+ },
+ {
+  "id": "ar__musa-on-the-river__player-girl__01",
+  "lang": "ar",
+  "enc": "musa-on-the-river",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "musa-on-the-river/player-girl-e9aa76a8be",
+    "text": "لا يا جدّتي، احكي لي!"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-89d039026b",
+    "text": "سمعتُ عن صندوقٍ في النهر…"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-f5250ba66f",
+    "text": "ولماذا كانت أمّ موسى خائفة؟"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-9242d582a6",
+    "text": "وماذا فعلت أمّ موسى؟"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-7c59b3b8f9",
+    "text": "وهل وضعته في النهر فعلًا؟"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-a4c3c5fb88",
+    "text": "وإلى أين أخذه الماء؟"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-e7687a20fb",
+    "text": "ومَن أرضعه في القصر؟"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-32d62a6e9b",
+    "text": "ورجع إلى أمّه؟!"
+   },
+   {
+    "id": "musa-on-the-river/player-girl-402f3e87ee",
+    "text": "سأتوكّل على الله، وأحبّ أمّي وأطيعها!"
+   }
+  ],
+  "text": "لا يا جدّتي، احكي لي!\n\nسمعتُ عن صندوقٍ في النهر…\n\nولماذا كانت أمّ موسى خائفة؟\n\nوماذا فعلت أمّ موسى؟\n\nوهل وضعته في النهر فعلًا؟\n\nوإلى أين أخذه الماء؟\n\nومَن أرضعه في القصر؟\n\nورجع إلى أمّه؟!\n\nسأتوكّل على الله، وأحبّ أمّي وأطيعها!"
+ },
+ {
+  "id": "ar__isa-in-the-cradle__player-girl__01",
+  "lang": "ar",
+  "enc": "isa-in-the-cradle",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "isa-in-the-cradle/player-girl-e4e5e77b26",
+    "text": "أمّ عيسى عليه السلام؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-7ba47f5f04",
+    "text": "لا، مَن هي؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-0872037739",
+    "text": "وماذا حدث لمريم؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-1d291040c4",
+    "text": "ولد؟ وليس لها زوج؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-d050339b9b",
+    "text": "وأين وُلد عيسى عليه السلام؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-86fdb27be4",
+    "text": "رطب؟ مثل رطب الواحة؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-0bf3d2bb63",
+    "text": "وماذا قال الناس لمّا رأوها مع الطفل؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-9152bc3e12",
+    "text": "إلى الطفل؟! وهل يتكلّم الرضيع؟"
+   },
+   {
+    "id": "isa-in-the-cradle/player-girl-8dff39cac3",
+    "text": "سأكون بارّةً بأمّي، وأحبّ كلّ أنبياء الله!"
+   }
+  ],
+  "text": "أمّ عيسى عليه السلام؟\n\nلا، مَن هي؟\n\nوماذا حدث لمريم؟\n\nولد؟ وليس لها زوج؟\n\nوأين وُلد عيسى عليه السلام؟\n\nرطب؟ مثل رطب الواحة؟\n\nوماذا قال الناس لمّا رأوها مع الطفل؟\n\nإلى الطفل؟! وهل يتكلّم الرضيع؟\n\nسأكون بارّةً بأمّي، وأحبّ كلّ أنبياء الله!"
+ },
+ {
+  "id": "ar__muhammad-the-trustworthy__player-girl__01",
+  "lang": "ar",
+  "enc": "muhammad-the-trustworthy",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "muhammad-the-trustworthy/player-girl-bfb40be1f6",
+    "text": "الصادق الأمين!"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-10d782ac1f",
+    "text": "لا، بماذا؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-17786286ca",
+    "text": "وهل كانوا يصدّقونه حقًّا؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-a4d9e64c9c",
+    "text": "وكيف نزل عليه الوحي؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-d8ea3fbfb2",
+    "text": "وهل كان يعرف القراءة؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-b4d2807d5b",
+    "text": "وماذا قالت له خديجة؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-9365e1d91f",
+    "text": "وكيف كان يعامل الأطفال؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-6d77fa2d9a",
+    "text": "لماذا أرسله الله؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/player-girl-152868451a",
+    "text": "اللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقةً أمينةً."
+   }
+  ],
+  "text": "الصادق الأمين!\n\nلا، بماذا؟\n\nوهل كانوا يصدّقونه حقًّا؟\n\nوكيف نزل عليه الوحي؟\n\nوهل كان يعرف القراءة؟\n\nوماذا قالت له خديجة؟\n\nوكيف كان يعامل الأطفال؟\n\nلماذا أرسله الله؟\n\nاللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقةً أمينةً."
+ },
+ {
+  "id": "ar__yunus-and-the-whale__player-girl__01",
+  "lang": "ar",
+  "enc": "yunus-and-the-whale",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "yunus-and-the-whale/player-girl-0878056602",
+    "text": "نعم، نبيٌّ ابتلعه حوتٌ كبير!"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-ea339b2673",
+    "text": "لماذا غادر يونس عليه السلام قومه؟"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-2b1fc3348e",
+    "text": "وماذا حدث في السفينة؟"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-67084dac5a",
+    "text": "في بطن الحوت؟! وماذا فعل يونس عليه السلام؟"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-2c854d3add",
+    "text": "وهل استجاب الله لدعائه؟"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-fe75cceaf4",
+    "text": "وماذا حدث لقوم يونس بعد ذلك؟"
+   },
+   {
+    "id": "yunus-and-the-whale/player-girl-2bd158aa2c",
+    "text": "سأحفظ هذا الدعاء وأقوله في كلّ شدّة: لا إله إلا أنت سبحانك إني كنت من الظالمين!"
+   }
+  ],
+  "text": "نعم، نبيٌّ ابتلعه حوتٌ كبير!\n\nلماذا غادر يونس عليه السلام قومه؟\n\nوماذا حدث في السفينة؟\n\nفي بطن الحوت؟! وماذا فعل يونس عليه السلام؟\n\nوهل استجاب الله لدعائه؟\n\nوماذا حدث لقوم يونس بعد ذلك؟\n\nسأحفظ هذا الدعاء وأقوله في كلّ شدّة: لا إله إلا أنت سبحانك إني كنت من الظالمين!"
+ },
+ {
+  "id": "ar__sulayman-and-the-ant__player-girl__01",
+  "lang": "ar",
+  "enc": "sulayman-and-the-ant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "sulayman-and-the-ant/player-girl-5ea351a50b",
+    "text": "كان يفهم كلام الطير والحيوان!"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-9decc7ae76",
+    "text": "لا، أخبراني!"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-64f227f0f1",
+    "text": "وماذا حدث في قصة النملة؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-9ddf609c79",
+    "text": "وماذا فعلت النملة؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-bb4ee474f2",
+    "text": "وهل سمعها سليمان عليه السلام؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-665cacdc6b",
+    "text": "وماذا قال سليمان عليه السلام بعد أن تبسّم؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/player-girl-23622af20d",
+    "text": "الحمد لله على نعمه! وسأرفق بكلّ مخلوقٍ صغيرٍ ولا أؤذيه أبدًا!"
+   }
+  ],
+  "text": "كان يفهم كلام الطير والحيوان!\n\nلا، أخبراني!\n\nوماذا حدث في قصة النملة؟\n\nوماذا فعلت النملة؟\n\nوهل سمعها سليمان عليه السلام؟\n\nوماذا قال سليمان عليه السلام بعد أن تبسّم؟\n\nالحمد لله على نعمه! وسأرفق بكلّ مخلوقٍ صغيرٍ ولا أؤذيه أبدًا!"
+ },
+ {
+  "id": "ar__salih-and-the-camel__player-girl__01",
+  "lang": "ar",
+  "enc": "salih-and-the-camel",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "salih-and-the-camel/player-girl-3676e88ea5",
+    "text": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!"
+   },
+   {
+    "id": "salih-and-the-camel/player-girl-6d47acd13b",
+    "text": "لا، أخبراني عنهم!"
+   },
+   {
+    "id": "salih-and-the-camel/player-girl-5fd973815a",
+    "text": "إلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟"
+   },
+   {
+    "id": "salih-and-the-camel/player-girl-fadb2c27bf",
+    "text": "وماذا كان الاختبار في هذه الناقة؟"
+   },
+   {
+    "id": "salih-and-the-camel/player-girl-8fe97a38a4",
+    "text": "هل حفظ قومُ ثمودٍ هذا العهد؟"
+   },
+   {
+    "id": "salih-and-the-camel/player-girl-aea059b9a5",
+    "text": "سأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!"
+   }
+  ],
+  "text": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!\n\nلا، أخبراني عنهم!\n\nإلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟\n\nوماذا كان الاختبار في هذه الناقة؟\n\nهل حفظ قومُ ثمودٍ هذا العهد؟\n\nسأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!"
+ },
+ {
+  "id": "ar__ayyub-the-patient__player-girl__01",
+  "lang": "ar",
+  "enc": "ayyub-the-patient",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ayyub-the-patient/player-girl-486d61c87f",
+    "text": "نصبر وندعو الله أن يشفينا!"
+   },
+   {
+    "id": "ayyub-the-patient/player-girl-6f42596199",
+    "text": "نحزن كثيرًا ولا ندري ماذا نفعل"
+   },
+   {
+    "id": "ayyub-the-patient/player-girl-0ee535e06d",
+    "text": "ما الابتلاء الذي مرّ به أيّوب عليه السلام؟"
+   },
+   {
+    "id": "ayyub-the-patient/player-girl-4a8ab3ce01",
+    "text": "وهل استجاب الله لدعاء أيّوب عليه السلام؟"
+   },
+   {
+    "id": "ayyub-the-patient/player-girl-11d328aaac",
+    "text": "وماذا أعطى الله أيّوب عليه السلام بعد شفائه؟"
+   },
+   {
+    "id": "ayyub-the-patient/player-girl-40d68879b9",
+    "text": "إذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!"
+   }
+  ],
+  "text": "نصبر وندعو الله أن يشفينا!\n\nنحزن كثيرًا ولا ندري ماذا نفعل\n\nما الابتلاء الذي مرّ به أيّوب عليه السلام؟\n\nوهل استجاب الله لدعاء أيّوب عليه السلام؟\n\nوماذا أعطى الله أيّوب عليه السلام بعد شفائه؟\n\nإذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!"
+ },
+ {
+  "id": "ar__owners-of-the-garden__player-girl__01",
+  "lang": "ar",
+  "enc": "owners-of-the-garden",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "owners-of-the-garden/player-girl-a5e6c2afca",
+    "text": "نعم، المشاركة تُبارك في الرزق!"
+   },
+   {
+    "id": "owners-of-the-garden/player-girl-b8db2c82fe",
+    "text": "نعم! وما قصة أصحابِ الجنّة؟"
+   },
+   {
+    "id": "owners-of-the-garden/player-girl-c615dc7bc1",
+    "text": "ماذا أقسم أصحابُ الجنّة أن يفعلوا؟"
+   },
+   {
+    "id": "owners-of-the-garden/player-girl-8f3c99cf65",
+    "text": "وماذا وجدوا حين وصلوا إلى البستان؟"
+   },
+   {
+    "id": "owners-of-the-garden/player-girl-3f3f00b863",
+    "text": "وماذا فعلوا بعدما عرفوا خطأهم؟"
+   },
+   {
+    "id": "owners-of-the-garden/player-girl-4179c7a696",
+    "text": "سأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!"
+   }
+  ],
+  "text": "نعم، المشاركة تُبارك في الرزق!\n\nنعم! وما قصة أصحابِ الجنّة؟\n\nماذا أقسم أصحابُ الجنّة أن يفعلوا؟\n\nوماذا وجدوا حين وصلوا إلى البستان؟\n\nوماذا فعلوا بعدما عرفوا خطأهم؟\n\nسأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!"
+ },
+ {
+  "id": "ar__abu-ayyub-the-host__player-girl__01",
+  "lang": "ar",
+  "enc": "abu-ayyub-the-host",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "abu-ayyub-the-host/player-girl-3c417c0dd7",
+    "text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!"
+   },
+   {
+    "id": "abu-ayyub-the-host/player-girl-b88481a0dc",
+    "text": "أقدّم له الطعام والماء بلطف!"
+   },
+   {
+    "id": "abu-ayyub-the-host/player-girl-2ebc3d97bf",
+    "text": "كيف استقبل أهلُ المدينة النبيَّ صلى الله عليه وسلم عند وصوله؟"
+   },
+   {
+    "id": "abu-ayyub-the-host/player-girl-01d4574b17",
+    "text": "وكيف كان أدبُ أبي أيّوب مع النبيّ صلى الله عليه وسلم في بيته؟"
+   },
+   {
+    "id": "abu-ayyub-the-host/player-girl-c45ba0a369",
+    "text": "سأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!"
+   }
+  ],
+  "text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!\n\nأقدّم له الطعام والماء بلطف!\n\nكيف استقبل أهلُ المدينة النبيَّ صلى الله عليه وسلم عند وصوله؟\n\nوكيف كان أدبُ أبي أيّوب مع النبيّ صلى الله عليه وسلم في بيته؟\n\nسأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!"
+ }
+]

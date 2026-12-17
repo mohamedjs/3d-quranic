@@ -4,13 +4,24 @@
 import { isNativeApp } from '../../pwa/pwa.js';
 import { waitUntilCalm, yieldToMain } from './yield.js';
 const REMOTE_VOICE = /^audio\/(de|fr)\//;   // played from the website in the Android app
+import { isAway, onAway, whenBack } from './appAway.js';
 let ctx, master, amb, water, music, noiseBuf, ambStarted = false;
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+
+// Silent while the game is in the background. Never awaited: resume() can stay pending for good when
+// the phone wants a tap first, and the browser applies suspend/resume in the order they are called.
+function syncCtx() {
+  if (!ctx || ctx.state === 'closed') return;
+  (isAway() ? ctx.suspend() : ctx.resume()).catch(() => {});
+}
+onAway(syncCtx);
+// iOS may keep the sound interrupted after a call or another app: the next tap brings it back
+addEventListener('pointerdown', () => { if (ctx && ctx.state !== 'running') syncCtx(); }, { capture: true, passive: true });
 
 export const Sound = {
   get ready() { return !!ctx; },
   start(settings) {
-    if (ctx) { if (ctx.state === 'suspended') ctx.resume().catch(() => {}); return; }
+    if (ctx) { if (ctx.state !== 'running') syncCtx(); return; }
     // Keep only AudioContext creation + GainNode setup synchronous inside the tap gesture (<1 ms)
     // so iOS/mobile unlocks audio without adding 50 ms of noise-buffer generation to INP.
     ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -19,6 +30,7 @@ export const Sound = {
     water = ctx.createGain(); water.gain.value = 0; water.connect(amb);
     music = ctx.createGain(); music.gain.value = 0; music.connect(master);
     this.setMusic(settings.music);
+    if (isAway()) syncCtx();
     if (ambStarted) return;
     ambStarted = true;
     const initialMusic = settings.music;
@@ -51,7 +63,7 @@ export const Sound = {
   },
   loop() { const s = ctx.createBufferSource(); s.buffer = noiseBuf; s.loop = true; s.start(); return s; },
   chirp() {
-    if (!ctx || amb.gain.value < 0.05) return;
+    if (!ctx || ctx.state !== 'running' || amb.gain.value < 0.05) return;
     const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), p = ctx.createStereoPanner();
     p.pan.value = Math.random() * 1.6 - 0.8;
     const base = 2600 + Math.random() * 1800, notes = 2 + ((Math.random() * 4) | 0);
@@ -64,7 +76,7 @@ export const Sound = {
     o.connect(g).connect(p).connect(amb); o.start(t); o.stop(t + notes * 0.11 + 0.1);
   },
   step(surface) {
-    if (!ctx || !noiseBuf) return;
+    if (!ctx || ctx.state !== 'running' || !noiseBuf) return;
     const t = ctx.currentTime, s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
     s.buffer = noiseBuf; s.playbackRate.value = 4;
     f.type = 'bandpass'; f.frequency.value = { wood: 350, sand: 700, grass: 1400 }[surface] ?? 900; f.Q.value = 1.2;
@@ -129,6 +141,7 @@ export const Sound = {
 const voiceAudio = new Audio();   // separate element: recitation has its own, they never mix
 const MEDIA_ERR = { 1: 'MEDIA_ERR_ABORTED', 2: 'MEDIA_ERR_NETWORK', 3: 'MEDIA_ERR_DECODE', 4: 'MEDIA_ERR_SRC_NOT_SUPPORTED' };
 let token = 0;
+let cancelActiveClip = null;
 
 export const Voice = {
   enabled: true,
@@ -186,17 +199,28 @@ export const Voice = {
   // arrives before this clip's `playing` and is ignored, so it cannot end the new line early.
   clip(url, rate, my) {
     return new Promise(resolve => {
-      let started = false, settled = false;
+      if (my !== token) { resolve({ ok: false, cancelled: true }); return; }
+      let started = false, settled = false, held = false, playAttempt = 0, loaded = false;
+      let offAway = null;
+      const cancel = () => end({ ok: false, cancelled: true });
       const end = v => {
         if (settled) return; settled = true;
+        if (cancelActiveClip === cancel) cancelActiveClip = null;
+        offAway?.();
         voiceAudio.removeEventListener('playing', onPlaying); voiceAudio.removeEventListener('pause', onPause);
         voiceAudio.removeEventListener('ended', onEnded); voiceAudio.removeEventListener('error', onError);
         resolve(v);
       };
-      const onPlaying = () => { started = true; if (my !== token) end({ ok: false, cancelled: true }); };
+      const onPlaying = () => {
+        if (my !== token) { end({ ok: false, cancelled: true }); return; }
+        started = true;
+      };
       // a clip that reaches its end fires `pause` (with .ended set) right before `ended`
       const onPause = () => {
-        if (started || my !== token) end(voiceAudio.ended && my === token ? { ok: true } : { ok: false, cancelled: true });
+        if (my !== token) { end({ ok: false, cancelled: true }); return; }
+        if (voiceAudio.ended) { end({ ok: true }); return; }
+        if (held || !voiceAudio.paused) return;   // ignore our own pause while away (or a stale queued pause after fast resume)
+        if (started) end({ ok: false, cancelled: true });
       };
       const onEnded = () => end(my === token ? { ok: true } : { ok: false, cancelled: true });
       const onError = () => {
@@ -205,14 +229,39 @@ export const Voice = {
         const detail = err ? `${MEDIA_ERR[err.code] || 'MEDIA_ERR_' + err.code}${err.message ? ': ' + err.message : ''}` : 'audio error';
         end({ ok: false, reason: `failed to load/decode ${url} (${detail})` });
       };
+      const playNow = () => {
+        if (settled || my !== token) return;
+        if (isAway()) { whenBack().then(playNow); return; }
+        const attempt = ++playAttempt;
+        if (!loaded) {
+          loaded = true;
+          voiceAudio.src = url;
+          voiceAudio.playbackRate = rate;
+        }
+        voiceAudio.play().catch(e => {
+          if (settled || my !== token) { end({ ok: false, cancelled: true }); return; }
+          // pause() on going away aborts a pending play(); ignore it and resume on return
+          if ((held || attempt !== playAttempt) && e?.name === 'AbortError') return;
+          if (e?.name === 'NotAllowedError') { end({ ok: false, blocked: true }); return; }
+          end({ ok: false, reason: `play() rejected for ${url} (${e?.name || 'Error'}: ${e?.message || e})` });
+        });
+      };
+      cancelActiveClip = cancel;
       voiceAudio.addEventListener('playing', onPlaying); voiceAudio.addEventListener('pause', onPause);
       voiceAudio.addEventListener('ended', onEnded); voiceAudio.addEventListener('error', onError);
-      voiceAudio.src = url; voiceAudio.playbackRate = rate;
-      voiceAudio.play().catch(e => {
-        if (my !== token) { end({ ok: false, cancelled: true }); return; }
-        if (e?.name === 'NotAllowedError') { end({ ok: false, blocked: true }); return; }
-        end({ ok: false, reason: `play() rejected for ${url} (${e?.name || 'Error'}: ${e?.message || e})` });
+      offAway = onAway(away => {
+        if (settled || my !== token) return;
+        if (away) {
+          if (!loaded) return;
+          held = true;
+          playAttempt++;
+          voiceAudio.pause();
+        } else if (held) {
+          held = false;
+          playNow();
+        }
       });
+      whenBack().then(playNow);   // a line asked for in the background waits for the return
     });
   },
   // Resolves when the line has been spoken: true = recorded clip played to the end,
@@ -237,5 +286,5 @@ export const Voice = {
     this._notifyUnavailable(res.reason || `failed to play ${file}`);
     return false;
   },
-  cancel() { token++; voiceAudio.pause(); },
+  cancel() { token++; voiceAudio.pause(); cancelActiveClip?.(); },
 };

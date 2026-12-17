@@ -58,7 +58,8 @@ for lang in LANGS:
         lines = [L for L in lines if L['text'] not in manifest]
     groups = {}
     for L in lines:
-        groups.setdefault((L['enc'], L['speaker']), []).append(L)
+        # what others say to the girl: many short lines, so one take holds several stories of one speaker
+        groups.setdefault(('to-girl' if GIRL and L['speaker'] != 'player-girl' else L['enc'], L['speaker']), []).append(L)
     for (enc, sp), ls in groups.items():
         chunk, size, part = [], 0, 1
         for L in ls + [None]:

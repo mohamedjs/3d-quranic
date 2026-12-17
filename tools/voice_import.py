@@ -3,7 +3,7 @@
    python3 tools/voice_import.py <folder-with-wavs> [--no-post] [--lang=en|ru]   (--no-post: OmniVoice clones, no Habibi pitch/tempo filters)
    Each wav is named like tools/voice_lines.json ids with '/' → '__' (e.g. people-of-the-elephant__farmer-1a2b3c4d5e.wav).
    → public/audio/<enc>/<speaker>-<hash>.mp3 (mono, 24 kHz, 48 kbps) + public/audio/manifest.json {text: path}
-   --girl: the girl hero's lines (tools/voice_lines_girl.json) under her own keys {"<enc>/player-girl|<text>": path},
+   --girl: the girl hero's takes (tools/voice_lines_girl.json) under speaker keys {"<enc>/<speaker>|<text>": path},
    so the boy's takes of the same words stay as they are."""
 import json, os, sys, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +24,10 @@ for L in lines:
     post = 'anull' if '--no-post' in sys.argv else (voices.get(L['speaker'], {}).get('post') or 'anull')
     af = f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,{post},areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse" + ("" if "--no-post" in sys.argv else ",loudnorm=I=-18:TP=-2")
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
-    manifest[f"{L['enc']}/player-girl|{L['text']}" if GIRL else L['text']] = rel; done += 1
+    # several people say «أحسنتِ!»: each story looks it up under its own speaker; the narrator has no speaker key
+    if not GIRL or L['speaker'] == 'narrator': keys = [L['text']]
+    else: keys = [f"{enc}/{L['speaker']}|{L['text']}" for enc in L.get('encs', [L['enc']])]
+    for k in keys: manifest[k] = rel
+    done += 1
 json.dump(manifest, open(mpath, 'w'), ensure_ascii=False, indent=0)
 print('imported', done, 'of', len(lines), '→ manifest entries', len(manifest))

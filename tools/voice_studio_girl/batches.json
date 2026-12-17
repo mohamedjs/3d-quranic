@@ -1,5 +1,342 @@
 [
  {
+  "id": "ar__to-girl__zainab__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "people-of-the-elephant/zainab-9613a8a6fb",
+    "text": "أهلًا بحبيبتي! تعالَي، اجلسي أمامنا هنا عند المصطبة. كنتُ أنا وجدّكِ سالم نتذكّر قصةً عظيمة حكاها الله لنا في القرآن."
+   },
+   {
+    "id": "people-of-the-elephant/zainab-beebc43ab8",
+    "text": "بكلّ سرور! اسمعي جيدًا، وكلّما أردتِ أن تسألي، فاسألي."
+   },
+   {
+    "id": "people-of-the-elephant/zainab-3934d159a0",
+    "text": "صحيح، كان هناك فيلٌ كبير! اسمعي القصة من أولها، واسألينا عمّا تريدين."
+   },
+   {
+    "id": "people-of-the-elephant/zainab-78f2954a52",
+    "text": "مَن تظنّين الذي منع الجيش وحمى الكعبة؟"
+   },
+   {
+    "id": "people-of-the-elephant/zainab-483f328bf0",
+    "text": "تذكّري كلمة عبد المطّلب: «وللبيت ربٌّ يحميه»…"
+   },
+   {
+    "id": "people-of-the-elephant/zainab-83387637db",
+    "text": "أحسنتِ يا حبيبتي! الله هو الذي حمى بيته."
+   },
+   {
+    "id": "people-of-the-elephant/zainab-912dd10ac3",
+    "text": "وقد حكى الله لنا هذه القصة في سورةٍ قصيرة اسمها سورة الفيل. تعالَي نسمع الآيات بصوت الشيخ."
+   },
+   {
+    "id": "people-of-the-elephant/zainab-e82d4def7a",
+    "text": "فكّري: هل استطاع الجيش الكبير أن يهدم الكعبة؟"
+   },
+   {
+    "id": "people-of-the-elephant/zainab-c56200ebeb",
+    "text": "ممتاز! وإذا خفتِ من شيء، فتوكّلي على الله، فهو يحفظ مَن يتوكّل عليه."
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-a5608ec9b5",
+    "text": "أهلًا يا حبيبتي! اجلسي هنا في الظلّ. هل ترين النخل والرطب؟ في القرآن سورةٌ اسمها سورة «مريم»، فيها قصةٌ عن نخلةٍ مباركة."
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-20486c7e4f",
+    "text": "هل تعرفين مَن هي مريم؟"
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-f376e2d8cd",
+    "text": "أحسنتِ يا حبيبتي! مريم ابنةُ عمران، امرأةٌ صالحةٌ طاهرة، تعبد الله كثيرًا. اختارها الله وطهّرها."
+   }
+  ],
+  "text": "أهلًا بحبيبتي! تعالَي، اجلسي أمامنا هنا عند المصطبة. كنتُ أنا وجدّكِ سالم نتذكّر قصةً عظيمة حكاها الله لنا في القرآن.\n\nبكلّ سرور! اسمعي جيدًا، وكلّما أردتِ أن تسألي، فاسألي.\n\nصحيح، كان هناك فيلٌ كبير! اسمعي القصة من أولها، واسألينا عمّا تريدين.\n\nمَن تظنّين الذي منع الجيش وحمى الكعبة؟\n\nتذكّري كلمة عبد المطّلب: «وللبيت ربٌّ يحميه»…\n\nأحسنتِ يا حبيبتي! الله هو الذي حمى بيته.\n\nوقد حكى الله لنا هذه القصة في سورةٍ قصيرة اسمها سورة الفيل. تعالَي نسمع الآيات بصوت الشيخ.\n\nفكّري: هل استطاع الجيش الكبير أن يهدم الكعبة؟\n\nممتاز! وإذا خفتِ من شيء، فتوكّلي على الله، فهو يحفظ مَن يتوكّل عليه.\n\nأهلًا يا حبيبتي! اجلسي هنا في الظلّ. هل ترين النخل والرطب؟ في القرآن سورةٌ اسمها سورة «مريم»، فيها قصةٌ عن نخلةٍ مباركة.\n\nهل تعرفين مَن هي مريم؟\n\nأحسنتِ يا حبيبتي! مريم ابنةُ عمران، امرأةٌ صالحةٌ طاهرة، تعبد الله كثيرًا. اختارها الله وطهّرها."
+ },
+ {
+  "id": "ar__to-girl__zainab__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "isa-in-the-cradle/zainab-596274d941",
+    "text": "نعم يا حبيبتي! فأكلت مريم من الرطب، وشربت من الماء، وقرّت عينُها — أي فرحت واطمأنّت."
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-52cf0650ed",
+    "text": "أحسنتِ! عيسى عليه السلام عبدُ الله ورسوله، والله واحدٌ لا شريك له."
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-334437becd",
+    "text": "تعالَي نسمع كلام عيسى عليه السلام في القرآن، بصوت الشيخ."
+   },
+   {
+    "id": "isa-in-the-cradle/zainab-c4df094dc9",
+    "text": "تذكّري: قال عيسى «وبَرًّا بوالدتي»…"
+   }
+  ],
+  "text": "نعم يا حبيبتي! فأكلت مريم من الرطب، وشربت من الماء، وقرّت عينُها — أي فرحت واطمأنّت.\n\nأحسنتِ! عيسى عليه السلام عبدُ الله ورسوله، والله واحدٌ لا شريك له.\n\nتعالَي نسمع كلام عيسى عليه السلام في القرآن، بصوت الشيخ.\n\nتذكّري: قال عيسى «وبَرًّا بوالدتي»…"
+ },
+ {
+  "id": "ar__to-girl__farmer__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "people-of-the-elephant/farmer-c713a9e9f1",
+    "text": "قصة أصحاب الفيل! هل سمعتِ بها يا بُنيّتي؟"
+   },
+   {
+    "id": "people-of-the-elephant/farmer-9d5fa40577",
+    "text": "رأيتِ يا بُنيّتي؟ الله يحمي بيته، ولا أحدَ أقوى من الله، مهما كان الجيش كبيرًا والفيل ضخمًا."
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-b7a7ae89db",
+    "text": "أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرف أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-66622ced44",
+    "text": "هل تريدين أن تسمعي قصته؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-204838c8d7",
+    "text": "اسمعي يا بُنيّتي، واسألي عمّا تريدين."
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-902808a1fb",
+    "text": "نعم، كان يعمل في أرضه مثلي تمامًا! اسمعي القصة."
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-db391b7dba",
+    "text": "ماذا تظنّين أنّ الله أنزل، رحمةً بالناس؟"
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-b03930c7b3",
+    "text": "أحسنتِ! فنزلت: «وكلوا واشربوا حتى يتبيّن لكم الخيطُ الأبيض من الخيطِ الأسود»."
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-015f50ee6b",
+    "text": "هذه هي الآية نفسها التي حكت لكِ عنها الجدّة آمنة. اسمعيها مرة أخرى بصوت الشيخ، وتذكّري قيسًا الفلاح الصائم."
+   },
+   {
+    "id": "qays-the-fasting-farmer/farmer-142e425751",
+    "text": "تذكّري: كيف فرح الصحابة لمّا نزلت الآية؟"
+   },
+   {
+    "id": "best-dates/farmer-43fd3dfdc2",
+    "text": "هل تعرفين ما هو «القِنو» يا بُنيّتي؟"
+   },
+   {
+    "id": "best-dates/farmer-f82284cda6",
+    "text": "أحسنتِ! القِنو هو العِذق: عنقود التمر الكبير كما يُقطف من النخلة."
+   }
+  ],
+  "text": "قصة أصحاب الفيل! هل سمعتِ بها يا بُنيّتي؟\n\nرأيتِ يا بُنيّتي؟ الله يحمي بيته، ولا أحدَ أقوى من الله، مهما كان الجيش كبيرًا والفيل ضخمًا.\n\nأهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرف أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟\n\nهل تريدين أن تسمعي قصته؟\n\nاسمعي يا بُنيّتي، واسألي عمّا تريدين.\n\nنعم، كان يعمل في أرضه مثلي تمامًا! اسمعي القصة.\n\nماذا تظنّين أنّ الله أنزل، رحمةً بالناس؟\n\nأحسنتِ! فنزلت: «وكلوا واشربوا حتى يتبيّن لكم الخيطُ الأبيض من الخيطِ الأسود».\n\nهذه هي الآية نفسها التي حكت لكِ عنها الجدّة آمنة. اسمعيها مرة أخرى بصوت الشيخ، وتذكّري قيسًا الفلاح الصائم.\n\nتذكّري: كيف فرح الصحابة لمّا نزلت الآية؟\n\nهل تعرفين ما هو «القِنو» يا بُنيّتي؟\n\nأحسنتِ! القِنو هو العِذق: عنقود التمر الكبير كما يُقطف من النخلة."
+ },
+ {
+  "id": "ar__to-girl__farmer__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "best-dates/farmer-4b3cd1f82f",
+    "text": "لا يا بُنيّتي. قال البراء: وكان ناسٌ ممّن لا يرغب في الخير، يأتي الرجل بالقِنو فيه الشِّيص والحَشَف، وبالقِنو قد انكسر، فيعلّقه."
+   },
+   {
+    "id": "best-dates/farmer-6a9e4a5a5c",
+    "text": "تعالَي نسمع الآية بصوت الشيخ."
+   },
+   {
+    "id": "best-dates/farmer-165743365b",
+    "text": "فكّري: ماذا صار الأنصار يأتون به بعد نزول الآية؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/farmer-f1fe28d0a5",
+    "text": "هل تعرفين لماذا يُطفئ أحدٌ سراجه وعنده ضيف؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/farmer-4d0d5ae478",
+    "text": "لا يا بُنيّتي! كان هناك سرٌّ جميل. اسمعي القصة."
+   },
+   {
+    "id": "the-guest-and-the-lamp/farmer-2e27db52c6",
+    "text": "تذكّري: كان الطعام قليلًا، وأرادا أن يأكل الضيف مرتاحًا…"
+   },
+   {
+    "id": "the-guest-and-the-lamp/farmer-0a1a7fcade",
+    "text": "أحسنتِ! أرادا أن يُكرما الضيف دون أن يُحرجاه."
+   },
+   {
+    "id": "uthman-and-the-well/farmer-ea4b2ea072",
+    "text": "أهلًا يا بُنيّتي! نحن في القرية نحمد الله على هذه البئر؛ منها نشرب ونسقي. تخيّلي مدينةً كاملة ليس فيها ماءٌ عذبٌ إلا بئرٌ واحدة!"
+   },
+   {
+    "id": "uthman-and-the-well/farmer-cd84e103cb",
+    "text": "هل سمعتِ ببئر «رُومة»؟"
+   },
+   {
+    "id": "uthman-and-the-well/farmer-5b2db4c5de",
+    "text": "اسمعي يا بُنيّتي، هي قصة صحابيٍّ كريمٍ جدًّا."
+   },
+   {
+    "id": "uthman-and-the-well/farmer-7b9582eb1d",
+    "text": "نعم يا بُنيّتي! كان من أكرم الصحابة. جهّز من ماله الكثيرين في وقت شدّةٍ وعُسرة، ووسّع مسجدَ النبيّ صلى الله عليه وسلم."
+   },
+   {
+    "id": "uthman-and-the-well/farmer-c30e23b0f9",
+    "text": "تعالَي نسمع هذه الآية بصوت الشيخ."
+   }
+  ],
+  "text": "لا يا بُنيّتي. قال البراء: وكان ناسٌ ممّن لا يرغب في الخير، يأتي الرجل بالقِنو فيه الشِّيص والحَشَف، وبالقِنو قد انكسر، فيعلّقه.\n\nتعالَي نسمع الآية بصوت الشيخ.\n\nفكّري: ماذا صار الأنصار يأتون به بعد نزول الآية؟\n\nهل تعرفين لماذا يُطفئ أحدٌ سراجه وعنده ضيف؟\n\nلا يا بُنيّتي! كان هناك سرٌّ جميل. اسمعي القصة.\n\nتذكّري: كان الطعام قليلًا، وأرادا أن يأكل الضيف مرتاحًا…\n\nأحسنتِ! أرادا أن يُكرما الضيف دون أن يُحرجاه.\n\nأهلًا يا بُنيّتي! نحن في القرية نحمد الله على هذه البئر؛ منها نشرب ونسقي. تخيّلي مدينةً كاملة ليس فيها ماءٌ عذبٌ إلا بئرٌ واحدة!\n\nهل سمعتِ ببئر «رُومة»؟\n\nاسمعي يا بُنيّتي، هي قصة صحابيٍّ كريمٍ جدًّا.\n\nنعم يا بُنيّتي! كان من أكرم الصحابة. جهّز من ماله الكثيرين في وقت شدّةٍ وعُسرة، ووسّع مسجدَ النبيّ صلى الله عليه وسلم.\n\nتعالَي نسمع هذه الآية بصوت الشيخ."
+ },
+ {
+  "id": "ar__to-girl__farmer__03",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uthman-and-the-well/farmer-33efd4451a",
+    "text": "تذكّري: لمن جعل عثمانُ ماءَ البئر؟"
+   },
+   {
+    "id": "uthman-and-the-well/farmer-cfa3f32ce0",
+    "text": "ممتاز! حتى كوبُ ماءٍ تقدّمينه لعطشان صدقةٌ جميلة."
+   },
+   {
+    "id": "nuh-and-the-ark/farmer-2d6f4787d9",
+    "text": "أهلًا يا بُنيّتي! نحن الفلاحين نعرف قيمة الماء، به تحيا الأرض. والماء أيضًا جزءٌ من قصةٍ عظيمة في القرآن: قصة نوح عليه السلام."
+   },
+   {
+    "id": "nuh-and-the-ark/farmer-b09fe2f5e9",
+    "text": "بكلّ سرور! هو أوّل رسولٍ أرسله الله إلى أهل الأرض، ومن أولي العزم من الرسل. اسمعي يا بُنيّتي."
+   },
+   {
+    "id": "nuh-and-the-ark/farmer-b16af59069",
+    "text": "تعالَي نسمع الآيتين اللتين فيهما ركوب السفينة، بصوت الشيخ."
+   },
+   {
+    "id": "nuh-and-the-ark/farmer-ad25a00b17",
+    "text": "تذكّري: هل ترك نوحٌ السفينة لمّا سخروا منه؟"
+   },
+   {
+    "id": "nuh-and-the-ark/farmer-78753e6b9b",
+    "text": "ممتاز! وتذكّري أن تقولي «بسم الله» حين تبدئين أيّ عمل."
+   },
+   {
+    "id": "ibrahim-and-the-fire/farmer-e40de5911e",
+    "text": "هل تعرفين ماذا كان يعبد قومُه؟"
+   },
+   {
+    "id": "ibrahim-and-the-fire/farmer-d4ddeef050",
+    "text": "صحيح يا بُنيّتي. كانوا ينحتون تماثيل بأيديهم، ثم يعبدونها!"
+   },
+   {
+    "id": "ibrahim-and-the-fire/farmer-6f31f3c636",
+    "text": "أحسنتِ! الله على كلّ شيءٍ قدير."
+   },
+   {
+    "id": "muhammad-the-trustworthy/farmer-eb3a9b0a2f",
+    "text": "أهلًا يا بُنيّتي! هل تذكرين قصة أصحاب الفيل؟ في ذلك العام نفسه وُلد في مكة طفلٌ مبارك: محمد صلى الله عليه وسلم، خاتمُ الأنبياء والمرسلين."
+   },
+   {
+    "id": "muhammad-the-trustworthy/farmer-11c6cd28d1",
+    "text": "أحسنتِ! «اقرأ» — ولهذا يحبّ المسلمون العلم والقراءة."
+   }
+  ],
+  "text": "تذكّري: لمن جعل عثمانُ ماءَ البئر؟\n\nممتاز! حتى كوبُ ماءٍ تقدّمينه لعطشان صدقةٌ جميلة.\n\nأهلًا يا بُنيّتي! نحن الفلاحين نعرف قيمة الماء، به تحيا الأرض. والماء أيضًا جزءٌ من قصةٍ عظيمة في القرآن: قصة نوح عليه السلام.\n\nبكلّ سرور! هو أوّل رسولٍ أرسله الله إلى أهل الأرض، ومن أولي العزم من الرسل. اسمعي يا بُنيّتي.\n\nتعالَي نسمع الآيتين اللتين فيهما ركوب السفينة، بصوت الشيخ.\n\nتذكّري: هل ترك نوحٌ السفينة لمّا سخروا منه؟\n\nممتاز! وتذكّري أن تقولي «بسم الله» حين تبدئين أيّ عمل.\n\nهل تعرفين ماذا كان يعبد قومُه؟\n\nصحيح يا بُنيّتي. كانوا ينحتون تماثيل بأيديهم، ثم يعبدونها!\n\nأحسنتِ! الله على كلّ شيءٍ قدير.\n\nأهلًا يا بُنيّتي! هل تذكرين قصة أصحاب الفيل؟ في ذلك العام نفسه وُلد في مكة طفلٌ مبارك: محمد صلى الله عليه وسلم، خاتمُ الأنبياء والمرسلين.\n\nأحسنتِ! «اقرأ» — ولهذا يحبّ المسلمون العلم والقراءة."
+ },
+ {
+  "id": "ar__to-girl__farmer__04",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "yunus-and-the-whale/farmer-25931c3f57",
+    "text": "هل سمعتِ من قبل بقصة يونس عليه السلام، «ذي النون» — أي صاحب الحوت؟"
+   },
+   {
+    "id": "yunus-and-the-whale/farmer-07f38b139c",
+    "text": "بكلّ سرور يا بُنيّتي! اسمعي كيف نجّى الله يونس عليه السلام حين دعاه بصدق."
+   },
+   {
+    "id": "yunus-and-the-whale/farmer-0bfd7162b5",
+    "text": "نعم يا بُنيّتي! قال الله تعالى: «فاستجبنا له ونجّيناه من الغمّ وكذلك نُنجي المؤمنين». فأمر الله الحوتَ أن يُخرجه سالمًا إلى الشاطئ."
+   },
+   {
+    "id": "yunus-and-the-whale/farmer-7ce1d0314d",
+    "text": "تذكّري: ماذا قال الله بعد دعاء يونس عليه السلام؟ «وكذلك نُنجي المؤمنين»…"
+   },
+   {
+    "id": "yunus-and-the-whale/farmer-2266851eb7",
+    "text": "ممتاز يا بُنيّتي! من دعا الله بصدقٍ في الضيق، فرّج الله همّه."
+   },
+   {
+    "id": "salih-and-the-camel/farmer-5d7c4354c9",
+    "text": "أهلًا يا بُنيّتي! هنا في هذا الطريق الرمليّ، تذكّرتُ أنا والعمّ حمدان قصةَ قومٍ قدماء اسمهم «ثمود»."
+   },
+   {
+    "id": "salih-and-the-camel/farmer-37bf4bf528",
+    "text": "تذكّري تحذير صالحٍ عليه السلام: «ولا تمسّوها بسوء»…"
+   },
+   {
+    "id": "salih-and-the-camel/farmer-289cf486e5",
+    "text": "أحسنتِ يا بُنيّتي! أمرهم أن يتركوها تشرب في يومها ولا يمسّوها بسوء."
+   },
+   {
+    "id": "salih-and-the-camel/farmer-82507fcfca",
+    "text": "تعالَي نسمع الآيات من سورة الشمس بصوت الشيخ."
+   },
+   {
+    "id": "owners-of-the-garden/farmer-eb3ca88f1b",
+    "text": "إذا نضج ثمرُ بستانٍ جميل يا بُنيّتي، هل نفرح بمشاركته مع الفقراء؟"
+   },
+   {
+    "id": "owners-of-the-garden/farmer-9cd2b76723",
+    "text": "أحسنتِ يا بُنيّتي! أمّا أصحابُ الجنّة — أي البستان الكبير — ففكّروا بطريقةٍ مختلفةٍ تمامًا."
+   },
+   {
+    "id": "owners-of-the-garden/farmer-1f62cf2cab",
+    "text": "تذكّري الخطأ الذي ندموا عليه، وكيف رجعوا إلى الله بعده…"
+   }
+  ],
+  "text": "هل سمعتِ من قبل بقصة يونس عليه السلام، «ذي النون» — أي صاحب الحوت؟\n\nبكلّ سرور يا بُنيّتي! اسمعي كيف نجّى الله يونس عليه السلام حين دعاه بصدق.\n\nنعم يا بُنيّتي! قال الله تعالى: «فاستجبنا له ونجّيناه من الغمّ وكذلك نُنجي المؤمنين». فأمر الله الحوتَ أن يُخرجه سالمًا إلى الشاطئ.\n\nتذكّري: ماذا قال الله بعد دعاء يونس عليه السلام؟ «وكذلك نُنجي المؤمنين»…\n\nممتاز يا بُنيّتي! من دعا الله بصدقٍ في الضيق، فرّج الله همّه.\n\nأهلًا يا بُنيّتي! هنا في هذا الطريق الرمليّ، تذكّرتُ أنا والعمّ حمدان قصةَ قومٍ قدماء اسمهم «ثمود».\n\nتذكّري تحذير صالحٍ عليه السلام: «ولا تمسّوها بسوء»…\n\nأحسنتِ يا بُنيّتي! أمرهم أن يتركوها تشرب في يومها ولا يمسّوها بسوء.\n\nتعالَي نسمع الآيات من سورة الشمس بصوت الشيخ.\n\nإذا نضج ثمرُ بستانٍ جميل يا بُنيّتي، هل نفرح بمشاركته مع الفقراء؟\n\nأحسنتِ يا بُنيّتي! أمّا أصحابُ الجنّة — أي البستان الكبير — ففكّروا بطريقةٍ مختلفةٍ تمامًا.\n\nتذكّري الخطأ الذي ندموا عليه، وكيف رجعوا إلى الله بعده…"
+ },
+ {
+  "id": "ar__to-girl__farmer__05",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "owners-of-the-garden/farmer-d490e99120",
+    "text": "ممتاز يا بُنيّتي! الكرم والتوكّل على الله والتوبة الصادقة تُبارك حياتنا."
+   }
+  ],
+  "text": "ممتاز يا بُنيّتي! الكرم والتوكّل على الله والتوبة الصادقة تُبارك حياتنا."
+ },
+ {
   "id": "ar__people-of-the-elephant__player-girl__01",
   "lang": "ar",
   "enc": "people-of-the-elephant",
@@ -51,6 +388,222 @@
   "text": "لا، احكيا لي من فضلكما!\n\nسمعتُ عن فيلٍ كبير… لكن ما القصة؟\n\nيا جدّي، سمعتُ اسم «أبرهة». مَن هو أبرهة؟\n\nولماذا أراد أن يهدم الكعبة؟\n\nوماذا قال عبد المطّلب لأبرهة؟\n\nوماذا فعل الفيل لمّا وجّهوه نحو مكة؟\n\nوما هي الطير الأبابيل يا جدّتي؟\n\nوما معنى «كعصفٍ مأكول»؟\n\nومتى وُلد النبي صلى الله عليه وسلم؟\n\nسأتذكّر دائمًا: الله أقوى من كل شيء!"
  },
  {
+  "id": "ar__to-girl__hamdan__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "quraysh-journeys/hamdan-306eeba5f1",
+    "text": "أهلًا وسهلًا! هل تحبّين السفر والقوافل؟"
+   },
+   {
+    "id": "quraysh-journeys/hamdan-e0e892448e",
+    "text": "كانت هناك قبيلة تسافر كل عام رحلتين كبيرتين. هل تريدين أن تعرفي قصتها؟"
+   },
+   {
+    "id": "quraysh-journeys/hamdan-6f1625fa3a",
+    "text": "ذكّرهم الله بهذه النِّعَم في سورة قريش، وهي السورة التي بعد سورة الفيل مباشرة. اسمعي!"
+   },
+   {
+    "id": "quraysh-journeys/hamdan-fc6db22234",
+    "text": "عندما تأكلين طعامًا لذيذًا وتشبعين، ماذا تقولين؟"
+   },
+   {
+    "id": "quraysh-journeys/hamdan-d8b2688b77",
+    "text": "أحسنتِ! الحمد لله على كل نعمة."
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-43787120d9",
+    "text": "أهلًا يا صغيرتي! انظري إلى هذا الباب الخشبي الجميل."
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-f0d41869d8",
+    "text": "أحسنتِ! لكن هل تصدّقين أنّ ناسًا في الماضي كانوا في وقتٍ من الأوقات لا يدخلون من الباب؟"
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-bf81250c93",
+    "text": "لا يا صغيرتي! لكن اسمعي: كان ناسٌ في الماضي، في وقتٍ من الأوقات، لا يدخلون من الباب!"
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-a97df238da",
+    "text": "في رأيكِ، هل كان الرجل الذي دخل من الباب مخطئًا؟"
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-45a174ee0b",
+    "text": "هل يجعلنا الدخول من خلف البيت أقرب إلى الله؟ فكّري…"
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-252624009c",
+    "text": "أحسنتِ! وهذا ما بيّنه الله في القرآن."
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-8b15da2a54",
+    "text": "البِرّ هو التقوى: أن تطيعي الله وتراقبيه وتعملي الخير. أمّا العادات الغريبة التي لم يأمر الله بها فليست من البِرّ."
+   }
+  ],
+  "text": "أهلًا وسهلًا! هل تحبّين السفر والقوافل؟\n\nكانت هناك قبيلة تسافر كل عام رحلتين كبيرتين. هل تريدين أن تعرفي قصتها؟\n\nذكّرهم الله بهذه النِّعَم في سورة قريش، وهي السورة التي بعد سورة الفيل مباشرة. اسمعي!\n\nعندما تأكلين طعامًا لذيذًا وتشبعين، ماذا تقولين؟\n\nأحسنتِ! الحمد لله على كل نعمة.\n\nأهلًا يا صغيرتي! انظري إلى هذا الباب الخشبي الجميل.\n\nأحسنتِ! لكن هل تصدّقين أنّ ناسًا في الماضي كانوا في وقتٍ من الأوقات لا يدخلون من الباب؟\n\nلا يا صغيرتي! لكن اسمعي: كان ناسٌ في الماضي، في وقتٍ من الأوقات، لا يدخلون من الباب!\n\nفي رأيكِ، هل كان الرجل الذي دخل من الباب مخطئًا؟\n\nهل يجعلنا الدخول من خلف البيت أقرب إلى الله؟ فكّري…\n\nأحسنتِ! وهذا ما بيّنه الله في القرآن.\n\nالبِرّ هو التقوى: أن تطيعي الله وتراقبيه وتعملي الخير. أمّا العادات الغريبة التي لم يأمر الله بها فليست من البِرّ."
+ },
+ {
+  "id": "ar__to-girl__hamdan__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "houses-by-their-doors/hamdan-df1f6994fc",
+    "text": "تعالَي نسمع الآية بصوت الشيخ. انتبه لقوله: «وأْتوا البيوت من أبوابها»."
+   },
+   {
+    "id": "houses-by-their-doors/hamdan-8090c846f9",
+    "text": "تذكّري: ما هو البِرّ الذي ذكرته الآية؟"
+   },
+   {
+    "id": "the-new-qibla/hamdan-f6a1bce5a7",
+    "text": "فكّري: جاء أمر الله… فماذا يفعل المؤمن؟"
+   },
+   {
+    "id": "the-new-qibla/hamdan-445da29b05",
+    "text": "أحسنتِ! سارعوا إلى طاعة الله فورًا."
+   },
+   {
+    "id": "the-new-qibla/hamdan-937e97f276",
+    "text": "تعالَي نسمع الآية التي تحوّلت بها القِبلة، بصوت الشيخ."
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-7e07730270",
+    "text": "أهلًا يا صغيرتي! أنا أحبّ السفر كثيرًا. لكنّي اليوم سأحكي لكِ عن رحلةٍ عظيمة: رحلة الهجرة، حين خرج نبيّنا محمد صلى الله عليه وسلم من مكة إلى المدينة."
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-b4c0ea42b1",
+    "text": "هل تعرفين مَن كان صاحبَه في هذه الرحلة؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-76c4bf4147",
+    "text": "أحسنتِ! أبو بكر الصدّيق رضي الله عنه، أقربُ أصحابه إليه، وأوّلُ مَن آمن به من الرجال."
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-f715a3b91c",
+    "text": "تذكّري: مَن كان «ثالثَهما» في الغار؟"
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-0bfd527d85",
+    "text": "أحسنتِ! الله كان معهما يحفظهما، فلم يرهما أحد."
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-5ec637bc37",
+    "text": "وقد ذكر الله هذه اللحظة في القرآن: «ثانيَ اثنين إذ هما في الغار، إذ يقول لصاحبه لا تحزن إنّ الله معنا». تعالَي نسمع الآية بصوت الشيخ."
+   },
+   {
+    "id": "abu-bakr-the-cave/hamdan-211cefad6f",
+    "text": "تذكّري: ماذا قال النبيّ صلى الله عليه وسلم لصاحبه؟ وهل ترك أبو بكر صاحبه؟"
+   }
+  ],
+  "text": "تعالَي نسمع الآية بصوت الشيخ. انتبه لقوله: «وأْتوا البيوت من أبوابها».\n\nتذكّري: ما هو البِرّ الذي ذكرته الآية؟\n\nفكّري: جاء أمر الله… فماذا يفعل المؤمن؟\n\nأحسنتِ! سارعوا إلى طاعة الله فورًا.\n\nتعالَي نسمع الآية التي تحوّلت بها القِبلة، بصوت الشيخ.\n\nأهلًا يا صغيرتي! أنا أحبّ السفر كثيرًا. لكنّي اليوم سأحكي لكِ عن رحلةٍ عظيمة: رحلة الهجرة، حين خرج نبيّنا محمد صلى الله عليه وسلم من مكة إلى المدينة.\n\nهل تعرفين مَن كان صاحبَه في هذه الرحلة؟\n\nأحسنتِ! أبو بكر الصدّيق رضي الله عنه، أقربُ أصحابه إليه، وأوّلُ مَن آمن به من الرجال.\n\nتذكّري: مَن كان «ثالثَهما» في الغار؟\n\nأحسنتِ! الله كان معهما يحفظهما، فلم يرهما أحد.\n\nوقد ذكر الله هذه اللحظة في القرآن: «ثانيَ اثنين إذ هما في الغار، إذ يقول لصاحبه لا تحزن إنّ الله معنا». تعالَي نسمع الآية بصوت الشيخ.\n\nتذكّري: ماذا قال النبيّ صلى الله عليه وسلم لصاحبه؟ وهل ترك أبو بكر صاحبه؟"
+ },
+ {
+  "id": "ar__to-girl__hamdan__03",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "umar-and-the-widow/hamdan-9cade7f1b6",
+    "text": "أهلًا يا صغيرتي! تعالَي بين الدكاكين. هل تعلمين أنّ أميرَ المؤمنين عمرَ بن الخطّاب رضي الله عنه كان يخرج إلى السوق ويمشي بين الناس؟"
+   },
+   {
+    "id": "umar-and-the-widow/hamdan-4dac47e2c4",
+    "text": "تذكّري: ماذا حمّل على الجمل القويّ؟"
+   },
+   {
+    "id": "umar-and-the-widow/hamdan-db89dce0f3",
+    "text": "أحسنتِ! أعطاها عطاءً كثيرًا يكفي أطفالها."
+   },
+   {
+    "id": "nuh-and-the-ark/hamdan-cd03889479",
+    "text": "هل تعرفين مَن هو نوح عليه السلام؟"
+   },
+   {
+    "id": "nuh-and-the-ark/hamdan-fa72c88734",
+    "text": "أحسنتِ! هو أوّل رسولٍ أرسله الله إلى أهل الأرض، ومن أولي العزم من الرسل، وصنع سفينةً بأمر الله."
+   },
+   {
+    "id": "nuh-and-the-ark/hamdan-efee08d0c6",
+    "text": "تذكّري: كان نوحٌ صبورًا جدًّا…"
+   },
+   {
+    "id": "nuh-and-the-ark/hamdan-8c4ad29ce4",
+    "text": "أحسنتِ! أكمل السفينة وتوكّل على الله."
+   },
+   {
+    "id": "ibrahim-and-the-fire/hamdan-a77df0e76a",
+    "text": "أهلًا يا صغيرتي! قصتنا اليوم عن نبيّ الله إبراهيم عليه السلام، خليل الرحمن. كان فتًى ذكيًّا، يفكّر بعقله، ويحبّ الله."
+   },
+   {
+    "id": "ibrahim-and-the-fire/hamdan-010b14b05c",
+    "text": "تعالَي نسمع الآيتين بصوت الشيخ."
+   },
+   {
+    "id": "ibrahim-and-the-fire/hamdan-7f666f1dad",
+    "text": "تذكّري: قال إبراهيم «حسبنا الله ونعم الوكيل»…"
+   },
+   {
+    "id": "ibrahim-and-the-fire/hamdan-fd8a2abfdf",
+    "text": "ممتاز! وإذا خفتِ من شيء فقولي: حسبنا الله ونعم الوكيل."
+   },
+   {
+    "id": "salih-and-the-camel/hamdan-f87e9003e6",
+    "text": "هل سمعتِ عن قوم «ثمود» الذين نحتوا بيوتًا في الجبال؟"
+   }
+  ],
+  "text": "أهلًا يا صغيرتي! تعالَي بين الدكاكين. هل تعلمين أنّ أميرَ المؤمنين عمرَ بن الخطّاب رضي الله عنه كان يخرج إلى السوق ويمشي بين الناس؟\n\nتذكّري: ماذا حمّل على الجمل القويّ؟\n\nأحسنتِ! أعطاها عطاءً كثيرًا يكفي أطفالها.\n\nهل تعرفين مَن هو نوح عليه السلام؟\n\nأحسنتِ! هو أوّل رسولٍ أرسله الله إلى أهل الأرض، ومن أولي العزم من الرسل، وصنع سفينةً بأمر الله.\n\nتذكّري: كان نوحٌ صبورًا جدًّا…\n\nأحسنتِ! أكمل السفينة وتوكّل على الله.\n\nأهلًا يا صغيرتي! قصتنا اليوم عن نبيّ الله إبراهيم عليه السلام، خليل الرحمن. كان فتًى ذكيًّا، يفكّر بعقله، ويحبّ الله.\n\nتعالَي نسمع الآيتين بصوت الشيخ.\n\nتذكّري: قال إبراهيم «حسبنا الله ونعم الوكيل»…\n\nممتاز! وإذا خفتِ من شيء فقولي: حسبنا الله ونعم الوكيل.\n\nهل سمعتِ عن قوم «ثمود» الذين نحتوا بيوتًا في الجبال؟"
+ },
+ {
+  "id": "ar__to-girl__hamdan__04",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "salih-and-the-camel/hamdan-b609b1a8a6",
+    "text": "أحسنتِ يا بُنيّتي! أنعم الله عليهم بالقصور والبيوت المنحوتة في الجبال، وأرسل إليهم نبيّه صالحًا عليه السلام."
+   },
+   {
+    "id": "salih-and-the-camel/hamdan-2cc397af27",
+    "text": "تذكّري لماذا حذّرهم صالحٌ عليه السلام ألّا يؤذوا الناقة…"
+   },
+   {
+    "id": "salih-and-the-camel/hamdan-f12b39c70d",
+    "text": "ممتاز يا بُنيّتي! حفظُ العهد مع الله والرحمة بالحيوان من أجمل الأخلاق."
+   },
+   {
+    "id": "abu-ayyub-the-host/hamdan-051e5eb336",
+    "text": "أهلًا يا بُنيّتي! حين أسافر للتجارة، أُسعَد بمن يفتح بابه بابتسامة. واليوم نحكي عن أعظم ضيافةٍ في المدينة!"
+   },
+   {
+    "id": "abu-ayyub-the-host/hamdan-a0e54b44ec",
+    "text": "رائع يا بُنيّتي! وهكذا أكرم أبو أيّوب الأنصاري رضي الله عنه النبيَّ صلى الله عليه وسلم حين وصل إلى المدينة."
+   },
+   {
+    "id": "abu-ayyub-the-host/hamdan-cf5ba67bb5",
+    "text": "تذكّري أين كان النبيّ صلى الله عليه وسلم يسكن، وأين كان أبو أيّوب…"
+   },
+   {
+    "id": "abu-ayyub-the-host/hamdan-8f2d434ded",
+    "text": "أحسنتِ يا بُنيّتي! كان يحترم النبيّ صلى الله عليه وسلم ويكرمه بقلبه كلّه."
+   }
+  ],
+  "text": "أحسنتِ يا بُنيّتي! أنعم الله عليهم بالقصور والبيوت المنحوتة في الجبال، وأرسل إليهم نبيّه صالحًا عليه السلام.\n\nتذكّري لماذا حذّرهم صالحٌ عليه السلام ألّا يؤذوا الناقة…\n\nممتاز يا بُنيّتي! حفظُ العهد مع الله والرحمة بالحيوان من أجمل الأخلاق.\n\nأهلًا يا بُنيّتي! حين أسافر للتجارة، أُسعَد بمن يفتح بابه بابتسامة. واليوم نحكي عن أعظم ضيافةٍ في المدينة!\n\nرائع يا بُنيّتي! وهكذا أكرم أبو أيّوب الأنصاري رضي الله عنه النبيَّ صلى الله عليه وسلم حين وصل إلى المدينة.\n\nتذكّري أين كان النبيّ صلى الله عليه وسلم يسكن، وأين كان أبو أيّوب…\n\nأحسنتِ يا بُنيّتي! كان يحترم النبيّ صلى الله عليه وسلم ويكرمه بقلبه كلّه."
+ },
+ {
   "id": "ar__quraysh-journeys__player-girl__01",
   "lang": "ar",
   "enc": "quraysh-journeys",
@@ -68,6 +621,340 @@
    }
   ],
   "text": "نعم!\n\nإلى أين كانوا يسافرون؟"
+ },
+ {
+  "id": "ar__to-girl__amina__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "yusuf-dream/amina-40a191f8c1",
+    "text": "السلام عليكم يا حبيبتي! اجلسي هنا في ظلّ النخيل."
+   },
+   {
+    "id": "yusuf-dream/amina-f0ed3470a3",
+    "text": "هل تتذكّرين أحلامكِ عندما تستيقظين؟"
+   },
+   {
+    "id": "yusuf-dream/amina-ec4dd261ba",
+    "text": "أحسنتِ! حكاها لأبيه."
+   },
+   {
+    "id": "yusuf-dream/amina-789c273007",
+    "text": "والله يحكي لنا هذا في سورة يوسف. تعالَي نسمع الآيتين."
+   },
+   {
+    "id": "yusuf-dream/amina-b5346e07b0",
+    "text": "نتعلّم من يوسف أن نحكي أسرارنا وما يقلقنا لآبائنا وأمهاتنا، فهم يحبوننا وينصحوننا. وقد تحقّقت رؤيا يوسف بعد سنوات طويلة — وهذه قصة جميلة ستسمعين بقيّتها يومًا ما!"
+   },
+   {
+    "id": "yusuf-dream/amina-3df54e2658",
+    "text": "إذا كان عندكِ أمرٌ مهمّ، لِمَن تحكينه؟"
+   },
+   {
+    "id": "yusuf-dream/amina-074de414e8",
+    "text": "مثل يوسف: مَن يحبّكِ أكثر من الجميع؟"
+   },
+   {
+    "id": "threads-of-dawn/amina-e85b2e9f78",
+    "text": "أهلًا يا حبيبتي! كنتُ أنظر من هذه النافذة إلى السماء قبل الفجر. هل تعلمين أنّ في القرآن آيةً فيها خيطٌ أبيض وخيطٌ أسود؟"
+   },
+   {
+    "id": "threads-of-dawn/amina-dd64e48ed4",
+    "text": "هل تحبّين أن تسمعي قصتهما؟"
+   },
+   {
+    "id": "threads-of-dawn/amina-967e41f862",
+    "text": "اسمعي إذن، وكلّما خطر لكِ سؤالٌ فاسألي."
+   },
+   {
+    "id": "threads-of-dawn/amina-1538b16051",
+    "text": "سؤالٌ جميل! وهذا بالضبط ما ظنّه بعض الناس أوّل مرة. اسمعي القصة."
+   },
+   {
+    "id": "threads-of-dawn/amina-c784a0e367",
+    "text": "في ظلام الليل لا تكادين تفرّقين بين الخيطين. فكان ينتظر حتى يصير الضوء كافيًا ليرى الأبيض من الأسود. هكذا فهموا الآية أوّل مرة."
+   }
+  ],
+  "text": "السلام عليكم يا حبيبتي! اجلسي هنا في ظلّ النخيل.\n\nهل تتذكّرين أحلامكِ عندما تستيقظين؟\n\nأحسنتِ! حكاها لأبيه.\n\nوالله يحكي لنا هذا في سورة يوسف. تعالَي نسمع الآيتين.\n\nنتعلّم من يوسف أن نحكي أسرارنا وما يقلقنا لآبائنا وأمهاتنا، فهم يحبوننا وينصحوننا. وقد تحقّقت رؤيا يوسف بعد سنوات طويلة — وهذه قصة جميلة ستسمعين بقيّتها يومًا ما!\n\nإذا كان عندكِ أمرٌ مهمّ، لِمَن تحكينه؟\n\nمثل يوسف: مَن يحبّكِ أكثر من الجميع؟\n\nأهلًا يا حبيبتي! كنتُ أنظر من هذه النافذة إلى السماء قبل الفجر. هل تعلمين أنّ في القرآن آيةً فيها خيطٌ أبيض وخيطٌ أسود؟\n\nهل تحبّين أن تسمعي قصتهما؟\n\nاسمعي إذن، وكلّما خطر لكِ سؤالٌ فاسألي.\n\nسؤالٌ جميل! وهذا بالضبط ما ظنّه بعض الناس أوّل مرة. اسمعي القصة.\n\nفي ظلام الليل لا تكادين تفرّقين بين الخيطين. فكان ينتظر حتى يصير الضوء كافيًا ليرى الأبيض من الأسود. هكذا فهموا الآية أوّل مرة."
+ },
+ {
+  "id": "ar__to-girl__amina__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "threads-of-dawn/amina-5d2dd6a769",
+    "text": "تذكّري الكلمة التي نزلت بعد ذلك: «من الفجر»…"
+   },
+   {
+    "id": "threads-of-dawn/amina-c3de16c1c1",
+    "text": "أحسنتِ يا حبيبتي! هما ضوء الفجر وظلمة الليل."
+   },
+   {
+    "id": "threads-of-dawn/amina-20459ca43c",
+    "text": "تعالَي نسمع هذا الجزء من الآية بصوت الشيخ. انتبهي لكلمة «مِنَ الفجر»!"
+   },
+   {
+    "id": "threads-of-dawn/amina-794473fe0c",
+    "text": "رأيتِ؟ الصحابة رضي الله عنهم أرادوا أن يطيعوا الله تمامًا، ولمّا لم يتّضح لهم المعنى، بيّنه الله لهم برحمته."
+   },
+   {
+    "id": "threads-of-dawn/amina-86871217b7",
+    "text": "تذكّري: لمّا لم يتّضح المعنى للصحابة… ماذا حدث؟"
+   },
+   {
+    "id": "the-guest-and-the-lamp/amina-7a9b71251f",
+    "text": "أهلًا يا حبيبتي! تعالَي، اقتربي. انظري إلى هذا السراج المضيء عند الباب. عندنا لكِ قصةٌ عن سراجٍ أُطفئ عن قصد!"
+   },
+   {
+    "id": "the-guest-and-the-lamp/amina-c6ce2aa45b",
+    "text": "اسمعي القصة، وستعرفين السرّ."
+   },
+   {
+    "id": "the-guest-and-the-lamp/amina-02606e807f",
+    "text": "لا يا حبيبتي. قالت امرأته: ما عندنا إلا قوتُ صبياني — يعني طعامًا قليلًا يكفي أولادهما الصغار فقط."
+   },
+   {
+    "id": "the-guest-and-the-lamp/amina-6a9e4a5a5c",
+    "text": "تعالَي نسمع الآية بصوت الشيخ."
+   },
+   {
+    "id": "the-guest-and-the-lamp/amina-3c8552ffb7",
+    "text": "تذكّري: ماذا فعل الرجل وامرأته بطعامهما القليل؟"
+   },
+   {
+    "id": "luqman-wisdom/amina-c696c54650",
+    "text": "آتى الله لقمانَ «الحكمة». هل تعرفين يا حبيبتي ما معنى الحكمة؟"
+   },
+   {
+    "id": "luqman-wisdom/amina-f198bf0a02",
+    "text": "أحسنتِ يا حبيبتي! الحكمة هي الفهم الصحيح والقول الطيّب والعمل الصالح. وقد نصح لقمان ابنه بحبٍّ ولطف."
+   }
+  ],
+  "text": "تذكّري الكلمة التي نزلت بعد ذلك: «من الفجر»…\n\nأحسنتِ يا حبيبتي! هما ضوء الفجر وظلمة الليل.\n\nتعالَي نسمع هذا الجزء من الآية بصوت الشيخ. انتبهي لكلمة «مِنَ الفجر»!\n\nرأيتِ؟ الصحابة رضي الله عنهم أرادوا أن يطيعوا الله تمامًا، ولمّا لم يتّضح لهم المعنى، بيّنه الله لهم برحمته.\n\nتذكّري: لمّا لم يتّضح المعنى للصحابة… ماذا حدث؟\n\nأهلًا يا حبيبتي! تعالَي، اقتربي. انظري إلى هذا السراج المضيء عند الباب. عندنا لكِ قصةٌ عن سراجٍ أُطفئ عن قصد!\n\nاسمعي القصة، وستعرفين السرّ.\n\nلا يا حبيبتي. قالت امرأته: ما عندنا إلا قوتُ صبياني — يعني طعامًا قليلًا يكفي أولادهما الصغار فقط.\n\nتعالَي نسمع الآية بصوت الشيخ.\n\nتذكّري: ماذا فعل الرجل وامرأته بطعامهما القليل؟\n\nآتى الله لقمانَ «الحكمة». هل تعرفين يا حبيبتي ما معنى الحكمة؟\n\nأحسنتِ يا حبيبتي! الحكمة هي الفهم الصحيح والقول الطيّب والعمل الصالح. وقد نصح لقمان ابنه بحبٍّ ولطف."
+ },
+ {
+  "id": "ar__to-girl__amina__03",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "luqman-wisdom/amina-6e52bd7a1e",
+    "text": "تعالَي نسمع الآيتين اللتين فيهما وصايا لقمان بالصلاة والصبر والتواضع، بصوت الشيخ."
+   },
+   {
+    "id": "umar-and-the-widow/amina-838b3624de",
+    "text": "هل تعرفين مَن هو عمر بن الخطّاب؟"
+   },
+   {
+    "id": "umar-and-the-widow/amina-642b706338",
+    "text": "نعم يا حبيبتي. هو من أقرب أصحاب النبيّ صلى الله عليه وسلم، وصار خليفةَ المسلمين بعد أبي بكر الصدّيق رضي الله عنهما. ولُقّب «الفاروق» لأنّه يفرّق بين الحقّ والباطل."
+   },
+   {
+    "id": "umar-and-the-widow/amina-010b14b05c",
+    "text": "تعالَي نسمع الآيتين بصوت الشيخ."
+   },
+   {
+    "id": "umar-and-the-widow/amina-d24569d216",
+    "text": "تذكّري: ماذا فعل عمر حين سمع حاجة المرأة؟"
+   },
+   {
+    "id": "umar-and-the-widow/amina-5548514f07",
+    "text": "ممتاز! القائد الحقّ يرحم الناس ويسأل عن حالهم، وأنتِ أيضًا تستطيعين أن تساعدي."
+   },
+   {
+    "id": "ali-and-the-trusts/amina-74939fbaf3",
+    "text": "أهلًا يا حبيبتي! لو أعطاكِ صديقكِ لعبته وقال: احفظيها لي حتى أرجع… ماذا تفعلين؟"
+   },
+   {
+    "id": "ali-and-the-trusts/amina-bbd7485c89",
+    "text": "هل تحفظينها وتردّينها إليه؟"
+   },
+   {
+    "id": "ali-and-the-trusts/amina-bf8a6fbb2f",
+    "text": "أحسنتِ! هذه هي «الأمانة». وقصتنا اليوم عن النبيّ صلى الله عليه وسلم وعن ابن عمّه عليّ بن أبي طالب رضي الله عنه."
+   },
+   {
+    "id": "ali-and-the-trusts/amina-f557ef877f",
+    "text": "لا يا حبيبتي! نردّها إلى صاحبها، وهذه هي «الأمانة». اسمعي القصة."
+   },
+   {
+    "id": "ali-and-the-trusts/amina-b2c64278c2",
+    "text": "تذكّري: ماذا قال النبيّ صلى الله عليه وسلم لعليّ تلك الليلة؟"
+   },
+   {
+    "id": "ali-and-the-trusts/amina-0656b92be2",
+    "text": "أحسنتِ! أطاع عليٌّ النبيَّ صلى الله عليه وسلم بشجاعةٍ وحبّ."
+   }
+  ],
+  "text": "تعالَي نسمع الآيتين اللتين فيهما وصايا لقمان بالصلاة والصبر والتواضع، بصوت الشيخ.\n\nهل تعرفين مَن هو عمر بن الخطّاب؟\n\nنعم يا حبيبتي. هو من أقرب أصحاب النبيّ صلى الله عليه وسلم، وصار خليفةَ المسلمين بعد أبي بكر الصدّيق رضي الله عنهما. ولُقّب «الفاروق» لأنّه يفرّق بين الحقّ والباطل.\n\nتعالَي نسمع الآيتين بصوت الشيخ.\n\nتذكّري: ماذا فعل عمر حين سمع حاجة المرأة؟\n\nممتاز! القائد الحقّ يرحم الناس ويسأل عن حالهم، وأنتِ أيضًا تستطيعين أن تساعدي.\n\nأهلًا يا حبيبتي! لو أعطاكِ صديقكِ لعبته وقال: احفظيها لي حتى أرجع… ماذا تفعلين؟\n\nهل تحفظينها وتردّينها إليه؟\n\nأحسنتِ! هذه هي «الأمانة». وقصتنا اليوم عن النبيّ صلى الله عليه وسلم وعن ابن عمّه عليّ بن أبي طالب رضي الله عنه.\n\nلا يا حبيبتي! نردّها إلى صاحبها، وهذه هي «الأمانة». اسمعي القصة.\n\nتذكّري: ماذا قال النبيّ صلى الله عليه وسلم لعليّ تلك الليلة؟\n\nأحسنتِ! أطاع عليٌّ النبيَّ صلى الله عليه وسلم بشجاعةٍ وحبّ."
+ },
+ {
+  "id": "ar__to-girl__amina__04",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ali-and-the-trusts/amina-66d7246939",
+    "text": "نعم يا حبيبتي! كانت الودائع لأهل مكة، والأمانة تُردّ إلى صاحبها دائمًا. هكذا علّمنا النبيّ صلى الله عليه وسلم، حتى في أصعب الأوقات."
+   },
+   {
+    "id": "ali-and-the-trusts/amina-490c141396",
+    "text": "وقد أمرنا الله بذلك في القرآن. تعالَي نسمع أوّل الآية بصوت الشيخ."
+   },
+   {
+    "id": "ali-and-the-trusts/amina-7617131292",
+    "text": "تذكّري: ماذا فعل عليٌّ بالودائع قبل أن يهاجر؟"
+   },
+   {
+    "id": "ali-and-the-trusts/amina-fcfc23d29f",
+    "text": "ممتاز! وكوني «أمينةً» مثل نبيّنا صلى الله عليه وسلم."
+   },
+   {
+    "id": "musa-on-the-river/amina-09dad20170",
+    "text": "أهلًا يا حبيبتي! منذ زمنٍ بعيدٍ جدًّا، هنا في مصر، على شاطئ النيل، وُلد طفلٌ صغير صار نبيًّا عظيمًا: موسى عليه السلام."
+   },
+   {
+    "id": "musa-on-the-river/amina-1376589d0e",
+    "text": "هل تعرفين قصة موسى وهو رضيع؟"
+   },
+   {
+    "id": "musa-on-the-river/amina-7adf98666e",
+    "text": "اسمعي يا حبيبتي. إنها قصةٌ عن أمٍّ تحبّ ابنها، وعن وعدٍ من الله."
+   },
+   {
+    "id": "musa-on-the-river/amina-d9a7fa9a1d",
+    "text": "صحيح! اسمعي القصة من أوّلها."
+   },
+   {
+    "id": "musa-on-the-river/amina-817e9cdad9",
+    "text": "تذكّري وعدَ الله لأمّه: «إنّا رادّوه إليكِ»…"
+   },
+   {
+    "id": "musa-on-the-river/amina-dff0309a10",
+    "text": "أحسنتِ! الله حفظه، وردّه إلى أمّه كما وعد."
+   },
+   {
+    "id": "musa-on-the-river/amina-4b4d0f8794",
+    "text": "تعالَي نسمع الآية التي فيها وعدُ الله لأمّ موسى، بصوت الشيخ."
+   },
+   {
+    "id": "musa-on-the-river/amina-09de89cc47",
+    "text": "تذكّري: هل تحقّق وعدُ الله لأمّ موسى؟"
+   }
+  ],
+  "text": "نعم يا حبيبتي! كانت الودائع لأهل مكة، والأمانة تُردّ إلى صاحبها دائمًا. هكذا علّمنا النبيّ صلى الله عليه وسلم، حتى في أصعب الأوقات.\n\nوقد أمرنا الله بذلك في القرآن. تعالَي نسمع أوّل الآية بصوت الشيخ.\n\nتذكّري: ماذا فعل عليٌّ بالودائع قبل أن يهاجر؟\n\nممتاز! وكوني «أمينةً» مثل نبيّنا صلى الله عليه وسلم.\n\nأهلًا يا حبيبتي! منذ زمنٍ بعيدٍ جدًّا، هنا في مصر، على شاطئ النيل، وُلد طفلٌ صغير صار نبيًّا عظيمًا: موسى عليه السلام.\n\nهل تعرفين قصة موسى وهو رضيع؟\n\nاسمعي يا حبيبتي. إنها قصةٌ عن أمٍّ تحبّ ابنها، وعن وعدٍ من الله.\n\nصحيح! اسمعي القصة من أوّلها.\n\nتذكّري وعدَ الله لأمّه: «إنّا رادّوه إليكِ»…\n\nأحسنتِ! الله حفظه، وردّه إلى أمّه كما وعد.\n\nتعالَي نسمع الآية التي فيها وعدُ الله لأمّ موسى، بصوت الشيخ.\n\nتذكّري: هل تحقّق وعدُ الله لأمّ موسى؟"
+ },
+ {
+  "id": "ar__to-girl__amina__05",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "musa-on-the-river/amina-3846750c1d",
+    "text": "ممتاز! وتذكّري حبَّ أمّكِ لكِ، فقد كانت أمّ موسى تحبّه كثيرًا."
+   },
+   {
+    "id": "muhammad-the-trustworthy/amina-ecb8b7161b",
+    "text": "هل تعرفين بماذا كان يلقّبه أهلُ مكة قبل أن يصير نبيًّا؟"
+   },
+   {
+    "id": "muhammad-the-trustworthy/amina-b8800553ab",
+    "text": "أحسنتِ يا حبيبتي! كانوا يسمّونه «الأمين»، لأنّه لا يكذب أبدًا، ولا يخون الأمانة."
+   },
+   {
+    "id": "muhammad-the-trustworthy/amina-adb07ce848",
+    "text": "تعالَي نسمع أوّلَ ما نزل من القرآن، بصوت الشيخ."
+   },
+   {
+    "id": "muhammad-the-trustworthy/amina-b34da745a7",
+    "text": "تذكّري: بماذا لقّبه أهل مكة؟ وما أوّل كلمةٍ نزلت؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/amina-cb68ee8992",
+    "text": "هل تعرفين ما النعمة العجيبة التي أعطاها الله لنبيّه سليمان بن داود عليهما السلام؟"
+   },
+   {
+    "id": "sulayman-and-the-ant/amina-4488a5e40e",
+    "text": "أحسنتِ يا حبيبتي! علّمه الله منطق الطير، وأعطاه مُلكًا عظيمًا، ومع ذلك كان متواضعًا شاكرًا لله دائمًا."
+   },
+   {
+    "id": "sulayman-and-the-ant/amina-09e9dc5b91",
+    "text": "انظري إلى ذكاء النملة وإنصافها! حذّرت قومها، وقالت «وهم لا يشعرون» — يعني أنّهم لن يؤذونا عن قصد."
+   },
+   {
+    "id": "sulayman-and-the-ant/amina-ae3469b83a",
+    "text": "تذكّري كيف عامل سليمان عليه السلام النملة الصغيرة، وكيف شكر الله…"
+   },
+   {
+    "id": "sulayman-and-the-ant/amina-1e2e4df3f0",
+    "text": "ممتاز يا حبيبتي! كلّ مخلوقٍ صنعه الله يستحقّ الرحمة، وكلّ نعمةٍ تستحقّ الشكر."
+   },
+   {
+    "id": "ayyub-the-patient/amina-addc43b6eb",
+    "text": "حين نصاب بمرضٍ أو تعبٍ يا حبيبتي، ماذا نفعل؟"
+   },
+   {
+    "id": "ayyub-the-patient/amina-f201108834",
+    "text": "أحسنتِ يا حبيبتي! وأنا سعيدةٌ بإجابتكِ. هكذا كان نبيّ الله أيّوب عليه السلام قدوةً في الصبر الجميل."
+   }
+  ],
+  "text": "ممتاز! وتذكّري حبَّ أمّكِ لكِ، فقد كانت أمّ موسى تحبّه كثيرًا.\n\nهل تعرفين بماذا كان يلقّبه أهلُ مكة قبل أن يصير نبيًّا؟\n\nأحسنتِ يا حبيبتي! كانوا يسمّونه «الأمين»، لأنّه لا يكذب أبدًا، ولا يخون الأمانة.\n\nتعالَي نسمع أوّلَ ما نزل من القرآن، بصوت الشيخ.\n\nتذكّري: بماذا لقّبه أهل مكة؟ وما أوّل كلمةٍ نزلت؟\n\nهل تعرفين ما النعمة العجيبة التي أعطاها الله لنبيّه سليمان بن داود عليهما السلام؟\n\nأحسنتِ يا حبيبتي! علّمه الله منطق الطير، وأعطاه مُلكًا عظيمًا، ومع ذلك كان متواضعًا شاكرًا لله دائمًا.\n\nانظري إلى ذكاء النملة وإنصافها! حذّرت قومها، وقالت «وهم لا يشعرون» — يعني أنّهم لن يؤذونا عن قصد.\n\nتذكّري كيف عامل سليمان عليه السلام النملة الصغيرة، وكيف شكر الله…\n\nممتاز يا حبيبتي! كلّ مخلوقٍ صنعه الله يستحقّ الرحمة، وكلّ نعمةٍ تستحقّ الشكر.\n\nحين نصاب بمرضٍ أو تعبٍ يا حبيبتي، ماذا نفعل؟\n\nأحسنتِ يا حبيبتي! وأنا سعيدةٌ بإجابتكِ. هكذا كان نبيّ الله أيّوب عليه السلام قدوةً في الصبر الجميل."
+ },
+ {
+  "id": "ar__to-girl__amina__06",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ayyub-the-patient/amina-0a9484a639",
+    "text": "تذكّري الدعاء اللطيف الذي ذكر فيه رحمة الله…"
+   },
+   {
+    "id": "ayyub-the-patient/amina-d0d9822d71",
+    "text": "أحسنتِ يا حبيبتي! دعا الله بأدبٍ وثقةٍ برحمته."
+   },
+   {
+    "id": "abu-ayyub-the-host/amina-d0c63fa645",
+    "text": "عندما يزوركم ضيفٌ في البيت يا حبيبتي، كيف تستقبلينه؟"
+   },
+   {
+    "id": "abu-ayyub-the-host/amina-de6fb552a9",
+    "text": "أحسنتِ يا حبيبتي! وأنا فخورةٌ بكِ. هكذا رحّب الصحابيّ الجليل أبو أيّوب الأنصاري رضي الله عنه بالنبيّ صلى الله عليه وسلم."
+   },
+   {
+    "id": "abu-ayyub-the-host/amina-3902b07c26",
+    "text": "وقد مدح الله الأنصار في القرآن لأنّهم «يحبّون من هاجر إليهم». تعالَي نسمع الآية بصوت الشيخ."
+   },
+   {
+    "id": "abu-ayyub-the-host/amina-f38dcfdb1b",
+    "text": "تذكّري كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ صلى الله عليه وسلم وأكرمه…"
+   },
+   {
+    "id": "abu-ayyub-the-host/amina-412d7ff3cd",
+    "text": "ممتاز يا حبيبتي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن."
+   }
+  ],
+  "text": "تذكّري الدعاء اللطيف الذي ذكر فيه رحمة الله…\n\nأحسنتِ يا حبيبتي! دعا الله بأدبٍ وثقةٍ برحمته.\n\nعندما يزوركم ضيفٌ في البيت يا حبيبتي، كيف تستقبلينه؟\n\nأحسنتِ يا حبيبتي! وأنا فخورةٌ بكِ. هكذا رحّب الصحابيّ الجليل أبو أيّوب الأنصاري رضي الله عنه بالنبيّ صلى الله عليه وسلم.\n\nوقد مدح الله الأنصار في القرآن لأنّهم «يحبّون من هاجر إليهم». تعالَي نسمع الآية بصوت الشيخ.\n\nتذكّري كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ صلى الله عليه وسلم وأكرمه…\n\nممتاز يا حبيبتي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن."
  },
  {
   "id": "ar__yusuf-dream__player-girl__01",
@@ -167,6 +1054,108 @@
   "text": "نعم يا جدّي، احكِ لي!\n\nفلاحٌ صائم؟ مثلك يا جدّي؟\n\nما هو ذلك الحكم يا جدّي؟\n\nومَن هو الفلاح الصائم؟\n\nوماذا حدث لمّا جاء وقت الإفطار؟\n\nيا مسكين! وهل بقي صائمًا إلى اليوم التالي؟\n\nالحمد لله أنّ الله رحيمٌ بنا!"
  },
  {
+  "id": "ar__to-girl__aunt__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "best-dates/aunt-8edfed599e",
+    "text": "أهلًا يا صغيرتي! انظري إلى هذه العذوق، ما أجمل التمر إذا نضج! كنتُ أنا والجدّ سالم نتذكّر قصةً عن التمر نزلت فيها آيةٌ من القرآن."
+   },
+   {
+    "id": "best-dates/aunt-8b26ed3910",
+    "text": "لو أهداكِ أحدٌ تمرًا يابسًا مكسورًا، هل كنتِ ستفرحين به؟"
+   },
+   {
+    "id": "best-dates/aunt-e545793553",
+    "text": "تذكّري كلام البراء: «لم يأخذه إلا على إغماضٍ أو حياء»…"
+   },
+   {
+    "id": "best-dates/aunt-cae62e3800",
+    "text": "ولهذا يا صغيرتي، إذا تصدّقتِ أو أهديتِ، فاختاري الأطيب: التمرة اللامعة الممتلئة، لا اليابسة المكسورة."
+   },
+   {
+    "id": "luqman-wisdom/aunt-ad65d6ee53",
+    "text": "أهلًا يا حبيبتي! كنتُ أنا والجدّة آمنة نتحدّث عن جمال الأدب وحسن الخُلق. وفي القرآن سورةٌ كاملة اسمها سورة «لقمان»، فيها وصايا أبٍ صالحٍ حكيم لابنه."
+   },
+   {
+    "id": "luqman-wisdom/aunt-7d32c283db",
+    "text": "الحكمة يا صغيرتي هي أن يفهم الإنسان الحقّ، ويضع كلّ شيءٍ في موضعه، ويتكلّم بلطفٍ وصواب. تعالَي نسمع وصايا لقمان لابنه!"
+   },
+   {
+    "id": "luqman-wisdom/aunt-25ff7f8226",
+    "text": "تذكّري أوّل جملة قالها: «يا بُنيّ لا تُشرك…»"
+   },
+   {
+    "id": "luqman-wisdom/aunt-b2fd65b60c",
+    "text": "أحسنتِ يا حبيبتي! توحيد الله وعبادته وحده أعظم أساسٍ في الحياة."
+   },
+   {
+    "id": "luqman-wisdom/aunt-7498540989",
+    "text": "تذكّري وصايا لقمان: التوحيد، وبرّ الوالدين، والصلاة، والتواضع، وخفض الصوت…"
+   },
+   {
+    "id": "luqman-wisdom/aunt-de66bb2228",
+    "text": "ممتاز يا حبيبتي! حُسن الخُلق والأدب يجعلان الله يحبّنا والناس يحبّوننا."
+   },
+   {
+    "id": "sulayman-and-the-ant/aunt-f90104a8ec",
+    "text": "أهلًا يا حبيبتي! أنا الخالة سلمى، صاحبة البستان. كنتُ أتفقد النخيل مع الجدّة آمنة، فرأيتُ صفًّا من النمل الصغير، فتذكّرنا قصة نبيّ الله سليمان عليه السلام والنملة."
+   }
+  ],
+  "text": "أهلًا يا صغيرتي! انظري إلى هذه العذوق، ما أجمل التمر إذا نضج! كنتُ أنا والجدّ سالم نتذكّر قصةً عن التمر نزلت فيها آيةٌ من القرآن.\n\nلو أهداكِ أحدٌ تمرًا يابسًا مكسورًا، هل كنتِ ستفرحين به؟\n\nتذكّري كلام البراء: «لم يأخذه إلا على إغماضٍ أو حياء»…\n\nولهذا يا صغيرتي، إذا تصدّقتِ أو أهديتِ، فاختاري الأطيب: التمرة اللامعة الممتلئة، لا اليابسة المكسورة.\n\nأهلًا يا حبيبتي! كنتُ أنا والجدّة آمنة نتحدّث عن جمال الأدب وحسن الخُلق. وفي القرآن سورةٌ كاملة اسمها سورة «لقمان»، فيها وصايا أبٍ صالحٍ حكيم لابنه.\n\nالحكمة يا صغيرتي هي أن يفهم الإنسان الحقّ، ويضع كلّ شيءٍ في موضعه، ويتكلّم بلطفٍ وصواب. تعالَي نسمع وصايا لقمان لابنه!\n\nتذكّري أوّل جملة قالها: «يا بُنيّ لا تُشرك…»\n\nأحسنتِ يا حبيبتي! توحيد الله وعبادته وحده أعظم أساسٍ في الحياة.\n\nتذكّري وصايا لقمان: التوحيد، وبرّ الوالدين، والصلاة، والتواضع، وخفض الصوت…\n\nممتاز يا حبيبتي! حُسن الخُلق والأدب يجعلان الله يحبّنا والناس يحبّوننا.\n\nأهلًا يا حبيبتي! أنا الخالة سلمى، صاحبة البستان. كنتُ أتفقد النخيل مع الجدّة آمنة، فرأيتُ صفًّا من النمل الصغير، فتذكّرنا قصة نبيّ الله سليمان عليه السلام والنملة."
+ },
+ {
+  "id": "ar__to-girl__aunt__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "sulayman-and-the-ant/aunt-012979ba0a",
+    "text": "بكلّ حبّ يا صغيرتي! أعطى الله سليمان عليه السلام علمًا ومُلكًا عظيمًا، وعلّمه منطق الطير، فكان يفهم أصواتها وما تقوله مخلوقاتٌ صغيرة أيضًا!"
+   },
+   {
+    "id": "sulayman-and-the-ant/aunt-5efb5f6a1b",
+    "text": "تذكّري قولها: «ادخلوا مساكنكم»…"
+   },
+   {
+    "id": "sulayman-and-the-ant/aunt-e72ee0a92e",
+    "text": "أحسنتِ يا حبيبتي! كانت حريصةً على سلامة بقيّة النمل."
+   },
+   {
+    "id": "sulayman-and-the-ant/aunt-41c3dde3b8",
+    "text": "تعالَي نسمع الآيتين اللتين فيهما كلام النملة ودعاء سليمان عليه السلام، بصوت الشيخ."
+   },
+   {
+    "id": "owners-of-the-garden/aunt-650e043348",
+    "text": "أهلًا يا حبيبتي! كنتُ أعتني ببستان الواحة مع الجدّ سالم، فتذكّرتُ قصةً عجيبةً في سورة «القلم»: قصة «أصحاب الجنّة»."
+   },
+   {
+    "id": "owners-of-the-garden/aunt-4d453738ba",
+    "text": "اسمعي يا صغيرتي ما حدث لبستانهم، وكيف تعلّموا درسًا لا يُنسى!"
+   },
+   {
+    "id": "owners-of-the-garden/aunt-6ebb1d7b7e",
+    "text": "تذكّري ما نسوا أن يقولوه، ومَن أرادوا أن يمنعوه من دخول البستان…"
+   },
+   {
+    "id": "owners-of-the-garden/aunt-d49fe6925e",
+    "text": "أحسنتِ يا حبيبتي! بخلوا على الفقراء ونَسُوا مشيئة الله."
+   },
+   {
+    "id": "owners-of-the-garden/aunt-df926afb9d",
+    "text": "تعالَي نسمع الآيات من سورة القلم بصوت الشيخ."
+   }
+  ],
+  "text": "بكلّ حبّ يا صغيرتي! أعطى الله سليمان عليه السلام علمًا ومُلكًا عظيمًا، وعلّمه منطق الطير، فكان يفهم أصواتها وما تقوله مخلوقاتٌ صغيرة أيضًا!\n\nتذكّري قولها: «ادخلوا مساكنكم»…\n\nأحسنتِ يا حبيبتي! كانت حريصةً على سلامة بقيّة النمل.\n\nتعالَي نسمع الآيتين اللتين فيهما كلام النملة ودعاء سليمان عليه السلام، بصوت الشيخ.\n\nأهلًا يا حبيبتي! كنتُ أعتني ببستان الواحة مع الجدّ سالم، فتذكّرتُ قصةً عجيبةً في سورة «القلم»: قصة «أصحاب الجنّة».\n\nاسمعي يا صغيرتي ما حدث لبستانهم، وكيف تعلّموا درسًا لا يُنسى!\n\nتذكّري ما نسوا أن يقولوه، ومَن أرادوا أن يمنعوه من دخول البستان…\n\nأحسنتِ يا حبيبتي! بخلوا على الفقراء ونَسُوا مشيئة الله.\n\nتعالَي نسمع الآيات من سورة القلم بصوت الشيخ."
+ },
+ {
   "id": "ar__best-dates__player-girl__01",
   "lang": "ar",
   "enc": "best-dates",
@@ -243,6 +1232,139 @@
    }
   ],
   "text": "من الباب طبعًا!\n\nمن النافذة!\n\nلا يدخلون من الباب؟ ومتى كان ذلك؟\n\nوماذا حدث بعد ذلك؟\n\nوماذا أنزل الله؟\n\nإذن ما هو البِرّ الحقيقي؟\n\nمن اليوم سأدخل من الباب، وأقول: بسم الله!"
+ },
+ {
+  "id": "ar__to-girl__sheikh__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "the-new-qibla/sheikh-ea5bbd509f",
+    "text": "السلام عليكم يا بُنيّتي! نحن في ساحةٍ واسعة، مكانٍ جميلٍ للصلاة."
+   },
+   {
+    "id": "the-new-qibla/sheikh-046ff9ddda",
+    "text": "قولي لي: إلى أيّ جهةٍ نتّجه حين نصلّي؟"
+   },
+   {
+    "id": "the-new-qibla/sheikh-8d9005504a",
+    "text": "أحسنتِ! الكعبة قِبلتنا. لكن هل تعلمين أنّ المسلمين صلّوا مدّةً نحو جهةٍ أخرى؟"
+   },
+   {
+    "id": "the-new-qibla/sheikh-67d132ba8b",
+    "text": "نتّجه نحو الكعبة في مكة، وهي قِبلتنا. لكن هل تعلمين أنّ المسلمين صلّوا مدّةً نحو جهةٍ أخرى؟"
+   },
+   {
+    "id": "the-new-qibla/sheikh-f478a24b0b",
+    "text": "تذكّري ماذا فعل الأنصار في صلاة العصر…"
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-fc781c5b43",
+    "text": "السلام عليكم يا بُنيّتي! هذه التلال الهادئة تُذكّرني بسورةٍ عظيمة نقرأها كثيرًا، وهي سورة «الكهف»، وفيها قصةٌ عجيبة عن شبابٍ مؤمنين: أصحاب الكهف."
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-eed3d80187",
+    "text": "هل سمعتِ من قبل بقصة أصحاب الكهف؟"
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-81f930d878",
+    "text": "أحسنتِ يا بُنيّتي! قصتهم آيةٌ عظيمة من آيات الله. تعالَي نعرف كيف بدأت."
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-ccbce7b434",
+    "text": "بكلّ سرور يا بُنيّتي! اسمعي كيف حفظ الله هؤلاء الفتية المؤمنين."
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-0358e610bd",
+    "text": "تذكّري الآية: ثلاث مئةٍ سنين وازدادوا تسعًا…"
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-b0fabcd5cd",
+    "text": "أحسنتِ يا بُنيّتي! ٣٠٩ سنين، حفظهم الله فيها جميعًا."
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-971b0794c2",
+    "text": "تعالَي نسمع الآية التي فيها دعاء أصحاب الكهف حين دخلوا الكهف، بصوت الشيخ."
+   }
+  ],
+  "text": "السلام عليكم يا بُنيّتي! نحن في ساحةٍ واسعة، مكانٍ جميلٍ للصلاة.\n\nقولي لي: إلى أيّ جهةٍ نتّجه حين نصلّي؟\n\nأحسنتِ! الكعبة قِبلتنا. لكن هل تعلمين أنّ المسلمين صلّوا مدّةً نحو جهةٍ أخرى؟\n\nنتّجه نحو الكعبة في مكة، وهي قِبلتنا. لكن هل تعلمين أنّ المسلمين صلّوا مدّةً نحو جهةٍ أخرى؟\n\nتذكّري ماذا فعل الأنصار في صلاة العصر…\n\nالسلام عليكم يا بُنيّتي! هذه التلال الهادئة تُذكّرني بسورةٍ عظيمة نقرأها كثيرًا، وهي سورة «الكهف»، وفيها قصةٌ عجيبة عن شبابٍ مؤمنين: أصحاب الكهف.\n\nهل سمعتِ من قبل بقصة أصحاب الكهف؟\n\nأحسنتِ يا بُنيّتي! قصتهم آيةٌ عظيمة من آيات الله. تعالَي نعرف كيف بدأت.\n\nبكلّ سرور يا بُنيّتي! اسمعي كيف حفظ الله هؤلاء الفتية المؤمنين.\n\nتذكّري الآية: ثلاث مئةٍ سنين وازدادوا تسعًا…\n\nأحسنتِ يا بُنيّتي! ٣٠٩ سنين، حفظهم الله فيها جميعًا.\n\nتعالَي نسمع الآية التي فيها دعاء أصحاب الكهف حين دخلوا الكهف، بصوت الشيخ."
+ },
+ {
+  "id": "ar__to-girl__sheikh__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "companions-of-the-cave/sheikh-f2310de285",
+    "text": "تذكّري: لماذا ترك الفتيةُ المدينة، ومَن الذي حفظهم ٣٠٩ سنين؟"
+   },
+   {
+    "id": "companions-of-the-cave/sheikh-797eea4d1a",
+    "text": "ممتاز يا بُنيّتي! مَن تمسّك بالحقّ ولجأ إلى الله، هيّأ الله له الخير وحفظه."
+   },
+   {
+    "id": "yunus-and-the-whale/sheikh-36429c9545",
+    "text": "السلام عليكم يا بُنيّتي! أنا الشيخ يونس، معلّم القرية. واسمي يذكّرني دائمًا بقصةٍ عظيمة في القرآن: قصة نبيّ الله يونس عليه السلام."
+   },
+   {
+    "id": "yunus-and-the-whale/sheikh-6fe2292448",
+    "text": "أحسنتِ يا بُنيّتي! وفي قصته دعاءٌ عظيم يحفظه المسلمون في كلّ مكان. تعالَي نسمع القصة من أوّلها."
+   },
+   {
+    "id": "yunus-and-the-whale/sheikh-befcb2619e",
+    "text": "تذكّري الدعاء الجميل الذي قاله في الظلمات…"
+   },
+   {
+    "id": "yunus-and-the-whale/sheikh-50ea426a16",
+    "text": "أحسنتِ! ذكر الله وسبّحه ودعاه بصدق."
+   },
+   {
+    "id": "yunus-and-the-whale/sheikh-9e19a6bf00",
+    "text": "تعالَي نسمع الآيتين اللتين فيهما دعاء يونس عليه السلام ونجاته، بصوت الشيخ."
+   },
+   {
+    "id": "ayyub-the-patient/sheikh-ea859f59c6",
+    "text": "السلام عليكم يا بُنيّتي! ما أجمل صوت الماء البارد هنا! تذكّرتُ أنا والجدّة آمنة قصةَ نبيّ الله أيّوب عليه السلام."
+   },
+   {
+    "id": "ayyub-the-patient/sheikh-3707f1023d",
+    "text": "الحزن طبيعيّ يا بُنيّتي، لكنّ المؤمن يصبر ويلجأ إلى الله بالدعاء، كما فعل نبيّ الله أيّوب عليه السلام."
+   },
+   {
+    "id": "ayyub-the-patient/sheikh-43b73d8998",
+    "text": "نعم يا بُنيّتي! استجاب الله له، وأمره أن يضرب الأرض برجله، فنبع له ماءٌ باردٌ صافٍ."
+   },
+   {
+    "id": "ayyub-the-patient/sheikh-ee85308cb6",
+    "text": "تعالَي نسمع الآيتين من سورة الأنبياء بصوت الشيخ."
+   },
+   {
+    "id": "ayyub-the-patient/sheikh-95a5c10123",
+    "text": "تذكّري كيف مدح الله أيّوب عليه السلام: «إنّا وجدناه صابرًا»…"
+   }
+  ],
+  "text": "تذكّري: لماذا ترك الفتيةُ المدينة، ومَن الذي حفظهم ٣٠٩ سنين؟\n\nممتاز يا بُنيّتي! مَن تمسّك بالحقّ ولجأ إلى الله، هيّأ الله له الخير وحفظه.\n\nالسلام عليكم يا بُنيّتي! أنا الشيخ يونس، معلّم القرية. واسمي يذكّرني دائمًا بقصةٍ عظيمة في القرآن: قصة نبيّ الله يونس عليه السلام.\n\nأحسنتِ يا بُنيّتي! وفي قصته دعاءٌ عظيم يحفظه المسلمون في كلّ مكان. تعالَي نسمع القصة من أوّلها.\n\nتذكّري الدعاء الجميل الذي قاله في الظلمات…\n\nأحسنتِ! ذكر الله وسبّحه ودعاه بصدق.\n\nتعالَي نسمع الآيتين اللتين فيهما دعاء يونس عليه السلام ونجاته، بصوت الشيخ.\n\nالسلام عليكم يا بُنيّتي! ما أجمل صوت الماء البارد هنا! تذكّرتُ أنا والجدّة آمنة قصةَ نبيّ الله أيّوب عليه السلام.\n\nالحزن طبيعيّ يا بُنيّتي، لكنّ المؤمن يصبر ويلجأ إلى الله بالدعاء، كما فعل نبيّ الله أيّوب عليه السلام.\n\nنعم يا بُنيّتي! استجاب الله له، وأمره أن يضرب الأرض برجله، فنبع له ماءٌ باردٌ صافٍ.\n\nتعالَي نسمع الآيتين من سورة الأنبياء بصوت الشيخ.\n\nتذكّري كيف مدح الله أيّوب عليه السلام: «إنّا وجدناه صابرًا»…"
+ },
+ {
+  "id": "ar__to-girl__sheikh__03",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ayyub-the-patient/sheikh-7163608a12",
+    "text": "ممتاز يا بُنيّتي! الصبر الجميل والدعاء يفتحان أبواب الرحمة والشفاء."
+   }
+  ],
+  "text": "ممتاز يا بُنيّتي! الصبر الجميل والدعاء يفتحان أبواب الرحمة والشفاء."
  },
  {
   "id": "ar__the-new-qibla__player-girl__01",
@@ -1032,5 +2154,146 @@
    }
   ],
   "text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!\n\nأقدّم له الطعام والماء بلطف!\n\nكيف استقبل أهلُ المدينة النبيَّ صلى الله عليه وسلم عند وصوله؟\n\nوكيف كان أدبُ أبي أيّوب مع النبيّ صلى الله عليه وسلم في بيته؟\n\nسأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!"
+ },
+ {
+  "id": "ar__to-girl__narrator__01",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "narrator",
+  "voice": "Mako",
+  "style": "The game narrator: warm, friendly and encouraging, for children. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "narrator/narrator-d2b4ecbcd1",
+    "text": "قصةٌ جديدة تنتظركِ!"
+   },
+   {
+    "id": "narrator/narrator-1bee3332ad",
+    "text": "اذهبي إلى بيت الجدّة زينب عند الترعة، فهي والجدّ سالم جالسان على المصطبة ينتظرانكِ."
+   },
+   {
+    "id": "narrator/narrator-e1af1f83c9",
+    "text": "اذهبي إلى العمّ حمدان في الحقول الشرقية، فصاحب القافلة ينتظركِ."
+   },
+   {
+    "id": "narrator/narrator-a4a606ab00",
+    "text": "زوري الجدّة آمنة في واحة النخيل، فعندها حكايةٌ عن حُلمٍ عجيب."
+   },
+   {
+    "id": "narrator/narrator-5b2f421a68",
+    "text": "اذهبي إلى الجدّة آمنة عند نافذة بيتها في غرب القرية."
+   },
+   {
+    "id": "narrator/narrator-b68d026a0d",
+    "text": "اذهبي إلى الجدّ سالم في الحقل بجانب الترعة، شرق القرية."
+   },
+   {
+    "id": "narrator/narrator-e4204240f0",
+    "text": "اذهبي إلى بستان النخيل جنوب الواحة، فالخالة سلمى والجدّ سالم عند سلال التمر."
+   },
+   {
+    "id": "narrator/narrator-6564a21cb2",
+    "text": "زوري العمّ حمدان عند باب بيته، شمال شرق القرية."
+   },
+   {
+    "id": "narrator/narrator-83f9775751",
+    "text": "اذهبي إلى الساحة الواسعة في الدار القديمة، فالشيخ يونس والعمّ حمدان ينتظرانكِ هناك."
+   },
+   {
+    "id": "narrator/narrator-f6c978e718",
+    "text": "زوري الجدّة آمنة والجدّ سالم عند البيت ذي السراج، في شارع القرية الجنوبي."
+   },
+   {
+    "id": "narrator/narrator-58f2fa73fd",
+    "text": "اذهبي إلى الشيخ يونس عند التلال الشمالية، شمال شرق النهر."
+   },
+   {
+    "id": "narrator/narrator-963e87e5c9",
+    "text": "زوري الخالة سلمى والجدّة آمنة شرق القرية، بجانب الطريق الشرقي."
+   }
+  ],
+  "text": "قصةٌ جديدة تنتظركِ!\n\nاذهبي إلى بيت الجدّة زينب عند الترعة، فهي والجدّ سالم جالسان على المصطبة ينتظرانكِ.\n\nاذهبي إلى العمّ حمدان في الحقول الشرقية، فصاحب القافلة ينتظركِ.\n\nزوري الجدّة آمنة في واحة النخيل، فعندها حكايةٌ عن حُلمٍ عجيب.\n\nاذهبي إلى الجدّة آمنة عند نافذة بيتها في غرب القرية.\n\nاذهبي إلى الجدّ سالم في الحقل بجانب الترعة، شرق القرية.\n\nاذهبي إلى بستان النخيل جنوب الواحة، فالخالة سلمى والجدّ سالم عند سلال التمر.\n\nزوري العمّ حمدان عند باب بيته، شمال شرق القرية.\n\nاذهبي إلى الساحة الواسعة في الدار القديمة، فالشيخ يونس والعمّ حمدان ينتظرانكِ هناك.\n\nزوري الجدّة آمنة والجدّ سالم عند البيت ذي السراج، في شارع القرية الجنوبي.\n\nاذهبي إلى الشيخ يونس عند التلال الشمالية، شمال شرق النهر.\n\nزوري الخالة سلمى والجدّة آمنة شرق القرية، بجانب الطريق الشرقي."
+ },
+ {
+  "id": "ar__to-girl__narrator__02",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "narrator",
+  "voice": "Mako",
+  "style": "The game narrator: warm, friendly and encouraging, for children. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "narrator/narrator-9ce20e7a85",
+    "text": "اذهبي إلى العمّ حمدان على طريق الدار القديمة، إنّه ينتظركِ قبل الأطلال."
+   },
+   {
+    "id": "narrator/narrator-253193dab4",
+    "text": "اذهبي إلى السوق بجانب دكّان القرية، العمّ حمدان والجدّة آمنة ينتظرانكِ."
+   },
+   {
+    "id": "narrator/narrator-66984e8f2a",
+    "text": "اذهبي إلى بئر القرية في الساحة، الجدّ سالم ينتظركِ بجانب البئر."
+   },
+   {
+    "id": "narrator/narrator-5c635dcbd3",
+    "text": "زوري الجدّة آمنة عند باب البيت الذي عليه فانوس، غرب ساحة القرية."
+   },
+   {
+    "id": "narrator/narrator-0bce1ffcaf",
+    "text": "اذهبي إلى الجدّ سالم والعمّ حمدان على شاطئ النهر، شمال الحقول بجانب الجسر."
+   },
+   {
+    "id": "narrator/narrator-1e0e2fc663",
+    "text": "اذهبي إلى الحقول الشرقية على طريق الدار القديمة، العمّ حمدان والجدّ سالم ينتظرانكِ."
+   },
+   {
+    "id": "narrator/narrator-2ddcf4a597",
+    "text": "زوري الجدّة آمنة بجانب الترعة الغربية وسط الحقول، شمال غرب القرية."
+   },
+   {
+    "id": "narrator/narrator-60a2787205",
+    "text": "اذهبي إلى عريشة النخيل في الواحة، الجدّة زينب تجلس في الظلّ وتنتظركِ."
+   },
+   {
+    "id": "narrator/narrator-7d935697f7",
+    "text": "اذهبي إلى سفح التلال شمال النهر، الجدّ سالم والجدّة آمنة ينتظرانكِ."
+   },
+   {
+    "id": "narrator/narrator-1370240498",
+    "text": "اذهبي إلى الشيخ يونس والجدّ سالم على شاطئ النهر، غرب الجسر شمال الحقول."
+   },
+   {
+    "id": "narrator/narrator-3aaf9401ff",
+    "text": "اذهبي إلى الخالة سلمى والجدّة آمنة في بستان الواحة، شرق البحيرة بين النخيل."
+   },
+   {
+    "id": "narrator/narrator-70c0898ece",
+    "text": "اذهبي إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية."
+   }
+  ],
+  "text": "اذهبي إلى العمّ حمدان على طريق الدار القديمة، إنّه ينتظركِ قبل الأطلال.\n\nاذهبي إلى السوق بجانب دكّان القرية، العمّ حمدان والجدّة آمنة ينتظرانكِ.\n\nاذهبي إلى بئر القرية في الساحة، الجدّ سالم ينتظركِ بجانب البئر.\n\nزوري الجدّة آمنة عند باب البيت الذي عليه فانوس، غرب ساحة القرية.\n\nاذهبي إلى الجدّ سالم والعمّ حمدان على شاطئ النهر، شمال الحقول بجانب الجسر.\n\nاذهبي إلى الحقول الشرقية على طريق الدار القديمة، العمّ حمدان والجدّ سالم ينتظرانكِ.\n\nزوري الجدّة آمنة بجانب الترعة الغربية وسط الحقول، شمال غرب القرية.\n\nاذهبي إلى عريشة النخيل في الواحة، الجدّة زينب تجلس في الظلّ وتنتظركِ.\n\nاذهبي إلى سفح التلال شمال النهر، الجدّ سالم والجدّة آمنة ينتظرانكِ.\n\nاذهبي إلى الشيخ يونس والجدّ سالم على شاطئ النهر، غرب الجسر شمال الحقول.\n\nاذهبي إلى الخالة سلمى والجدّة آمنة في بستان الواحة، شرق البحيرة بين النخيل.\n\nاذهبي إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية."
+ },
+ {
+  "id": "ar__to-girl__narrator__03",
+  "lang": "ar",
+  "enc": "to-girl",
+  "speaker": "narrator",
+  "voice": "Mako",
+  "style": "The game narrator: warm, friendly and encouraging, for children. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "narrator/narrator-f32579da2a",
+    "text": "اذهبي إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر."
+   },
+   {
+    "id": "narrator/narrator-9d836baa21",
+    "text": "اذهبي إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل."
+   },
+   {
+    "id": "narrator/narrator-85f3da8e3d",
+    "text": "زوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت."
+   }
+  ],
+  "text": "اذهبي إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر.\n\nاذهبي إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.\n\nزوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت."
  }
 ]

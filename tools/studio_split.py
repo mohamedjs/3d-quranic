@@ -31,7 +31,7 @@ WHISPER = {'ar': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'ru': 'mobiusla
 
 
 def norm(t):
-    t = t.lower()
+    t = t.lower().replace('300', 'ثلاث مئة')          # Whisper writes the number in digits
     t = re.sub('[ً-ْٰـ]', '', t)                       # tashkeel, dagger alif, tatweel
     t = re.sub('[إأآٱا]', 'ا', t).replace('ى', 'ي').replace('ة', 'ه').replace('ё', 'е')
     return re.sub(r'[^a-z0-9äöüßàâçéèêëîïôûùÿœæа-яء-ي]', '', t)

@@ -18,7 +18,7 @@ export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
   t(o) {
     const l = this.lang(), text = o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? '';
-    return l === 'ar' && heroLook() === 'girl' ? GIRL_AR[text] ?? text : text;   // the girl's own words in the feminine
+    return l === 'ar' && heroLook() === 'girl' ? GIRL_AR[text] ?? text : text;   // her own words, and what is said to her, in the feminine
   }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player

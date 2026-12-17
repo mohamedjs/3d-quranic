@@ -61,7 +61,7 @@ if L == 'ar':   # the girl hero: same lines as the boy, her own words where Arab
         h = hashlib.sha1(t.encode()).hexdigest()[:10]
         sp2 = 'player-girl' if sp == 'player' else sp
         L2 = {'id': f"{x['enc']}/{sp2}-{h}", 'enc': x['enc'], 'speaker': sp2, 'text': t}
-        if sp != 'player': L2['encs'] = sorted(set(uses[(sp, x['text'])]))
+        L2['encs'] = sorted(set(uses[(sp, x['text'])]))   # every story that says it looks it up under its own key
         girl.append(L2)
     json.dump(girl, open(os.path.join(ROOT, 'tools/voice_lines_girl.json'), 'w'), ensure_ascii=False, indent=0)
     print('girl:', len(girl), 'lines,', sum(t != x for t, x in fem.items()), 'in the feminine')

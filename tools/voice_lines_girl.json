@@ -21,7 +21,10 @@
 "id": "people-of-the-elephant/player-girl-9fcdbd4edd",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "لا، احكيا لي من فضلكما!"
+"text": "لا، احكيا لي من فضلكما!",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/zainab-beebc43ab8",
@@ -36,7 +39,10 @@
 "id": "people-of-the-elephant/player-girl-3c82e4c9ac",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "سمعتُ عن فيلٍ كبير… لكن ما القصة؟"
+"text": "سمعتُ عن فيلٍ كبير… لكن ما القصة؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/zainab-3934d159a0",
@@ -51,25 +57,37 @@
 "id": "people-of-the-elephant/player-girl-7983631745",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "يا جدّي، سمعتُ اسم «أبرهة». مَن هو أبرهة؟"
+"text": "يا جدّي، سمعتُ اسم «أبرهة». مَن هو أبرهة؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/player-girl-626f24b52f",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "ولماذا أراد أن يهدم الكعبة؟"
+"text": "ولماذا أراد أن يهدم الكعبة؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/player-girl-2224d11ec2",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "وماذا قال عبد المطّلب لأبرهة؟"
+"text": "وماذا قال عبد المطّلب لأبرهة؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/player-girl-803692cad8",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "وماذا فعل الفيل لمّا وجّهوه نحو مكة؟"
+"text": "وماذا فعل الفيل لمّا وجّهوه نحو مكة؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/zainab-78f2954a52",
@@ -102,19 +120,28 @@
 "id": "people-of-the-elephant/player-girl-ea5078782a",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "وما هي الطير الأبابيل يا جدّتي؟"
+"text": "وما هي الطير الأبابيل يا جدّتي؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/player-girl-d6643f656f",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "وما معنى «كعصفٍ مأكول»؟"
+"text": "وما معنى «كعصفٍ مأكول»؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/player-girl-9b9a6245e8",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "ومتى وُلد النبي ﷺ؟"
+"text": "ومتى وُلد النبي ﷺ؟",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "people-of-the-elephant/zainab-912dd10ac3",
@@ -156,7 +183,10 @@
 "id": "people-of-the-elephant/player-girl-6346a54cac",
 "enc": "people-of-the-elephant",
 "speaker": "player-girl",
-"text": "سأتذكّر دائمًا: الله أقوى من كل شيء!"
+"text": "سأتذكّر دائمًا: الله أقوى من كل شيء!",
+"encs": [
+"people-of-the-elephant"
+]
 },
 {
 "id": "quraysh-journeys/hamdan-306eeba5f1",
@@ -180,13 +210,19 @@
 "id": "quraysh-journeys/player-girl-81ee8ae187",
 "enc": "quraysh-journeys",
 "speaker": "player-girl",
-"text": "نعم!"
+"text": "نعم!",
+"encs": [
+"quraysh-journeys"
+]
 },
 {
 "id": "quraysh-journeys/player-girl-869a95ecf5",
 "enc": "quraysh-journeys",
 "speaker": "player-girl",
-"text": "إلى أين كانوا يسافرون؟"
+"text": "إلى أين كانوا يسافرون؟",
+"encs": [
+"quraysh-journeys"
+]
 },
 {
 "id": "quraysh-journeys/hamdan-6f1625fa3a",
@@ -237,13 +273,19 @@
 "id": "yusuf-dream/player-girl-29ecc413c7",
 "enc": "yusuf-dream",
 "speaker": "player-girl",
-"text": "نعم، أحيانًا!"
+"text": "نعم، أحيانًا!",
+"encs": [
+"yusuf-dream"
+]
 },
 {
 "id": "yusuf-dream/player-girl-5e8f0b62d5",
 "enc": "yusuf-dream",
 "speaker": "player-girl",
-"text": "لا، أنساها"
+"text": "لا، أنساها",
+"encs": [
+"yusuf-dream"
+]
 },
 {
 "id": "yusuf-dream/amina-ec4dd261ba",
@@ -312,7 +354,10 @@
 "id": "threads-of-dawn/player-girl-adcf12c14c",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "نعم يا جدّتي، احكي لي!"
+"text": "نعم يا جدّتي، احكي لي!",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/amina-967e41f862",
@@ -327,7 +372,10 @@
 "id": "threads-of-dawn/player-girl-976e3cb957",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "خيوط؟ مثل خيوط الخياطة؟"
+"text": "خيوط؟ مثل خيوط الخياطة؟",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/amina-1538b16051",
@@ -342,13 +390,19 @@
 "id": "threads-of-dawn/player-girl-3ca8ab13f4",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "وماذا فعل الناس لمّا سمعوا هذه الآية؟"
+"text": "وماذا فعل الناس لمّا سمعوا هذه الآية؟",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/player-girl-2921d502d7",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "خيطٌ حقيقي في رِجله؟ وهل كان يراه في الظلام؟"
+"text": "خيطٌ حقيقي في رِجله؟ وهل كان يراه في الظلام؟",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/amina-c784a0e367",
@@ -363,7 +417,10 @@
 "id": "threads-of-dawn/player-girl-346ff8ae18",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "وكيف عرفوا المعنى الصحيح؟"
+"text": "وكيف عرفوا المعنى الصحيح؟",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/amina-5d2dd6a769",
@@ -387,7 +444,10 @@
 "id": "threads-of-dawn/player-girl-4f5aa6700a",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "إذن متى نتوقّف عن السحور؟"
+"text": "إذن متى نتوقّف عن السحور؟",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
 "id": "threads-of-dawn/amina-20459ca43c",
@@ -420,13 +480,16 @@
 "id": "threads-of-dawn/player-girl-8d3ae932fc",
 "enc": "threads-of-dawn",
 "speaker": "player-girl",
-"text": "سأنظر إلى الأفق عند الفجر لأرى الخيط الأبيض!"
+"text": "سأنظر إلى الأفق عند الفجر لأرى الخيط الأبيض!",
+"encs": [
+"threads-of-dawn"
+]
 },
 {
-"id": "qays-the-fasting-farmer/farmer-b7a7ae89db",
+"id": "qays-the-fasting-farmer/farmer-e848cb6eaf",
 "enc": "qays-the-fasting-farmer",
 "speaker": "farmer",
-"text": "أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرف أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟",
+"text": "أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرفين أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟",
 "encs": [
 "qays-the-fasting-farmer"
 ]
@@ -444,7 +507,10 @@
 "id": "qays-the-fasting-farmer/player-girl-d22ee38f19",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "نعم يا جدّي، احكِ لي!"
+"text": "نعم يا جدّي، احكِ لي!",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/farmer-204838c8d7",
@@ -459,7 +525,10 @@
 "id": "qays-the-fasting-farmer/player-girl-44be6a4067",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "فلاحٌ صائم؟ مثلك يا جدّي؟"
+"text": "فلاحٌ صائم؟ مثلك يا جدّي؟",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/farmer-902808a1fb",
@@ -474,25 +543,37 @@
 "id": "qays-the-fasting-farmer/player-girl-7069eb1353",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "ما هو ذلك الحكم يا جدّي؟"
+"text": "ما هو ذلك الحكم يا جدّي؟",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/player-girl-dae69de51f",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "ومَن هو الفلاح الصائم؟"
+"text": "ومَن هو الفلاح الصائم؟",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/player-girl-03ff6feb05",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "وماذا حدث لمّا جاء وقت الإفطار؟"
+"text": "وماذا حدث لمّا جاء وقت الإفطار؟",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/player-girl-f647b739d6",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "يا مسكين! وهل بقي صائمًا إلى اليوم التالي؟"
+"text": "يا مسكين! وهل بقي صائمًا إلى اليوم التالي؟",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "qays-the-fasting-farmer/farmer-db391b7dba",
@@ -534,7 +615,10 @@
 "id": "qays-the-fasting-farmer/player-girl-dde1ab461a",
 "enc": "qays-the-fasting-farmer",
 "speaker": "player-girl",
-"text": "الحمد لله أنّ الله رحيمٌ بنا!"
+"text": "الحمد لله أنّ الله رحيمٌ بنا!",
+"encs": [
+"qays-the-fasting-farmer"
+]
 },
 {
 "id": "best-dates/aunt-8edfed599e",
@@ -558,13 +642,19 @@
 "id": "best-dates/player-girl-d6ae59aa4e",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "لا، ما هو؟"
+"text": "لا، ما هو؟",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/player-girl-e535b80f03",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "عنقود التمر!"
+"text": "عنقود التمر!",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/farmer-f82284cda6",
@@ -579,13 +669,19 @@
 "id": "best-dates/player-girl-63ff8f4283",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "وماذا كانوا يفعلون بتمرهم؟"
+"text": "وماذا كانوا يفعلون بتمرهم؟",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/player-girl-9570d8b302",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "ما أجمل هذا! وهل كانت كلّ العذوق طيّبة؟"
+"text": "ما أجمل هذا! وهل كانت كلّ العذوق طيّبة؟",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/farmer-4b3cd1f82f",
@@ -600,13 +696,19 @@
 "id": "best-dates/player-girl-bcc8ea39bb",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "وماذا أنزل الله في ذلك؟"
+"text": "وماذا أنزل الله في ذلك؟",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/player-girl-a2e8dbdce8",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "وماذا قال البراء بعد ذلك؟"
+"text": "وماذا قال البراء بعد ذلك؟",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "best-dates/aunt-8b26ed3910",
@@ -657,7 +759,10 @@
 "id": "best-dates/player-girl-0bd054682f",
 "enc": "best-dates",
 "speaker": "player-girl",
-"text": "سأختار أجمل عِذقٍ وأُعطيه لمن يحتاج!"
+"text": "سأختار أجمل عِذقٍ وأُعطيه لمن يحتاج!",
+"encs": [
+"best-dates"
+]
 },
 {
 "id": "houses-by-their-doors/hamdan-43787120d9",
@@ -672,7 +777,10 @@
 "id": "houses-by-their-doors/player-girl-817b80d62b",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "من الباب طبعًا!"
+"text": "من الباب طبعًا!",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "houses-by-their-doors/hamdan-f0d41869d8",
@@ -687,7 +795,10 @@
 "id": "houses-by-their-doors/player-girl-8d6c91e1ea",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "من النافذة!"
+"text": "من النافذة!",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "houses-by-their-doors/hamdan-bf81250c93",
@@ -702,13 +813,20 @@
 "id": "houses-by-their-doors/player-girl-a50308bd4d",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "لا يدخلون من الباب؟ ومتى كان ذلك؟"
+"text": "لا يدخلون من الباب؟ ومتى كان ذلك؟",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "houses-by-their-doors/player-girl-41a1a2749c",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "وماذا حدث بعد ذلك؟"
+"text": "وماذا حدث بعد ذلك؟",
+"encs": [
+"houses-by-their-doors",
+"nuh-and-the-ark"
+]
 },
 {
 "id": "houses-by-their-doors/hamdan-a97df238da",
@@ -741,13 +859,19 @@
 "id": "houses-by-their-doors/player-girl-3cf3e42a1c",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "وماذا أنزل الله؟"
+"text": "وماذا أنزل الله؟",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "houses-by-their-doors/player-girl-db45bd15e1",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "إذن ما هو البِرّ الحقيقي؟"
+"text": "إذن ما هو البِرّ الحقيقي؟",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "houses-by-their-doors/hamdan-8b15da2a54",
@@ -759,10 +883,10 @@
 ]
 },
 {
-"id": "houses-by-their-doors/hamdan-df1f6994fc",
+"id": "houses-by-their-doors/hamdan-5b4bdd1f61",
 "enc": "houses-by-their-doors",
 "speaker": "hamdan",
-"text": "تعالَي نسمع الآية بصوت الشيخ. انتبه لقوله: «وأْتوا البيوت من أبوابها».",
+"text": "تعالَي نسمع الآية بصوت الشيخ. انتبهي لقوله: «وأْتوا البيوت من أبوابها».",
 "encs": [
 "houses-by-their-doors"
 ]
@@ -780,7 +904,10 @@
 "id": "houses-by-their-doors/player-girl-bb222e5f2b",
 "enc": "houses-by-their-doors",
 "speaker": "player-girl",
-"text": "من اليوم سأدخل من الباب، وأقول: بسم الله!"
+"text": "من اليوم سأدخل من الباب، وأقول: بسم الله!",
+"encs": [
+"houses-by-their-doors"
+]
 },
 {
 "id": "the-new-qibla/sheikh-ea5bbd509f",
@@ -804,7 +931,10 @@
 "id": "the-new-qibla/player-girl-aaafcad0a8",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "نحو الكعبة في مكة!"
+"text": "نحو الكعبة في مكة!",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/sheikh-8d9005504a",
@@ -819,7 +949,10 @@
 "id": "the-new-qibla/player-girl-1b5df63956",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "لا أعرف…"
+"text": "لا أعرف…",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/sheikh-67d132ba8b",
@@ -834,25 +967,37 @@
 "id": "the-new-qibla/player-girl-851cd4d773",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "نحو أيّ جهةٍ كانوا يصلّون؟"
+"text": "نحو أيّ جهةٍ كانوا يصلّون؟",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/player-girl-b1bed4d78a",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "وأيّ قبلةٍ كان يحبّ النبيّ ﷺ؟"
+"text": "وأيّ قبلةٍ كان يحبّ النبيّ ﷺ؟",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/player-girl-f96e25319a",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "وكيف عرف الناس أنّ القِبلة تغيّرت؟"
+"text": "وكيف عرف الناس أنّ القِبلة تغيّرت؟",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/player-girl-e74138618a",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "وماذا فعلوا وهم في صلاتهم؟"
+"text": "وماذا فعلوا وهم في صلاتهم؟",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/hamdan-f6a1bce5a7",
@@ -876,7 +1021,10 @@
 "id": "the-new-qibla/player-girl-2bb9da3572",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "وماذا عن صلاة الذين ماتوا قبل أن تتغيّر القِبلة؟"
+"text": "وماذا عن صلاة الذين ماتوا قبل أن تتغيّر القِبلة؟",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-new-qibla/hamdan-937e97f276",
@@ -900,7 +1048,10 @@
 "id": "the-new-qibla/player-girl-e0d82833f8",
 "enc": "the-new-qibla",
 "speaker": "player-girl",
-"text": "إذا صلّيتُ سأتّجه نحو الكعبة، وأسارع إلى طاعة الله!"
+"text": "إذا صلّيتُ سأتّجه نحو الكعبة، وأسارع إلى طاعة الله!",
+"encs": [
+"the-new-qibla"
+]
 },
 {
 "id": "the-guest-and-the-lamp/amina-7a9b71251f",
@@ -924,7 +1075,10 @@
 "id": "the-guest-and-the-lamp/player-girl-28bd63c505",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "لا! لماذا؟"
+"text": "لا! لماذا؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/amina-c6ce2aa45b",
@@ -939,7 +1093,10 @@
 "id": "the-guest-and-the-lamp/player-girl-3afe1941b7",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "لكي يناموا؟"
+"text": "لكي يناموا؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/farmer-4d0d5ae478",
@@ -954,13 +1111,19 @@
 "id": "the-guest-and-the-lamp/player-girl-6230bc0a5d",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "ما معهم إلا الماء؟! فماذا فعل النبيّ ﷺ؟"
+"text": "ما معهم إلا الماء؟! فماذا فعل النبيّ ﷺ؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/player-girl-1f4bcd2689",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "وهل كان عندهم طعامٌ كثير؟"
+"text": "وهل كان عندهم طعامٌ كثير؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/amina-02606e807f",
@@ -975,19 +1138,28 @@
 "id": "the-guest-and-the-lamp/player-girl-c1b6279674",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "يا الله! وماذا فعلا؟"
+"text": "يا الله! وماذا فعلا؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/player-girl-a2a04a6998",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "ولماذا أُطفئ السراج؟"
+"text": "ولماذا أُطفئ السراج؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/player-girl-e010ae7370",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "وهما… ماذا أكلا؟"
+"text": "وهما… ماذا أكلا؟",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/farmer-2e27db52c6",
@@ -1011,7 +1183,11 @@
 "id": "the-guest-and-the-lamp/player-girl-deea9590d2",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "وماذا حدث في الصباح؟"
+"text": "وماذا حدث في الصباح؟",
+"encs": [
+"abu-ayyub-the-host",
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "the-guest-and-the-lamp/amina-6a9e4a5a5c",
@@ -1035,7 +1211,10 @@
 "id": "the-guest-and-the-lamp/player-girl-5119314e13",
 "enc": "the-guest-and-the-lamp",
 "speaker": "player-girl",
-"text": "سأشارك طعامي مع ضيوفنا وأصدقائي!"
+"text": "سأشارك طعامي مع ضيوفنا وأصدقائي!",
+"encs": [
+"the-guest-and-the-lamp"
+]
 },
 {
 "id": "companions-of-the-cave/sheikh-fc781c5b43",
@@ -1059,7 +1238,10 @@
 "id": "companions-of-the-cave/player-girl-3e4174fd5b",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "شبابٌ ناموا في كهفٍ سنين طويلة!"
+"text": "شبابٌ ناموا في كهفٍ سنين طويلة!",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/sheikh-81f930d878",
@@ -1074,7 +1256,10 @@
 "id": "companions-of-the-cave/player-girl-b0a11a8ee3",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "لا، احكِ لي يا شيخ!"
+"text": "لا، احكِ لي يا شيخ!",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/sheikh-ccbce7b434",
@@ -1089,25 +1274,37 @@
 "id": "companions-of-the-cave/player-girl-4ec7411c9b",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "لماذا ذهبوا إلى الكهف؟"
+"text": "لماذا ذهبوا إلى الكهف؟",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/player-girl-4d0c4413c7",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "وماذا قالوا حين دخلوا الكهف؟"
+"text": "وماذا قالوا حين دخلوا الكهف؟",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/player-girl-e7695a8d0c",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "وماذا فعل الله ليحفظهم داخل الكهف؟"
+"text": "وماذا فعل الله ليحفظهم داخل الكهف؟",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/player-girl-aea4e8c1dc",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "كم سنةً ناموا؟ وكم كان عددهم؟"
+"text": "كم سنةً ناموا؟ وكم كان عددهم؟",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/sheikh-0358e610bd",
@@ -1131,7 +1328,10 @@
 "id": "companions-of-the-cave/player-girl-b64f1136e8",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "وماذا حدث حين استيقظوا؟"
+"text": "وماذا حدث حين استيقظوا؟",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "companions-of-the-cave/sheikh-971b0794c2",
@@ -1164,7 +1364,10 @@
 "id": "companions-of-the-cave/player-girl-78b987b65e",
 "enc": "companions-of-the-cave",
 "speaker": "player-girl",
-"text": "ربّنا آتنا من لدنك رحمةً وهيّئ لنا من أمرنا رشدًا! سأتمسّك بإيماني دائمًا."
+"text": "ربّنا آتنا من لدنك رحمةً وهيّئ لنا من أمرنا رشدًا! سأتمسّك بإيماني دائمًا.",
+"encs": [
+"companions-of-the-cave"
+]
 },
 {
 "id": "luqman-wisdom/aunt-ad65d6ee53",
@@ -1188,7 +1391,10 @@
 "id": "luqman-wisdom/player-girl-811cbb1c5a",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "أن نقول ونفعل الصواب بلطفٍ في وقته؟"
+"text": "أن نقول ونفعل الصواب بلطفٍ في وقته؟",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/amina-f198bf0a02",
@@ -1203,7 +1409,10 @@
 "id": "luqman-wisdom/player-girl-39e2f0af72",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "لا، علّماني!"
+"text": "لا، علّماني!",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/aunt-7d32c283db",
@@ -1218,13 +1427,19 @@
 "id": "luqman-wisdom/player-girl-76aba203b2",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "بماذا بدأ لقمان وصيّته لابنه؟"
+"text": "بماذا بدأ لقمان وصيّته لابنه؟",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/player-girl-65bbf5b9ae",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "وماذا أوصاه عن الصلاة والصبر؟"
+"text": "وماذا أوصاه عن الصلاة والصبر؟",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/aunt-25ff7f8226",
@@ -1248,13 +1463,19 @@
 "id": "luqman-wisdom/player-girl-84b1acb15c",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "وماذا قال له عن التواضع ومعاملة الناس؟"
+"text": "وماذا قال له عن التواضع ومعاملة الناس؟",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/player-girl-01f6fa7361",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "وكيف أوصاه أن يمشي ويتكلّم؟"
+"text": "وكيف أوصاه أن يمشي ويتكلّم؟",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "luqman-wisdom/amina-6e52bd7a1e",
@@ -1287,7 +1508,10 @@
 "id": "luqman-wisdom/player-girl-daf70fff67",
 "enc": "luqman-wisdom",
 "speaker": "player-girl",
-"text": "سأصلّي، وأبرّ والديّ، وأمشي بتواضع، وأتكلّم بصوتٍ هادئٍ لطيف!"
+"text": "سأصلّي، وأبرّ والديّ، وأمشي بتواضع، وأتكلّم بصوتٍ هادئٍ لطيف!",
+"encs": [
+"luqman-wisdom"
+]
 },
 {
 "id": "abu-bakr-the-cave/hamdan-7e07730270",
@@ -1311,7 +1535,10 @@
 "id": "abu-bakr-the-cave/player-girl-ccb06ea6ba",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "أبو بكر الصدّيق؟"
+"text": "أبو بكر الصدّيق؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/hamdan-76c4bf4147",
@@ -1326,37 +1553,56 @@
 "id": "abu-bakr-the-cave/player-girl-48221e1d63",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "لا، مَن هو؟"
+"text": "لا، مَن هو؟",
+"encs": [
+"abu-bakr-the-cave",
+"umar-and-the-widow"
+]
 },
 {
 "id": "abu-bakr-the-cave/player-girl-eda30e3af4",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "ولماذا سُمّي «الصدّيق»؟"
+"text": "ولماذا سُمّي «الصدّيق»؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/player-girl-05e2f4bde3",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "ولماذا خرج النبيّ ﷺ من مكة؟"
+"text": "ولماذا خرج النبيّ ﷺ من مكة؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/player-girl-aa55e583c1",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "وكيف استعدّ أبو بكر للرحلة؟"
+"text": "وكيف استعدّ أبو بكر للرحلة؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/player-girl-71af157b2e",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "وأين اختبآ؟"
+"text": "وأين اختبآ؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/player-girl-7a670dd981",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "وهل جاء أحدٌ يبحث عنهما؟"
+"text": "وهل جاء أحدٌ يبحث عنهما؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/hamdan-f715a3b91c",
@@ -1380,7 +1626,10 @@
 "id": "abu-bakr-the-cave/player-girl-9fd1863a26",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "وهل وصلا إلى المدينة؟"
+"text": "وهل وصلا إلى المدينة؟",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "abu-bakr-the-cave/hamdan-5ec637bc37",
@@ -1404,7 +1653,10 @@
 "id": "abu-bakr-the-cave/player-girl-24df190173",
 "enc": "abu-bakr-the-cave",
 "speaker": "player-girl",
-"text": "إذا خفتُ سأتذكّر: إنّ الله معنا!"
+"text": "إذا خفتُ سأتذكّر: إنّ الله معنا!",
+"encs": [
+"abu-bakr-the-cave"
+]
 },
 {
 "id": "umar-and-the-widow/hamdan-9cade7f1b6",
@@ -1428,7 +1680,10 @@
 "id": "umar-and-the-widow/player-girl-309adbf35b",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "صاحبُ النبيّ ﷺ؟"
+"text": "صاحبُ النبيّ ﷺ؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/amina-642b706338",
@@ -1443,19 +1698,28 @@
 "id": "umar-and-the-widow/player-girl-142ab6d698",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "وكيف كان مع الناس؟"
+"text": "وكيف كان مع الناس؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/player-girl-effae53d45",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "وماذا حدث في السوق؟"
+"text": "وماذا حدث في السوق؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/player-girl-02fc21dbac",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "وهل تركها عمر ومضى؟"
+"text": "وهل تركها عمر ومضى؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/hamdan-4dac47e2c4",
@@ -1479,13 +1743,19 @@
 "id": "umar-and-the-widow/player-girl-dd3332dce4",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "ألم يقل له أحدٌ إنّه أعطاها كثيرًا؟"
+"text": "ألم يقل له أحدٌ إنّه أعطاها كثيرًا؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/player-girl-15f4407d73",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "ولماذا اهتمّ عمر بها كلَّ هذا الاهتمام؟"
+"text": "ولماذا اهتمّ عمر بها كلَّ هذا الاهتمام؟",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "umar-and-the-widow/amina-010b14b05c",
@@ -1518,7 +1788,10 @@
 "id": "umar-and-the-widow/player-girl-df959ea26a",
 "enc": "umar-and-the-widow",
 "speaker": "player-girl",
-"text": "سأساعد مَن يحتاج، وأكون رحيمةً بالأيتام!"
+"text": "سأساعد مَن يحتاج، وأكون رحيمةً بالأيتام!",
+"encs": [
+"umar-and-the-widow"
+]
 },
 {
 "id": "uthman-and-the-well/farmer-ea4b2ea072",
@@ -1542,7 +1815,10 @@
 "id": "uthman-and-the-well/player-girl-3d38f96ae4",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "لا يا جدّي، ما قصتها؟"
+"text": "لا يا جدّي، ما قصتها؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/farmer-5b2db4c5de",
@@ -1557,31 +1833,46 @@
 "id": "uthman-and-the-well/player-girl-9083700aec",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "بئرٌ في المدينة؟"
+"text": "بئرٌ في المدينة؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/player-girl-5c44f320d4",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "ولماذا كانت هذه البئر مهمّة؟"
+"text": "ولماذا كانت هذه البئر مهمّة؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/player-girl-bdfa15ed8d",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "وماذا قال النبيّ ﷺ؟"
+"text": "وماذا قال النبيّ ﷺ؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/player-girl-acb5df7a27",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "ومَن اشتراها؟"
+"text": "ومَن اشتراها؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/player-girl-b15ad36cd8",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "هل كان عثمان كريمًا في أشياء أخرى؟"
+"text": "هل كان عثمان كريمًا في أشياء أخرى؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/farmer-7b9582eb1d",
@@ -1596,7 +1887,10 @@
 "id": "uthman-and-the-well/player-girl-3f3f676928",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "وكيف يكبر أجرُ الصدقة يا جدّي؟"
+"text": "وكيف يكبر أجرُ الصدقة يا جدّي؟",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "uthman-and-the-well/farmer-c30e23b0f9",
@@ -1629,7 +1923,10 @@
 "id": "uthman-and-the-well/player-girl-5c2a057dfa",
 "enc": "uthman-and-the-well",
 "speaker": "player-girl",
-"text": "سأسقي العطشان، وأشارك ما عندي!"
+"text": "سأسقي العطشان، وأشارك ما عندي!",
+"encs": [
+"uthman-and-the-well"
+]
 },
 {
 "id": "ali-and-the-trusts/amina-74939fbaf3",
@@ -1653,7 +1950,10 @@
 "id": "ali-and-the-trusts/player-girl-3c82b76332",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "نعم، أحفظها وأردّها كما هي!"
+"text": "نعم، أحفظها وأردّها كما هي!",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/amina-bf8a6fbb2f",
@@ -1668,7 +1968,10 @@
 "id": "ali-and-the-trusts/player-girl-522ee5c060",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "أحتفظ بها لنفسي؟"
+"text": "أحتفظ بها لنفسي؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/amina-f557ef877f",
@@ -1683,25 +1986,37 @@
 "id": "ali-and-the-trusts/player-girl-c31ffd17ab",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "مَن هو عليّ بن أبي طالب؟"
+"text": "مَن هو عليّ بن أبي طالب؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/player-girl-43f042918c",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "وماذا كان يلقّب أهلُ مكة النبيَّ ﷺ؟"
+"text": "وماذا كان يلقّب أهلُ مكة النبيَّ ﷺ؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/player-girl-d1b3c6431e",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "وماذا حدث ليلةَ الهجرة؟"
+"text": "وماذا حدث ليلةَ الهجرة؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/player-girl-bbfb5e9578",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "ألم يخف عليّ؟"
+"text": "ألم يخف عليّ؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/amina-b2c64278c2",
@@ -1725,13 +2040,19 @@
 "id": "ali-and-the-trusts/player-girl-1070304df2",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "وماذا حدث للودائع التي عند النبيّ ﷺ؟"
+"text": "وماذا حدث للودائع التي عند النبيّ ﷺ؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/player-girl-0dcfd9b1af",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "حتى الذين آذَوه؟ ردّ إليهم أشياءهم؟"
+"text": "حتى الذين آذَوه؟ ردّ إليهم أشياءهم؟",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "ali-and-the-trusts/amina-66d7246939",
@@ -1773,7 +2094,10 @@
 "id": "ali-and-the-trusts/player-girl-d1498912a1",
 "enc": "ali-and-the-trusts",
 "speaker": "player-girl",
-"text": "سأحفظ الأمانة وأردّها دائمًا!"
+"text": "سأحفظ الأمانة وأردّها دائمًا!",
+"encs": [
+"ali-and-the-trusts"
+]
 },
 {
 "id": "nuh-and-the-ark/farmer-2d6f4787d9",
@@ -1797,7 +2121,10 @@
 "id": "nuh-and-the-ark/player-girl-f2b35e48fb",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "نبيٌّ صنع سفينة؟"
+"text": "نبيٌّ صنع سفينة؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/hamdan-fa72c88734",
@@ -1812,7 +2139,11 @@
 "id": "nuh-and-the-ark/player-girl-35700a9ca0",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "لا، احكيا لي!"
+"text": "لا، احكيا لي!",
+"encs": [
+"nuh-and-the-ark",
+"yunus-and-the-whale"
+]
 },
 {
 "id": "nuh-and-the-ark/farmer-b09fe2f5e9",
@@ -1827,19 +2158,28 @@
 "id": "nuh-and-the-ark/player-girl-7196315106",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "ولماذا أرسله الله؟"
+"text": "ولماذا أرسله الله؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/player-girl-ebd14cabaa",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "كلّ هذه السنين؟! وهل آمنوا به؟"
+"text": "كلّ هذه السنين؟! وهل آمنوا به؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/player-girl-cb2f009971",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "وماذا أمره الله أن يفعل؟"
+"text": "وماذا أمره الله أن يفعل؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/hamdan-efee08d0c6",
@@ -1863,13 +2203,19 @@
 "id": "nuh-and-the-ark/player-girl-d334beabb6",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "وماذا ركب معه في السفينة؟"
+"text": "وماذا ركب معه في السفينة؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/player-girl-216f77db39",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "وأين وقفت السفينة؟"
+"text": "وأين وقفت السفينة؟",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "nuh-and-the-ark/farmer-b16af59069",
@@ -1902,7 +2248,10 @@
 "id": "nuh-and-the-ark/player-girl-4aa590dc20",
 "enc": "nuh-and-the-ark",
 "speaker": "player-girl",
-"text": "سأقول «بسم الله»، وأصبر على الخير مثل نوح عليه السلام!"
+"text": "سأقول «بسم الله»، وأصبر على الخير مثل نوح عليه السلام!",
+"encs": [
+"nuh-and-the-ark"
+]
 },
 {
 "id": "ibrahim-and-the-fire/hamdan-a77df0e76a",
@@ -1926,7 +2275,10 @@
 "id": "ibrahim-and-the-fire/player-girl-092cd43595",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "أصنامًا؟"
+"text": "أصنامًا؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/farmer-d4ddeef050",
@@ -1941,37 +2293,55 @@
 "id": "ibrahim-and-the-fire/player-girl-2ca2935381",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "لا، ماذا؟"
+"text": "لا، ماذا؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/player-girl-cae49db423",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "وماذا قال لهم إبراهيم؟"
+"text": "وماذا قال لهم إبراهيم؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/player-girl-9f5630661e",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "وهل سمعوا كلامه؟"
+"text": "وهل سمعوا كلامه؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/player-girl-53b95e5005",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "ولماذا ترك الصنم الكبير؟"
+"text": "ولماذا ترك الصنم الكبير؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/player-girl-bf524c0741",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "وهل آمنوا بعد ذلك؟"
+"text": "وهل آمنوا بعد ذلك؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/player-girl-140e3df5d5",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "وماذا فعلت النار؟"
+"text": "وماذا فعلت النار؟",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "ibrahim-and-the-fire/farmer-6f31f3c636",
@@ -2013,7 +2383,10 @@
 "id": "ibrahim-and-the-fire/player-girl-4c3fea57e2",
 "enc": "ibrahim-and-the-fire",
 "speaker": "player-girl",
-"text": "حسبُنا اللهُ ونعم الوكيل!"
+"text": "حسبُنا اللهُ ونعم الوكيل!",
+"encs": [
+"ibrahim-and-the-fire"
+]
 },
 {
 "id": "musa-on-the-river/amina-09dad20170",
@@ -2037,7 +2410,10 @@
 "id": "musa-on-the-river/player-girl-e9aa76a8be",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "لا يا جدّتي، احكي لي!"
+"text": "لا يا جدّتي، احكي لي!",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/amina-7adf98666e",
@@ -2052,7 +2428,10 @@
 "id": "musa-on-the-river/player-girl-89d039026b",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "سمعتُ عن صندوقٍ في النهر…"
+"text": "سمعتُ عن صندوقٍ في النهر…",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/amina-d9a7fa9a1d",
@@ -2067,37 +2446,55 @@
 "id": "musa-on-the-river/player-girl-f5250ba66f",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "ولماذا كانت أمّ موسى خائفة؟"
+"text": "ولماذا كانت أمّ موسى خائفة؟",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/player-girl-9242d582a6",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "وماذا فعلت أمّ موسى؟"
+"text": "وماذا فعلت أمّ موسى؟",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/player-girl-7c59b3b8f9",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "وهل وضعته في النهر فعلًا؟"
+"text": "وهل وضعته في النهر فعلًا؟",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/player-girl-a4c3c5fb88",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "وإلى أين أخذه الماء؟"
+"text": "وإلى أين أخذه الماء؟",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/player-girl-e7687a20fb",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "ومَن أرضعه في القصر؟"
+"text": "ومَن أرضعه في القصر؟",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/player-girl-32d62a6e9b",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "ورجع إلى أمّه؟!"
+"text": "ورجع إلى أمّه؟!",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "musa-on-the-river/amina-817e9cdad9",
@@ -2148,7 +2545,10 @@
 "id": "musa-on-the-river/player-girl-402f3e87ee",
 "enc": "musa-on-the-river",
 "speaker": "player-girl",
-"text": "سأتوكّل على الله، وأحبّ أمّي وأطيعها!"
+"text": "سأتوكّل على الله، وأحبّ أمّي وأطيعها!",
+"encs": [
+"musa-on-the-river"
+]
 },
 {
 "id": "isa-in-the-cradle/zainab-a5608ec9b5",
@@ -2172,7 +2572,10 @@
 "id": "isa-in-the-cradle/player-girl-e4e5e77b26",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "أمّ عيسى عليه السلام؟"
+"text": "أمّ عيسى عليه السلام؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/zainab-f376e2d8cd",
@@ -2187,31 +2590,46 @@
 "id": "isa-in-the-cradle/player-girl-7ba47f5f04",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "لا، مَن هي؟"
+"text": "لا، مَن هي؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/player-girl-0872037739",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "وماذا حدث لمريم؟"
+"text": "وماذا حدث لمريم؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/player-girl-1d291040c4",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "ولد؟ وليس لها زوج؟"
+"text": "ولد؟ وليس لها زوج؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/player-girl-d050339b9b",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "وأين وُلد عيسى عليه السلام؟"
+"text": "وأين وُلد عيسى عليه السلام؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/player-girl-86fdb27be4",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "رطب؟ مثل رطب الواحة؟"
+"text": "رطب؟ مثل رطب الواحة؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/zainab-596274d941",
@@ -2226,13 +2644,28 @@
 "id": "isa-in-the-cradle/player-girl-0bf3d2bb63",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "وماذا قال الناس لمّا رأوها مع الطفل؟"
+"text": "وماذا قال الناس لمّا رأوها مع الطفل؟",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/player-girl-9152bc3e12",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "إلى الطفل؟! وهل يتكلّم الرضيع؟"
+"text": "إلى الطفل؟! وهل يتكلّم الرضيع؟",
+"encs": [
+"isa-in-the-cradle"
+]
+},
+{
+"id": "isa-in-the-cradle/zainab-3f85fc9beb",
+"enc": "isa-in-the-cradle",
+"speaker": "zainab",
+"text": "تذكّري: أوّل ما قاله أنّه عبدٌ لـ…",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "isa-in-the-cradle/zainab-52cf0650ed",
@@ -2265,7 +2698,10 @@
 "id": "isa-in-the-cradle/player-girl-8dff39cac3",
 "enc": "isa-in-the-cradle",
 "speaker": "player-girl",
-"text": "سأكون بارّةً بأمّي، وأحبّ كلّ أنبياء الله!"
+"text": "سأكون بارّةً بأمّي، وأحبّ كلّ أنبياء الله!",
+"encs": [
+"isa-in-the-cradle"
+]
 },
 {
 "id": "muhammad-the-trustworthy/farmer-eb3a9b0a2f",
@@ -2289,7 +2725,10 @@
 "id": "muhammad-the-trustworthy/player-girl-bfb40be1f6",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "الصادق الأمين!"
+"text": "الصادق الأمين!",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/amina-b8800553ab",
@@ -2304,31 +2743,46 @@
 "id": "muhammad-the-trustworthy/player-girl-10d782ac1f",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "لا، بماذا؟"
+"text": "لا، بماذا؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/player-girl-17786286ca",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "وهل كانوا يصدّقونه حقًّا؟"
+"text": "وهل كانوا يصدّقونه حقًّا؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/player-girl-a4d9e64c9c",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "وكيف نزل عليه الوحي؟"
+"text": "وكيف نزل عليه الوحي؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/player-girl-d8ea3fbfb2",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "وهل كان يعرف القراءة؟"
+"text": "وهل كان يعرف القراءة؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/player-girl-b4d2807d5b",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "وماذا قالت له خديجة؟"
+"text": "وماذا قالت له خديجة؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/farmer-11c6cd28d1",
@@ -2343,13 +2797,19 @@
 "id": "muhammad-the-trustworthy/player-girl-9365e1d91f",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "وكيف كان يعامل الأطفال؟"
+"text": "وكيف كان يعامل الأطفال؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/player-girl-6d77fa2d9a",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "لماذا أرسله الله؟"
+"text": "لماذا أرسله الله؟",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "muhammad-the-trustworthy/amina-adb07ce848",
@@ -2373,7 +2833,10 @@
 "id": "muhammad-the-trustworthy/player-girl-152868451a",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player-girl",
-"text": "اللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقةً أمينةً."
+"text": "اللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقةً أمينةً.",
+"encs": [
+"muhammad-the-trustworthy"
+]
 },
 {
 "id": "yunus-and-the-whale/sheikh-36429c9545",
@@ -2397,7 +2860,10 @@
 "id": "yunus-and-the-whale/player-girl-0878056602",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "نعم، نبيٌّ ابتلعه حوتٌ كبير!"
+"text": "نعم، نبيٌّ ابتلعه حوتٌ كبير!",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/sheikh-6fe2292448",
@@ -2421,19 +2887,28 @@
 "id": "yunus-and-the-whale/player-girl-ea339b2673",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "لماذا غادر يونس عليه السلام قومه؟"
+"text": "لماذا غادر يونس عليه السلام قومه؟",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/player-girl-2b1fc3348e",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "وماذا حدث في السفينة؟"
+"text": "وماذا حدث في السفينة؟",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/player-girl-67084dac5a",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "في بطن الحوت؟! وماذا فعل يونس عليه السلام؟"
+"text": "في بطن الحوت؟! وماذا فعل يونس عليه السلام؟",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/sheikh-befcb2619e",
@@ -2457,7 +2932,10 @@
 "id": "yunus-and-the-whale/player-girl-2c854d3add",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "وهل استجاب الله لدعائه؟"
+"text": "وهل استجاب الله لدعائه؟",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/farmer-0bfd7162b5",
@@ -2472,7 +2950,10 @@
 "id": "yunus-and-the-whale/player-girl-fe75cceaf4",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "وماذا حدث لقوم يونس بعد ذلك؟"
+"text": "وماذا حدث لقوم يونس بعد ذلك؟",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "yunus-and-the-whale/sheikh-9e19a6bf00",
@@ -2505,7 +2986,10 @@
 "id": "yunus-and-the-whale/player-girl-2bd158aa2c",
 "enc": "yunus-and-the-whale",
 "speaker": "player-girl",
-"text": "سأحفظ هذا الدعاء وأقوله في كلّ شدّة: لا إله إلا أنت سبحانك إني كنت من الظالمين!"
+"text": "سأحفظ هذا الدعاء وأقوله في كلّ شدّة: لا إله إلا أنت سبحانك إني كنت من الظالمين!",
+"encs": [
+"yunus-and-the-whale"
+]
 },
 {
 "id": "sulayman-and-the-ant/aunt-f90104a8ec",
@@ -2529,7 +3013,10 @@
 "id": "sulayman-and-the-ant/player-girl-5ea351a50b",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "كان يفهم كلام الطير والحيوان!"
+"text": "كان يفهم كلام الطير والحيوان!",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/amina-4488a5e40e",
@@ -2544,7 +3031,10 @@
 "id": "sulayman-and-the-ant/player-girl-9decc7ae76",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "لا، أخبراني!"
+"text": "لا، أخبراني!",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/aunt-012979ba0a",
@@ -2559,13 +3049,19 @@
 "id": "sulayman-and-the-ant/player-girl-64f227f0f1",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "وماذا حدث في قصة النملة؟"
+"text": "وماذا حدث في قصة النملة؟",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/player-girl-9ddf609c79",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "وماذا فعلت النملة؟"
+"text": "وماذا فعلت النملة؟",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/amina-09e9dc5b91",
@@ -2580,7 +3076,10 @@
 "id": "sulayman-and-the-ant/player-girl-bb4ee474f2",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "وهل سمعها سليمان عليه السلام؟"
+"text": "وهل سمعها سليمان عليه السلام؟",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/aunt-5efb5f6a1b",
@@ -2604,7 +3103,10 @@
 "id": "sulayman-and-the-ant/player-girl-665cacdc6b",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "وماذا قال سليمان عليه السلام بعد أن تبسّم؟"
+"text": "وماذا قال سليمان عليه السلام بعد أن تبسّم؟",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "sulayman-and-the-ant/aunt-41c3dde3b8",
@@ -2637,7 +3139,10 @@
 "id": "sulayman-and-the-ant/player-girl-23622af20d",
 "enc": "sulayman-and-the-ant",
 "speaker": "player-girl",
-"text": "الحمد لله على نعمه! وسأرفق بكلّ مخلوقٍ صغيرٍ ولا أؤذيه أبدًا!"
+"text": "الحمد لله على نعمه! وسأرفق بكلّ مخلوقٍ صغيرٍ ولا أؤذيه أبدًا!",
+"encs": [
+"sulayman-and-the-ant"
+]
 },
 {
 "id": "salih-and-the-camel/farmer-5d7c4354c9",
@@ -2661,7 +3166,10 @@
 "id": "salih-and-the-camel/player-girl-3676e88ea5",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!"
+"text": "نعم، أرسل الله إليهم نبيّه صالحًا عليه السلام!",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "salih-and-the-camel/hamdan-b609b1a8a6",
@@ -2676,19 +3184,28 @@
 "id": "salih-and-the-camel/player-girl-6d47acd13b",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "لا، أخبراني عنهم!"
+"text": "لا، أخبراني عنهم!",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "salih-and-the-camel/player-girl-5fd973815a",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "إلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟"
+"text": "إلى أيّ شيءٍ دعا صالحٌ عليه السلام قومه؟",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "salih-and-the-camel/player-girl-fadb2c27bf",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "وماذا كان الاختبار في هذه الناقة؟"
+"text": "وماذا كان الاختبار في هذه الناقة؟",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "salih-and-the-camel/farmer-37bf4bf528",
@@ -2712,7 +3229,10 @@
 "id": "salih-and-the-camel/player-girl-8fe97a38a4",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "هل حفظ قومُ ثمودٍ هذا العهد؟"
+"text": "هل حفظ قومُ ثمودٍ هذا العهد؟",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "salih-and-the-camel/farmer-82507fcfca",
@@ -2745,7 +3265,10 @@
 "id": "salih-and-the-camel/player-girl-aea059b9a5",
 "enc": "salih-and-the-camel",
 "speaker": "player-girl",
-"text": "سأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!"
+"text": "سأطيع الله وأحفظ عهدي، وأرفق بكلّ حيوانٍ أراه!",
+"encs": [
+"salih-and-the-camel"
+]
 },
 {
 "id": "ayyub-the-patient/sheikh-ea859f59c6",
@@ -2769,7 +3292,10 @@
 "id": "ayyub-the-patient/player-girl-486d61c87f",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "نصبر وندعو الله أن يشفينا!"
+"text": "نصبر وندعو الله أن يشفينا!",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "ayyub-the-patient/amina-f201108834",
@@ -2784,7 +3310,10 @@
 "id": "ayyub-the-patient/player-girl-6f42596199",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "نحزن كثيرًا ولا ندري ماذا نفعل"
+"text": "نحزن كثيرًا ولا ندري ماذا نفعل",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "ayyub-the-patient/sheikh-3707f1023d",
@@ -2799,13 +3328,19 @@
 "id": "ayyub-the-patient/player-girl-0ee535e06d",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "ما الابتلاء الذي مرّ به أيّوب عليه السلام؟"
+"text": "ما الابتلاء الذي مرّ به أيّوب عليه السلام؟",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "ayyub-the-patient/player-girl-4a8ab3ce01",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "وهل استجاب الله لدعاء أيّوب عليه السلام؟"
+"text": "وهل استجاب الله لدعاء أيّوب عليه السلام؟",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "ayyub-the-patient/sheikh-43b73d8998",
@@ -2838,7 +3373,10 @@
 "id": "ayyub-the-patient/player-girl-11d328aaac",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "وماذا أعطى الله أيّوب عليه السلام بعد شفائه؟"
+"text": "وماذا أعطى الله أيّوب عليه السلام بعد شفائه؟",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "ayyub-the-patient/sheikh-ee85308cb6",
@@ -2871,7 +3409,10 @@
 "id": "ayyub-the-patient/player-girl-40d68879b9",
 "enc": "ayyub-the-patient",
 "speaker": "player-girl",
-"text": "إذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!"
+"text": "إذا مرضتُ أو تعبتُ سأصبر وأدعو الله: يا ربّ، أنت أرحم الراحمين!",
+"encs": [
+"ayyub-the-patient"
+]
 },
 {
 "id": "owners-of-the-garden/aunt-650e043348",
@@ -2895,7 +3436,10 @@
 "id": "owners-of-the-garden/player-girl-a5e6c2afca",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "نعم، المشاركة تُبارك في الرزق!"
+"text": "نعم، المشاركة تُبارك في الرزق!",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "owners-of-the-garden/farmer-9cd2b76723",
@@ -2910,7 +3454,10 @@
 "id": "owners-of-the-garden/player-girl-b8db2c82fe",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "نعم! وما قصة أصحابِ الجنّة؟"
+"text": "نعم! وما قصة أصحابِ الجنّة؟",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "owners-of-the-garden/aunt-4d453738ba",
@@ -2925,13 +3472,19 @@
 "id": "owners-of-the-garden/player-girl-c615dc7bc1",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "ماذا أقسم أصحابُ الجنّة أن يفعلوا؟"
+"text": "ماذا أقسم أصحابُ الجنّة أن يفعلوا؟",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "owners-of-the-garden/player-girl-8f3c99cf65",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "وماذا وجدوا حين وصلوا إلى البستان؟"
+"text": "وماذا وجدوا حين وصلوا إلى البستان؟",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "owners-of-the-garden/aunt-6ebb1d7b7e",
@@ -2955,7 +3508,10 @@
 "id": "owners-of-the-garden/player-girl-3f3f00b863",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "وماذا فعلوا بعدما عرفوا خطأهم؟"
+"text": "وماذا فعلوا بعدما عرفوا خطأهم؟",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "owners-of-the-garden/aunt-df926afb9d",
@@ -2988,7 +3544,10 @@
 "id": "owners-of-the-garden/player-girl-4179c7a696",
 "enc": "owners-of-the-garden",
 "speaker": "player-girl",
-"text": "سأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!"
+"text": "سأقول دائمًا «إن شاء الله»، وأشارك غيري، وأرجع إلى الله إذا أخطأت!",
+"encs": [
+"owners-of-the-garden"
+]
 },
 {
 "id": "abu-ayyub-the-host/hamdan-051e5eb336",
@@ -3012,7 +3571,10 @@
 "id": "abu-ayyub-the-host/player-girl-3c417c0dd7",
 "enc": "abu-ayyub-the-host",
 "speaker": "player-girl",
-"text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!"
+"text": "أرحّب به بابتسامةٍ وأجلسه في أفضل مكان!",
+"encs": [
+"abu-ayyub-the-host"
+]
 },
 {
 "id": "abu-ayyub-the-host/amina-de6fb552a9",
@@ -3027,7 +3589,10 @@
 "id": "abu-ayyub-the-host/player-girl-b88481a0dc",
 "enc": "abu-ayyub-the-host",
 "speaker": "player-girl",
-"text": "أقدّم له الطعام والماء بلطف!"
+"text": "أقدّم له الطعام والماء بلطف!",
+"encs": [
+"abu-ayyub-the-host"
+]
 },
 {
 "id": "abu-ayyub-the-host/hamdan-a0e54b44ec",
@@ -3042,13 +3607,19 @@
 "id": "abu-ayyub-the-host/player-girl-2ebc3d97bf",
 "enc": "abu-ayyub-the-host",
 "speaker": "player-girl",
-"text": "كيف استقبل أهلُ المدينة النبيَّ ﷺ عند وصوله؟"
+"text": "كيف استقبل أهلُ المدينة النبيَّ ﷺ عند وصوله؟",
+"encs": [
+"abu-ayyub-the-host"
+]
 },
 {
 "id": "abu-ayyub-the-host/player-girl-01d4574b17",
 "enc": "abu-ayyub-the-host",
 "speaker": "player-girl",
-"text": "وكيف كان أدبُ أبي أيّوب مع النبيّ ﷺ في بيته؟"
+"text": "وكيف كان أدبُ أبي أيّوب مع النبيّ ﷺ في بيته؟",
+"encs": [
+"abu-ayyub-the-host"
+]
 },
 {
 "id": "abu-ayyub-the-host/hamdan-cf5ba67bb5",
@@ -3099,7 +3670,10 @@
 "id": "abu-ayyub-the-host/player-girl-c45ba0a369",
 "enc": "abu-ayyub-the-host",
 "speaker": "player-girl",
-"text": "سأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!"
+"text": "سأُكرم كلّ ضيفٍ يزورنا بابتسامةٍ وأدب، وأشاركه ما عندي!",
+"encs": [
+"abu-ayyub-the-host"
+]
 },
 {
 "id": "narrator/narrator-d2b4ecbcd1",

@@ -4397,7 +4397,7 @@
 "threads-of-dawn/amina|رأيتِ؟ الصحابة رضي الله عنهم أرادوا أن يطيعوا الله تمامًا، ولمّا لم يتّضح لهم المعنى، بيّنه الله لهم برحمته.": "audio/threads-of-dawn/amina-794473fe0c.mp3",
 "threads-of-dawn/amina|تذكّري: لمّا لم يتّضح المعنى للصحابة… ماذا حدث؟": "audio/threads-of-dawn/amina-86871217b7.mp3",
 "threads-of-dawn/player-girl|سأنظر إلى الأفق عند الفجر لأرى الخيط الأبيض!": "audio/threads-of-dawn/player-girl-8d3ae932fc.mp3",
-"qays-the-fasting-farmer/farmer|أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرف أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟": "audio/qays-the-fasting-farmer/farmer-b7a7ae89db.mp3",
+"qays-the-fasting-farmer/farmer|أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرفين أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟": "audio/qays-the-fasting-farmer/farmer-b7a7ae89db.mp3",
 "qays-the-fasting-farmer/farmer|هل تريدين أن تسمعي قصته؟": "audio/qays-the-fasting-farmer/farmer-66622ced44.mp3",
 "qays-the-fasting-farmer/player-girl|نعم يا جدّي، احكِ لي!": "audio/qays-the-fasting-farmer/player-girl-d22ee38f19.mp3",
 "qays-the-fasting-farmer/farmer|اسمعي يا بُنيّتي، واسألي عمّا تريدين.": "audio/qays-the-fasting-farmer/farmer-204838c8d7.mp3",
@@ -4441,7 +4441,7 @@
 "houses-by-their-doors/player-girl|وماذا أنزل الله؟": "audio/houses-by-their-doors/player-girl-3cf3e42a1c.mp3",
 "houses-by-their-doors/player-girl|إذن ما هو البِرّ الحقيقي؟": "audio/houses-by-their-doors/player-girl-db45bd15e1.mp3",
 "houses-by-their-doors/hamdan|البِرّ هو التقوى: أن تطيعي الله وتراقبيه وتعملي الخير. أمّا العادات الغريبة التي لم يأمر الله بها فليست من البِرّ.": "audio/houses-by-their-doors/hamdan-8b15da2a54.mp3",
-"houses-by-their-doors/hamdan|تعالَي نسمع الآية بصوت الشيخ. انتبه لقوله: «وأْتوا البيوت من أبوابها».": "audio/houses-by-their-doors/hamdan-df1f6994fc.mp3",
+"houses-by-their-doors/hamdan|تعالَي نسمع الآية بصوت الشيخ. انتبهي لقوله: «وأْتوا البيوت من أبوابها».": "audio/houses-by-their-doors/hamdan-df1f6994fc.mp3",
 "houses-by-their-doors/hamdan|تذكّري: ما هو البِرّ الذي ذكرته الآية؟": "audio/houses-by-their-doors/hamdan-8090c846f9.mp3",
 "houses-by-their-doors/player-girl|من اليوم سأدخل من الباب، وأقول: بسم الله!": "audio/houses-by-their-doors/player-girl-bb222e5f2b.mp3",
 "the-new-qibla/player-girl|نحو الكعبة في مكة!": "audio/the-new-qibla/player-girl-aaafcad0a8.mp3",
@@ -4776,5 +4776,10 @@
 "اذهبي إلى سفح التلال شمال النهر، الجدّ سالم والجدّة آمنة ينتظرانكِ.": "audio/narrator/narrator-7d935697f7.mp3",
 "اذهبي إلى الشيخ يونس والجدّ سالم على شاطئ النهر، غرب الجسر شمال الحقول.": "audio/narrator/narrator-1370240498.mp3",
 "اذهبي إلى الخالة سلمى والجدّة آمنة في بستان الواحة، شرق البحيرة بين النخيل.": "audio/narrator/narrator-3aaf9401ff.mp3",
-"اذهبي إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية.": "audio/narrator/narrator-70c0898ece.mp3"
+"اذهبي إلى الجدّ سالم والعمّ حمدان على الطريق الصحراوي في الحقول الشرقية.": "audio/narrator/narrator-70c0898ece.mp3",
+"nuh-and-the-ark/player-girl|وماذا حدث بعد ذلك؟": "audio/houses-by-their-doors/player-girl-41a1a2749c.mp3",
+"abu-ayyub-the-host/player-girl|وماذا حدث في الصباح؟": "audio/the-guest-and-the-lamp/player-girl-deea9590d2.mp3",
+"umar-and-the-widow/player-girl|لا، مَن هو؟": "audio/abu-bakr-the-cave/player-girl-48221e1d63.mp3",
+"yunus-and-the-whale/player-girl|لا، احكيا لي!": "audio/nuh-and-the-ark/player-girl-35700a9ca0.mp3",
+"isa-in-the-cradle/zainab|تذكّري: أوّل ما قاله أنّه عبدٌ لـ…": "audio/isa-in-the-cradle/zainab-8e81d3a0f8.mp3"
 }

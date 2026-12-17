@@ -14,6 +14,14 @@ const $ = s => box().querySelector(s);
 
 const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, role: { ar: '', en: '', ru: '', de: '', fr: '' } };
 
+// tools/voice_lines.py speaker_ids(): the voice of a single-character story whose character has no id
+const soloVoice = enc => {
+  const c = enc.characters?.length ? null : enc.character;
+  if (!c || c.id) return c?.id;
+  const n = (c.name?.en ?? '').toLowerCase();
+  return n.includes('hamdan') ? 'hamdan' : n.includes('amina') ? 'amina' : n.includes('salim') ? 'farmer' : 'grandma';
+};
+
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
   t(o) {
@@ -75,9 +83,13 @@ export class Story {
   // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's).
   // The girl hero speaks with her own takes ("<story>/player-girl"); audio.js falls back to the boy's take
   // for a line she has no recording of yet (other languages).
+  // A story with one character and no host id (Hamdan, Amina) names its voice from the character, as
+  // tools/voice_lines.py does: the lines said to the girl there are only under that speaker's keys.
   voiceOf() {
-    if (!this.enc || !this.speaker) return undefined;
-    const sp = this.speaker === 'grandma' ? 'zainab' : this.speaker === 'player' && heroLook() === 'girl' ? 'player-girl' : this.speaker;
+    if (!this.enc) return undefined;
+    const id = this.speaker ?? soloVoice(this.enc);
+    if (!id) return undefined;
+    const sp = id === 'grandma' ? 'zainab' : id === 'player' && heroLook() === 'girl' ? 'player-girl' : id;
     return `${this.enc.id}/${sp}`;
   }
 

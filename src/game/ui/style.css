@@ -250,6 +250,10 @@ html[dir="rtl"] #reward .pts { padding: 5px 6px 5px 18px; }
 #reward .pts .ic { width: 28px; height: 28px; padding: 4px; border-radius: 50%; color: #3a2408; background: radial-gradient(circle at 35% 30%, #fff1c2, #f4c766 50%, #c98a2e); }
 #reward .pts b { font: 900 18px Nunito, sans-serif; color: #fff0c0; }
 #reward button { display: flex; margin: 0 auto; min-width: 200px; }
+#reward.news { z-index: 14; }   /* shown over the title screen (12) */
+#reward.news .kicker { font: 700 14px var(--ui); letter-spacing: 0; text-transform: none; }   /* Arabic letters must stay joined */
+#reward .pts[hidden] { display: none; }
+#reward button.later { margin-top: 12px; min-width: 0; padding: 8px 20px; background: none; border: 0; box-shadow: none; color: var(--ink); opacity: .75; font: 700 16px var(--ui); text-decoration: underline; text-underline-offset: 4px; filter: none; }
 
 /* ---- panels ------------------------------------------------------------------------------ */
 #panel { position: fixed; inset: 0; z-index: 11; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center;

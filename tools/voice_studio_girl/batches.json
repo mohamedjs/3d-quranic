@@ -2295,5 +2295,50 @@
    }
   ],
   "text": "اذهبي إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر.\n\nاذهبي إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.\n\nزوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت."
+ },
+ {
+  "id": "ar__fix__farmer__01",
+  "lang": "ar",
+  "enc": "fix",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "qays-the-fasting-farmer/farmer-e848cb6eaf",
+    "text": "أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرفين أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟"
+   }
+  ],
+  "text": "أهلًا يا بُنيّتي! انظري، الشمس تميل إلى الغروب، وهذا وقتٌ يرجع فيه الفلاحون إلى بيوتهم. أتعرفين أنّ فلاحًا صائمًا كان سببًا في نزول آيةٍ من القرآن؟"
+ },
+ {
+  "id": "ar__fix__hamdan__01",
+  "lang": "ar",
+  "enc": "fix",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "houses-by-their-doors/hamdan-5b4bdd1f61",
+    "text": "تعالَي نسمع الآية بصوت الشيخ. انتبهي لقوله: «وأْتوا البيوت من أبوابها»."
+   }
+  ],
+  "text": "تعالَي نسمع الآية بصوت الشيخ. انتبهي لقوله: «وأْتوا البيوت من أبوابها»."
+ },
+ {
+  "id": "ar__fix__zainab__01",
+  "lang": "ar",
+  "enc": "fix",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear Modern Standard Arabic (فصحى), following the tashkeel exactly, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "isa-in-the-cradle/zainab-3f85fc9beb",
+    "text": "تذكّري: أوّل ما قاله أنّه عبدٌ لـ…"
+   }
+  ],
+  "text": "تذكّري: أوّل ما قاله أنّه عبدٌ لـ…"
  }
 ]

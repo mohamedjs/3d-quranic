@@ -11,6 +11,8 @@ src = sys.argv[1]
 LANG = next((a.split('=')[1] for a in sys.argv if a.startswith('--lang=')), 'ar')   # --lang=en|ru
 GIRL = '--girl' in sys.argv
 lines = json.load(open(os.path.join(ROOT, 'tools/voice_lines_girl.json' if GIRL else 'tools/voice_lines.json' if LANG == 'ar' else f'tools/voice_lines_{LANG}.json')))
+ONLY = next((set(a.split('=', 1)[1].split(',')) for a in sys.argv if a.startswith('--only=')), None)   # --only=ID,ID: just these lines
+if ONLY: lines = [L for L in lines if L['id'] in ONLY]
 voices = json.load(open(os.path.join(ROOT, 'tools/voices.json')))
 mpath = os.path.join(ROOT, 'public/audio/manifest.json')
 manifest = json.load(open(mpath)) if os.path.exists(mpath) else {}

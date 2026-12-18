@@ -6,8 +6,8 @@ Reply to Mohamed in Egyptian Arabic.
 
 ## What is already done (on the `ios` branch)
 - Capacitor 8 iOS project in `ios/App` (Swift Package Manager, no CocoaPods).
-- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.1**, build **1** (1.0.0 is live on the App Store since 2026-12-17).
-  iPhone only (`TARGETED_DEVICE_FAMILY = 1`), iOS 15+.
+- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.2**, build **1** (1.0.0 is live on the App Store since 2026-12-17; 1.0.1 was submitted 2026-12-17).
+  iPhone + iPad (`TARGETED_DEVICE_FAMILY = "1,2"`, from 1.0.2), iOS 15+. iPad runs full screen in all four orientations (`UIRequiresFullScreen`).
 - Display name «رحلة مع القرآن». `ITSAppUsesNonExemptEncryption = NO` is already in `Info.plist`.
 - New logo (option A: open Quran, path to a village, crescent): app icon
   `ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png` (1024×1024, no transparency) and a new
@@ -16,6 +16,7 @@ Reply to Mohamed in Egyptian Arabic.
   `Capacitor.getPlatform() === 'ios'`. So the App Store privacy answer is **Data Not Collected**. Don't change that.
 - Store images in `store/`:
   - `store/ios/01…06-1290x2796.png`: iPhone 6.9" screenshots (1290×2796), Arabic captions.
+  - `store/ios/ipad/01…06-2064x2752.png`: iPad 13" screenshots (2064×2752), same captions, taken on the iPad Pro 13-inch simulator.
   - `store/logo/`: `icon-1024-ios.png`, `logo.svg`, `logo-1024.png`, `logo-wordmark.png`.
   - `store/play/`: the Google Play versions (for reference).
 - All game audio, including the German and French voices, is bundled in the app (works offline). The web build
@@ -52,7 +53,7 @@ npx cap open ios
 ## 2. Xcode settings (target **App**)
 - **Signing & Capabilities:** tick *Automatically manage signing*, Team = Mohamed's team (his name, Individual).
   Bundle Identifier must stay `com.atharstudio.rehla`. If Xcode says the ID is taken by another team, stop and tell him.
-- **General:** Display Name «رحلة مع القرآن», Version `1.0.1`, Build `1`, iPhone only, iOS 15.0.
+- **General:** Display Name «رحلة مع القرآن», Version `1.0.2`, Build `1`, iPhone + iPad, iOS 15.0.
   Device orientation: Portrait only, unless the game shows a problem (it is designed as a phone portrait game).
 - Check `AppIcon` in Assets shows the new logo (open Quran + village + crescent, warm sunset colours).
 
@@ -101,7 +102,7 @@ If the upload says the app record doesn't exist, do step 5 first, then upload ag
 app has telemetry switched off). No tracking.
 
 **Version 1.0.0 page**
-- Screenshots: upload `store/ios/01-1290x2796.png` … `06-1290x2796.png` in that order to the **6.9" iPhone** slot.
+- Screenshots: upload `store/ios/01-1290x2796.png` … `06-1290x2796.png` in that order to the **6.9" iPhone** slot, and `store/ios/ipad/01…06-2064x2752.png` to the **13" iPad** slot.
 - Promotional text: `قصص الأنبياء والصحابة بصوت الجدة وأهل القرية، والآيات بصوت القارئ، بخمس لغات.`
 - Description (Arabic):
 ```

@@ -7,6 +7,8 @@
 // same-origin on Cloudflare Pages; GitHub Pages and local dev use the production one.
 // Fallback: the old public API (deprecated 2026-12-01, still online), so nothing breaks if
 // the function is missing, misconfigured or down.
+import { getJson, putJson } from './quranCache.js';
+
 const PAGES = typeof location !== 'undefined' && /(^|\.)3d-quranic\.pages\.dev$/.test(location.hostname);
 export const PROXY_API = PAGES ? location.origin + '/api/quran' : 'https://3d-quranic.pages.dev/api/quran';
 export const LEGACY_API = 'https://api.quran.com/api/v4';
@@ -30,11 +32,15 @@ async function fetchJson(base, path) {
   if (!/json/i.test(r.headers.get('content-type') || '')) throw new Error(`Quran.com: not JSON: ${path}`);
   return r.json();
 }
+function fromNetwork(path) {
+  const viaProxy = proxyDown ? Promise.reject(new Error('proxy down'))
+    : fetchJson(PROXY_API, path).catch(e => { proxyDown = true; console.warn('[quran] proxy failed, using the old API:', e.message); throw e; });
+  return viaProxy.catch(() => fetchJson(LEGACY_API, path)).then(j => { putJson(path, j); return j; });
+}
+// in the apps a saved answer younger than 7 days is used without any request (quranCache.js)
 function get(path) {
   if (!cache.has(path)) {
-    const viaProxy = proxyDown ? Promise.reject(new Error('proxy down'))
-      : fetchJson(PROXY_API, path).catch(e => { proxyDown = true; console.warn('[quran] proxy failed, using the old API:', e.message); throw e; });
-    cache.set(path, viaProxy.catch(() => fetchJson(LEGACY_API, path))
+    cache.set(path, getJson(path).then(saved => saved ?? fromNetwork(path))
       .catch(e => { cache.delete(path); throw e; }));
   }
   return cache.get(path);

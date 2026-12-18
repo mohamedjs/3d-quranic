@@ -1,6 +1,7 @@
 // The Quran experience: verse text, recorded recitation, word-by-word highlighting.
 // Text and audio come only from QuranService. Nothing here is spoken by TTS.
 import { QuranService } from './quran.js';
+import { audioSrc } from './quranCache.js';
 import { waitUntilCalm } from './yield.js';
 import { isAway, onAway, whenBack } from './appAway.js';
 
@@ -131,7 +132,12 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       const seq = ++playSeq; held = false;
       if (isAway()) { whenBack().then(() => { if (!done && seq === playSeq) playVerse(k); }); return; }
       i = k; render(k); msg.hidden = true;
-      audio.src = verses[k].audioUrl; audio.currentTime = 0;
+      // in the apps: the saved copy of this verse's mp3 (7 days), else the CDN while it is saved for next time
+      audioSrc(verses[k].audioUrl).then(src => { if (!done && seq === playSeq) start(k, src); });
+    }
+
+    function start(k, src) {
+      audio.src = src; audio.currentTime = 0;
       if (clip?.timed) {
         clip.over = false;
         const seek = () => { audio.currentTime = clip.from / 1000; };
@@ -144,7 +150,7 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
         waitUntilCalm(1500, 3000).then(() => {
           if (done || myPreload !== preloadToken) return;
           preloader.preload = 'auto';
-          preloader.src = next.audioUrl;
+          audioSrc(next.audioUrl).then(src => { if (!done && myPreload === preloadToken) preloader.src = src; });
         });
       }
     }

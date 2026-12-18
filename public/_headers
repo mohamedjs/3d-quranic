@@ -11,6 +11,9 @@
   Cache-Control: no-cache
 /
   Cache-Control: no-cache
+/news.json
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *
 /manifest.webmanifest
   Cache-Control: no-cache
   Content-Type: application/manifest+json

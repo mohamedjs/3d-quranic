@@ -1,6 +1,7 @@
 // Game flow: title → explore → dialogue → Quran → reward → explore. Framework-free; the
 // React layer builds the world, then calls createGame() and tick() every frame.
 import * as THREE from 'three';
+import { latestNews, markSeen } from './news.js';
 import { SPAWN, LOOKOUT, groundAt, waterDist, onBridge, pathDist } from '../terrain/heightfield.js';
 import { markers } from '../npc/NPC.jsx';
 import { Sound, Voice } from './audio.js';
@@ -459,6 +460,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     setMode('title');
   }
   initPWA({ S, toast: (text, ms) => ui.toast(text, ms), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
+  // a message we posted on the site (new story, new character…): shown on the title screen, once
+  if (!resumeExplore) latestNews().then(n => {
+    if (!n || mode !== 'title' || starting) return;
+    markSeen(n.item.id); ui.news(n);
+  });
   if (!resumeExplore) $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
 
   // Resume straight into explore after a quality-change reload (same spot, same story progress, no title flash).

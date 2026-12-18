@@ -6,8 +6,8 @@ Reply to Mohamed in Egyptian Arabic.
 
 ## What is already done (on the `ios` branch)
 - Capacitor 8 iOS project in `ios/App` (Swift Package Manager, no CocoaPods).
-- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.1**, build **3** (1.0.0 is live on the App Store since 2026-12-17; 1.0.1 build 1 was pulled from review on 2026-12-18 and replaced by build 3 with iPad, iOS 16 and the 7-day Quran cache).
-  iPhone + iPad (`TARGETED_DEVICE_FAMILY = "1,2"`, from 1.0.1 build 3), iOS 16+ (`IPHONEOS_DEPLOYMENT_TARGET = 16.0`; the game does not run on iOS 15). iPad runs full screen in all four orientations (`UIRequiresFullScreen`).
+- Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.1**, build **4** (1.0.0 is live on the App Store since 2026-12-17; 1.0.1 build 1 was pulled from review on 2026-12-18 and replaced by build 4 with iPad, iOS 16, the 7-day Quran cache and the news card).
+  iPhone + iPad (`TARGETED_DEVICE_FAMILY = "1,2"`, from 1.0.1 build 4), iOS 16+ (`IPHONEOS_DEPLOYMENT_TARGET = 16.0`; the game does not run on iOS 15). iPad runs full screen in all four orientations (`UIRequiresFullScreen`).
 - Display name «رحلة مع القرآن». `ITSAppUsesNonExemptEncryption = NO` is already in `Info.plist`.
 - New logo (option A: open Quran, path to a village, crescent): app icon
   `ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png` (1024×1024, no transparency) and a new
@@ -53,7 +53,7 @@ npx cap open ios
 ## 2. Xcode settings (target **App**)
 - **Signing & Capabilities:** tick *Automatically manage signing*, Team = Mohamed's team (his name, Individual).
   Bundle Identifier must stay `com.atharstudio.rehla`. If Xcode says the ID is taken by another team, stop and tell him.
-- **General:** Display Name «رحلة مع القرآن», Version `1.0.1`, Build `3`, iPhone + iPad, iOS 16.0.
+- **General:** Display Name «رحلة مع القرآن», Version `1.0.1`, Build `4`, iPhone + iPad, iOS 16.0.
   Device orientation: Portrait only, unless the game shows a problem (it is designed as a phone portrait game).
 - Check `AppIcon` in Assets shows the new logo (open Quran + village + crescent, warm sunset colours).
 
@@ -148,3 +148,28 @@ upload, reply in the Resolution Center, resubmit. Likely ones:
 ## When you finish
 Write a short report for Mohamed in Egyptian Arabic: what was uploaded, the TestFlight result, the review status,
 and anything you changed (with commit hashes). Push any code changes to the `ios` branch.
+
+## Telling players about something new (no update needed)
+
+The game reads `public/news.json` from **https://3d-quranic.pages.dev/news.json** each time the title screen
+opens and shows the newest message the player has not seen yet, once, in the gold «جديد في الرحلة» card
+(`src/game/systems/news.js`). The apps read the Cloudflare copy; the web reads its own copy. Offline or a broken
+file: nothing is shown. No push notifications, no Firebase.
+
+To post a message: add an item at the **top** of `items` in `public/news.json`, push it to the branch Cloudflare
+Pages deploys (main), and every player sees it the next time they open the game.
+
+```json
+{ "items": [
+  { "id": "2027-01-yusuf",
+    "title": { "ar": "قصة جديدة: سيدنا يوسف!", "en": "New story: Prophet Yusuf!" },
+    "text":  { "ar": "نزلت قصة سيدنا يوسف عليه السلام. حدِّث اللعبة عشان تسمعها مع الجدة.", "en": "…" },
+    "minVersion": { "ios": "1.0.2", "android": "2.2.0" },
+    "from": "2027-01-10", "until": "2027-02-10" }
+] }
+```
+
+- `id` must be new each time (a player sees each id once). `title`/`text` per language (ar, en, ru, de, fr; missing ones fall back to en, then ar).
+- `minVersion` (optional): players on an older app get «حدِّث اللعبة» (opens App Store / Google Play) and «لاحقًا». Leave it out for news that needs no update.
+- `from` / `until` (optional): show only between those days. `platforms` (optional): `["ios", "android", "web"]`.
+- Keep `public/_headers` `/news.json` rule (no-cache + `Access-Control-Allow-Origin: *`): the apps cannot read the file without it.

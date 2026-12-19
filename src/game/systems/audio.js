@@ -172,9 +172,12 @@ export const Voice = {
   },
   // `who` ("<story>/<speaker>") picks that speaker's own take when two characters say the same
   // words (the build adds "<story>/<speaker>|<text>" keys for those); else the text alone.
+  // The girl hero ("<story>/player-girl") has her own keys; a line she has no take of yet
+  // plays the boy's take, so a missing recording never leaves her silent.
   async recorded(text, who) {
     const m = await this.loadManifest(), own = who && m[who + '|' + text];
-    return (typeof own === 'string' && own) || (typeof m[text] === 'string' && m[text]) || null;
+    const boy = who?.endsWith('/player-girl') && m[who.slice(0, -5) + '|' + text];
+    return (typeof own === 'string' && own) || (typeof boy === 'string' && boy) || (typeof m[text] === 'string' && m[text]) || null;
   },
   // Plays one clip on the voice element. Resolves { ok: true } when it played to its end,
   // { ok: false, cancelled: true } when cut off by a newer line/cancel,

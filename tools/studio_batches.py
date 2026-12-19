@@ -3,6 +3,9 @@
 
     python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
     python3 tools/studio_batches.py --lang=de --studio=tools/voice_studio_de   # one language into its own studio folder
+    python3 tools/studio_batches.py --girl     # the girl hero's Arabic lines (tools/voice_lines_girl.json) → tools/voice_studio_girl
+    python3 tools/studio_batches.py --girl --only=ID,ID   # only these lines, one take per speaker (ar__fix__<speaker>__01),
+                                                          # added to batches.json next to the takes already there
 
 One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characters, read in ONE voice.
 → tools/voice_studio/batches.json   [{id, lang, enc, speaker, voice, style, lines:[{id, text}], text}]
@@ -15,8 +18,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 import sys
 ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
-OUT = ROOT / (ARG('studio') or 'tools/voice_studio')
-LANGS = ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
+GIRL = '--girl' in sys.argv
+OUT = ROOT / (ARG('studio') or ('tools/voice_studio_girl' if GIRL else 'tools/voice_studio'))
+LANGS = ['ar'] if GIRL else ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
+ONLY = set(ARG('only').split(',')) if ARG('only') else None   # line ids to record again
 MAX_LINES, MAX_CHARS = 12, 1100
 voices = json.loads((ROOT / 'tools/voices_gemini.json').read_text())
 manifest = json.loads((ROOT / 'public/audio/manifest.json').read_text())
@@ -50,13 +55,19 @@ def spoken(text, lang):
 
 batches = []
 for lang in LANGS:
-    f = 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
+    f = 'voice_lines_girl.json' if GIRL else 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
     lines = json.loads((ROOT / 'tools' / f).read_text())
     if lang != 'ar':
         lines = [L for L in lines if L['text'] not in manifest]
+    if ONLY:
+        missing = ONLY - {L['id'] for L in lines}
+        if missing: sys.exit(f'no such line: {", ".join(sorted(missing))}')
+        lines = [L for L in lines if L['id'] in ONLY]
     groups = {}
     for L in lines:
-        groups.setdefault((L['enc'], L['speaker']), []).append(L)
+        # what others say to the girl: many short lines, so one take holds several stories of one speaker
+        group = 'fix' if ONLY else 'to-girl' if GIRL and L['speaker'] != 'player-girl' else L['enc']
+        groups.setdefault((group, L['speaker']), []).append(L)
     for (enc, sp), ls in groups.items():
         chunk, size, part = [], 0, 1
         for L in ls + [None]:
@@ -73,8 +84,11 @@ for lang in LANGS:
 
 (OUT / 'batches').mkdir(parents=True, exist_ok=True)
 (OUT / 'takes').mkdir(exist_ok=True)
-for old in (OUT / 'batches').glob('*.txt'):
-    old.unlink()
+if ONLY:   # keep every other take; replace the earlier fix takes
+    batches = [b for b in json.loads((OUT / 'batches.json').read_text()) if '__fix__' not in b['id']] + batches
+else:
+    for old in (OUT / 'batches').glob('*.txt'):
+        old.unlink()
 for b in batches:
     (OUT / 'batches' / f"{b['id']}.txt").write_text(b['text'] + '\n')
 (OUT / 'batches.json').write_text(json.dumps(batches, ensure_ascii=False, indent=1))

@@ -48,10 +48,29 @@ Heavy files (raw takes) stay where the Arabic girl takes went; if you need scrat
 Report: the counts, 10 sample before→after lines per language (French ones especially), files changed, and anything
 you were not sure about. Stop there: recording is Phase 2.
 
-## Phase 2 — recording (Gemini Hydrogen, Chrome :9222, three profiles)
+## Phase 2 — recording (Gemini Hydrogen, Chrome :9222, three profiles). Recording only.
 
-Same as the de/fr run: `~/.local/share/rehla-voices/run.sh` → a new `girl-run.sh` for W=this worktree, branch check
-`feat/girl-player`, studios `voice_studio_girl_en`, `_fr`, `_de`, `_ru` in that order, plus the three Arabic
-`ar__fix__*` takes still waiting in `tools/voice_studio_girl`. Daily at 10:10 until nothing is left, then the timer is
-turned off. Then split, import, data-level walk (every line plays as the girl; as the boy every file is the same as
-before), build, preview only. Nothing goes to main or production.
+Hydrogen records the voices; it does not change game code or text.
+1. Copy `~/.local/share/rehla-voices/run.sh` to `~/.local/share/rehla-voices/girl-run.sh` and change it for the girl:
+   W=/var/www/html/old/3d-quranic-girl, branch check `feat/girl-player`, studios in this order:
+   `tools/voice_studio_girl` (only the three `ar__fix__*` takes still missing), `voice_studio_girl_en`, `_fr`, `_de`, `_ru`,
+   each on the three accounts (mh124404, mohamed7elm12, mohamedjs408) until the quota stops it. Log to
+   `~/.local/share/rehla-voices/girl-log.txt`. Then split and import with `--girl --lang=<l>` for every studio, `npx vite build`,
+   commit. Do not push (the push is blocked anyway); Claude pushes after review.
+2. A user unit `rehla-girl-voices.service` running girl-run.sh, and `rehla-girl-voices.timer` daily at 10:10.
+   Start the service once now with `systemctl --user start rehla-girl-voices.service` (never run.sh directly), follow the log.
+3. When every studio has 0 takes left: `systemctl --user disable --now rehla-girl-voices.timer`, then start Phase 3:
+   `cd /var/www/html/old/3d-quranic-girl && DELEGATE_TIMEOUT=120m ~/.claude/skills/delegate/delegate.sh reply gemini-4-neon-high docs/025-girl-voice-en-fr-de-ru.md "Phase 3: all takes are recorded, do the review in docs/025." > /mnt/data/tmp/rehla-girl-review.log 2>&1`
+   — put this at the end of girl-run.sh so it happens on whichever day finishes.
+4. Stop at any password, 2FA, CAPTCHA or new-terms prompt. Never sign in, out, or switch accounts.
+Report: takes per studio recorded / left, and the log lines of the first run.
+
+## Phase 3 — review (Neon high), after all takes are recorded
+
+1. `studio_split.py` report per studio: every take good; any take to record again goes back to Hydrogen's list (rerun girl-run.sh).
+2. Data-level walk, like docs/024 "Checked": for en, fr, de, ru, every line of all stories played as `story.js`/`game.js`
+   play it, once as the boy and once as the girl, looked up like `audio.js` `recorded()`. As the girl every line of hers
+   has a `player-girl` take and every changed line its own take; as the boy every file is exactly the one he played before.
+3. Spot-check audio: transcribe 5 random girl takes per language (Whisper is fine) and compare with the text;
+   median pitch of her takes per language next to the boy's.
+4. `npx vite build` passes. Write the results into this doc under "## State", commit on feat/girl-player. Do not push.

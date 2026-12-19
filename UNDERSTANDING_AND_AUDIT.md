@@ -11,7 +11,7 @@
   - الواجهة والرسومات ثلاثية الأبعاد: `React 19` + `React Three Fiber 9` + `drei 10` + `Three.js r186` (`WebGL 2` + GLSL shaders) + `Vite 8` (في [package.json](file:///var/www/html/old/3d-quranic/package.json) و[vite.config.js](file:///var/www/html/old/3d-quranic/vite.config.js)).
   - نسخة الويب والعمل بدون إنترنت (PWA): [src/pwa/sw.js](file:///var/www/html/old/3d-quranic/src/pwa/sw.js) + [src/pwa/pwa.js](file:///var/www/html/old/3d-quranic/src/pwa/pwa.js) + [tools/vite-pwa.js](file:///var/www/html/old/3d-quranic/tools/vite-pwa.js) + [public/manifest.webmanifest](file:///var/www/html/old/3d-quranic/public/manifest.webmanifest).
   - نسخة الأندرويد: `Capacitor 8` في مجلد `android/` (`com.mohamedjs.rehla`).
-  - النشر الحالي: Railway (`rehla-ma3-alquran.up.railway.app`) كرابط رئيسي، و**GitHub Pages** (`https://mohamedjs.github.io/3d-quranic/`) عبر [build.yml](file:///var/www/html/old/3d-quranic/.github/workflows/build.yml) مع إعداد `base: './'` في [vite.config.js](file:///var/www/html/old/3d-quranic/vite.config.js).
+  - النشر الحالي: **GitHub Pages** (`https://mohamedjs.github.io/3d-quranic/`) كرابط رئيسي (رابط Railway القديم اتشال) عبر [build.yml](file:///var/www/html/old/3d-quranic/.github/workflows/build.yml) مع إعداد `base: './'` في [vite.config.js](file:///var/www/html/old/3d-quranic/vite.config.js).
 - **المحتوى الحالي:**
   - `18` قصة في [encounters.json](file:///var/www/html/old/3d-quranic/public/data/encounters.json) موزعة على `3` أقسام (`quran`: 9 قصص، `prophets`: 5 قصص، `companions`: 4 قصص) وبـ `3` لغات (`ar`, `en`, `ru`).
   - النصوص القرآنية والتلاوات تُجلب لحظيًا عبر [quran.js](file:///var/www/html/old/3d-quranic/src/game/systems/quran.js)، والأصوات التمثيلية المسجلة مخزنة في `public/audio/`.

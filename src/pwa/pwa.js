@@ -3,6 +3,7 @@
 // (iOS Safari), and "download every story for offline play" (Settings).
 import { QuranService, verseKeys } from '../game/systems/quran.js';
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
+import { trackAppStore } from '../telemetry.js';
 
 const $ = id => document.getElementById(id);
 // inside the Android app (Capacitor) the files are already on the phone: no service worker, no install popup
@@ -84,8 +85,9 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
         <div class="tx"><b>${S().appStoreTitle}</b><small>${S().appStoreText}</small></div>
         <a class="go" href="${APPSTORE_URL}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>${S().appStoreGo}</a>`;
       document.body.append(pop); requestAnimationFrame(() => pop?.classList.add('show'));
-      pop.querySelector('.x').onclick = () => shut(true);
-      pop.querySelector('.go').onclick = () => setTimeout(() => shut(true), 300);
+      trackAppStore('shown');
+      pop.querySelector('.x').onclick = () => { trackAppStore('close'); shut(true); };
+      pop.querySelector('.go').onclick = () => { trackAppStore('tap'); setTimeout(() => shut(true), 300); };
     };
     if (!appDismissed()) {
       const t = setInterval(() => { if (busy()) return; clearInterval(t); open(); }, 2000);

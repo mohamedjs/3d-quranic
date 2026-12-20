@@ -231,5 +231,4 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 /* the longer name «رحلة مع القرآن» stays on one line on phones */
 @media (max-width: 700px) { #title h1 { white-space: nowrap; font-size: clamp(38px, 12vw, 72px); } }
 /* App Store card (iPhone / iPad in the browser) */
-#install-pop.appstore { z-index: 60; }   /* above the loading screen: shown from the first moment */
 #install-pop.appstore .go { text-decoration: none; background: #111; }

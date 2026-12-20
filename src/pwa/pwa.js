@@ -69,7 +69,7 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
   const recentlyDismissed = () => { try { return Date.now() - +(localStorage.getItem(DISMISS_KEY) || 0) < 7 * 864e5; } catch { return false; } };
 
   // iPhone / iPad in the browser (or added to the home screen): the game is on the App Store now.
-  // Instead of the Add-to-Home-Screen hint, offer the real app at once, every time the game is opened or the player comes back to it.
+  // Instead of the Add-to-Home-Screen hint, offer the real app as soon as the game has loaded, every time it is opened or the player comes back to it.
   if (isIOS() && !isNativeApp()) {
     const shut = () => {
       if (!pop) return; const el = pop; pop = null; el.classList.remove('show'); setTimeout(() => el.remove(), 300);
@@ -86,9 +86,16 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
       pop.querySelector('.x').onclick = () => { trackAppStore('close'); shut(); };
       pop.querySelector('.go').onclick = () => { trackAppStore('tap'); setTimeout(() => shut(), 300); };
     };
-    open();                                                  // right away, as soon as the game opens
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') open(); });
-    addEventListener('pageshow', e => { if (e.persisted) open(); });   // back from the App Store / Safari cache
+    // the game has finished loading once the loading screen is hidden or faded out
+    const loaded = () => { const l = document.getElementById('loading'); return !l || l.hidden || l.classList.contains('gone'); };
+    let waiting = null;
+    const openWhenLoaded = () => {
+      if (waiting) return;
+      waiting = setInterval(() => { if (!loaded()) return; clearInterval(waiting); waiting = null; open(); }, 300);
+    };
+    openWhenLoaded();                                        // right after the game loads, no other wait
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') openWhenLoaded(); });
+    addEventListener('pageshow', e => { if (e.persisted) openWhenLoaded(); });   // back from the App Store / Safari cache
   }
   const offerTimer = setInterval(() => {
     if (isIOS()) return clearInterval(offerTimer);           // iOS gets the App Store card above

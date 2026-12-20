@@ -10,6 +10,7 @@
 //   start : a story was started (story_id, detail = difficulty)
 //   story : a story was finished (story_id, num = stories done, detail = difficulty)
 //   time  : active (visible) play time so far in this launch (num = seconds, detail = average fps), sent when hidden
+//   appstore : the App Store card on iPhone/iPad (detail = shown / tap / close)
 //   crash : uncaught error / rejected promise / React error — short message only, at most 5 per launch, no repeats
 // Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost unless
 // localStorage['quran-journey-telemetry'] = '1'. The public key can only INSERT; reading is done in the Supabase
@@ -106,6 +107,7 @@ const diff = extra => (extra?.difficulty != null ? clip(`difficulty=${extra.diff
 export function trackStory(id, extra = {}) { send('story', { story_id: clip(id, 64), num: int(extra.done), detail: diff(extra) }); }
 let readySent = false;
 export function trackReady() { if (readySent) return; readySent = true; send('ready', { num: int(performance.now()) }); }
+export function trackAppStore(what) { send('appstore', { detail: clip(what, 12) }); }
 export function trackStart(id, extra = {}) { send('start', { story_id: clip(id, 64), detail: diff(extra), lang: extra.lang }); }
 
 // active play time: counts only while the page is visible; reported whenever it gets hidden/closed

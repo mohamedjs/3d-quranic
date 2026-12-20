@@ -1,7 +1,7 @@
-// When the child plays the girl, Arabic speaks to her and about her in the feminine: her own words
-// ("رحيمًا" → "رحيمةً") and what everyone says to her ("تعالَ يا حبيبي" → "تعالَي يا حبيبتي").
-// Keys are the exact Arabic lines of public/data/encounters.json; a line that is not here is the same for
-// both. Verses, and words told inside a story (Luqman to his son…), are never changed.
+// When the child plays the girl, the game speaks to her and about her in the feminine: her own words
+// and what everyone says to her (ar, en, fr, de, ru).
+// Keys are the exact lines of public/data/encounters.json for each language; a line not here is the
+// same for both. Verses, hadith quotes, and words told inside a story (Luqman to his son…) never change.
 // tools/voice_lines.py reads this file too, so the recordings use these words.
 export const GIRL_AR = {
   // what she says
@@ -355,3 +355,496 @@ export const GIRL_AR = {
   'اذهب إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.': 'اذهبي إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.',
   'زُر العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.': 'زوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.',
 };
+
+export const GIRL_EN = {
+  // said to her: people-of-the-elephant
+  "The story of the People of the Elephant! Have you heard it, my son?": "The story of the People of the Elephant! Have you heard it, my daughter?",
+  "You see, my son? Allah protects His House, and no one is stronger than Allah — however big the army, however huge the elephant.": "You see, my daughter? Allah protects His House, and no one is stronger than Allah — however big the army, however huge the elephant.",
+  // said to her: qays-the-fasting-farmer
+  "Hello, my son! A long day in the field… come, I'll tell you about a fasting farmer like me.": "Hello, my daughter! A long day in the field… come, I'll tell you about a fasting farmer like me.",
+  "Allah is merciful to us, my son — He wants ease for us.": "Allah is merciful to us, my daughter — He wants ease for us.",
+  "Hello, my son! First hear “The White Thread and the Black Thread” from Grandma Amina, then come back to me.": "Hello, my daughter! First hear “The White Thread and the Black Thread” from Grandma Amina, then come back to me.",
+  "Hello, my son! Look, the sun is going down — the time when farmers go home. Did you know that a fasting farmer was the reason a verse of the Quran was revealed?": "Hello, my daughter! Look, the sun is going down — the time when farmers go home. Did you know that a fasting farmer was the reason a verse of the Quran was revealed?",
+  "Listen, my son, and ask whatever you like.": "Listen, my daughter, and ask whatever you like.",
+  // said to her: best-dates
+  "Do you know what a “qinw” is, my son?": "Do you know what a “qinw” is, my daughter?",
+  "No, my son. Al-Bara' said: some people who did not care for doing good would bring a cluster full of shees and hashaf, or a broken cluster, and hang it up.": "No, my daughter. Al-Bara' said: some people who did not care for doing good would bring a cluster full of shees and hashaf, or a broken cluster, and hang it up.",
+  // said to her: the-new-qibla
+  "Peace be upon you, my son! A wide courtyard… a lovely place to pray.": "Peace be upon you, my daughter! A wide courtyard… a lovely place to pray.",
+  "Hello, my son! First hear “Enter Houses by Their Doors” in the village, then come to us.": "Hello, my daughter! First hear “Enter Houses by Their Doors” in the village, then come to us.",
+  "Peace be upon you, my son! Here we are in a wide courtyard — a lovely place to pray.": "Peace be upon you, my daughter! Here we are in a wide courtyard — a lovely place to pray.",
+  // said to her: the-guest-and-the-lamp
+  "No, my son! There was a beautiful secret. Listen to the story.": "No, my daughter! There was a beautiful secret. Listen to the story.",
+  // said to her: companions-of-the-cave
+  "Peace be upon you, my son! Look at these quiet hills — come, let me tell you the story of the Companions of the Cave.": "Peace be upon you, my daughter! Look at these quiet hills — come, let me tell you the story of the Companions of the Cave.",
+  "Hello, my son! First hear “The Guest and the Lamp” on the south village street, then come to me.": "Hello, my daughter! First hear “The Guest and the Lamp” on the south village street, then come to me.",
+  "Peace be upon you, my son! These quiet hills remind me of a great surah we read often — Surat al-Kahf — with an amazing story about faithful young men: the Companions of the Cave.": "Peace be upon you, my daughter! These quiet hills remind me of a great surah we read often — Surat al-Kahf — with an amazing story about faithful young men: the Companions of the Cave.",
+  "Well done, my son! Their story is one of Allah's great signs. Let's hear how it began.": "Well done, my daughter! Their story is one of Allah's great signs. Let's hear how it began.",
+  "With pleasure, my son! Listen to how Allah protected these faithful young men.": "With pleasure, my daughter! Listen to how Allah protected these faithful young men.",
+  "Well done, my son! 309 years — and Allah kept them safe through it all.": "Well done, my daughter! 309 years — and Allah kept them safe through it all.",
+  "Excellent, my son! Whoever holds to the truth and turns to Allah, Allah guides and protects them.": "Excellent, my daughter! Whoever holds to the truth and turns to Allah, Allah guides and protects them.",
+  // said to her: uthman-and-the-well
+  "Hello, my son! Come to the well… how lovely cool water is!": "Hello, my daughter! Come to the well… how lovely cool water is!",
+  "Hello, my son! First hear “Umar ibn al-Khattab” at the market, then come back to me.": "Hello, my daughter! First hear “Umar ibn al-Khattab” at the market, then come back to me.",
+  "Hello, my son! In our village we thank Allah for this well — we drink from it and water our plants. Imagine a whole town with only one well of sweet water!": "Hello, my daughter! In our village we thank Allah for this well — we drink from it and water our plants. Imagine a whole town with only one well of sweet water!",
+  "Listen, my son — it is the story of a very generous companion.": "Listen, my daughter — it is the story of a very generous companion.",
+  "Yes, my son! He was one of the most generous companions. With his own money he equipped many people in a time of hardship, and he enlarged the Prophet's ﷺ mosque.": "Yes, my daughter! He was one of the most generous companions. With his own money he equipped many people in a time of hardship, and he enlarged the Prophet's ﷺ mosque.",
+  // said to her: nuh-and-the-ark
+  "Hello, my son! Look how wide the river is! Come — we will tell you about a great ship.": "Hello, my daughter! Look how wide the river is! Come — we will tell you about a great ship.",
+  "Hello, my son! We farmers know how precious water is — it brings the land to life. And water is part of a great story in the Quran: the story of Nuh, peace be upon him.": "Hello, my daughter! We farmers know how precious water is — it brings the land to life. And water is part of a great story in the Quran: the story of Nuh, peace be upon him.",
+  "With all my heart! He was the first messenger Allah sent to the people of the earth, one of the five greatest messengers. Listen, my son.": "With all my heart! He was the first messenger Allah sent to the people of the earth, one of the five greatest messengers. Listen, my daughter.",
+  // said to her: ibrahim-and-the-fire
+  "Right, my son. They carved statues with their own hands — and then worshipped them!": "Right, my daughter. They carved statues with their own hands — and then worshipped them!",
+  // said to her: muhammad-the-trustworthy
+  "Hello, my son! How peaceful it is by the hills… come, we will tell you about the person we love most.": "Hello, my daughter! How peaceful it is by the hills… come, we will tell you about the person we love most.",
+  "Hello, my son! First hear “Isa: Speaking from the Cradle” at the oasis, then come to us.": "Hello, my daughter! First hear “Isa: Speaking from the Cradle” at the oasis, then come to us.",
+  "Hello, my son! Do you remember the story of the People of the Elephant? In that very year a blessed child was born in Makkah: Muhammad ﷺ, the last of the prophets and messengers.": "Hello, my daughter! Do you remember the story of the People of the Elephant? In that very year a blessed child was born in Makkah: Muhammad ﷺ, the last of the prophets and messengers.",
+  // said to her: yunus-and-the-whale
+  "Peace be upon you, my son! Come to the riverbank — we will tell you the story of Prophet Yunus, peace be upon him.": "Peace be upon you, my daughter! Come to the riverbank — we will tell you the story of Prophet Yunus, peace be upon him.",
+  "Hello, my son! First hear “Muhammad ﷺ: The Truthful, the Trustworthy” at the foot of the hills, then come to us.": "Hello, my daughter! First hear “Muhammad ﷺ: The Truthful, the Trustworthy” at the foot of the hills, then come to us.",
+  "Peace be upon you, my son! I am Sheikh Younis, the village teacher. My name always reminds me of a great story in the Quran: the story of Allah's prophet Yunus, peace be upon him.": "Peace be upon you, my daughter! I am Sheikh Younis, the village teacher. My name always reminds me of a great story in the Quran: the story of Allah's prophet Yunus, peace be upon him.",
+  "Well done, my son! And in his story there is a great supplication that Muslims everywhere learn by heart. Let's hear the story from the beginning.": "Well done, my daughter! And in his story there is a great supplication that Muslims everywhere learn by heart. Let's hear the story from the beginning.",
+  "Gladly, my son! Listen to how Allah saved Yunus, peace be upon him, when he called out to Him sincerely.": "Gladly, my daughter! Listen to how Allah saved Yunus, peace be upon him, when he called out to Him sincerely.",
+  "Yes, my son! Allah says: “So We answered him and saved him from distress — and thus do We save the believers.” Allah commanded the whale to place him safely on the shore.": "Yes, my daughter! Allah says: “So We answered him and saved him from distress — and thus do We save the believers.” Allah commanded the whale to place him safely on the shore.",
+  "Excellent, my son! Whoever calls on Allah sincerely in distress, Allah relieves their worry.": "Excellent, my daughter! Whoever calls on Allah sincerely in distress, Allah relieves their worry.",
+  // said to her: salih-and-the-camel
+  "Hello, my son! Come, let us tell you the story of Prophet Salih, peace be upon him, and the she-camel.": "Hello, my daughter! Come, let us tell you the story of Prophet Salih, peace be upon him, and the she-camel.",
+  "Hello, my son! First hear “Sulayman (Solomon) and the Ant” in the oasis orchard, then come to us.": "Hello, my daughter! First hear “Sulayman (Solomon) and the Ant” in the oasis orchard, then come to us.",
+  "Hello, my son! Here by this sandy trail, Uncle Hamdan and I remembered the story of an ancient people called “Thamud”.": "Hello, my daughter! Here by this sandy trail, Uncle Hamdan and I remembered the story of an ancient people called “Thamud”.",
+  "Well done, my boy! Allah blessed them with palaces and homes carved in the mountains, and sent them His prophet Salih, peace be upon him.": "Well done, my girl! Allah blessed them with palaces and homes carved in the mountains, and sent them His prophet Salih, peace be upon him.",
+  "Well done, my son! He told them to let her drink on her day and never harm her.": "Well done, my daughter! He told them to let her drink on her day and never harm her.",
+  "Excellent, my boy! Keeping our promise to Allah and showing mercy to animals are among the finest manners.": "Excellent, my girl! Keeping our promise to Allah and showing mercy to animals are among the finest manners.",
+  // said to her: ayyub-the-patient
+  "Peace be upon you, my son! Come hear the story of Prophet Ayyub, peace be upon him, and his beautiful patience.": "Peace be upon you, my daughter! Come hear the story of Prophet Ayyub, peace be upon him, and his beautiful patience.",
+  "Hello, my son! First hear “Salih and the She-Camel” in the Eastern Fields, then come to us.": "Hello, my daughter! First hear “Salih and the She-Camel” in the Eastern Fields, then come to us.",
+  "Peace be upon you, my son! How soothing the cool water sounds here! Grandma Amina and I were remembering Prophet Ayyub, peace be upon him.": "Peace be upon you, my daughter! How soothing the cool water sounds here! Grandma Amina and I were remembering Prophet Ayyub, peace be upon him.",
+  "Feeling sad is natural, my son, yet a believer stays patient and turns to Allah in prayer, just as Prophet Ayyub, peace be upon him, did.": "Feeling sad is natural, my daughter, yet a believer stays patient and turns to Allah in prayer, just as Prophet Ayyub, peace be upon him, did.",
+  "Yes, my son! Allah answered him and told him to strike the ground with his foot, and cool, pure water sprang up for him.": "Yes, my daughter! Allah answered him and told him to strike the ground with his foot, and cool, pure water sprang up for him.",
+  "Excellent, my son! Beautiful patience and prayer open the doors of mercy and healing.": "Excellent, my daughter! Beautiful patience and prayer open the doors of mercy and healing.",
+  // said to her: owners-of-the-garden
+  "When the fruit of a lovely garden ripens, my son, should we happily share it with the poor?": "When the fruit of a lovely garden ripens, my daughter, should we happily share it with the poor?",
+  "Well done, my son! As for the owners of that garden — a great orchard — they thought very differently.": "Well done, my daughter! As for the owners of that garden — a great orchard — they thought very differently.",
+  "Excellent, my son! Generosity, relying on Allah, and sincere repentance bless our lives.": "Excellent, my daughter! Generosity, relying on Allah, and sincere repentance bless our lives.",
+  // said to her: abu-ayyub-the-host
+  "Hello, my boy! Come hear about the warmest host in Madinah: Abu Ayyub al-Ansari, may Allah be pleased with him.": "Hello, my girl! Come hear about the warmest host in Madinah: Abu Ayyub al-Ansari, may Allah be pleased with him.",
+  "Hello, my boy! First hear “Ali ibn Abi Talib: The Night of the Hijra and the Trusts” west of the square, then come to us.": "Hello, my girl! First hear “Ali ibn Abi Talib: The Night of the Hijra and the Trusts” west of the square, then come to us.",
+  "Hello, my boy! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!": "Hello, my girl! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!",
+  "Wonderful, my boy! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.": "Wonderful, my girl! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.",
+  "Well done, my boy! He respected and honoured the Prophet ﷺ with all his heart.": "Well done, my girl! He respected and honoured the Prophet ﷺ with all his heart.",
+};
+
+export const GIRL_FR = {
+  // what she says
+  "Je l'ai eu tout seul": "Je l'ai eu toute seule",
+  "J'explique chaque mot tout seul, au hasard": "J'explique chaque mot toute seule, au hasard",
+  "Oui, je serais très content": "Oui, je serais très contente",
+  "Manger mon repas tout seul": "Manger mon repas toute seule",
+  "J'aiderai ceux qui en ont besoin, et je serai gentil avec les orphelins !": "J'aiderai ceux qui en ont besoin, et je serai gentille avec les orphelins !",
+  "Je serai gentil avec ma maman, et j'aimerai tous les prophètes d'Allah !": "Je serai gentille avec ma maman, et j'aimerai tous les prophètes d'Allah !",
+  "Louange à Allah pour tout ce qu'Il nous donne ! Je serai doux avec toutes les petites bêtes, et je ne leur ferai jamais de mal !": "Louange à Allah pour tout ce qu'Il nous donne ! Je serai douce avec toutes les petites bêtes, et je ne leur ferai jamais de mal !",
+  "J'obéirai à Allah, je tiendrai ma promesse, et je serai doux avec tous les animaux que je croise !": "J'obéirai à Allah, je tiendrai ma promesse, et je serai douce avec tous les animaux que je croise !",
+  "Chaque fois que je serai malade ou fatigué, je serai patient et je prierai : ô Seigneur, Tu es le plus Miséricordieux !": "Chaque fois que je serai malade ou fatiguée, je serai patiente et je prierai : ô Seigneur, Tu es le plus Miséricordieux !",
+  // said to her: people-of-the-elephant
+  "Viens, mon chéri ! Assieds-toi avec nous, on a une histoire à te raconter.": "Viens, ma chérie ! Assieds-toi avec nous, on a une histoire à te raconter.",
+  "Qu'Allah te bénisse, mon chéri ! N'oublie jamais : Allah est plus fort que tout, alors fais-Lui confiance.": "Qu'Allah te bénisse, ma chérie ! N'oublie jamais : Allah est plus fort que tout, alors fais-Lui confiance.",
+  "Bienvenue, mon chéri ! Viens t'asseoir ici, devant notre maison. Papi Salim et moi, on parlait justement d'une belle histoire qu'Allah nous raconte dans le Coran.": "Bienvenue, ma chérie ! Viens t'asseoir ici, devant notre maison. Papi Salim et moi, on parlait justement d'une belle histoire qu'Allah nous raconte dans le Coran.",
+  // said to her: quraysh-journeys
+  "Bonjour, mon petit ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux ! Et après, n'hésite pas à revenir me voir !",
+  // said to her: yusuf-dream
+  "Assalamou alaykoum, mon chéri ! Viens te reposer à l'ombre.": "Assalamou alaykoum, ma chérie ! Viens te reposer à l'ombre.",
+  "Bonjour, mon petit ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux, près du canal ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux, près du canal ! Et après, n'hésite pas à revenir me voir !",
+  "Assalamou alaykoum, mon chéri ! Assieds-toi ici, à l'ombre des palmiers.": "Assalamou alaykoum, ma chérie ! Assieds-toi ici, à l'ombre des palmiers.",
+  // said to her: threads-of-dawn
+  "Bonjour, mon chéri ! Viens, j'ai une histoire pour toi sur deux fils un peu spéciaux.": "Bonjour, ma chérie ! Viens, j'ai une histoire pour toi sur deux fils un peu spéciaux.",
+  "Bonjour, mon petit ! Si tu veux écouter « Les gens de l'Éléphant », c'est chez Mamie Zainab ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Les gens de l'Éléphant », c'est chez Mamie Zainab ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon chéri ! Je regardais le ciel par cette fenêtre avant l'aube. Tu savais qu'il y a un verset du Coran sur un fil blanc et un fil noir ?": "Bonjour, ma chérie ! Je regardais le ciel par cette fenêtre avant l'aube. Tu savais qu'il y a un verset du Coran sur un fil blanc et un fil noir ?",
+  // said to her: qays-the-fasting-farmer
+  "Bonjour, mon grand ! Une longue journée aux champs… viens, je vais te parler d'un fermier qui jeûnait, comme moi.": "Bonjour, ma grande ! Une longue journée aux champs… viens, je vais te parler d'un fermier qui jeûnait, comme moi.",
+  "Allah est miséricordieux avec nous, mon grand : Il veut nous faciliter les choses.": "Allah est miséricordieux avec nous, ma grande : Il veut nous faciliter les choses.",
+  "Bonjour, mon petit ! Si tu veux écouter « Le fil blanc et le fil noir », c'est chez Mamie Amina ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Le fil blanc et le fil noir », c'est chez Mamie Amina ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon grand ! Regarde, le soleil se couche : c'est l'heure où les fermiers rentrent chez eux. Tu sais qu'un verset du Coran a été révélé à cause d'un fermier qui jeûnait ?": "Bonjour, ma grande ! Regarde, le soleil se couche : c'est l'heure où les fermiers rentrent chez eux. Tu sais qu'un verset du Coran a été révélé à cause d'un fermier qui jeûnait ?",
+  // said to her: best-dates
+  "Bonjour, mon petit ! Viens à l'ombre des palmiers, les dattes sont mûres !": "Bonjour, ma petite ! Viens à l'ombre des palmiers, les dattes sont mûres !",
+  "Bonjour, mon petit ! Si tu veux écouter « Le fermier qui jeûnait », c'est dans le champ à l'est du village ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Le fermier qui jeûnait », c'est dans le champ à l'est du village ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon petit ! Regarde ces régimes, comme les dattes sont belles quand elles mûrissent ! Papi Salim et moi, on parlait justement d'une histoire de dattes, et d'un verset du Coran révélé à ce sujet.": "Bonjour, ma petite ! Regarde ces régimes, comme les dattes sont belles quand elles mûrissent ! Papi Salim et moi, on parlait justement d'une histoire de dattes, et d'un verset du Coran révélé à ce sujet.",
+  "Si quelqu'un t'offrait des dattes sèches et cassées en cadeau, tu serais content ?": "Si quelqu'un t'offrait des dattes sèches et cassées en cadeau, tu serais contente ?",
+  "Alors, mon petit, chaque fois que tu fais une aumône ou un cadeau, choisis le meilleur : la belle datte bien charnue, pas la sèche et cassée.": "Alors, ma petite, chaque fois que tu fais une aumône ou un cadeau, choisis le meilleur : la belle datte bien charnue, pas la sèche et cassée.",
+  // said to her: houses-by-their-doors
+  "Bonjour, mon petit ! Dis-moi, tu rentres chez toi par la porte, ou en passant par-dessus le mur ?": "Bonjour, ma petite ! Dis-moi, tu rentres chez toi par la porte, ou en passant par-dessus le mur ?",
+  "Bonjour, mon petit ! Si tu veux écouter « Les régimes de dattes », c'est dans la palmeraie ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Les régimes de dattes », c'est dans la palmeraie ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon petit ! Regarde cette belle porte en bois.": "Bonjour, ma petite ! Regarde cette belle porte en bois.",
+  // said to her: the-new-qibla
+  "Assalamou alaykoum, mon petit ! Quelle grande cour… c'est un bel endroit pour prier.": "Assalamou alaykoum, ma petite ! Quelle grande cour… c'est un bel endroit pour prier.",
+  "Bonjour, mon petit ! Si tu veux écouter « Entrez dans les maisons par leurs portes », c'est au village ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Entrez dans les maisons par leurs portes », c'est au village ! Et après, n'hésite pas à revenir nous voir !",
+  "Assalamou alaykoum, mon grand ! Nous voici dans une grande cour, un bel endroit pour prier.": "Assalamou alaykoum, ma grande ! Nous voici dans une grande cour, un bel endroit pour prier.",
+  // said to her: the-guest-and-the-lamp
+  "Bonjour, mon chéri ! Regarde la lampe près de la porte… elle me rappelle une histoire d'invité.": "Bonjour, ma chérie ! Regarde la lampe près de la porte… elle me rappelle une histoire d'invité.",
+  "Prends bien soin de tes invités, mon chéri, et pense aux autres avant toi.": "Prends bien soin de tes invités, ma chérie, et pense aux autres avant toi.",
+  "Bonjour, mon petit ! Si tu veux écouter « La nouvelle qibla* », c'est dans la cour de la vieille ferme ! Et après, n'hésite pas à revenir nous voir ! (*la qibla : la direction vers laquelle on prie, la Kaaba à La Mecque)": "Bonjour, ma petite ! Si tu veux écouter « La nouvelle qibla* », c'est dans la cour de la vieille ferme ! Et après, n'hésite pas à revenir nous voir ! (*la qibla : la direction vers laquelle on prie, la Kaaba à La Mecque)",
+  "Bonjour, mon chéri ! Approche. Tu vois cette lampe qui brille près de la porte ? On a pour toi l'histoire d'une lampe qu'on a éteinte exprès !": "Bonjour, ma chérie ! Approche. Tu vois cette lampe qui brille près de la porte ? On a pour toi l'histoire d'une lampe qu'on a éteinte exprès !",
+  "Non, mon chéri. Sa femme lui a dit : « On n'a que le repas des enfants. » Juste un tout petit peu, assez pour les petits.": "Non, ma chérie. Sa femme lui a dit : « On n'a que le repas des enfants. » Juste un tout petit peu, assez pour les petits.",
+  // said to her: companions-of-the-cave
+  "Assalamou alaykoum, mon grand ! Regarde comme ces collines sont calmes… Viens, je vais te raconter l'histoire des gens de la Caverne.": "Assalamou alaykoum, ma grande ! Regarde comme ces collines sont calmes… Viens, je vais te raconter l'histoire des gens de la Caverne.",
+  "Bonjour, mon petit ! Si tu veux écouter « L'invité et la lampe », c'est dans la rue sud du village ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « L'invité et la lampe », c'est dans la rue sud du village ! Et après, n'hésite pas à revenir me voir !",
+  "Assalamou alaykoum, mon petit ! Ces collines tranquilles me font penser à une sourate qu'on lit souvent, la sourate Al-Kahf. Elle raconte l'histoire incroyable de jeunes croyants : les gens de la Caverne.": "Assalamou alaykoum, ma petite ! Ces collines tranquilles me font penser à une sourate qu'on lit souvent, la sourate Al-Kahf. Elle raconte l'histoire incroyable de jeunes croyants : les gens de la Caverne.",
+  // said to her: luqman-wisdom
+  "Bonjour, mon chéri ! Viens, on va parler de quelques-uns des plus beaux conseils du Coran : ceux que Luqman le Sage a donnés à son fils.": "Bonjour, ma chérie ! Viens, on va parler de quelques-uns des plus beaux conseils du Coran : ceux que Luqman le Sage a donnés à son fils.",
+  "Les bonnes manières, c'est ce qui rend le croyant beau : prie, sois gentil avec tes parents et reste humble avec les gens.": "Les bonnes manières, c'est ce qui rend le croyant beau : prie, sois gentille avec tes parents et reste humble avec les gens.",
+  "Bonjour, mon petit ! Si tu veux écouter « Les gens de la Caverne », c'est près des collines du nord ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Les gens de la Caverne », c'est près des collines du nord ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon chéri ! Mamie Amina et moi, on parlait justement des bonnes manières. Dans le Coran, il y a toute une sourate qui s'appelle « Luqman », pleine des conseils d'un père sage à son fils.": "Bonjour, ma chérie ! Mamie Amina et moi, on parlait justement des bonnes manières. Dans le Coran, il y a toute une sourate qui s'appelle « Luqman », pleine des conseils d'un père sage à son fils.",
+  // said to her: abu-bakr-the-cave
+  "Bonjour, mon petit ! Viens, je vais te parler du plus grand des voyages, et d'un ami fidèle.": "Bonjour, ma petite ! Viens, je vais te parler du plus grand des voyages, et d'un ami fidèle.",
+  "Bonjour, mon petit ! Moi, j'adore voyager. Mais aujourd'hui, je vais te parler d'un voyage très spécial : l'Hégire, quand notre Prophète Muhammad ﷺ a quitté La Mecque pour Médine.": "Bonjour, ma petite ! Moi, j'adore voyager. Mais aujourd'hui, je vais te parler d'un voyage très spécial : l'Hégire, quand notre Prophète Muhammad ﷺ a quitté La Mecque pour Médine.",
+  // said to her: umar-and-the-widow
+  "Bonjour, mon petit ! Il y a du monde au marché aujourd'hui… Ça me rappelle une histoire qui s'est passée au marché de Médine.": "Bonjour, ma petite ! Il y a du monde au marché aujourd'hui… Ça me rappelle une histoire qui s'est passée au marché de Médine.",
+  "Bonjour, mon petit ! Si tu veux écouter « Abu Bakr as-Siddiq », c'est sur la route de la vieille ferme ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Abu Bakr as-Siddiq », c'est sur la route de la vieille ferme ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon petit ! Viens, entre les étals. Tu sais que le chef des croyants, Umar ibn al-Khattab, qu'Allah l'agrée, allait lui-même au marché, au milieu des gens ?": "Bonjour, ma petite ! Viens, entre les étals. Tu sais que le chef des croyants, Umar ibn al-Khattab, qu'Allah l'agrée, allait lui-même au marché, au milieu des gens ?",
+  // said to her: uthman-and-the-well
+  "Bonjour, mon grand ! Viens au puits… Qu'est-ce qu'elle est bonne, cette eau fraîche !": "Bonjour, ma grande ! Viens au puits… Qu'est-ce qu'elle est bonne, cette eau fraîche !",
+  "Bonjour, mon petit ! Si tu veux écouter « Umar ibn al-Khattab », c'est au marché ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Umar ibn al-Khattab », c'est au marché ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon petit ! Dans notre village, on remercie Allah pour ce puits : on y boit, et on arrose nos plantes. Imagine une ville entière avec un seul puits d'eau douce !": "Bonjour, ma petite ! Dans notre village, on remercie Allah pour ce puits : on y boit, et on arrose nos plantes. Imagine une ville entière avec un seul puits d'eau douce !",
+  // said to her: ali-and-the-trusts
+  "Bonjour, mon chéri ! Tu sais ce que veut dire « amana » ? C'est garder ce qu'on nous confie. Viens, j'ai une histoire pour toi.": "Bonjour, ma chérie ! Tu sais ce que veut dire « amana » ? C'est garder ce qu'on nous confie. Viens, j'ai une histoire pour toi.",
+  "Bonjour, mon petit ! Si tu veux écouter « Uthman et le puits de Rumah », c'est au puits du village ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Uthman et le puits de Rumah », c'est au puits du village ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon chéri ! Si ton copain te prêtait son jouet en te disant : « Garde-le bien jusqu'à ce que je revienne »… tu ferais quoi ?": "Bonjour, ma chérie ! Si ton copain te prêtait son jouet en te disant : « Garde-le bien jusqu'à ce que je revienne »… tu ferais quoi ?",
+  // said to her: nuh-and-the-ark
+  "Bonjour, mon grand ! Regarde comme la rivière est large ! Viens, on va te parler d'un très grand bateau.": "Bonjour, ma grande ! Regarde comme la rivière est large ! Viens, on va te parler d'un très grand bateau.",
+  "Bonjour, mon petit ! Nous, les fermiers, on sait bien que l'eau est précieuse : elle donne la vie à la terre. Et l'eau est au cœur d'une grande histoire du Coran : celle de Nuh, que la paix soit sur lui.": "Bonjour, ma petite ! Nous, les fermiers, on sait bien que l'eau est précieuse : elle donne la vie à la terre. Et l'eau est au cœur d'une grande histoire du Coran : celle de Nuh, que la paix soit sur lui.",
+  // said to her: ibrahim-and-the-fire
+  "Bonjour, mon petit ! Tu connais l'histoire du jeune homme qui n'avait peur de personne, à part Allah ?": "Bonjour, ma petite ! Tu connais l'histoire du jeune homme qui n'avait peur de personne, à part Allah ?",
+  "Bonjour, mon petit ! Si tu veux écouter « Nuh et l'arche », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Nuh et l'arche », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon petit ! Aujourd'hui, on va te parler du prophète Ibrahim, que la paix soit sur lui, l'ami intime du Tout Miséricordieux. C'était un jeune homme intelligent, qui réfléchissait beaucoup et qui aimait Allah.": "Bonjour, ma petite ! Aujourd'hui, on va te parler du prophète Ibrahim, que la paix soit sur lui, l'ami intime du Tout Miséricordieux. C'était un jeune homme intelligent, qui réfléchissait beaucoup et qui aimait Allah.",
+  // said to her: musa-on-the-river
+  "Bonjour, mon chéri ! Regarde l'eau du canal qui coule… elle vient du Nil. Viens, je vais te parler d'un bébé que le Nil a emporté.": "Bonjour, ma chérie ! Regarde l'eau du canal qui coule… elle vient du Nil. Viens, je vais te parler d'un bébé que le Nil a emporté.",
+  "Bonjour, mon petit ! Si tu veux écouter « Ibrahim et le feu devenu frais », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Ibrahim et le feu devenu frais », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon chéri ! Il y a très, très longtemps, ici en Égypte, au bord du Nil, un petit bébé est né, et il est devenu un grand prophète : Musa, que la paix soit sur lui.": "Bonjour, ma chérie ! Il y a très, très longtemps, ici en Égypte, au bord du Nil, un petit bébé est né, et il est devenu un grand prophète : Musa, que la paix soit sur lui.",
+  // said to her: isa-in-the-cradle
+  "Viens, mon chéri, assieds-toi près de moi, à l'ombre des palmiers. J'ai une histoire pour toi, celle d'un palmier béni.": "Viens, ma chérie, assieds-toi près de moi, à l'ombre des palmiers. J'ai une histoire pour toi, celle d'un palmier béni.",
+  "Bonjour, mon petit ! Si tu veux écouter « Le bébé Musa sur le fleuve », c'est près du canal ouest ! Et après, n'hésite pas à revenir me voir !": "Bonjour, ma petite ! Si tu veux écouter « Le bébé Musa sur le fleuve », c'est près du canal ouest ! Et après, n'hésite pas à revenir me voir !",
+  "Bonjour, mon chéri ! Assieds-toi ici, à l'ombre. Tu vois les palmiers et les dattes fraîches ? Dans le Coran, il y a une sourate qui s'appelle « Maryam », avec l'histoire d'un palmier béni.": "Bonjour, ma chérie ! Assieds-toi ici, à l'ombre. Tu vois les palmiers et les dattes fraîches ? Dans le Coran, il y a une sourate qui s'appelle « Maryam », avec l'histoire d'un palmier béni.",
+  // said to her: muhammad-the-trustworthy
+  "Bonjour, mon grand ! Comme c'est calme près des collines… Viens, on va te parler de la personne qu'on aime le plus au monde.": "Bonjour, ma grande ! Comme c'est calme près des collines… Viens, on va te parler de la personne qu'on aime le plus au monde.",
+  "Prie sur le Prophète ﷺ, dis toujours la vérité, et sois gentil avec ceux qui t'entourent.": "Prie sur le Prophète ﷺ, dis toujours la vérité, et sois gentille avec ceux qui t'entourent.",
+  "Bonjour, mon petit ! Si tu veux écouter « Isa : il parla dans le berceau », c'est à l'oasis ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Isa : il parla dans le berceau », c'est à l'oasis ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon petit ! Tu te souviens de l'histoire des gens de l'Éléphant ? Cette même année, un enfant béni est né à La Mecque : Muhammad ﷺ, le dernier des prophètes et des messagers.": "Bonjour, ma petite ! Tu te souviens de l'histoire des gens de l'Éléphant ? Cette même année, un enfant béni est né à La Mecque : Muhammad ﷺ, le dernier des prophètes et des messagers.",
+  // said to her: yunus-and-the-whale
+  "Assalamou alaykoum, mon grand ! Viens au bord de la rivière, on va te raconter l'histoire du prophète Yunus, que la paix soit sur lui.": "Assalamou alaykoum, ma grande ! Viens au bord de la rivière, on va te raconter l'histoire du prophète Yunus, que la paix soit sur lui.",
+  "Bonjour, mon petit ! Si tu veux écouter « Muhammad ﷺ : le Véridique, le Digne de confiance », c'est au pied des collines ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Muhammad ﷺ : le Véridique, le Digne de confiance », c'est au pied des collines ! Et après, n'hésite pas à revenir nous voir !",
+  "Assalamou alaykoum, mon petit ! Je suis Cheikh Younis, le maître du village. Mon nom me fait toujours penser à une grande histoire du Coran : celle du prophète Yunus, que la paix soit sur lui.": "Assalamou alaykoum, ma petite ! Je suis Cheikh Younis, le maître du village. Mon nom me fait toujours penser à une grande histoire du Coran : celle du prophète Yunus, que la paix soit sur lui.",
+  // said to her: sulayman-and-the-ant
+  "Bonjour, mon chéri ! Fais attention où tu marches, il y a de petites fourmis par ici ! Viens, je vais te raconter une belle histoire.": "Bonjour, ma chérie ! Fais attention où tu marches, il y a de petites fourmis par ici ! Viens, je vais te raconter une belle histoire.",
+  "Sois doux avec les petites bêtes, et remercie Allah pour tout ce qu'Il te donne, chaque jour.": "Sois douce avec les petites bêtes, et remercie Allah pour tout ce qu'Il te donne, chaque jour.",
+  "Bonjour, mon petit ! Si tu veux écouter « Yunus (Jonas) et la baleine », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Yunus (Jonas) et la baleine », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon chéri ! Je suis Tante Salma, je m'occupe du verger. Je regardais les palmiers avec Mamie Amina quand on a vu une file de toutes petites fourmis… et ça nous a fait penser à l'histoire du prophète Sulayman, que la paix soit sur lui, et de la fourmi.": "Bonjour, ma chérie ! Je suis Tante Salma, je m'occupe du verger. Je regardais les palmiers avec Mamie Amina quand on a vu une file de toutes petites fourmis… et ça nous a fait penser à l'histoire du prophète Sulayman, que la paix soit sur lui, et de la fourmi.",
+  // said to her: salih-and-the-camel
+  "Bonjour, mon petit ! Viens, on va te raconter l'histoire du prophète Salih, que la paix soit sur lui, et de la chamelle.": "Bonjour, ma petite ! Viens, on va te raconter l'histoire du prophète Salih, que la paix soit sur lui, et de la chamelle.",
+  "Bonjour, mon petit ! Si tu veux écouter « Sulayman (Salomon) et la fourmi », c'est dans le verger de l'oasis ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Sulayman (Salomon) et la fourmi », c'est dans le verger de l'oasis ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon grand ! Ici, près de cette piste de sable, Oncle Hamdan et moi, on s'est rappelé l'histoire d'un peuple très ancien, les « Thamud ».": "Bonjour, ma grande ! Ici, près de cette piste de sable, Oncle Hamdan et moi, on s'est rappelé l'histoire d'un peuple très ancien, les « Thamud ».",
+  // said to her: ayyub-the-patient
+  "Assalamou alaykoum, mon petit ! Viens écouter l'histoire du prophète Ayyub, que la paix soit sur lui, et de sa belle patience.": "Assalamou alaykoum, ma petite ! Viens écouter l'histoire du prophète Ayyub, que la paix soit sur lui, et de sa belle patience.",
+  "Bonjour, mon petit ! Si tu veux écouter « Salih et la chamelle », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Salih et la chamelle », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir nous voir !",
+  "Assalamou alaykoum, mon grand ! Le bruit de l'eau fraîche est tellement apaisant ici ! Mamie Amina et moi, on parlait justement du prophète Ayyub, que la paix soit sur lui.": "Assalamou alaykoum, ma grande ! Le bruit de l'eau fraîche est tellement apaisant ici ! Mamie Amina et moi, on parlait justement du prophète Ayyub, que la paix soit sur lui.",
+  // said to her: owners-of-the-garden
+  "Bonjour, mon chéri ! Viens sous les palmiers, je vais te raconter l'histoire des « propriétaires du jardin », dans la sourate al-Qalam.": "Bonjour, ma chérie ! Viens sous les palmiers, je vais te raconter l'histoire des « propriétaires du jardin », dans la sourate al-Qalam.",
+  "Bonjour, mon petit ! Si tu veux écouter « Les conseils de Luqman à son fils », c'est à l'est du village ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Les conseils de Luqman à son fils », c'est à l'est du village ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon chéri ! Je m'occupais du verger avec Papi Salim, et ça m'a rappelé une histoire étonnante de la sourate al-Qalam : « Les propriétaires du jardin ».": "Bonjour, ma chérie ! Je m'occupais du verger avec Papi Salim, et ça m'a rappelé une histoire étonnante de la sourate al-Qalam : « Les propriétaires du jardin ».",
+  // said to her: abu-ayyub-the-host
+  "Bonjour, mon grand ! Viens écouter l'histoire de l'hôte le plus accueillant de Médine : Abu Ayyub al-Ansari, qu'Allah l'agrée.": "Bonjour, ma grande ! Viens écouter l'histoire de l'hôte le plus accueillant de Médine : Abu Ayyub al-Ansari, qu'Allah l'agrée.",
+  "Bonjour, mon petit ! Si tu veux écouter « Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts », c'est à l'ouest de la place ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts », c'est à l'ouest de la place ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon grand ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !": "Bonjour, ma grande ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !",
+};
+
+export const GIRL_DE = {
+  // said to her: people-of-the-elephant
+  "Die Geschichte von den Leuten des Elefanten! Hast du sie schon gehört, mein Junge?": "Die Geschichte von den Leuten des Elefanten! Hast du sie schon gehört, mein Mädchen?",
+  "Siehst du, mein Junge? Allah beschützt Sein Haus, und niemand ist stärker als Allah — egal wie groß das Heer ist und wie riesig der Elefant.": "Siehst du, mein Mädchen? Allah beschützt Sein Haus, und niemand ist stärker als Allah — egal wie groß das Heer ist und wie riesig der Elefant.",
+  // said to her: quraysh-journeys
+  "Hallo, Kleiner! Hör dir zuerst die Geschichte von Oma Zainab und Opa Salim bei ihrem Haus an, dann komm wieder zu mir.": "Hallo, Kleine! Hör dir zuerst die Geschichte von Oma Zainab und Opa Salim bei ihrem Haus an, dann komm wieder zu mir.",
+  // said to her: yusuf-dream
+  "Friede sei mit dir, mein Lieber! Komm und ruh dich im Schatten aus.": "Friede sei mit dir, meine Liebe! Komm und ruh dich im Schatten aus.",
+  "Hallo, mein Lieber! Geh zuerst zum Haus von Oma Zainab am Kanal — sie und Opa Salim haben eine Geschichte für dich.": "Hallo, meine Liebe! Geh zuerst zum Haus von Oma Zainab am Kanal — sie und Opa Salim haben eine Geschichte für dich.",
+  "Friede sei mit dir, mein Lieber! Setz dich hier in den Schatten der Palmen.": "Friede sei mit dir, meine Liebe! Setz dich hier in den Schatten der Palmen.",
+  // said to her: qays-the-fasting-farmer
+  "Hallo, mein Junge! Ein langer Tag auf dem Feld… komm, ich erzähle dir von einem fastenden Bauern wie mir.": "Hallo, mein Mädchen! Ein langer Tag auf dem Feld… komm, ich erzähle dir von einem fastenden Bauern wie mir.",
+  "Allah ist barmherzig mit uns, mein Junge — Er will es uns leicht machen.": "Allah ist barmherzig mit uns, mein Mädchen — Er will es uns leicht machen.",
+  "Hallo, mein Junge! Hör dir zuerst „Der weiße Faden und der schwarze Faden“ bei Oma Amina an, dann komm wieder zu mir.": "Hallo, mein Mädchen! Hör dir zuerst „Der weiße Faden und der schwarze Faden“ bei Oma Amina an, dann komm wieder zu mir.",
+  "Hallo, mein Junge! Schau, die Sonne geht unter — die Zeit, in der die Bauern nach Hause gehen. Wusstest du, dass ein fastender Bauer der Grund war, warum ein Vers des Korans offenbart wurde?": "Hallo, mein Mädchen! Schau, die Sonne geht unter — die Zeit, in der die Bauern nach Hause gehen. Wusstest du, dass ein fastender Bauer der Grund war, warum ein Vers des Korans offenbart wurde?",
+  "Hör zu, mein Junge, und frag, was du möchtest.": "Hör zu, mein Mädchen, und frag, was du möchtest.",
+  // said to her: best-dates
+  "Hallo, Kleiner! Komm in den Schatten der Palmen — die Datteln sind reif!": "Hallo, Kleine! Komm in den Schatten der Palmen — die Datteln sind reif!",
+  "Hallo, Kleiner! Hör dir zuerst „Der fastende Bauer“ auf dem Feld östlich vom Dorf an, dann komm zu uns.": "Hallo, Kleine! Hör dir zuerst „Der fastende Bauer“ auf dem Feld östlich vom Dorf an, dann komm zu uns.",
+  "Hallo, Kleiner! Schau dir diese Büschel an — wie schön Datteln sind, wenn sie reif werden! Opa Salim und ich haben uns an eine Geschichte über Datteln erinnert, und an einen Vers des Korans, der darüber herabgesandt wurde.": "Hallo, Kleine! Schau dir diese Büschel an — wie schön Datteln sind, wenn sie reif werden! Opa Salim und ich haben uns an eine Geschichte über Datteln erinnert, und an einen Vers des Korans, der darüber herabgesandt wurde.",
+  "Weißt du, was ein „Qinw“ ist, mein Junge?": "Weißt du, was ein „Qinw“ ist, mein Mädchen?",
+  "Nein, mein Junge. Al-Bara' sagte: Manche Leute, denen das Gutestun nicht wichtig war, brachten ein Büschel voller Schis und Haschaf, oder ein kaputtes Büschel, und hängten es auf.": "Nein, mein Mädchen. Al-Bara' sagte: Manche Leute, denen das Gutestun nicht wichtig war, brachten ein Büschel voller Schis und Haschaf, oder ein kaputtes Büschel, und hängten es auf.",
+  "Also, Kleiner: Wann immer du eine Spende oder ein Geschenk gibst, wähle das Beste: die glänzende, pralle Dattel — nicht die trockene, kaputte.": "Also, Kleine: Wann immer du eine Spende oder ein Geschenk gibst, wähle das Beste: die glänzende, pralle Dattel — nicht die trockene, kaputte.",
+  // said to her: houses-by-their-doors
+  "Hallo, Kleiner! Wie kommst du in dein Haus — durch die Tür oder über die Mauer?": "Hallo, Kleine! Wie kommst du in dein Haus — durch die Tür oder über die Mauer?",
+  "Hallo, Kleiner! Hör dir zuerst „Die Dattelbüschel“ im Palmenhain an, dann komm wieder zu mir.": "Hallo, Kleine! Hör dir zuerst „Die Dattelbüschel“ im Palmenhain an, dann komm wieder zu mir.",
+  "Hallo, Kleiner! Schau dir diese schöne Holztür an.": "Hallo, Kleine! Schau dir diese schöne Holztür an.",
+  "Nein, Kleiner! Aber hör zu: Vor langer Zeit gingen manche Leute zu bestimmten Zeiten nicht durch die Tür hinein!": "Nein, Kleine! Aber hör zu: Vor langer Zeit gingen manche Leute zu bestimmten Zeiten nicht durch die Tür hinein!",
+  // said to her: the-new-qibla
+  "Friede sei mit dir, mein Junge! Ein weiter Hof… ein schöner Ort zum Beten.": "Friede sei mit dir, mein Mädchen! Ein weiter Hof… ein schöner Ort zum Beten.",
+  "Hallo, mein Junge! Hör dir zuerst „Geht durch die Türen in die Häuser“ im Dorf an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Geht durch die Türen in die Häuser“ im Dorf an, dann komm zu uns.",
+  "Friede sei mit dir, mein Junge! Hier sind wir in einem weiten Hof — ein schöner Ort zum Beten.": "Friede sei mit dir, mein Mädchen! Hier sind wir in einem weiten Hof — ein schöner Ort zum Beten.",
+  // said to her: the-guest-and-the-lamp
+  "Nein, mein Junge! Da steckte ein schönes Geheimnis dahinter. Hör dir die Geschichte an.": "Nein, mein Mädchen! Da steckte ein schönes Geheimnis dahinter. Hör dir die Geschichte an.",
+  // said to her: companions-of-the-cave
+  "Friede sei mit dir, mein Junge! Schau dir diese ruhigen Hügel an — komm, ich erzähle dir die Geschichte der Leute der Höhle.": "Friede sei mit dir, mein Mädchen! Schau dir diese ruhigen Hügel an — komm, ich erzähle dir die Geschichte der Leute der Höhle.",
+  "Hallo, mein Junge! Hör dir zuerst „Der Gast und die Lampe“ in der südlichen Dorfstraße an, dann komm zu mir.": "Hallo, mein Mädchen! Hör dir zuerst „Der Gast und die Lampe“ in der südlichen Dorfstraße an, dann komm zu mir.",
+  "Friede sei mit dir, mein Junge! Diese ruhigen Hügel erinnern mich an eine großartige Sure, die wir oft lesen — die Sure Al-Kahf — mit einer erstaunlichen Geschichte über gläubige junge Männer: die Leute der Höhle.": "Friede sei mit dir, mein Mädchen! Diese ruhigen Hügel erinnern mich an eine großartige Sure, die wir oft lesen — die Sure Al-Kahf — mit einer erstaunlichen Geschichte über gläubige junge Männer: die Leute der Höhle.",
+  "Gut gemacht, mein Junge! Ihre Geschichte ist eines von Allahs großen Zeichen. Lass uns hören, wie sie anfing.": "Gut gemacht, mein Mädchen! Ihre Geschichte ist eines von Allahs großen Zeichen. Lass uns hören, wie sie anfing.",
+  "Sehr gern, mein Junge! Hör zu, wie Allah diese gläubigen jungen Männer beschützt hat.": "Sehr gern, mein Mädchen! Hör zu, wie Allah diese gläubigen jungen Männer beschützt hat.",
+  "Gut gemacht, mein Junge! 309 Jahre — und Allah hat sie die ganze Zeit beschützt.": "Gut gemacht, mein Mädchen! 309 Jahre — und Allah hat sie die ganze Zeit beschützt.",
+  "Ausgezeichnet, mein Junge! Wer an der Wahrheit festhält und sich Allah zuwendet, den leitet und beschützt Allah.": "Ausgezeichnet, mein Mädchen! Wer an der Wahrheit festhält und sich Allah zuwendet, den leitet und beschützt Allah.",
+  // said to her: luqman-wisdom
+  "Weisheit, Kleiner, heißt verstehen, was wahr ist, alles an seinen richtigen Platz stellen und sanft und richtig sprechen. Lass uns Luqmans Rat an seinen Sohn hören!": "Weisheit, Kleine, heißt verstehen, was wahr ist, alles an seinen richtigen Platz stellen und sanft und richtig sprechen. Lass uns Luqmans Rat an seinen Sohn hören!",
+  // said to her: abu-bakr-the-cave
+  "Hallo, Kleiner! Komm — ich erzähle dir von der größten Reise und von einem treuen Freund.": "Hallo, Kleine! Komm — ich erzähle dir von der größten Reise und von einem treuen Freund.",
+  "Hallo, Kleiner! Ich reise sehr gern. Aber heute erzähle ich dir von einer großen Reise: der Hidschra, als unser Prophet Muhammad ﷺ Mekka verließ und nach Medina ging.": "Hallo, Kleine! Ich reise sehr gern. Aber heute erzähle ich dir von einer großen Reise: der Hidschra, als unser Prophet Muhammad ﷺ Mekka verließ und nach Medina ging.",
+  // said to her: umar-and-the-widow
+  "Hallo, Kleiner! Auf dem Markt ist heute viel los… das erinnert mich an eine Geschichte, die auf dem Markt von Medina passiert ist.": "Hallo, Kleine! Auf dem Markt ist heute viel los… das erinnert mich an eine Geschichte, die auf dem Markt von Medina passiert ist.",
+  "Hallo, Kleiner! Hör dir zuerst „Abu Bakr as-Siddiq“ auf dem Weg zum alten Gehöft an, dann komm zu uns.": "Hallo, Kleine! Hör dir zuerst „Abu Bakr as-Siddiq“ auf dem Weg zum alten Gehöft an, dann komm zu uns.",
+  "Hallo, Kleiner! Komm zwischen die Stände. Wusstest du, dass der Anführer der Gläubigen, Umar ibn al-Khattab, möge Allah Wohlgefallen an ihm haben, auf den Markt ging und zwischen den Menschen umherlief?": "Hallo, Kleine! Komm zwischen die Stände. Wusstest du, dass der Anführer der Gläubigen, Umar ibn al-Khattab, möge Allah Wohlgefallen an ihm haben, auf den Markt ging und zwischen den Menschen umherlief?",
+  // said to her: uthman-and-the-well
+  "Hallo, mein Junge! Komm zum Brunnen… wie schön kühles Wasser ist!": "Hallo, mein Mädchen! Komm zum Brunnen… wie schön kühles Wasser ist!",
+  "Hallo, mein Junge! Hör dir zuerst „Umar ibn al-Khattab“ auf dem Markt an, dann komm wieder zu mir.": "Hallo, mein Mädchen! Hör dir zuerst „Umar ibn al-Khattab“ auf dem Markt an, dann komm wieder zu mir.",
+  "Hallo, mein Junge! In unserem Dorf danken wir Allah für diesen Brunnen — wir trinken daraus und gießen unsere Pflanzen. Stell dir eine ganze Stadt vor, die nur einen einzigen Brunnen mit süßem Wasser hat!": "Hallo, mein Mädchen! In unserem Dorf danken wir Allah für diesen Brunnen — wir trinken daraus und gießen unsere Pflanzen. Stell dir eine ganze Stadt vor, die nur einen einzigen Brunnen mit süßem Wasser hat!",
+  "Hör zu, mein Junge — es ist die Geschichte eines sehr großzügigen Gefährten.": "Hör zu, mein Mädchen — es ist die Geschichte eines sehr großzügigen Gefährten.",
+  "Ja, mein Junge! Er war einer der großzügigsten Gefährten. Mit seinem eigenen Geld rüstete er in einer schweren Zeit viele Menschen aus, und er vergrößerte die Moschee des Propheten ﷺ.": "Ja, mein Mädchen! Er war einer der großzügigsten Gefährten. Mit seinem eigenen Geld rüstete er in einer schweren Zeit viele Menschen aus, und er vergrößerte die Moschee des Propheten ﷺ.",
+  // said to her: nuh-and-the-ark
+  "Hallo, mein Junge! Schau, wie breit der Fluss ist! Komm — wir erzählen dir von einem großen Schiff.": "Hallo, mein Mädchen! Schau, wie breit der Fluss ist! Komm — wir erzählen dir von einem großen Schiff.",
+  "Hallo, mein Junge! Wir Bauern wissen, wie kostbar Wasser ist — es macht das Land lebendig. Und Wasser ist Teil einer großen Geschichte im Koran: der Geschichte von Nuh, Friede sei mit ihm.": "Hallo, mein Mädchen! Wir Bauern wissen, wie kostbar Wasser ist — es macht das Land lebendig. Und Wasser ist Teil einer großen Geschichte im Koran: der Geschichte von Nuh, Friede sei mit ihm.",
+  "Von ganzem Herzen gern! Er war der erste Gesandte, den Allah zu den Menschen auf der Erde schickte, einer der fünf größten Gesandten. Hör zu, mein Junge.": "Von ganzem Herzen gern! Er war der erste Gesandte, den Allah zu den Menschen auf der Erde schickte, einer der fünf größten Gesandten. Hör zu, mein Mädchen.",
+  // said to her: ibrahim-and-the-fire
+  "Hallo, Kleiner! Kennst du die Geschichte von dem jungen Mann, der niemanden fürchtete außer Allah?": "Hallo, Kleine! Kennst du die Geschichte von dem jungen Mann, der niemanden fürchtete außer Allah?",
+  "Hallo, Kleiner! Hör dir zuerst „Nuh und die Arche“ am Flussufer an, dann komm zu uns.": "Hallo, Kleine! Hör dir zuerst „Nuh und die Arche“ am Flussufer an, dann komm zu uns.",
+  "Hallo, Kleiner! Die Geschichte von heute handelt von Allahs Propheten Ibrahim, Friede sei mit ihm, dem Freund des Allerbarmers. Er war ein kluger junger Mann, der mit seinem Verstand nachdachte und Allah liebte.": "Hallo, Kleine! Die Geschichte von heute handelt von Allahs Propheten Ibrahim, Friede sei mit ihm, dem Freund des Allerbarmers. Er war ein kluger junger Mann, der mit seinem Verstand nachdachte und Allah liebte.",
+  "Richtig, mein Junge. Sie schnitzten Statuen mit ihren eigenen Händen — und beteten sie dann an!": "Richtig, mein Mädchen. Sie schnitzten Statuen mit ihren eigenen Händen — und beteten sie dann an!",
+  // said to her: muhammad-the-trustworthy
+  "Hallo, mein Junge! Wie friedlich es bei den Hügeln ist… komm, wir erzählen dir von dem Menschen, den wir am meisten lieben.": "Hallo, mein Mädchen! Wie friedlich es bei den Hügeln ist… komm, wir erzählen dir von dem Menschen, den wir am meisten lieben.",
+  "Hallo, mein Junge! Hör dir zuerst „Isa: Er sprach aus der Wiege“ in der Oase an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Isa: Er sprach aus der Wiege“ in der Oase an, dann komm zu uns.",
+  "Hallo, mein Junge! Erinnerst du dich an die Geschichte der Leute des Elefanten? Genau in diesem Jahr wurde in Mekka ein gesegnetes Kind geboren: Muhammad ﷺ, der letzte der Propheten und Gesandten.": "Hallo, mein Mädchen! Erinnerst du dich an die Geschichte der Leute des Elefanten? Genau in diesem Jahr wurde in Mekka ein gesegnetes Kind geboren: Muhammad ﷺ, der letzte der Propheten und Gesandten.",
+  // said to her: yunus-and-the-whale
+  "Friede sei mit dir, mein Junge! Komm ans Flussufer — wir erzählen dir die Geschichte des Propheten Yunus, Friede sei mit ihm.": "Friede sei mit dir, mein Mädchen! Komm ans Flussufer — wir erzählen dir die Geschichte des Propheten Yunus, Friede sei mit ihm.",
+  "Hallo, mein Junge! Hör dir zuerst „Muhammad ﷺ: Der Wahrhaftige, der Vertrauenswürdige“ am Fuß der Hügel an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Muhammad ﷺ: Der Wahrhaftige, der Vertrauenswürdige“ am Fuß der Hügel an, dann komm zu uns.",
+  "Friede sei mit dir, mein Junge! Ich bin Scheich Younis, der Lehrer des Dorfes. Mein Name erinnert mich immer an eine großartige Geschichte im Koran: die Geschichte von Allahs Propheten Yunus, Friede sei mit ihm.": "Friede sei mit dir, mein Mädchen! Ich bin Scheich Younis, der Lehrer des Dorfes. Mein Name erinnert mich immer an eine großartige Geschichte im Koran: die Geschichte von Allahs Propheten Yunus, Friede sei mit ihm.",
+  "Gut gemacht, mein Junge! Und in seiner Geschichte gibt es ein großartiges Bittgebet, das Muslime überall auswendig lernen. Lass uns die Geschichte von Anfang an hören.": "Gut gemacht, mein Mädchen! Und in seiner Geschichte gibt es ein großartiges Bittgebet, das Muslime überall auswendig lernen. Lass uns die Geschichte von Anfang an hören.",
+  "Sehr gern, mein Junge! Hör zu, wie Allah Yunus, Friede sei mit ihm, gerettet hat, als er Ihn aufrichtig anrief.": "Sehr gern, mein Mädchen! Hör zu, wie Allah Yunus, Friede sei mit ihm, gerettet hat, als er Ihn aufrichtig anrief.",
+  "Ja, mein Junge! Allah sagt: „Da erhörten Wir ihn und erretteten ihn aus dem Kummer — und so erretten Wir die Gläubigen.“ Allah befahl dem Wal, ihn sicher an den Strand zu legen.": "Ja, mein Mädchen! Allah sagt: „Da erhörten Wir ihn und erretteten ihn aus dem Kummer — und so erretten Wir die Gläubigen.“ Allah befahl dem Wal, ihn sicher an den Strand zu legen.",
+  "Ausgezeichnet, mein Junge! Wer Allah in der Not aufrichtig anruft, dem nimmt Allah seine Sorgen.": "Ausgezeichnet, mein Mädchen! Wer Allah in der Not aufrichtig anruft, dem nimmt Allah seine Sorgen.",
+  // said to her: sulayman-and-the-ant
+  "Von ganzem Herzen gern, Kleiner! Allah gab Sulayman, Friede sei mit ihm, großes Wissen und ein Königreich und lehrte ihn die Sprache der Vögel — so konnte er sie und auch winzige Geschöpfe verstehen!": "Von ganzem Herzen gern, Kleine! Allah gab Sulayman, Friede sei mit ihm, großes Wissen und ein Königreich und lehrte ihn die Sprache der Vögel — so konnte er sie und auch winzige Geschöpfe verstehen!",
+  // said to her: salih-and-the-camel
+  "Hallo, mein Junge! Komm, wir erzählen dir die Geschichte des Propheten Salih, Friede sei mit ihm, und der Kamelstute.": "Hallo, mein Mädchen! Komm, wir erzählen dir die Geschichte des Propheten Salih, Friede sei mit ihm, und der Kamelstute.",
+  "Hallo, mein Junge! Hör dir zuerst „Sulayman (Salomo) und die Ameise“ im Garten der Oase an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Sulayman (Salomo) und die Ameise“ im Garten der Oase an, dann komm zu uns.",
+  "Hallo, mein Junge! Hier an diesem sandigen Pfad haben Onkel Hamdan und ich uns an die Geschichte eines alten Volkes namens „Thamud“ erinnert.": "Hallo, mein Mädchen! Hier an diesem sandigen Pfad haben Onkel Hamdan und ich uns an die Geschichte eines alten Volkes namens „Thamud“ erinnert.",
+  "Gut gemacht, mein Junge! Allah segnete sie mit Palästen und Häusern, die in die Berge gehauen waren, und schickte ihnen Seinen Propheten Salih, Friede sei mit ihm.": "Gut gemacht, mein Mädchen! Allah segnete sie mit Palästen und Häusern, die in die Berge gehauen waren, und schickte ihnen Seinen Propheten Salih, Friede sei mit ihm.",
+  "Gut gemacht, mein Junge! Er sagte ihnen, sie sollten sie an ihrem Tag trinken lassen und ihr nie wehtun.": "Gut gemacht, mein Mädchen! Er sagte ihnen, sie sollten sie an ihrem Tag trinken lassen und ihr nie wehtun.",
+  "Ausgezeichnet, mein Junge! Unser Versprechen gegenüber Allah zu halten und barmherzig zu Tieren zu sein gehört zum allerbesten Benehmen.": "Ausgezeichnet, mein Mädchen! Unser Versprechen gegenüber Allah zu halten und barmherzig zu Tieren zu sein gehört zum allerbesten Benehmen.",
+  // said to her: ayyub-the-patient
+  "Friede sei mit dir, mein Junge! Komm und hör die Geschichte des Propheten Ayyub, Friede sei mit ihm, und seiner schönen Geduld.": "Friede sei mit dir, mein Mädchen! Komm und hör die Geschichte des Propheten Ayyub, Friede sei mit ihm, und seiner schönen Geduld.",
+  "Hallo, mein Junge! Hör dir zuerst „Salih und die Kamelstute“ auf den Östlichen Feldern an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Salih und die Kamelstute“ auf den Östlichen Feldern an, dann komm zu uns.",
+  "Friede sei mit dir, mein Junge! Wie beruhigend das kühle Wasser hier klingt! Oma Amina und ich haben uns an den Propheten Ayyub, Friede sei mit ihm, erinnert.": "Friede sei mit dir, mein Mädchen! Wie beruhigend das kühle Wasser hier klingt! Oma Amina und ich haben uns an den Propheten Ayyub, Friede sei mit ihm, erinnert.",
+  "Traurig zu sein ist natürlich, mein Junge, aber ein Gläubiger bleibt geduldig und wendet sich im Gebet an Allah, so wie es der Prophet Ayyub, Friede sei mit ihm, getan hat.": "Traurig zu sein ist natürlich, mein Mädchen, aber ein Gläubiger bleibt geduldig und wendet sich im Gebet an Allah, so wie es der Prophet Ayyub, Friede sei mit ihm, getan hat.",
+  "Ja, mein Junge! Allah erhörte ihn und sagte ihm, er solle mit dem Fuß auf den Boden stampfen, und kühles, reines Wasser sprudelte für ihn hervor.": "Ja, mein Mädchen! Allah erhörte ihn und sagte ihm, er solle mit dem Fuß auf den Boden stampfen, und kühles, reines Wasser sprudelte für ihn hervor.",
+  "Ausgezeichnet, mein Junge! Schöne Geduld und Gebet öffnen die Türen der Barmherzigkeit und der Heilung.": "Ausgezeichnet, mein Mädchen! Schöne Geduld und Gebet öffnen die Türen der Barmherzigkeit und der Heilung.",
+  // said to her: owners-of-the-garden
+  "Wenn die Früchte eines schönen Gartens reif werden, mein Junge, sollen wir sie dann gern mit den Armen teilen?": "Wenn die Früchte eines schönen Gartens reif werden, mein Mädchen, sollen wir sie dann gern mit den Armen teilen?",
+  "Gut gemacht, mein Junge! Die Besitzer jenes Gartens — eines großen Obstgartens — dachten aber ganz anders.": "Gut gemacht, mein Mädchen! Die Besitzer jenes Gartens — eines großen Obstgartens — dachten aber ganz anders.",
+  "Hör zu, Kleiner, was mit ihrem Garten passiert ist und wie sie eine Lehre gelernt haben, die sie nie vergessen konnten!": "Hör zu, Kleine, was mit ihrem Garten passiert ist und wie sie eine Lehre gelernt haben, die sie nie vergessen konnten!",
+  "Ausgezeichnet, mein Junge! Großzügigkeit, Vertrauen auf Allah und aufrichtige Reue bringen Segen in unser Leben.": "Ausgezeichnet, mein Mädchen! Großzügigkeit, Vertrauen auf Allah und aufrichtige Reue bringen Segen in unser Leben.",
+  // said to her: abu-ayyub-the-host
+  "Hallo, mein Junge! Komm und hör vom herzlichsten Gastgeber in Medina: Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben.": "Hallo, mein Mädchen! Komm und hör vom herzlichsten Gastgeber in Medina: Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben.",
+  "Hallo, mein Junge! Hör dir zuerst „Ali ibn Abi Talib: Die Nacht der Hidschra und die anvertrauten Dinge“ westlich vom Platz an, dann komm zu uns.": "Hallo, mein Mädchen! Hör dir zuerst „Ali ibn Abi Talib: Die Nacht der Hidschra und die anvertrauten Dinge“ westlich vom Platz an, dann komm zu uns.",
+  "Hallo, mein Junge! Wenn ich für den Handel reise, freue ich mich immer, wenn jemand seine Tür mit einem Lächeln öffnet. Heute erzählen wir von der herzlichsten Gastfreundschaft in Medina!": "Hallo, mein Mädchen! Wenn ich für den Handel reise, freue ich mich immer, wenn jemand seine Tür mit einem Lächeln öffnet. Heute erzählen wir von der herzlichsten Gastfreundschaft in Medina!",
+  "Wunderbar, mein Junge! Genau so hat Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ geehrt, als er in Medina ankam.": "Wunderbar, mein Mädchen! Genau so hat Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ geehrt, als er in Medina ankam.",
+  "Gut gemacht, mein Junge! Er hat den Propheten ﷺ von ganzem Herzen respektiert und geehrt.": "Gut gemacht, mein Mädchen! Er hat den Propheten ﷺ von ganzem Herzen respektiert und geehrt.",
+};
+
+export const GIRL_RU = {
+  // what she says
+  "Я слышал о большом слоне… Но что это за история?": "Я слышала о большом слоне… Но что это за история?",
+  "Дедушка, я слышал имя «Абраха». Кто такой Абраха?": "Дедушка, я слышала имя «Абраха». Кто такой Абраха?",
+  "Я сам всё это добыл": "Я сама всё это добыла",
+  "Я сам понимаю каждое слово так, как мне кажется": "Я сама понимаю каждое слово так, как мне кажется",
+  "Нет… я бы взял их только из стеснения": "Нет… я бы взяла их только из стеснения",
+  "Да, очень обрадовался бы": "Да, очень обрадовалась бы",
+  "Давать другим самое лучшее, что у меня есть, как я хотел бы получить сам": "Давать другим самое лучшее, что у меня есть, как я хотела бы получить сама",
+  "Оказывать гостю почёт и ставить других выше себя, даже если я сам нуждаюсь": "Оказывать гостю почёт и ставить других выше себя, даже если я сама нуждаюсь",
+  "Я буду помогать тем, кто нуждается, и буду добрым к сиротам!": "Я буду помогать тем, кто нуждается, и буду доброй к сиротам!",
+  "Я слышал про сундучок на реке…": "Я слышала про сундучок на реке…",
+  "Я буду добрым к маме и буду любить всех пророков Аллаха!": "Я буду доброй к маме и буду любить всех пророков Аллаха!",
+  "О Аллах, благослови и приветствуй нашего Пророка Мухаммада! Я буду правдивым и надёжным.": "О Аллах, благослови и приветствуй нашего Пророка Мухаммада! Я буду правдивой и надёжной.",
+  // said to her: people-of-the-elephant
+  "Иди сюда, мой милый! Садись с нами — у нас есть для тебя история.": "Иди сюда, моя милая! Садись с нами — у нас есть для тебя история.",
+  "Да благословит тебя Аллах, мой милый. Запомни: Аллах сильнее всего, поэтому уповай на Него.": "Да благословит тебя Аллах, моя милая. Запомни: Аллах сильнее всего, поэтому уповай на Него.",
+  "Здравствуй, мой милый! Иди сюда, садись перед нами у мастабы. Мы с дедушкой Салимом как раз вспоминали великую историю, которую Аллах рассказал нам в Коране.": "Здравствуй, моя милая! Иди сюда, садись перед нами у мастабы. Мы с дедушкой Салимом как раз вспоминали великую историю, которую Аллах рассказал нам в Коране.",
+  "История о людях слона! Ты слышал её, сынок?": "История о людях слона! Ты слышала её, доченька?",
+  "Молодец, мой милый! Аллах защитил Свой Дом.": "Молодец, моя милая! Аллах защитил Свой Дом.",
+  "Видишь, сынок? Аллах защищает Свой Дом, и нет никого сильнее Аллаха, каким бы большим ни было войско и каким бы огромным ни был слон.": "Видишь, доченька? Аллах защищает Свой Дом, и нет никого сильнее Аллаха, каким бы большим ни было войско и каким бы огромным ни был слон.",
+  // said to her: quraysh-journeys
+  "Здравствуй, малыш! Сначала послушай историю бабушки Зейнаб и дедушки Салима у их дома, а потом приходи ко мне.": "Здравствуй, малышка! Сначала послушай историю бабушки Зейнаб и дедушки Салима у их дома, а потом приходи ко мне.",
+  // said to her: yusuf-dream
+  "Ассаляму алейкум, мой милый! Иди отдохни в тени.": "Ассаляму алейкум, моя милая! Иди отдохни в тени.",
+  "Здравствуй, мой милый! Сначала сходи к дому бабушки Зейнаб у канала: у неё и дедушки Салима есть для тебя история.": "Здравствуй, моя милая! Сначала сходи к дому бабушки Зейнаб у канала: у неё и дедушки Салима есть для тебя история.",
+  "Ассаляму алейкум, мой милый! Садись здесь, в тени пальм.": "Ассаляму алейкум, моя милая! Садись здесь, в тени пальм.",
+  // said to her: threads-of-dawn
+  "Здравствуй, мой милый! Иди сюда, у меня есть история о двух удивительных нитях.": "Здравствуй, моя милая! Иди сюда, у меня есть история о двух удивительных нитях.",
+  "Здравствуй, мой милый! Сначала послушай историю «Люди слона» у дома бабушки Зейнаб, а потом приходи ко мне.": "Здравствуй, моя милая! Сначала послушай историю «Люди слона» у дома бабушки Зейнаб, а потом приходи ко мне.",
+  "Здравствуй, мой милый! Я смотрела из этого окна на небо перед рассветом. А ты знаешь, что в Коране есть аят, где говорится о белой нити и чёрной нити?": "Здравствуй, моя милая! Я смотрела из этого окна на небо перед рассветом. А ты знаешь, что в Коране есть аят, где говорится о белой нити и чёрной нити?",
+  "Молодец, мой милый! Это свет рассвета и темнота ночи.": "Молодец, моя милая! Это свет рассвета и темнота ночи.",
+  // said to her: qays-the-fasting-farmer
+  "Здравствуй, сынок! Устал я сегодня в поле… Иди сюда, я расскажу тебе о постящемся земледельце, таком же, как я.": "Здравствуй, доченька! Устал я сегодня в поле… Иди сюда, я расскажу тебе о постящемся земледельце, таком же, как я.",
+  "Аллах милостив к нам, сынок, Он желает нам облегчения.": "Аллах милостив к нам, доченька, Он желает нам облегчения.",
+  "Здравствуй, сынок! Сначала послушай историю «Белая нить и чёрная нить» у бабушки Амины, а потом приходи ко мне.": "Здравствуй, доченька! Сначала послушай историю «Белая нить и чёрная нить» у бабушки Амины, а потом приходи ко мне.",
+  "Здравствуй, сынок! Смотри, солнце клонится к закату — в это время земледельцы возвращаются домой. А знаешь ли ты, что из-за одного постящегося земледельца был ниспослан аят Корана?": "Здравствуй, доченька! Смотри, солнце клонится к закату — в это время земледельцы возвращаются домой. А знаешь ли ты, что из-за одного постящегося земледельца был ниспослан аят Корана?",
+  "Слушай, сынок, и спрашивай обо всём, что хочешь.": "Слушай, доченька, и спрашивай обо всём, что хочешь.",
+  // said to her: best-dates
+  "Здравствуй, малыш! Иди в тень пальм — финики созрели!": "Здравствуй, малышка! Иди в тень пальм — финики созрели!",
+  "Давай другим то, что хотел бы получить сам.": "Давай другим то, что хотела бы получить сама.",
+  "Здравствуй, малыш! Сначала послушай историю «Постящийся земледелец» на поле на востоке деревни, а потом приходи к нам.": "Здравствуй, малышка! Сначала послушай историю «Постящийся земледелец» на поле на востоке деревни, а потом приходи к нам.",
+  "Здравствуй, малыш! Посмотри на эти грозди — как хороши спелые финики! Мы с дедушкой Салимом как раз вспоминали историю о финиках, о которой был ниспослан аят Корана.": "Здравствуй, малышка! Посмотри на эти грозди — как хороши спелые финики! Мы с дедушкой Салимом как раз вспоминали историю о финиках, о которой был ниспослан аят Корана.",
+  "Ты знаешь, что такое «кинв», сынок?": "Ты знаешь, что такое «кинв», доченька?",
+  "Нет, сынок. Аль-Бара сказал: были люди, которые не стремились к добру. Кто-то приносил гроздь с щуплыми и сухими плохими финиками или сломанную гроздь и подвешивал её.": "Нет, доченька. Аль-Бара сказал: были люди, которые не стремились к добру. Кто-то приносил гроздь с щуплыми и сухими плохими финиками или сломанную гроздь и подвешивал её.",
+  "Если бы тебе подарили сухие сломанные финики, ты бы обрадовался?": "Если бы тебе подарили сухие сломанные финики, ты бы обрадовалась?",
+  "Вот почему, малыш, когда даёшь милостыню или делаешь подарок, выбирай самое лучшее: блестящий, сочный финик, а не сухой и сломанный.": "Вот почему, малышка, когда даёшь милостыню или делаешь подарок, выбирай самое лучшее: блестящий, сочный финик, а не сухой и сломанный.",
+  // said to her: houses-by-their-doors
+  "Здравствуй, малыш! Как ты входишь в свой дом: через дверь или через стену?": "Здравствуй, малышка! Как ты входишь в свой дом: через дверь или через стену?",
+  "Здравствуй, малыш! Сначала послушай историю «Грозди фиников» в пальмовом саду, а потом приходи ко мне.": "Здравствуй, малышка! Сначала послушай историю «Грозди фиников» в пальмовом саду, а потом приходи ко мне.",
+  "Здравствуй, малыш! Посмотри на эту красивую деревянную дверь.": "Здравствуй, малышка! Посмотри на эту красивую деревянную дверь.",
+  "Нет, малыш! Но послушай: когда-то давно люди в определённое время не входили через дверь!": "Нет, малышка! Но послушай: когда-то давно люди в определённое время не входили через дверь!",
+  // said to her: the-new-qibla
+  "Ассаляму алейкум, сынок! Просторный двор… прекрасное место для намаза.": "Ассаляму алейкум, доченька! Просторный двор… прекрасное место для намаза.",
+  "Здравствуй, сынок! Сначала послушай историю «Входите в дома через двери» в деревне, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Входите в дома через двери» в деревне, а потом приходи к нам.",
+  "Ассаляму алейкум, сынок! Мы на просторном дворе — прекрасном месте для намаза.": "Ассаляму алейкум, доченька! Мы на просторном дворе — прекрасном месте для намаза.",
+  // said to her: the-guest-and-the-lamp
+  "Здравствуй, мой милый! Посмотри на светильник у двери… Он напоминает мне историю о дорогом госте.": "Здравствуй, моя милая! Посмотри на светильник у двери… Он напоминает мне историю о дорогом госте.",
+  "Принимай гостя с почётом, мой милый, и ставь других выше себя.": "Принимай гостя с почётом, моя милая, и ставь других выше себя.",
+  "Здравствуй, мой милый! Сначала послушай историю «Новая кибла» во дворе старого дома, а потом приходи к нам.": "Здравствуй, моя милая! Сначала послушай историю «Новая кибла» во дворе старого дома, а потом приходи к нам.",
+  "Здравствуй, мой милый! Иди сюда, подойди ближе. Посмотри на этот светильник у двери. У нас есть для тебя история о светильнике, который погасили нарочно!": "Здравствуй, моя милая! Иди сюда, подойди ближе. Посмотри на этот светильник у двери. У нас есть для тебя история о светильнике, который погасили нарочно!",
+  "Нет, сынок! Там был чудесный секрет. Послушай историю.": "Нет, доченька! Там был чудесный секрет. Послушай историю.",
+  "Нет, мой милый. Жена сказала: «У нас есть только еда для моих детей» — то есть совсем немного, только чтобы накормить их малышей.": "Нет, моя милая. Жена сказала: «У нас есть только еда для моих детей» — то есть совсем немного, только чтобы накормить их малышей.",
+  // said to her: companions-of-the-cave
+  "Ассаляму алейкум, сынок! Посмотри на эти тихие холмы — подойди, я расскажу тебе историю обитателей пещеры.": "Ассаляму алейкум, доченька! Посмотри на эти тихие холмы — подойди, я расскажу тебе историю обитателей пещеры.",
+  "Здравствуй, сынок! Сначала послушай историю «Гость и светильник» на южной улице деревни, а потом приходи ко мне.": "Здравствуй, доченька! Сначала послушай историю «Гость и светильник» на южной улице деревни, а потом приходи ко мне.",
+  "Ассаляму алейкум, сынок! Эти тихие холмы напоминают мне великую суру «Аль-Кахф» («Пещера»), в которой есть удивительная история о верующих юношах — обитателях пещеры.": "Ассаляму алейкум, доченька! Эти тихие холмы напоминают мне великую суру «Аль-Кахф» («Пещера»), в которой есть удивительная история о верующих юношах — обитателях пещеры.",
+  "Слышал ли ты раньше историю об обитателях пещеры?": "Слышала ли ты раньше историю об обитателях пещеры?",
+  "Молодец, сынок! Их история — одно из великих знамений Аллаха. Давай узнаем, как всё началось.": "Молодец, доченька! Их история — одно из великих знамений Аллаха. Давай узнаем, как всё началось.",
+  "С радостью, сынок! Послушай, как Аллах защитил этих верующих юношей.": "С радостью, доченька! Послушай, как Аллах защитил этих верующих юношей.",
+  "Молодец, сынок! 309 лет — и всё это время Аллах хранил их.": "Молодец, доченька! 309 лет — и всё это время Аллах хранил их.",
+  "Отлично, сынок! Кто держится за истину и обращается к Аллаху, того Аллах ведёт к добру и оберегает.": "Отлично, доченька! Кто держится за истину и обращается к Аллаху, того Аллах ведёт к добру и оберегает.",
+  // said to her: luqman-wisdom
+  "Здравствуй, мой милый! Подойди, поговорим об одних из самых прекрасных наставлений в Коране — наставлениях мудрого Лукмана своему сыну.": "Здравствуй, моя милая! Подойди, поговорим об одних из самых прекрасных наставлений в Коране — наставлениях мудрого Лукмана своему сыну.",
+  "Добрые манеры украшают верующего: совершай намаз, уважай родителей и будь скромным с людьми.": "Добрые манеры украшают верующего: совершай намаз, уважай родителей и будь скромной с людьми.",
+  "Здравствуй, мой милый! Сначала послушай историю «Обитатели пещеры» на северных холмах, а потом приходи к нам.": "Здравствуй, моя милая! Сначала послушай историю «Обитатели пещеры» на северных холмах, а потом приходи к нам.",
+  "Здравствуй, мой милый! Мы с бабушкой Аминой говорили о том, как прекрасны добрые манеры. В Коране есть целая сура «Лукман», в которой собраны наставления мудрого и праведного отца своему сыну.": "Здравствуй, моя милая! Мы с бабушкой Аминой говорили о том, как прекрасны добрые манеры. В Коране есть целая сура «Лукман», в которой собраны наставления мудрого и праведного отца своему сыну.",
+  "Аллах даровал Лукману «мудрость». Знаешь ли ты, мой милый, что значит мудрость?": "Аллах даровал Лукману «мудрость». Знаешь ли ты, моя милая, что значит мудрость?",
+  "Молодец, мой милый! Мудрость — это верное понимание, добрые слова и хорошие поступки. И Лукман наставлял сына с любовью и мягкостью.": "Молодец, моя милая! Мудрость — это верное понимание, добрые слова и хорошие поступки. И Лукман наставлял сына с любовью и мягкостью.",
+  "Мудрость, малыш, — это понимать истину, поступать правильно и говорить мягко и разумно. Давай послушаем наставления Лукмана сыну!": "Мудрость, малышка, — это понимать истину, поступать правильно и говорить мягко и разумно. Давай послушаем наставления Лукмана сыну!",
+  "Молодец, мой милый! Поклонение одному Аллаху — самая главная основа в жизни.": "Молодец, моя милая! Поклонение одному Аллаху — самая главная основа в жизни.",
+  "Отлично, мой милый! Добрый нрав и воспитанность делают нас любимыми перед Аллахом и людьми.": "Отлично, моя милая! Добрый нрав и воспитанность делают нас любимыми перед Аллахом и людьми.",
+  // said to her: abu-bakr-the-cave
+  "Здравствуй, малыш! Иди сюда, я расскажу тебе о самом великом путешествии и о верном друге.": "Здравствуй, малышка! Иди сюда, я расскажу тебе о самом великом путешествии и о верном друге.",
+  "Здравствуй, малыш! Я очень люблю путешествовать. Но сегодня я расскажу тебе о великом путешествии — хиджре, когда наш Пророк Мухаммад ﷺ ушёл из Мекки в Медину.": "Здравствуй, малышка! Я очень люблю путешествовать. Но сегодня я расскажу тебе о великом путешествии — хиджре, когда наш Пророк Мухаммад ﷺ ушёл из Мекки в Медину.",
+  // said to her: umar-and-the-widow
+  "Здравствуй, малыш! Сегодня на рынке много народу… Это напоминает мне историю, которая случилась на рынке Медины.": "Здравствуй, малышка! Сегодня на рынке много народу… Это напоминает мне историю, которая случилась на рынке Медины.",
+  "Здравствуй, малыш! Сначала послушай историю «Абу Бакр ас-Сиддик» на дороге к старому дому, а потом приходи к нам.": "Здравствуй, малышка! Сначала послушай историю «Абу Бакр ас-Сиддик» на дороге к старому дому, а потом приходи к нам.",
+  "Здравствуй, малыш! Иди сюда, между лавками. А ты знаешь, что повелитель правоверных Умар ибн аль-Хаттаб, да будет доволен им Аллах, выходил на рынок и ходил среди людей?": "Здравствуй, малышка! Иди сюда, между лавками. А ты знаешь, что повелитель правоверных Умар ибн аль-Хаттаб, да будет доволен им Аллах, выходил на рынок и ходил среди людей?",
+  "Да, мой хороший. Он был одним из самых близких сподвижников Пророка ﷺ и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи.": "Да, моя хорошая. Он был одним из самых близких сподвижников Пророка ﷺ и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи.",
+  // said to her: uthman-and-the-well
+  "Здравствуй, сынок! Иди сюда, к колодцу… Как же хороша прохладная вода!": "Здравствуй, доченька! Иди сюда, к колодцу… Как же хороша прохладная вода!",
+  "Здравствуй, сынок! Сначала послушай историю «Умар ибн аль-Хаттаб» на рынке, а потом приходи ко мне.": "Здравствуй, доченька! Сначала послушай историю «Умар ибн аль-Хаттаб» на рынке, а потом приходи ко мне.",
+  "Здравствуй, сынок! Мы в деревне благодарим Аллаха за этот колодец: из него мы пьём и поливаем. Представь целый город, где пресная вода есть только в одном колодце!": "Здравствуй, доченька! Мы в деревне благодарим Аллаха за этот колодец: из него мы пьём и поливаем. Представь целый город, где пресная вода есть только в одном колодце!",
+  "Ты слышал о колодце Рума?": "Ты слышала о колодце Рума?",
+  "Слушай, сынок. Это история об очень щедром сподвижнике.": "Слушай, доченька. Это история об очень щедром сподвижнике.",
+  "Да, сынок! Он был одним из самых щедрых сподвижников. На свои деньги он снарядил многих людей в тяжёлое, трудное время и расширил мечеть Пророка ﷺ.": "Да, доченька! Он был одним из самых щедрых сподвижников. На свои деньги он снарядил многих людей в тяжёлое, трудное время и расширил мечеть Пророка ﷺ.",
+  // said to her: ali-and-the-trusts
+  "Здравствуй, мой хороший! Ты знаешь, что такое «амана» — верность доверенному? Иди сюда, у меня есть для тебя история.": "Здравствуй, моя хорошая! Ты знаешь, что такое «амана» — верность доверенному? Иди сюда, у меня есть для тебя история.",
+  "Здравствуй, мой хороший! Сначала послушай историю «Усман и колодец Рума» у деревенского колодца, а потом приходи ко мне.": "Здравствуй, моя хорошая! Сначала послушай историю «Усман и колодец Рума» у деревенского колодца, а потом приходи ко мне.",
+  "Здравствуй, мой хороший! Если бы друг дал тебе свою игрушку и сказал: «Сохрани её, пока я не вернусь»… что бы ты сделал?": "Здравствуй, моя хорошая! Если бы друг дал тебе свою игрушку и сказал: «Сохрани её, пока я не вернусь»… что бы ты сделала?",
+  "Ты бы сохранил её и вернул ему?": "Ты бы сохранила её и вернула ему?",
+  "Нет, мой хороший! Мы возвращаем её хозяину — это и есть «амана». Послушай историю.": "Нет, моя хорошая! Мы возвращаем её хозяину — это и есть «амана». Послушай историю.",
+  "Да, мой хороший! Эти вещи принадлежали жителям Мекки, а доверенное всегда возвращают хозяину. Так учил нас Пророк ﷺ — даже в самые трудные времена.": "Да, моя хорошая! Эти вещи принадлежали жителям Мекки, а доверенное всегда возвращают хозяину. Так учил нас Пророк ﷺ — даже в самые трудные времена.",
+  "Отлично! Будь «амином» — надёжным, как наш Пророк ﷺ.": "Отлично! Будь «амином» — надёжной, как наш Пророк ﷺ.",
+  // said to her: nuh-and-the-ark
+  "Здравствуй, сынок! Посмотри, какая широкая река! Иди сюда, мы расскажем тебе о великом корабле.": "Здравствуй, доченька! Посмотри, какая широкая река! Иди сюда, мы расскажем тебе о великом корабле.",
+  "Здравствуй, сынок! Мы, фермеры, знаем цену воде — она оживляет землю. А ещё вода — часть великой истории из Корана: истории Нуха, мир ему.": "Здравствуй, доченька! Мы, фермеры, знаем цену воде — она оживляет землю. А ещё вода — часть великой истории из Корана: истории Нуха, мир ему.",
+  "С радостью! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. Слушай, сынок.": "С радостью! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. Слушай, доченька.",
+  // said to her: ibrahim-and-the-fire
+  "Здравствуй, малыш! Ты знаешь историю о юноше, который боялся только Аллаха?": "Здравствуй, малышка! Ты знаешь историю о юноше, который боялся только Аллаха?",
+  "Здравствуй, малыш! Сначала послушай историю «Нух и ковчег» на берегу реки, а потом приходи к нам.": "Здравствуй, малышка! Сначала послушай историю «Нух и ковчег» на берегу реки, а потом приходи к нам.",
+  "Здравствуй, малыш! Наша сегодняшняя история о пророке Аллаха Ибрахиме, мир ему, друге Милостивого. Он был умным юношей, думал своей головой и любил Аллаха.": "Здравствуй, малышка! Наша сегодняшняя история о пророке Аллаха Ибрахиме, мир ему, друге Милостивого. Он был умным юношей, думал своей головой и любил Аллаха.",
+  "Верно, сынок. Они вырезали статуи своими руками, а потом им поклонялись!": "Верно, доченька. Они вырезали статуи своими руками, а потом им поклонялись!",
+  // said to her: musa-on-the-river
+  "Здравствуй, мой хороший! Посмотри, как течёт вода в канале… Эта вода приходит из Нила. Иди сюда, я расскажу тебе о младенце, которого нёс Нил.": "Здравствуй, моя хорошая! Посмотри, как течёт вода в канале… Эта вода приходит из Нила. Иди сюда, я расскажу тебе о младенце, которого нёс Нил.",
+  "Здравствуй, мой хороший! Сначала послушай историю «Ибрахим и прохладный огонь» в Восточных полях, а потом приходи ко мне.": "Здравствуй, моя хорошая! Сначала послушай историю «Ибрахим и прохладный огонь» в Восточных полях, а потом приходи ко мне.",
+  "Здравствуй, мой хороший! Очень-очень давно здесь, в Египте, на берегу Нила, родился малыш, который стал великим пророком, — Муса, мир ему.": "Здравствуй, моя хорошая! Очень-очень давно здесь, в Египте, на берегу Нила, родился малыш, который стал великим пророком, — Муса, мир ему.",
+  "Слушай, мой хороший. Это история о маме, которая любила своего сына, и об обещании Аллаха.": "Слушай, моя хорошая. Это история о маме, которая любила своего сына, и об обещании Аллаха.",
+  // said to her: isa-in-the-cradle
+  "Иди сюда, мой хороший, садись передо мной в тени под пальмами. У меня есть для тебя история о благословенной пальме.": "Иди сюда, моя хорошая, садись передо мной в тени под пальмами. У меня есть для тебя история о благословенной пальме.",
+  "Здравствуй, мой хороший! Сначала послушай историю «Младенец Муса на реке» у западного канала, а потом приходи ко мне.": "Здравствуй, моя хорошая! Сначала послушай историю «Младенец Муса на реке» у западного канала, а потом приходи ко мне.",
+  "Здравствуй, мой хороший! Садись здесь, в тени. Видишь пальмы и свежие финики? В Коране есть сура «Марьям», и в ней история о благословенной пальме.": "Здравствуй, моя хорошая! Садись здесь, в тени. Видишь пальмы и свежие финики? В Коране есть сура «Марьям», и в ней история о благословенной пальме.",
+  "Молодец, мой хороший! Марьям, дочь Имрана, — праведная, чистая женщина, которая много поклонялась Аллаху. Аллах избрал её и очистил.": "Молодец, моя хорошая! Марьям, дочь Имрана, — праведная, чистая женщина, которая много поклонялась Аллаху. Аллах избрал её и очистил.",
+  "Да, мой хороший! Марьям поела фиников, попила воды, и глаза её порадовались — то есть она обрадовалась и успокоилась.": "Да, моя хорошая! Марьям поела фиников, попила воды, и глаза её порадовались — то есть она обрадовалась и успокоилась.",
+  // said to her: muhammad-the-trustworthy
+  "Здравствуй, сынок! Как тихо и хорошо у холмов… Иди сюда, мы расскажем тебе о самом любимом для нас человеке.": "Здравствуй, доченька! Как тихо и хорошо у холмов… Иди сюда, мы расскажем тебе о самом любимом для нас человеке.",
+  "Призывай благословение на Пророка ﷺ, всегда говори правду и будь добр к тем, кто рядом.": "Призывай благословение на Пророка ﷺ, всегда говори правду и будь добра к тем, кто рядом.",
+  "Здравствуй, сынок! Сначала послушай историю «Иса и речь в колыбели» в оазисе, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Иса и речь в колыбели» в оазисе, а потом приходи к нам.",
+  "Здравствуй, сынок! Помнишь историю о людях слона? В тот самый год в Мекке родился благословенный ребёнок — Мухаммад ﷺ, последний из пророков и посланников.": "Здравствуй, доченька! Помнишь историю о людях слона? В тот самый год в Мекке родился благословенный ребёнок — Мухаммад ﷺ, последний из пророков и посланников.",
+  "Молодец, мой хороший! Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия.": "Молодец, моя хорошая! Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия.",
+  // said to her: yunus-and-the-whale
+  "Ассаляму алейкум, сынок! Подойди к берегу реки — мы расскажем тебе историю пророка Юнуса, мир ему.": "Ассаляму алейкум, доченька! Подойди к берегу реки — мы расскажем тебе историю пророка Юнуса, мир ему.",
+  "Здравствуй, сынок! Сначала послушай историю «Мухаммад ﷺ: правдивый и надёжный» у подножия холмов, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Мухаммад ﷺ: правдивый и надёжный» у подножия холмов, а потом приходи к нам.",
+  "Ассаляму алейкум, сынок! Я шейх Юнус, учитель деревни. Моё имя всегда напоминает мне великую историю из Корана: историю пророка Аллаха Юнуса, мир ему.": "Ассаляму алейкум, доченька! Я шейх Юнус, учитель деревни. Моё имя всегда напоминает мне великую историю из Корана: историю пророка Аллаха Юнуса, мир ему.",
+  "Ты слышал раньше историю Юнуса, мир ему, которого Коран называет «обладателем кита»?": "Ты слышала раньше историю Юнуса, мир ему, которого Коран называет «обладателем кита»?",
+  "Молодец, сынок! И в его истории есть великая мольба, которую знают мусульмане по всему миру. Давай послушаем историю с самого начала.": "Молодец, доченька! И в его истории есть великая мольба, которую знают мусульмане по всему миру. Давай послушаем историю с самого начала.",
+  "С радостью, сынок! Послушай, как Аллах спас Юнуса, мир ему, когда он искренне воззвал к Нему.": "С радостью, доченька! Послушай, как Аллах спас Юнуса, мир ему, когда он искренне воззвал к Нему.",
+  "Да, сынок! Всевышний Аллах сказал: «Мы ответили ему и спасли его от печали. Так Мы спасаем верующих». И Аллах велел киту вынести его живым и невредимым на берег.": "Да, доченька! Всевышний Аллах сказал: «Мы ответили ему и спасли его от печали. Так Мы спасаем верующих». И Аллах велел киту вынести его живым и невредимым на берег.",
+  "Отлично, сынок! Кто искренне обращается к Аллаху в трудную минуту, тому Аллах дарует облегчение.": "Отлично, доченька! Кто искренне обращается к Аллаху в трудную минуту, тому Аллах дарует облегчение.",
+  // said to her: sulayman-and-the-ant
+  "Здравствуй, мой милый! Смотри под ноги — тут бегут маленькие муравьи! Подойди, я расскажу тебе чудесную историю.": "Здравствуй, моя милая! Смотри под ноги — тут бегут маленькие муравьи! Подойди, я расскажу тебе чудесную историю.",
+  "Здравствуй, мой милый! Сначала послушай историю «Юнус, мир ему, и кит» на берегу реки, а потом приходи к нам.": "Здравствуй, моя милая! Сначала послушай историю «Юнус, мир ему, и кит» на берегу реки, а потом приходи к нам.",
+  "Здравствуй, мой милый! Я тётя Сальма, хозяйка сада. Я осматривала пальмы вместе с бабушкой Аминой, увидела цепочку маленьких муравьёв — и мы вспомнили историю пророка Аллаха Сулеймана, мир ему, и муравья.": "Здравствуй, моя милая! Я тётя Сальма, хозяйка сада. Я осматривала пальмы вместе с бабушкой Аминой, увидела цепочку маленьких муравьёв — и мы вспомнили историю пророка Аллаха Сулеймана, мир ему, и муравья.",
+  "Молодец, мой милый! Аллах научил его языку птиц и даровал ему великое царство, но при этом он всегда оставался скромным и благодарным Аллаху.": "Молодец, моя милая! Аллах научил его языку птиц и даровал ему великое царство, но при этом он всегда оставался скромным и благодарным Аллаху.",
+  "С удовольствием, малыш! Аллах даровал Сулейману, мир ему, великое знание и царство, научил его языку птиц — он понимал даже крошечных созданий!": "С удовольствием, малышка! Аллах даровал Сулейману, мир ему, великое знание и царство, научил его языку птиц — он понимал даже крошечных созданий!",
+  "Молодец, мой милый! Муравей заботился о безопасности всех остальных.": "Молодец, моя милая! Муравей заботился о безопасности всех остальных.",
+  "Отлично, мой милый! Каждое создание Аллаха достойно доброты, а каждая милость — благодарности.": "Отлично, моя милая! Каждое создание Аллаха достойно доброты, а каждая милость — благодарности.",
+  // said to her: salih-and-the-camel
+  "Здравствуй, сынок! Подойди, мы расскажем тебе историю пророка Салиха, мир ему, и верблюдицы.": "Здравствуй, доченька! Подойди, мы расскажем тебе историю пророка Салиха, мир ему, и верблюдицы.",
+  "Здравствуй, сынок! Сначала послушай историю «Сулейман, мир ему, и муравей» в саду оазиса, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Сулейман, мир ему, и муравей» в саду оазиса, а потом приходи к нам.",
+  "Здравствуй, сынок! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян.": "Здравствуй, доченька! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян.",
+  "Ты слышал о народе самудян, которые высекали дома в горах?": "Ты слышала о народе самудян, которые высекали дома в горах?",
+  "Молодец, сынок! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему.": "Молодец, доченька! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему.",
+  "Молодец, сынок! Он велел оставлять ей её день для питья и не обижать её.": "Молодец, доченька! Он велел оставлять ей её день для питья и не обижать её.",
+  "Отлично, сынок! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества.": "Отлично, доченька! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества.",
+  // said to her: ayyub-the-patient
+  "Ассаляму алейкум, сынок! Подойди послушать историю пророка Аюба, мир ему, и его прекрасного терпения.": "Ассаляму алейкум, доченька! Подойди послушать историю пророка Аюба, мир ему, и его прекрасного терпения.",
+  "Здравствуй, сынок! Сначала послушай историю «Салих, мир ему, и верблюдица» в Восточных полях, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Салих, мир ему, и верблюдица» в Восточных полях, а потом приходи к нам.",
+  "Ассаляму алейкум, сынок! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему.": "Ассаляму алейкум, доченька! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему.",
+  "Когда мы болеем или устаём, мой милый, что нам делать?": "Когда мы болеем или устаём, моя милая, что нам делать?",
+  "Молодец, мой милый! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему.": "Молодец, моя милая! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему.",
+  "Грустить естественно, сынок, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему.": "Грустить естественно, доченька, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему.",
+  "Да, сынок! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник.": "Да, доченька! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник.",
+  "Молодец, мой милый! Он обратился к Аллаху с мягкостью и верой в Его милость.": "Молодец, моя милая! Он обратился к Аллаху с мягкостью и верой в Его милость.",
+  "Отлично, сынок! Прекрасное терпение и мольба открывают двери милости и исцеления.": "Отлично, доченька! Прекрасное терпение и мольба открывают двери милости и исцеления.",
+  // said to her: owners-of-the-garden
+  "Здравствуй, мой милый! Подойди под пальмы — послушаем историю о хозяевах сада из суры «Аль-Калям».": "Здравствуй, моя милая! Подойди под пальмы — послушаем историю о хозяевах сада из суры «Аль-Калям».",
+  "Здравствуй, мой милый! Сначала послушай историю «Наставления Лукмана сыну» на востоке деревни, а потом приходи к нам.": "Здравствуй, моя милая! Сначала послушай историю «Наставления Лукмана сыну» на востоке деревни, а потом приходи к нам.",
+  "Здравствуй, мой милый! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада.": "Здравствуй, моя милая! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада.",
+  "Когда в прекрасном саду созреют плоды, сынок, радостно ли делиться ими с бедными?": "Когда в прекрасном саду созреют плоды, доченька, радостно ли делиться ими с бедными?",
+  "Молодец, сынок! А вот хозяева того большого сада рассудили совсем иначе.": "Молодец, доченька! А вот хозяева того большого сада рассудили совсем иначе.",
+  "Послушай, малыш, что случилось с их садом и какой незабываемый урок они получили!": "Послушай, малышка, что случилось с их садом и какой незабываемый урок они получили!",
+  "Молодец, мой милый! Они пожадничали для бедных и забыли о воле Аллаха.": "Молодец, моя милая! Они пожадничали для бедных и забыли о воле Аллаха.",
+  "Отлично, сынок! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь.": "Отлично, доченька! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь.",
+  // said to her: abu-ayyub-the-host
+  "Здравствуй, сынок! Подойди послушать о самом радушном хозяине в Медине — Абу Аюбе аль-Ансари, да будет доволен им Аллах.": "Здравствуй, доченька! Подойди послушать о самом радушном хозяине в Медине — Абу Аюбе аль-Ансари, да будет доволен им Аллах.",
+  "Здравствуй, сынок! Сначала послушай историю «Али ибн Абу Талиб: ночь хиджры и вверенное» к западу от площади, а потом приходи к нам.": "Здравствуй, доченька! Сначала послушай историю «Али ибн Абу Талиб: ночь хиджры и вверенное» к западу от площади, а потом приходи к нам.",
+  "Здравствуй, сынок! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!": "Здравствуй, доченька! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!",
+  "Когда к вам приходит гость, мой милый, как ты его встречаешь?": "Когда к вам приходит гость, моя милая, как ты его встречаешь?",
+  "Молодец, мой милый! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка ﷺ.": "Молодец, моя милая! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка ﷺ.",
+  "Замечательно, сынок! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину.": "Замечательно, доченька! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину.",
+  "Молодец, сынок! Он уважал и почитал Пророка ﷺ всем сердцем.": "Молодец, доченька! Он уважал и почитал Пророка ﷺ всем сердцем.",
+  "Отлично, мой милый! Гостеприимство и щедрость — прекрасные качества верующего.": "Отлично, моя милая! Гостеприимство и щедрость — прекрасные качества верующего.",
+};
+
+export const GIRL = { ar: GIRL_AR, en: GIRL_EN, fr: GIRL_FR, de: GIRL_DE, ru: GIRL_RU };

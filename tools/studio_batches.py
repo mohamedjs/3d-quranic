@@ -4,6 +4,7 @@
     python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
     python3 tools/studio_batches.py --lang=de --studio=tools/voice_studio_de   # one language into its own studio folder
     python3 tools/studio_batches.py --girl     # the girl hero's Arabic lines (tools/voice_lines_girl.json) → tools/voice_studio_girl
+    python3 tools/studio_batches.py --girl --lang=en   # girl hero lines for en/fr/de/ru → tools/voice_studio_girl_<l>
     python3 tools/studio_batches.py --girl --only=ID,ID   # only these lines, one take per speaker (ar__fix__<speaker>__01),
                                                           # added to batches.json next to the takes already there
 
@@ -12,15 +13,16 @@ One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characte
   tools/voice_studio/batches/<id>.txt   the exact text to paste (one line per paragraph)
 The recorded take goes to tools/voice_studio/takes/<id>.wav; tools/studio_split.py cuts it into lines.
 """
-import json, re
+import json, re, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 import sys
 ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
 GIRL = '--girl' in sys.argv
-OUT = ROOT / (ARG('studio') or ('tools/voice_studio_girl' if GIRL else 'tools/voice_studio'))
-LANGS = ['ar'] if GIRL else ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru']
+LANGS = (ARG('lang').split(',') if ARG('lang') else ['ar']) if GIRL else (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru'])
+DEFAULT_OUT = ('tools/voice_studio_girl' if LANGS == ['ar'] else f'tools/voice_studio_girl_{LANGS[0]}') if GIRL else 'tools/voice_studio'
+OUT = ROOT / (ARG('studio') or DEFAULT_OUT)
 ONLY = set(ARG('only').split(',')) if ARG('only') else None   # line ids to record again
 MAX_LINES, MAX_CHARS = 12, 1100
 voices = json.loads((ROOT / 'tools/voices_gemini.json').read_text())
@@ -53,16 +55,22 @@ def spoken(text, lang):
     return re.sub(r'\s+', ' ', text.replace('ﷺ', PBUH[lang])).strip()
 
 
+def girl_keys(L):
+    return [L['text']] if L['speaker'] == 'narrator' else [f"{enc}/{L['speaker']}|{L['text']}" for enc in L.get('encs', [L['enc']])]
+
+
 batches = []
 for lang in LANGS:
-    f = 'voice_lines_girl.json' if GIRL else 'voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json'
+    f = ('voice_lines_girl.json' if lang == 'ar' else f'voice_lines_girl_{lang}.json') if GIRL else ('voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json')
     lines = json.loads((ROOT / 'tools' / f).read_text())
-    if lang != 'ar':
-        lines = [L for L in lines if L['text'] not in manifest]
     if ONLY:
         missing = ONLY - {L['id'] for L in lines}
         if missing: sys.exit(f'no such line: {", ".join(sorted(missing))}')
         lines = [L for L in lines if L['id'] in ONLY]
+    elif GIRL and lang != 'ar':
+        lines = [L for L in lines if not all(k in manifest for k in girl_keys(L))]
+    elif not GIRL and lang != 'ar':
+        lines = [L for L in lines if L['text'] not in manifest]
     groups = {}
     for L in lines:
         # what others say to the girl: many short lines, so one take holds several stories of one speaker
@@ -84,6 +92,12 @@ for lang in LANGS:
 
 (OUT / 'batches').mkdir(parents=True, exist_ok=True)
 (OUT / 'takes').mkdir(exist_ok=True)
+if GIRL and OUT != ROOT / 'tools/voice_studio_girl':
+    src_studio = ROOT / 'tools/voice_studio_girl'
+    for name in ('record.mjs', 'package.json'):
+        dst = OUT / name
+        if not dst.exists() and (src_studio / name).exists():
+            shutil.copy2(src_studio / name, dst)
 if ONLY:   # keep every other take; replace the earlier fix takes
     batches = [b for b in json.loads((OUT / 'batches.json').read_text()) if '__fix__' not in b['id']] + batches
 else:

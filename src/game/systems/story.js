@@ -7,7 +7,7 @@
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
 import { portrait, heroLook } from '../ui/ui.js';
-import { GIRL_AR } from './girlLines.js';
+import { GIRL } from './girlLines.js';
 
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
@@ -25,8 +25,10 @@ const voiceId = (enc, id) => (id === 'main' ? nameVoice(enc.characters?.find(c =
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
   t(o) {
-    const l = this.lang(), text = o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? '';
-    return l === 'ar' && heroLook() === 'girl' ? GIRL_AR[text] ?? text : text;   // her own words, and what is said to her, in the feminine
+    const l = this.lang();
+    const used = o?.[l] != null ? l : (l !== 'ar' && o?.en != null ? 'en' : o?.ar != null ? 'ar' : null);
+    const text = used ? o[used] : '';
+    return typeof text === 'string' && heroLook() === 'girl' ? GIRL[used]?.[text] ?? text : text;   // her own words, and what is said to her, in the feminine
   }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player

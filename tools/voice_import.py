@@ -3,14 +3,15 @@
    python3 tools/voice_import.py <folder-with-wavs> [--no-post] [--lang=en|ru]   (--no-post: OmniVoice clones, no Habibi pitch/tempo filters)
    Each wav is named like tools/voice_lines.json ids with '/' → '__' (e.g. people-of-the-elephant__farmer-1a2b3c4d5e.wav).
    → public/audio/<enc>/<speaker>-<hash>.mp3 (mono, 24 kHz, 48 kbps) + public/audio/manifest.json {text: path}
-   --girl: the girl hero's takes (tools/voice_lines_girl.json) under speaker keys {"<enc>/<speaker>|<text>": path},
-   so the boy's takes of the same words stay as they are."""
+   --girl: the girl hero's takes (tools/voice_lines_girl.json or tools/voice_lines_girl_<lang>.json) under speaker keys
+   {"<enc>/<speaker>|<text>": path}, so the boy's takes of the same words stay as they are."""
 import json, os, sys, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]
-LANG = next((a.split('=')[1] for a in sys.argv if a.startswith('--lang=')), 'ar')   # --lang=en|ru
+LANG = next((a.split('=')[1] for a in sys.argv if a.startswith('--lang=')), 'ar')   # --lang=en|fr|de|ru
 GIRL = '--girl' in sys.argv
-lines = json.load(open(os.path.join(ROOT, 'tools/voice_lines_girl.json' if GIRL else 'tools/voice_lines.json' if LANG == 'ar' else f'tools/voice_lines_{LANG}.json')))
+fname = ('voice_lines_girl.json' if LANG == 'ar' else f'voice_lines_girl_{LANG}.json') if GIRL else ('voice_lines.json' if LANG == 'ar' else f'voice_lines_{LANG}.json')
+lines = json.load(open(os.path.join(ROOT, 'tools', fname)))
 ONLY = next((set(a.split('=', 1)[1].split(',')) for a in sys.argv if a.startswith('--only=')), None)   # --only=ID,ID: just these lines
 if ONLY: lines = [L for L in lines if L['id'] in ONLY]
 voices = json.load(open(os.path.join(ROOT, 'tools/voices.json')))

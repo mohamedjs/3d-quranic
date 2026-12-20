@@ -171,7 +171,7 @@ def write_checked(b, take, res, per_line=False):
         xp = np.pad(load(dst), (int(SR * 0.3), int(SR * 0.3)))
         seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False)
         r['heard'] = ''.join(sg.text for sg in seg).strip()
-        r['score'], r['why'] = check(r['want'], r['heard'])
+        r['score'], r['why'] = check(r['want'], r['heard'], lang=b['lang'])
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
         ok &= not r['why']
     out = {'ok': ok, 'lines': res}

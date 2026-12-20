@@ -13,7 +13,7 @@ import { refs } from './refs.js';
 import { wind } from '../shaders/wind.js';
 import { ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX } from '../camera/CameraRig.js';
 import { createGuide } from './guide.js';
-import { GIRL_AR } from './girlLines.js';
+import { GIRL } from './girlLines.js';
 import { createCoins } from '../world/coins.js';
 import { createAutowalk } from './autowalk.js';
 import { PRESETS, LEVELS } from './quality.js';
@@ -168,8 +168,10 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   player.onManual = () => auto.stop('manual');
   const toggleWalk = () => { if (mode === 'explore') auto.toggle(); };
   const t = o => {
-    const l = save.settings.lang, text = o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? '';
-    return l === 'ar' && save.settings.hero === 'girl' ? GIRL_AR[text] ?? text : text;   // bubbles and the narrator talk to a girl
+    const l = save.settings.lang;
+    const used = o?.[l] != null ? l : (l !== 'ar' && o?.en != null ? 'en' : o?.ar != null ? 'ar' : null);
+    const text = used ? o[used] : '';
+    return typeof text === 'string' && save.settings.hero === 'girl' ? GIRL[used]?.[text] ?? text : text;   // bubbles and the narrator talk to a girl
   };
   let timeScale = 1, timeTarget = 1;
 

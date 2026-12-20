@@ -345,6 +345,9 @@ async function getAccountLabels(page) {
     return await page.evaluate(() =>
       [...document.querySelectorAll('[aria-label*="@"]')]
         .map((el) => (el.getAttribute('aria-label') || '').trim())
+        .concat([...document.querySelectorAll('button, a, span, div')]   // newer layout: the account chip shows the email as text
+          .filter((el) => !el.children.length && /^\S+@\S*$/.test((el.textContent || '').trim()))
+          .map((el) => el.textContent.trim()))
         .filter(Boolean)
     );
   } catch {
@@ -834,7 +837,8 @@ async function main() {
     }
 
     if (attachEmail) {
-      const match = await findAttachedPage(context, attachEmail);
+      let match = null;
+      for (const c of browser.contexts()) { match = await findAttachedPage(c, attachEmail); if (match) break; }   // other Chrome profiles show up as their own contexts
       if (!match) {
         const msg = `No existing https://aistudio.google.com/ tab found for account "${attachEmail}".`;
         console.error(msg);

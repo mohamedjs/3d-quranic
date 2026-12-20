@@ -3,6 +3,7 @@
 // (iOS Safari), and "download every story for offline play" (Settings).
 import { QuranService, verseKeys } from '../game/systems/quran.js';
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
+import { trackAppStore } from '../telemetry.js';
 
 const $ = id => document.getElementById(id);
 // inside the Android app (Capacitor) the files are already on the phone: no service worker, no install popup
@@ -24,6 +25,8 @@ export const pwa = { registration: null, version: null, ready: false, supported 
 // S(): the current language's strings · toast(text, ms) · busy(): true while a story / verse / sheet
 // is on screen (the install popup waits for a calm moment)
 const DISMISS_KEY = 'quran-journey-install-dismissed';
+const APPSTORE_KEY = 'quran-journey-appstore-dismissed';
+export const APPSTORE_URL = 'https://apps.apple.com/app/id6847266682';
 export const canInstall = () => !isNativeApp() && !isStandalone() && (!!deferredInstall || (isIOS() && isSafari()));
 // ask the browser to install (Android / desktop Chrome, Edge…); iOS Safari has no prompt → false
 export async function installApp() {
@@ -65,7 +68,33 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
     if (go) go.onclick = async () => { const ok = await installApp(); closePopup(!ok); refresh(); };
   }
   const recentlyDismissed = () => { try { return Date.now() - +(localStorage.getItem(DISMISS_KEY) || 0) < 7 * 864e5; } catch { return false; } };
+
+  // iPhone / iPad in the browser (or added to the home screen): the game is on the App Store now.
+  // Instead of the Add-to-Home-Screen hint, offer the real app at a calm moment; ✕ hides it for 3 days.
+  if (isIOS() && !isNativeApp()) {
+    const appDismissed = () => { try { return Date.now() - +(localStorage.getItem(APPSTORE_KEY) || 0) < 3 * 864e5; } catch { return false; } };
+    const shut = (remember) => {
+      if (remember) try { localStorage.setItem(APPSTORE_KEY, String(Date.now())); } catch { /* ignore */ }
+      if (!pop) return; const el = pop; pop = null; el.classList.remove('show'); setTimeout(() => el.remove(), 300);
+    };
+    const open = () => {
+      if (pop) return;
+      pop = document.createElement('div'); pop.id = 'install-pop'; pop.className = 'appstore'; pop.setAttribute('role', 'dialog');
+      pop.innerHTML = `<button type="button" class="x" aria-label="${S().close}"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <img class="app" src="icons/icon-192.png" alt="">
+        <div class="tx"><b>${S().appStoreTitle}</b><small>${S().appStoreText}</small></div>
+        <a class="go" href="${APPSTORE_URL}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>${S().appStoreGo}</a>`;
+      document.body.append(pop); requestAnimationFrame(() => pop?.classList.add('show'));
+      trackAppStore('shown');
+      pop.querySelector('.x').onclick = () => { trackAppStore('close'); shut(true); };
+      pop.querySelector('.go').onclick = () => { trackAppStore('tap'); setTimeout(() => shut(true), 300); };
+    };
+    if (!appDismissed()) {
+      const t = setInterval(() => { if (busy()) return; clearInterval(t); open(); }, 2000);
+    }
+  }
   const offerTimer = setInterval(() => {
+    if (isIOS()) return clearInterval(offerTimer);           // iOS gets the App Store card above
     if (!canInstall() || isStandalone()) return;
     if (recentlyDismissed()) return clearInterval(offerTimer);
     if (supported && !pwa.ready) return;                     // wait until it really works offline

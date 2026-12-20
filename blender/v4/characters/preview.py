@@ -6,11 +6,11 @@ import numpy as np
 from mathutils import Vector
 
 import lib as L
-from cast import ORDER
+from cast import CAST, ORDER
 
 
 def _rigs():
-    return {k: bpy.data.objects.get(k + '_rig') for k in ORDER if bpy.data.objects.get(k + '_rig')}
+    return {k: bpy.data.objects.get(k + '_rig') for k in CAST if bpy.data.objects.get(k + '_rig')}
 
 
 def _save_state():
@@ -409,3 +409,105 @@ def render_poses():
     _show_all()
     _cleanup_prev()
     _restore_state(state)
+
+
+def render_front_side(key, out_dir=None):
+    """Render standalone front and side views at the exact turnaround camera -> <key>_front.png, <key>_side.png."""
+    out = out_dir or L.PREV
+    if not out.endswith('/'):
+        out += '/'
+    os.makedirs(out, exist_ok=True)
+    L.set_all_mat_mode('preview')
+    state = _save_state()
+    cam, sun, fill, rim = _render_setup((500, 1125))
+    _solo(key)
+
+    rig = bpy.data.objects[key + '_rig']
+    rig.location = (0.0, 0.0, 0.0)
+    clip = 'sit' if key == 'grandma_zainab' else 'idle'
+    _pose(rig, clip, 6)
+
+    top = _mesh_top_z(key)
+    center_z = top * 0.51
+    ortho_h = top * 1.14
+    paths = []
+    for label, yaw in (('front', 0.0), ('side', 90.0)):
+        _frame_camera(cam, (0.0, 0.0, center_z), ortho_h, elev_deg=4.0, yaw_deg=yaw)
+        sun.rotation_euler = (math.radians(58), 0.0, math.radians(-34 + yaw))
+        fill.rotation_euler = (math.radians(38), 0.0, math.radians(125 + yaw))
+        rim.rotation_euler = (math.radians(68), 0.0, math.radians(155 + yaw))
+        p = out + f'{key}_{label}.png'
+        _render_to(p)
+        paths.append(p)
+
+    _show_all()
+    _cleanup_prev()
+    _restore_state(state)
+    return paths
+
+
+def render_comparison(keys, out_path):
+    """Render side-by-side front comparison of the given built character keys."""
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    L.set_all_mat_mode('preview')
+    state = _save_state()
+    cam, sun, fill, rim = _render_setup((1200, 1000))
+
+    for col in bpy.data.collections:
+        if col.name.startswith('char_'):
+            col.hide_render = (col.name[5:] not in keys)
+
+    spacing = 0.72
+    mid = (len(keys) - 1) * 0.5
+    tops = []
+    for idx, k in enumerate(keys):
+        rig = bpy.data.objects[k + '_rig']
+        rig.location = ((idx - mid) * spacing, 0.0, 0.0)
+        _pose(rig, 'idle', 6)
+        tops.append(_mesh_top_z(k))
+
+    _floor(True)
+    top = max(tops)
+    span_x = max(1.65, len(keys) * spacing + 0.55)
+    _frame_camera(cam, (0.0, 0.0, top * 0.50), span_x, elev_deg=3.5, yaw_deg=0.0)
+    sun.rotation_euler = (math.radians(56), 0.0, math.radians(-30))
+    _render_to(out_path)
+
+    _floor(False)
+    _show_all()
+    _cleanup_prev()
+    _restore_state(state)
+    return out_path
+
+
+def render_clip_strip(key, clip, frames, out_path, yaw=90.0):
+    """Render a multi-frame side-view strip of a clip to inspect skirt/leg clearance."""
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    L.set_all_mat_mode('preview')
+    state = _save_state()
+    cam, sun, fill, rim = _render_setup((440, 720))
+    _solo(key)
+
+    rig = bpy.data.objects[key + '_rig']
+    rig.location = (0.0, 0.0, 0.0)
+    top = _mesh_top_z(key)
+    cz = top * 0.49
+    oh = top * 1.18
+
+    tmp_dir = os.path.dirname(out_path) + '/'
+    paths = []
+    for idx, f in enumerate(frames):
+        _pose(rig, clip, f)
+        _frame_camera(cam, (0.0, 0.0, cz), oh, elev_deg=4.0, yaw_deg=yaw)
+        sun.rotation_euler = (math.radians(56), 0.0, math.radians(-32 + yaw))
+        fill.rotation_euler = (math.radians(38), 0.0, math.radians(125 + yaw))
+        rim.rotation_euler = (math.radians(68), 0.0, math.radians(155 + yaw))
+        p = tmp_dir + f'_tmp_{key}_{clip}_{idx}.png'
+        _render_to(p)
+        paths.append(p)
+
+    _stitch(paths, out_path, cols=len(frames))
+    _show_all()
+    _cleanup_prev()
+    _restore_state(state)
+    return out_path

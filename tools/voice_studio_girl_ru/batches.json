@@ -1,0 +1,1543 @@
+[
+ {
+  "id": "ru__to-girl__zainab__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/people-of-the-elephant/zainab-582cd66297",
+    "text": "Здравствуй, моя милая! Иди сюда, садись перед нами у мастабы. Мы с дедушкой Салимом как раз вспоминали великую историю, которую Аллах рассказал нам в Коране."
+   },
+   {
+    "id": "ru/people-of-the-elephant/zainab-d7fe87f448",
+    "text": "Молодец, моя милая! Аллах защитил Свой Дом."
+   },
+   {
+    "id": "ru/isa-in-the-cradle/zainab-769f1fe19c",
+    "text": "Здравствуй, моя хорошая! Садись здесь, в тени. Видишь пальмы и свежие финики? В Коране есть сура «Марьям», и в ней история о благословенной пальме."
+   },
+   {
+    "id": "ru/isa-in-the-cradle/zainab-25570898f4",
+    "text": "Молодец, моя хорошая! Марьям, дочь Имрана, — праведная, чистая женщина, которая много поклонялась Аллаху. Аллах избрал её и очистил."
+   },
+   {
+    "id": "ru/isa-in-the-cradle/zainab-ac2e9240aa",
+    "text": "Да, моя хорошая! Марьям поела фиников, попила воды, и глаза её порадовались — то есть она обрадовалась и успокоилась."
+   }
+  ],
+  "text": "Здравствуй, моя милая! Иди сюда, садись перед нами у мастабы. Мы с дедушкой Салимом как раз вспоминали великую историю, которую Аллах рассказал нам в Коране.\n\nМолодец, моя милая! Аллах защитил Свой Дом.\n\nЗдравствуй, моя хорошая! Садись здесь, в тени. Видишь пальмы и свежие финики? В Коране есть сура «Марьям», и в ней история о благословенной пальме.\n\nМолодец, моя хорошая! Марьям, дочь Имрана, — праведная, чистая женщина, которая много поклонялась Аллаху. Аллах избрал её и очистил.\n\nДа, моя хорошая! Марьям поела фиников, попила воды, и глаза её порадовались — то есть она обрадовалась и успокоилась."
+ },
+ {
+  "id": "ru__to-girl__farmer__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/people-of-the-elephant/farmer-2dee9a2307",
+    "text": "История о людях слона! Ты слышала её, доченька?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/farmer-95df0012c5",
+    "text": "Видишь, доченька? Аллах защищает Свой Дом, и нет никого сильнее Аллаха, каким бы большим ни было войско и каким бы огромным ни был слон."
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/farmer-febb8281f6",
+    "text": "Здравствуй, доченька! Смотри, солнце клонится к закату — в это время земледельцы возвращаются домой. А знаешь ли ты, что из-за одного постящегося земледельца был ниспослан аят Корана?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/farmer-b724e55fa3",
+    "text": "Слушай, доченька, и спрашивай обо всём, что хочешь."
+   },
+   {
+    "id": "ru/best-dates/farmer-906433cfb6",
+    "text": "Ты знаешь, что такое «кинв», доченька?"
+   },
+   {
+    "id": "ru/best-dates/farmer-ca66c3d563",
+    "text": "Нет, доченька. Аль-Бара сказал: были люди, которые не стремились к добру. Кто-то приносил гроздь с щуплыми и сухими плохими финиками или сломанную гроздь и подвешивал её."
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/farmer-75ec9a1a01",
+    "text": "Нет, доченька! Там был чудесный секрет. Послушай историю."
+   },
+   {
+    "id": "ru/uthman-and-the-well/farmer-66f70f2a72",
+    "text": "Здравствуй, доченька! Мы в деревне благодарим Аллаха за этот колодец: из него мы пьём и поливаем. Представь целый город, где пресная вода есть только в одном колодце!"
+   },
+   {
+    "id": "ru/uthman-and-the-well/farmer-8463898f0c",
+    "text": "Ты слышала о колодце Рума?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/farmer-eba0ac927b",
+    "text": "Слушай, доченька. Это история об очень щедром сподвижнике."
+   },
+   {
+    "id": "ru/uthman-and-the-well/farmer-7b01cf3663",
+    "text": "Да, доченька! Он был одним из самых щедрых сподвижников. На свои деньги он снарядил многих людей в тяжёлое, трудное время и расширил мечеть Пророка мир ему."
+   }
+  ],
+  "text": "История о людях слона! Ты слышала её, доченька?\n\nВидишь, доченька? Аллах защищает Свой Дом, и нет никого сильнее Аллаха, каким бы большим ни было войско и каким бы огромным ни был слон.\n\nЗдравствуй, доченька! Смотри, солнце клонится к закату — в это время земледельцы возвращаются домой. А знаешь ли ты, что из-за одного постящегося земледельца был ниспослан аят Корана?\n\nСлушай, доченька, и спрашивай обо всём, что хочешь.\n\nТы знаешь, что такое «кинв», доченька?\n\nНет, доченька. Аль-Бара сказал: были люди, которые не стремились к добру. Кто-то приносил гроздь с щуплыми и сухими плохими финиками или сломанную гроздь и подвешивал её.\n\nНет, доченька! Там был чудесный секрет. Послушай историю.\n\nЗдравствуй, доченька! Мы в деревне благодарим Аллаха за этот колодец: из него мы пьём и поливаем. Представь целый город, где пресная вода есть только в одном колодце!\n\nТы слышала о колодце Рума?\n\nСлушай, доченька. Это история об очень щедром сподвижнике.\n\nДа, доченька! Он был одним из самых щедрых сподвижников. На свои деньги он снарядил многих людей в тяжёлое, трудное время и расширил мечеть Пророка мир ему."
+ },
+ {
+  "id": "ru__to-girl__farmer__02",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/nuh-and-the-ark/farmer-f518bc24ad",
+    "text": "Здравствуй, доченька! Мы, фермеры, знаем цену воде — она оживляет землю. А ещё вода — часть великой истории из Корана: истории Нуха, мир ему."
+   },
+   {
+    "id": "ru/nuh-and-the-ark/farmer-1224dec4c1",
+    "text": "С радостью! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. Слушай, доченька."
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/farmer-507c6c8037",
+    "text": "Верно, доченька. Они вырезали статуи своими руками, а потом им поклонялись!"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/farmer-6429d964d4",
+    "text": "Здравствуй, доченька! Помнишь историю о людях слона? В тот самый год в Мекке родился благословенный ребёнок — Мухаммад мир ему, последний из пророков и посланников."
+   },
+   {
+    "id": "ru/yunus-and-the-whale/farmer-fb1965c6a6",
+    "text": "Ты слышала раньше историю Юнуса, мир ему, которого Коран называет «обладателем кита»?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/farmer-3a08b11b09",
+    "text": "С радостью, доченька! Послушай, как Аллах спас Юнуса, мир ему, когда он искренне воззвал к Нему."
+   },
+   {
+    "id": "ru/yunus-and-the-whale/farmer-a02a263487",
+    "text": "Да, доченька! Всевышний Аллах сказал: «Мы ответили ему и спасли его от печали. Так Мы спасаем верующих». И Аллах велел киту вынести его живым и невредимым на берег."
+   },
+   {
+    "id": "ru/yunus-and-the-whale/farmer-2c4424c3a1",
+    "text": "Отлично, доченька! Кто искренне обращается к Аллаху в трудную минуту, тому Аллах дарует облегчение."
+   },
+   {
+    "id": "ru/salih-and-the-camel/farmer-21b59e58a0",
+    "text": "Здравствуй, доченька! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян."
+   }
+  ],
+  "text": "Здравствуй, доченька! Мы, фермеры, знаем цену воде — она оживляет землю. А ещё вода — часть великой истории из Корана: истории Нуха, мир ему.\n\nС радостью! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. Слушай, доченька.\n\nВерно, доченька. Они вырезали статуи своими руками, а потом им поклонялись!\n\nЗдравствуй, доченька! Помнишь историю о людях слона? В тот самый год в Мекке родился благословенный ребёнок — Мухаммад мир ему, последний из пророков и посланников.\n\nТы слышала раньше историю Юнуса, мир ему, которого Коран называет «обладателем кита»?\n\nС радостью, доченька! Послушай, как Аллах спас Юнуса, мир ему, когда он искренне воззвал к Нему.\n\nДа, доченька! Всевышний Аллах сказал: «Мы ответили ему и спасли его от печали. Так Мы спасаем верующих». И Аллах велел киту вынести его живым и невредимым на берег.\n\nОтлично, доченька! Кто искренне обращается к Аллаху в трудную минуту, тому Аллах дарует облегчение.\n\nЗдравствуй, доченька! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян."
+ },
+ {
+  "id": "ru__to-girl__farmer__03",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/salih-and-the-camel/farmer-ede4eba33e",
+    "text": "Молодец, доченька! Он велел оставлять ей её день для питья и не обижать её."
+   },
+   {
+    "id": "ru/owners-of-the-garden/farmer-c5c0a033c0",
+    "text": "Когда в прекрасном саду созреют плоды, доченька, радостно ли делиться ими с бедными?"
+   },
+   {
+    "id": "ru/owners-of-the-garden/farmer-0a3abde2e9",
+    "text": "Молодец, доченька! А вот хозяева того большого сада рассудили совсем иначе."
+   },
+   {
+    "id": "ru/owners-of-the-garden/farmer-0f5b488f5b",
+    "text": "Отлично, доченька! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь."
+   }
+  ],
+  "text": "Молодец, доченька! Он велел оставлять ей её день для питья и не обижать её.\n\nКогда в прекрасном саду созреют плоды, доченька, радостно ли делиться ими с бедными?\n\nМолодец, доченька! А вот хозяева того большого сада рассудили совсем иначе.\n\nОтлично, доченька! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь."
+ },
+ {
+  "id": "ru__people-of-the-elephant__player-girl__01",
+  "lang": "ru",
+  "enc": "people-of-the-elephant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/people-of-the-elephant/player-girl-6fd4c8a18a",
+    "text": "Нет, расскажите мне, пожалуйста!"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-17b01033d2",
+    "text": "Я слышала о большом слоне… Но что это за история?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-7a0804b27d",
+    "text": "Дедушка, я слышала имя «Абраха». Кто такой Абраха?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-6d2f247810",
+    "text": "А почему он хотел разрушить Каабу?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-b5bb7cd975",
+    "text": "А что сказал Абд аль-Мутталиб Абрахе?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-5bf2d39d6b",
+    "text": "А что сделал слон, когда его повернули к Мекке?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-a967a2eaa5",
+    "text": "Бабушка, а что за птицы абабиль?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-71386f7e72",
+    "text": "А что значит «словно изъеденная солома»?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-a8baeb966a",
+    "text": "А когда родился Пророк мир ему?"
+   },
+   {
+    "id": "ru/people-of-the-elephant/player-girl-08f94c2a77",
+    "text": "Я всегда буду помнить: Аллах сильнее всего!"
+   }
+  ],
+  "text": "Нет, расскажите мне, пожалуйста!\n\nЯ слышала о большом слоне… Но что это за история?\n\nДедушка, я слышала имя «Абраха». Кто такой Абраха?\n\nА почему он хотел разрушить Каабу?\n\nА что сказал Абд аль-Мутталиб Абрахе?\n\nА что сделал слон, когда его повернули к Мекке?\n\nБабушка, а что за птицы абабиль?\n\nА что значит «словно изъеденная солома»?\n\nА когда родился Пророк мир ему?\n\nЯ всегда буду помнить: Аллах сильнее всего!"
+ },
+ {
+  "id": "ru__quraysh-journeys__player-girl__01",
+  "lang": "ru",
+  "enc": "quraysh-journeys",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/quraysh-journeys/player-girl-9fe8ac77ba",
+    "text": "Да!"
+   },
+   {
+    "id": "ru/quraysh-journeys/player-girl-4e7ad06501",
+    "text": "А куда они ездили?"
+   }
+  ],
+  "text": "Да!\n\nА куда они ездили?"
+ },
+ {
+  "id": "ru__to-girl__amina__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/yusuf-dream/amina-c0b6f96676",
+    "text": "Ассаляму алейкум, моя милая! Садись здесь, в тени пальм."
+   },
+   {
+    "id": "ru/threads-of-dawn/amina-e7c7b7c0af",
+    "text": "Здравствуй, моя милая! Я смотрела из этого окна на небо перед рассветом. А ты знаешь, что в Коране есть аят, где говорится о белой нити и чёрной нити?"
+   },
+   {
+    "id": "ru/threads-of-dawn/amina-e63f950c25",
+    "text": "Молодец, моя милая! Это свет рассвета и темнота ночи."
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/amina-05d0c5bcf7",
+    "text": "Здравствуй, моя милая! Иди сюда, подойди ближе. Посмотри на этот светильник у двери. У нас есть для тебя история о светильнике, который погасили нарочно!"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/amina-a111c43acf",
+    "text": "Нет, моя милая. Жена сказала: «У нас есть только еда для моих детей» — то есть совсем немного, только чтобы накормить их малышей."
+   },
+   {
+    "id": "ru/luqman-wisdom/amina-2edb372ce4",
+    "text": "Аллах даровал Лукману «мудрость». Знаешь ли ты, моя милая, что значит мудрость?"
+   },
+   {
+    "id": "ru/luqman-wisdom/amina-82bd8813e9",
+    "text": "Молодец, моя милая! Мудрость — это верное понимание, добрые слова и хорошие поступки. И Лукман наставлял сына с любовью и мягкостью."
+   },
+   {
+    "id": "ru/umar-and-the-widow/amina-77b6717fae",
+    "text": "Да, моя хорошая. Он был одним из самых близких сподвижников Пророка мир ему и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи."
+   },
+   {
+    "id": "ru/ali-and-the-trusts/amina-ba0e51ca4f",
+    "text": "Здравствуй, моя хорошая! Если бы друг дал тебе свою игрушку и сказал: «Сохрани её, пока я не вернусь»… что бы ты сделала?"
+   }
+  ],
+  "text": "Ассаляму алейкум, моя милая! Садись здесь, в тени пальм.\n\nЗдравствуй, моя милая! Я смотрела из этого окна на небо перед рассветом. А ты знаешь, что в Коране есть аят, где говорится о белой нити и чёрной нити?\n\nМолодец, моя милая! Это свет рассвета и темнота ночи.\n\nЗдравствуй, моя милая! Иди сюда, подойди ближе. Посмотри на этот светильник у двери. У нас есть для тебя история о светильнике, который погасили нарочно!\n\nНет, моя милая. Жена сказала: «У нас есть только еда для моих детей» — то есть совсем немного, только чтобы накормить их малышей.\n\nАллах даровал Лукману «мудрость». Знаешь ли ты, моя милая, что значит мудрость?\n\nМолодец, моя милая! Мудрость — это верное понимание, добрые слова и хорошие поступки. И Лукман наставлял сына с любовью и мягкостью.\n\nДа, моя хорошая. Он был одним из самых близких сподвижников Пророка мир ему и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи.\n\nЗдравствуй, моя хорошая! Если бы друг дал тебе свою игрушку и сказал: «Сохрани её, пока я не вернусь»… что бы ты сделала?"
+ },
+ {
+  "id": "ru__to-girl__amina__02",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ali-and-the-trusts/amina-acfafbd214",
+    "text": "Ты бы сохранила её и вернула ему?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/amina-f0781695b7",
+    "text": "Нет, моя хорошая! Мы возвращаем её хозяину — это и есть «амана». Послушай историю."
+   },
+   {
+    "id": "ru/ali-and-the-trusts/amina-22057e71f0",
+    "text": "Да, моя хорошая! Эти вещи принадлежали жителям Мекки, а доверенное всегда возвращают хозяину. Так учил нас Пророк мир ему — даже в самые трудные времена."
+   },
+   {
+    "id": "ru/ali-and-the-trusts/amina-df2a1f80dc",
+    "text": "Отлично! Будь «амином» — надёжной, как наш Пророк мир ему."
+   },
+   {
+    "id": "ru/musa-on-the-river/amina-580b548273",
+    "text": "Здравствуй, моя хорошая! Очень-очень давно здесь, в Египте, на берегу Нила, родился малыш, который стал великим пророком, — Муса, мир ему."
+   },
+   {
+    "id": "ru/musa-on-the-river/amina-d9995bc8a5",
+    "text": "Слушай, моя хорошая. Это история о маме, которая любила своего сына, и об обещании Аллаха."
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/amina-43d86de0d2",
+    "text": "Молодец, моя хорошая! Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия."
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/amina-52639787d6",
+    "text": "Молодец, моя милая! Аллах научил его языку птиц и даровал ему великое царство, но при этом он всегда оставался скромным и благодарным Аллаху."
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/amina-57c1e7113e",
+    "text": "Отлично, моя милая! Каждое создание Аллаха достойно доброты, а каждая милость — благодарности."
+   },
+   {
+    "id": "ru/ayyub-the-patient/amina-b1c31e50cd",
+    "text": "Когда мы болеем или устаём, моя милая, что нам делать?"
+   },
+   {
+    "id": "ru/ayyub-the-patient/amina-3c02fdd7f1",
+    "text": "Молодец, моя милая! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему."
+   }
+  ],
+  "text": "Ты бы сохранила её и вернула ему?\n\nНет, моя хорошая! Мы возвращаем её хозяину — это и есть «амана». Послушай историю.\n\nДа, моя хорошая! Эти вещи принадлежали жителям Мекки, а доверенное всегда возвращают хозяину. Так учил нас Пророк мир ему — даже в самые трудные времена.\n\nОтлично! Будь «амином» — надёжной, как наш Пророк мир ему.\n\nЗдравствуй, моя хорошая! Очень-очень давно здесь, в Египте, на берегу Нила, родился малыш, который стал великим пророком, — Муса, мир ему.\n\nСлушай, моя хорошая. Это история о маме, которая любила своего сына, и об обещании Аллаха.\n\nМолодец, моя хорошая! Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия.\n\nМолодец, моя милая! Аллах научил его языку птиц и даровал ему великое царство, но при этом он всегда оставался скромным и благодарным Аллаху.\n\nОтлично, моя милая! Каждое создание Аллаха достойно доброты, а каждая милость — благодарности.\n\nКогда мы болеем или устаём, моя милая, что нам делать?\n\nМолодец, моя милая! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему."
+ },
+ {
+  "id": "ru__to-girl__amina__03",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ayyub-the-patient/amina-784b4d9b38",
+    "text": "Молодец, моя милая! Он обратился к Аллаху с мягкостью и верой в Его милость."
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/amina-b44413d696",
+    "text": "Когда к вам приходит гость, моя милая, как ты его встречаешь?"
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/amina-1f4f2e928e",
+    "text": "Молодец, моя милая! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка мир ему."
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/amina-7fd74e0e82",
+    "text": "Отлично, моя милая! Гостеприимство и щедрость — прекрасные качества верующего."
+   }
+  ],
+  "text": "Молодец, моя милая! Он обратился к Аллаху с мягкостью и верой в Его милость.\n\nКогда к вам приходит гость, моя милая, как ты его встречаешь?\n\nМолодец, моя милая! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка мир ему.\n\nОтлично, моя милая! Гостеприимство и щедрость — прекрасные качества верующего."
+ },
+ {
+  "id": "ru__yusuf-dream__player-girl__01",
+  "lang": "ru",
+  "enc": "yusuf-dream",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/yusuf-dream/player-girl-e07d8297e3",
+    "text": "Да, иногда!"
+   },
+   {
+    "id": "ru/yusuf-dream/player-girl-1bfc7c9d82",
+    "text": "Нет, забываю"
+   }
+  ],
+  "text": "Да, иногда!\n\nНет, забываю"
+ },
+ {
+  "id": "ru__threads-of-dawn__player-girl__01",
+  "lang": "ru",
+  "enc": "threads-of-dawn",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/threads-of-dawn/player-girl-155b4e0c8a",
+    "text": "Да, бабушка, расскажи мне!"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-03d32a73d3",
+    "text": "Нити? Как нитки для шитья?"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-1ce85f6e05",
+    "text": "А что сделали люди, когда услышали этот аят?"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-0928ba3421",
+    "text": "Настоящую нитку на ногу? А разве он видел её в темноте?"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-879dd97d7f",
+    "text": "А как они узнали правильный смысл?"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-c9b44aac1a",
+    "text": "Значит, когда мы заканчиваем сухур?"
+   },
+   {
+    "id": "ru/threads-of-dawn/player-girl-8203702c12",
+    "text": "Я посмотрю на горизонт на рассвете, чтобы увидеть белую нить!"
+   }
+  ],
+  "text": "Да, бабушка, расскажи мне!\n\nНити? Как нитки для шитья?\n\nА что сделали люди, когда услышали этот аят?\n\nНастоящую нитку на ногу? А разве он видел её в темноте?\n\nА как они узнали правильный смысл?\n\nЗначит, когда мы заканчиваем сухур?\n\nЯ посмотрю на горизонт на рассвете, чтобы увидеть белую нить!"
+ },
+ {
+  "id": "ru__qays-the-fasting-farmer__player-girl__01",
+  "lang": "ru",
+  "enc": "qays-the-fasting-farmer",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-7df221237e",
+    "text": "Да, дедушка, расскажи мне!"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-f07485efa3",
+    "text": "Постящийся земледелец? Как ты, дедушка?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-05b09b035c",
+    "text": "Какое это было правило, дедушка?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-0816341be8",
+    "text": "А кто этот постящийся земледелец?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-8d70338fea",
+    "text": "А что случилось, когда пришло время разговения?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-94390e5a2b",
+    "text": "Бедный! И он постился до следующего дня?"
+   },
+   {
+    "id": "ru/qays-the-fasting-farmer/player-girl-4fd4ef7bcc",
+    "text": "Хвала Аллаху, что Он милостив к нам!"
+   }
+  ],
+  "text": "Да, дедушка, расскажи мне!\n\nПостящийся земледелец? Как ты, дедушка?\n\nКакое это было правило, дедушка?\n\nА кто этот постящийся земледелец?\n\nА что случилось, когда пришло время разговения?\n\nБедный! И он постился до следующего дня?\n\nХвала Аллаху, что Он милостив к нам!"
+ },
+ {
+  "id": "ru__to-girl__aunt__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/best-dates/aunt-be11330dd1",
+    "text": "Здравствуй, малышка! Посмотри на эти грозди — как хороши спелые финики! Мы с дедушкой Салимом как раз вспоминали историю о финиках, о которой был ниспослан аят Корана."
+   },
+   {
+    "id": "ru/best-dates/aunt-f794ba1360",
+    "text": "Если бы тебе подарили сухие сломанные финики, ты бы обрадовалась?"
+   },
+   {
+    "id": "ru/best-dates/aunt-20f251342a",
+    "text": "Вот почему, малышка, когда даёшь милостыню или делаешь подарок, выбирай самое лучшее: блестящий, сочный финик, а не сухой и сломанный."
+   },
+   {
+    "id": "ru/luqman-wisdom/aunt-f756139bfb",
+    "text": "Здравствуй, моя милая! Мы с бабушкой Аминой говорили о том, как прекрасны добрые манеры. В Коране есть целая сура «Лукман», в которой собраны наставления мудрого и праведного отца своему сыну."
+   },
+   {
+    "id": "ru/luqman-wisdom/aunt-7c1b2a66e1",
+    "text": "Мудрость, малышка, — это понимать истину, поступать правильно и говорить мягко и разумно. Давай послушаем наставления Лукмана сыну!"
+   },
+   {
+    "id": "ru/luqman-wisdom/aunt-46ddfe2c7d",
+    "text": "Молодец, моя милая! Поклонение одному Аллаху — самая главная основа в жизни."
+   },
+   {
+    "id": "ru/luqman-wisdom/aunt-80cf2a72c3",
+    "text": "Отлично, моя милая! Добрый нрав и воспитанность делают нас любимыми перед Аллахом и людьми."
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/aunt-fae89be568",
+    "text": "Здравствуй, моя милая! Я тётя Сальма, хозяйка сада. Я осматривала пальмы вместе с бабушкой Аминой, увидела цепочку маленьких муравьёв — и мы вспомнили историю пророка Аллаха Сулеймана, мир ему, и муравья."
+   }
+  ],
+  "text": "Здравствуй, малышка! Посмотри на эти грозди — как хороши спелые финики! Мы с дедушкой Салимом как раз вспоминали историю о финиках, о которой был ниспослан аят Корана.\n\nЕсли бы тебе подарили сухие сломанные финики, ты бы обрадовалась?\n\nВот почему, малышка, когда даёшь милостыню или делаешь подарок, выбирай самое лучшее: блестящий, сочный финик, а не сухой и сломанный.\n\nЗдравствуй, моя милая! Мы с бабушкой Аминой говорили о том, как прекрасны добрые манеры. В Коране есть целая сура «Лукман», в которой собраны наставления мудрого и праведного отца своему сыну.\n\nМудрость, малышка, — это понимать истину, поступать правильно и говорить мягко и разумно. Давай послушаем наставления Лукмана сыну!\n\nМолодец, моя милая! Поклонение одному Аллаху — самая главная основа в жизни.\n\nОтлично, моя милая! Добрый нрав и воспитанность делают нас любимыми перед Аллахом и людьми.\n\nЗдравствуй, моя милая! Я тётя Сальма, хозяйка сада. Я осматривала пальмы вместе с бабушкой Аминой, увидела цепочку маленьких муравьёв — и мы вспомнили историю пророка Аллаха Сулеймана, мир ему, и муравья."
+ },
+ {
+  "id": "ru__to-girl__aunt__02",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/sulayman-and-the-ant/aunt-ee983403ca",
+    "text": "С удовольствием, малышка! Аллах даровал Сулейману, мир ему, великое знание и царство, научил его языку птиц — он понимал даже крошечных созданий!"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/aunt-95c5377469",
+    "text": "Молодец, моя милая! Муравей заботился о безопасности всех остальных."
+   },
+   {
+    "id": "ru/owners-of-the-garden/aunt-115e013f00",
+    "text": "Здравствуй, моя милая! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада."
+   },
+   {
+    "id": "ru/owners-of-the-garden/aunt-de89fd537d",
+    "text": "Послушай, малышка, что случилось с их садом и какой незабываемый урок они получили!"
+   },
+   {
+    "id": "ru/owners-of-the-garden/aunt-34b60b49db",
+    "text": "Молодец, моя милая! Они пожадничали для бедных и забыли о воле Аллаха."
+   }
+  ],
+  "text": "С удовольствием, малышка! Аллах даровал Сулейману, мир ему, великое знание и царство, научил его языку птиц — он понимал даже крошечных созданий!\n\nМолодец, моя милая! Муравей заботился о безопасности всех остальных.\n\nЗдравствуй, моя милая! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада.\n\nПослушай, малышка, что случилось с их садом и какой незабываемый урок они получили!\n\nМолодец, моя милая! Они пожадничали для бедных и забыли о воле Аллаха."
+ },
+ {
+  "id": "ru__best-dates__player-girl__01",
+  "lang": "ru",
+  "enc": "best-dates",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/best-dates/player-girl-fb9da6c222",
+    "text": "Нет, а что это?"
+   },
+   {
+    "id": "ru/best-dates/player-girl-b0d05dd8d4",
+    "text": "Гроздь фиников!"
+   },
+   {
+    "id": "ru/best-dates/player-girl-d670d8d9e8",
+    "text": "А что они делали со своими финиками?"
+   },
+   {
+    "id": "ru/best-dates/player-girl-ca5fb500c2",
+    "text": "Как прекрасно! А все ли грозди были хорошими?"
+   },
+   {
+    "id": "ru/best-dates/player-girl-1f5dbf7bd2",
+    "text": "И что Аллах ниспослал об этом?"
+   },
+   {
+    "id": "ru/best-dates/player-girl-64971bfc11",
+    "text": "А что ещё сказал аль-Бара?"
+   },
+   {
+    "id": "ru/best-dates/player-girl-1a33e2f1c9",
+    "text": "Я выберу самую красивую гроздь и отдам её тому, кто нуждается!"
+   }
+  ],
+  "text": "Нет, а что это?\n\nГроздь фиников!\n\nА что они делали со своими финиками?\n\nКак прекрасно! А все ли грозди были хорошими?\n\nИ что Аллах ниспослал об этом?\n\nА что ещё сказал аль-Бара?\n\nЯ выберу самую красивую гроздь и отдам её тому, кто нуждается!"
+ },
+ {
+  "id": "ru__to-girl__hamdan__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/houses-by-their-doors/hamdan-8ee67ed857",
+    "text": "Здравствуй, малышка! Посмотри на эту красивую деревянную дверь."
+   },
+   {
+    "id": "ru/houses-by-their-doors/hamdan-c2d16e16b5",
+    "text": "Нет, малышка! Но послушай: когда-то давно люди в определённое время не входили через дверь!"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/hamdan-76667c5ebb",
+    "text": "Здравствуй, малышка! Я очень люблю путешествовать. Но сегодня я расскажу тебе о великом путешествии — хиджре, когда наш Пророк Мухаммад мир ему ушёл из Мекки в Медину."
+   },
+   {
+    "id": "ru/umar-and-the-widow/hamdan-cd889332f7",
+    "text": "Здравствуй, малышка! Иди сюда, между лавками. А ты знаешь, что повелитель правоверных Умар ибн аль-Хаттаб, да будет доволен им Аллах, выходил на рынок и ходил среди людей?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/hamdan-8bf14b4444",
+    "text": "Здравствуй, малышка! Наша сегодняшняя история о пророке Аллаха Ибрахиме, мир ему, друге Милостивого. Он был умным юношей, думал своей головой и любил Аллаха."
+   },
+   {
+    "id": "ru/salih-and-the-camel/hamdan-b03f20b65e",
+    "text": "Ты слышала о народе самудян, которые высекали дома в горах?"
+   },
+   {
+    "id": "ru/salih-and-the-camel/hamdan-2eae14c90d",
+    "text": "Молодец, доченька! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему."
+   },
+   {
+    "id": "ru/salih-and-the-camel/hamdan-9d08481145",
+    "text": "Отлично, доченька! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества."
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/hamdan-024e23f947",
+    "text": "Здравствуй, доченька! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!"
+   }
+  ],
+  "text": "Здравствуй, малышка! Посмотри на эту красивую деревянную дверь.\n\nНет, малышка! Но послушай: когда-то давно люди в определённое время не входили через дверь!\n\nЗдравствуй, малышка! Я очень люблю путешествовать. Но сегодня я расскажу тебе о великом путешествии — хиджре, когда наш Пророк Мухаммад мир ему ушёл из Мекки в Медину.\n\nЗдравствуй, малышка! Иди сюда, между лавками. А ты знаешь, что повелитель правоверных Умар ибн аль-Хаттаб, да будет доволен им Аллах, выходил на рынок и ходил среди людей?\n\nЗдравствуй, малышка! Наша сегодняшняя история о пророке Аллаха Ибрахиме, мир ему, друге Милостивого. Он был умным юношей, думал своей головой и любил Аллаха.\n\nТы слышала о народе самудян, которые высекали дома в горах?\n\nМолодец, доченька! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему.\n\nОтлично, доченька! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества.\n\nЗдравствуй, доченька! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!"
+ },
+ {
+  "id": "ru__to-girl__hamdan__02",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/abu-ayyub-the-host/hamdan-63faa35c14",
+    "text": "Замечательно, доченька! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка мир ему, когда тот прибыл в Медину."
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/hamdan-84f1e27dd7",
+    "text": "Молодец, доченька! Он уважал и почитал Пророка мир ему всем сердцем."
+   }
+  ],
+  "text": "Замечательно, доченька! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка мир ему, когда тот прибыл в Медину.\n\nМолодец, доченька! Он уважал и почитал Пророка мир ему всем сердцем."
+ },
+ {
+  "id": "ru__houses-by-their-doors__player-girl__01",
+  "lang": "ru",
+  "enc": "houses-by-their-doors",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/houses-by-their-doors/player-girl-a662a22089",
+    "text": "Через дверь, конечно!"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-6177e1601d",
+    "text": "Через окно!"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-5071f09489",
+    "text": "Не входили через дверь? А когда это было?"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-6877f99df4",
+    "text": "А что было потом?"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-d013664f46",
+    "text": "И что ниспослал Аллах?"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-99e3b164cb",
+    "text": "Значит, что такое настоящее благочестие?"
+   },
+   {
+    "id": "ru/houses-by-their-doors/player-girl-79234d8b9a",
+    "text": "С сегодняшнего дня я буду входить через дверь и говорить: «Бисмиллях — с именем Аллаха!»"
+   }
+  ],
+  "text": "Через дверь, конечно!\n\nЧерез окно!\n\nНе входили через дверь? А когда это было?\n\nА что было потом?\n\nИ что ниспослал Аллах?\n\nЗначит, что такое настоящее благочестие?\n\nС сегодняшнего дня я буду входить через дверь и говорить: «Бисмиллях — с именем Аллаха!»"
+ },
+ {
+  "id": "ru__to-girl__sheikh__01",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/the-new-qibla/sheikh-317b3fed7d",
+    "text": "Ассаляму алейкум, доченька! Мы на просторном дворе — прекрасном месте для намаза."
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-6ab88e7893",
+    "text": "Ассаляму алейкум, доченька! Эти тихие холмы напоминают мне великую суру «Аль-Кахф» («Пещера»), в которой есть удивительная история о верующих юношах — обитателях пещеры."
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-d2d314ee9b",
+    "text": "Слышала ли ты раньше историю об обитателях пещеры?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-400d7737a4",
+    "text": "Молодец, доченька! Их история — одно из великих знамений Аллаха. Давай узнаем, как всё началось."
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-0eca9441bb",
+    "text": "С радостью, доченька! Послушай, как Аллах защитил этих верующих юношей."
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-8ee8c43f4b",
+    "text": "Молодец, доченька! 309 лет — и всё это время Аллах хранил их."
+   },
+   {
+    "id": "ru/companions-of-the-cave/sheikh-509a7867d5",
+    "text": "Отлично, доченька! Кто держится за истину и обращается к Аллаху, того Аллах ведёт к добру и оберегает."
+   },
+   {
+    "id": "ru/yunus-and-the-whale/sheikh-5e0dc145ff",
+    "text": "Ассаляму алейкум, доченька! Я шейх Юнус, учитель деревни. Моё имя всегда напоминает мне великую историю из Корана: историю пророка Аллаха Юнуса, мир ему."
+   },
+   {
+    "id": "ru/yunus-and-the-whale/sheikh-269c265c79",
+    "text": "Молодец, доченька! И в его истории есть великая мольба, которую знают мусульмане по всему миру. Давай послушаем историю с самого начала."
+   },
+   {
+    "id": "ru/ayyub-the-patient/sheikh-d3685ccc73",
+    "text": "Ассаляму алейкум, доченька! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему."
+   }
+  ],
+  "text": "Ассаляму алейкум, доченька! Мы на просторном дворе — прекрасном месте для намаза.\n\nАссаляму алейкум, доченька! Эти тихие холмы напоминают мне великую суру «Аль-Кахф» («Пещера»), в которой есть удивительная история о верующих юношах — обитателях пещеры.\n\nСлышала ли ты раньше историю об обитателях пещеры?\n\nМолодец, доченька! Их история — одно из великих знамений Аллаха. Давай узнаем, как всё началось.\n\nС радостью, доченька! Послушай, как Аллах защитил этих верующих юношей.\n\nМолодец, доченька! 309 лет — и всё это время Аллах хранил их.\n\nОтлично, доченька! Кто держится за истину и обращается к Аллаху, того Аллах ведёт к добру и оберегает.\n\nАссаляму алейкум, доченька! Я шейх Юнус, учитель деревни. Моё имя всегда напоминает мне великую историю из Корана: историю пророка Аллаха Юнуса, мир ему.\n\nМолодец, доченька! И в его истории есть великая мольба, которую знают мусульмане по всему миру. Давай послушаем историю с самого начала.\n\nАссаляму алейкум, доченька! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему."
+ },
+ {
+  "id": "ru__to-girl__sheikh__02",
+  "lang": "ru",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ayyub-the-patient/sheikh-aa933e9e79",
+    "text": "Грустить естественно, доченька, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему."
+   },
+   {
+    "id": "ru/ayyub-the-patient/sheikh-447472f31f",
+    "text": "Да, доченька! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник."
+   },
+   {
+    "id": "ru/ayyub-the-patient/sheikh-d679cfdf79",
+    "text": "Отлично, доченька! Прекрасное терпение и мольба открывают двери милости и исцеления."
+   }
+  ],
+  "text": "Грустить естественно, доченька, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему.\n\nДа, доченька! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник.\n\nОтлично, доченька! Прекрасное терпение и мольба открывают двери милости и исцеления."
+ },
+ {
+  "id": "ru__the-new-qibla__player-girl__01",
+  "lang": "ru",
+  "enc": "the-new-qibla",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/the-new-qibla/player-girl-86774d8c95",
+    "text": "К Каабе в Мекке!"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-937f23b8e0",
+    "text": "Не знаю…"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-d3449f1b34",
+    "text": "В какую сторону они молились?"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-c6c3e065cb",
+    "text": "А какую киблу любил Пророк мир ему?"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-b10508b363",
+    "text": "А как люди узнали, что кибла изменилась?"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-020240bfe5",
+    "text": "И что они сделали прямо во время намаза?"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-cf4d420ba1",
+    "text": "А что же с намазами тех, кто умер до того, как изменилась кибла?"
+   },
+   {
+    "id": "ru/the-new-qibla/player-girl-3bc6d54046",
+    "text": "Когда я буду совершать намаз, я обращусь к Каабе и буду спешить повиноваться Аллаху!"
+   }
+  ],
+  "text": "К Каабе в Мекке!\n\nНе знаю…\n\nВ какую сторону они молились?\n\nА какую киблу любил Пророк мир ему?\n\nА как люди узнали, что кибла изменилась?\n\nИ что они сделали прямо во время намаза?\n\nА что же с намазами тех, кто умер до того, как изменилась кибла?\n\nКогда я буду совершать намаз, я обращусь к Каабе и буду спешить повиноваться Аллаху!"
+ },
+ {
+  "id": "ru__the-guest-and-the-lamp__player-girl__01",
+  "lang": "ru",
+  "enc": "the-guest-and-the-lamp",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-0b25235b3e",
+    "text": "Нет! Зачем?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-436f8e69a7",
+    "text": "Чтобы лечь спать?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-b597ec5b13",
+    "text": "Только вода?! И что сделал Пророк мир ему?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-c208fe6a0f",
+    "text": "А много ли у них было еды?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-0ec0b9dc93",
+    "text": "О Аллах! И что же они сделали?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-dfb2c9d612",
+    "text": "А зачем погасили светильник?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-42677ecf73",
+    "text": "А они… что же ели они?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-73dd1b49b2",
+    "text": "А что случилось утром?"
+   },
+   {
+    "id": "ru/the-guest-and-the-lamp/player-girl-15f35e1771",
+    "text": "Я буду делиться едой с нашими гостями и друзьями!"
+   }
+  ],
+  "text": "Нет! Зачем?\n\nЧтобы лечь спать?\n\nТолько вода?! И что сделал Пророк мир ему?\n\nА много ли у них было еды?\n\nО Аллах! И что же они сделали?\n\nА зачем погасили светильник?\n\nА они… что же ели они?\n\nА что случилось утром?\n\nЯ буду делиться едой с нашими гостями и друзьями!"
+ },
+ {
+  "id": "ru__companions-of-the-cave__player-girl__01",
+  "lang": "ru",
+  "enc": "companions-of-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/companions-of-the-cave/player-girl-8f8f21f884",
+    "text": "Юноши, которые проспали в пещере много лет!"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-68fa15177b",
+    "text": "Нет, расскажи мне, шейх!"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-1bb13bf719",
+    "text": "Зачем они ушли в пещеру?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-e583c6e913",
+    "text": "А что они сказали, когда вошли в пещеру?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-9a825cef3d",
+    "text": "А как Аллах хранил их внутри пещеры?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-c12628263b",
+    "text": "Сколько лет они спали? И сколько их было?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-d2728b8bf9",
+    "text": "А что случилось, когда они проснулись?"
+   },
+   {
+    "id": "ru/companions-of-the-cave/player-girl-52de915d96",
+    "text": "Господь наш, даруй нам милость от Тебя и устрой наше дело наилучшим образом! Я всегда буду крепко держаться за свою веру."
+   }
+  ],
+  "text": "Юноши, которые проспали в пещере много лет!\n\nНет, расскажи мне, шейх!\n\nЗачем они ушли в пещеру?\n\nА что они сказали, когда вошли в пещеру?\n\nА как Аллах хранил их внутри пещеры?\n\nСколько лет они спали? И сколько их было?\n\nА что случилось, когда они проснулись?\n\nГосподь наш, даруй нам милость от Тебя и устрой наше дело наилучшим образом! Я всегда буду крепко держаться за свою веру."
+ },
+ {
+  "id": "ru__luqman-wisdom__player-girl__01",
+  "lang": "ru",
+  "enc": "luqman-wisdom",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/luqman-wisdom/player-girl-22ac20f3e4",
+    "text": "Говорить и делать правильное мягко и вовремя?"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-ef997d8d61",
+    "text": "Нет, научите меня!"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-57e85f55be",
+    "text": "С чего Лукман начал своё наставление сыну?"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-955b7c5576",
+    "text": "А что он посоветовал ему о намазе и терпении?"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-15f2d6a3ab",
+    "text": "А что он сказал о скромности и отношении к людям?"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-c5424f9258",
+    "text": "А как он посоветовал ему ходить и говорить?"
+   },
+   {
+    "id": "ru/luqman-wisdom/player-girl-406b3db3fe",
+    "text": "Я буду совершать намаз, уважать родителей, ходить скромно и говорить тихим и добрым голосом!"
+   }
+  ],
+  "text": "Говорить и делать правильное мягко и вовремя?\n\nНет, научите меня!\n\nС чего Лукман начал своё наставление сыну?\n\nА что он посоветовал ему о намазе и терпении?\n\nА что он сказал о скромности и отношении к людям?\n\nА как он посоветовал ему ходить и говорить?\n\nЯ буду совершать намаз, уважать родителей, ходить скромно и говорить тихим и добрым голосом!"
+ },
+ {
+  "id": "ru__abu-bakr-the-cave__player-girl__01",
+  "lang": "ru",
+  "enc": "abu-bakr-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-f953276e18",
+    "text": "Абу Бакр ас-Сиддик?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-c4bea0312c",
+    "text": "Нет, а кто?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-d0a1dfa8e7",
+    "text": "А почему его прозвали «ас-Сиддик»?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-9569027598",
+    "text": "А почему Пророк мир ему ушёл из Мекки?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-aba726d220",
+    "text": "А как Абу Бакр готовился к путешествию?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-7994770332",
+    "text": "А где они спрятались?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-7fd44eb627",
+    "text": "А кто-нибудь приходил их искать?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-c3cdce5d2c",
+    "text": "А они добрались до Медины?"
+   },
+   {
+    "id": "ru/abu-bakr-the-cave/player-girl-613a1c519f",
+    "text": "Когда мне будет страшно, я вспомню: Аллах с нами!"
+   }
+  ],
+  "text": "Абу Бакр ас-Сиддик?\n\nНет, а кто?\n\nА почему его прозвали «ас-Сиддик»?\n\nА почему Пророк мир ему ушёл из Мекки?\n\nА как Абу Бакр готовился к путешествию?\n\nА где они спрятались?\n\nА кто-нибудь приходил их искать?\n\nА они добрались до Медины?\n\nКогда мне будет страшно, я вспомню: Аллах с нами!"
+ },
+ {
+  "id": "ru__umar-and-the-widow__player-girl__01",
+  "lang": "ru",
+  "enc": "umar-and-the-widow",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/umar-and-the-widow/player-girl-f4595870cf",
+    "text": "Сподвижник Пророка мир ему?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-0343b51573",
+    "text": "Нет, а кто он?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-25afb2fb94",
+    "text": "А каким он был с людьми?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-549c37b624",
+    "text": "А что случилось на рынке?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-598a43daa7",
+    "text": "А Умар оставил её и пошёл дальше?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-00eae43ede",
+    "text": "А разве никто не сказал ему, что он дал ей слишком много?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-9611709e5b",
+    "text": "А почему Умар так о ней заботился?"
+   },
+   {
+    "id": "ru/umar-and-the-widow/player-girl-cbe09a0124",
+    "text": "Я буду помогать тем, кто нуждается, и буду доброй к сиротам!"
+   }
+  ],
+  "text": "Сподвижник Пророка мир ему?\n\nНет, а кто он?\n\nА каким он был с людьми?\n\nА что случилось на рынке?\n\nА Умар оставил её и пошёл дальше?\n\nА разве никто не сказал ему, что он дал ей слишком много?\n\nА почему Умар так о ней заботился?\n\nЯ буду помогать тем, кто нуждается, и буду доброй к сиротам!"
+ },
+ {
+  "id": "ru__uthman-and-the-well__player-girl__01",
+  "lang": "ru",
+  "enc": "uthman-and-the-well",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/uthman-and-the-well/player-girl-7e1bab2bf3",
+    "text": "Нет, дедушка. А какая у него история?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-c35db6dbb5",
+    "text": "Колодец в Медине?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-c36965d9bc",
+    "text": "А почему этот колодец был таким важным?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-b4c43b94af",
+    "text": "А что сказал Пророк мир ему?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-181bc90af8",
+    "text": "А кто его купил?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-224fb42173",
+    "text": "А Усман был щедрым и в другом?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-20344a076b",
+    "text": "Дедушка, а как растёт награда за милостыню?"
+   },
+   {
+    "id": "ru/uthman-and-the-well/player-girl-de259c63d9",
+    "text": "Я буду поить жаждущих и делиться тем, что у меня есть!"
+   }
+  ],
+  "text": "Нет, дедушка. А какая у него история?\n\nКолодец в Медине?\n\nА почему этот колодец был таким важным?\n\nА что сказал Пророк мир ему?\n\nА кто его купил?\n\nА Усман был щедрым и в другом?\n\nДедушка, а как растёт награда за милостыню?\n\nЯ буду поить жаждущих и делиться тем, что у меня есть!"
+ },
+ {
+  "id": "ru__ali-and-the-trusts__player-girl__01",
+  "lang": "ru",
+  "enc": "ali-and-the-trusts",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-abe6ca0af7",
+    "text": "Да, я сохраню её и верну такой же, как была!"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-fdd1283927",
+    "text": "Оставлю её себе?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-4201424478",
+    "text": "А кто такой Али ибн Абу Талиб?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-c1e5a2bceb",
+    "text": "А как жители Мекки называли Пророка мир ему?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-1d6a9efdee",
+    "text": "А что случилось в ночь хиджры?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-8528264f07",
+    "text": "А Али не боялся?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-cfbdb2d0f8",
+    "text": "А что стало с вещами, которые хранились у Пророка мир ему?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-16a84d0d7d",
+    "text": "Даже тем, кто его обижал? Он вернул им их вещи?"
+   },
+   {
+    "id": "ru/ali-and-the-trusts/player-girl-5cab41a640",
+    "text": "Я всегда буду беречь доверенное и возвращать его!"
+   }
+  ],
+  "text": "Да, я сохраню её и верну такой же, как была!\n\nОставлю её себе?\n\nА кто такой Али ибн Абу Талиб?\n\nА как жители Мекки называли Пророка мир ему?\n\nА что случилось в ночь хиджры?\n\nА Али не боялся?\n\nА что стало с вещами, которые хранились у Пророка мир ему?\n\nДаже тем, кто его обижал? Он вернул им их вещи?\n\nЯ всегда буду беречь доверенное и возвращать его!"
+ },
+ {
+  "id": "ru__nuh-and-the-ark__player-girl__01",
+  "lang": "ru",
+  "enc": "nuh-and-the-ark",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-42cd387f5e",
+    "text": "Пророк, который построил корабль?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-931b302621",
+    "text": "Нет, расскажите мне!"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-d1cc3483fe",
+    "text": "А зачем Аллах послал его?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-18ec942690",
+    "text": "Столько лет?! И они уверовали?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-d36de3a536",
+    "text": "А что Аллах велел ему сделать?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-356e241530",
+    "text": "А кто поплыл с ним на корабле?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-e6b2aac080",
+    "text": "А что было дальше?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-69a2ad1616",
+    "text": "А где остановился корабль?"
+   },
+   {
+    "id": "ru/nuh-and-the-ark/player-girl-940bc03fff",
+    "text": "Я буду говорить «Бисмиллях» и терпеливо делать добро, как Нух, мир ему!"
+   }
+  ],
+  "text": "Пророк, который построил корабль?\n\nНет, расскажите мне!\n\nА зачем Аллах послал его?\n\nСтолько лет?! И они уверовали?\n\nА что Аллах велел ему сделать?\n\nА кто поплыл с ним на корабле?\n\nА что было дальше?\n\nА где остановился корабль?\n\nЯ буду говорить «Бисмиллях» и терпеливо делать добро, как Нух, мир ему!"
+ },
+ {
+  "id": "ru__ibrahim-and-the-fire__player-girl__01",
+  "lang": "ru",
+  "enc": "ibrahim-and-the-fire",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-92a3ae0db0",
+    "text": "Идолам?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-7719f45adf",
+    "text": "Нет, чему?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-ca013fe007",
+    "text": "А что сказал им Ибрахим?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-16a9c6b164",
+    "text": "А они послушали его?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-06bacc3985",
+    "text": "А почему он оставил большого идола?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-4cb40cf7e1",
+    "text": "А после этого они уверовали?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-98e9dec06c",
+    "text": "А что сделал огонь?"
+   },
+   {
+    "id": "ru/ibrahim-and-the-fire/player-girl-5281c7437a",
+    "text": "Нам достаточно Аллаха, и Он — лучший Покровитель!"
+   }
+  ],
+  "text": "Идолам?\n\nНет, чему?\n\nА что сказал им Ибрахим?\n\nА они послушали его?\n\nА почему он оставил большого идола?\n\nА после этого они уверовали?\n\nА что сделал огонь?\n\nНам достаточно Аллаха, и Он — лучший Покровитель!"
+ },
+ {
+  "id": "ru__musa-on-the-river__player-girl__01",
+  "lang": "ru",
+  "enc": "musa-on-the-river",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/musa-on-the-river/player-girl-4cc26c7397",
+    "text": "Нет, бабушка, расскажи мне!"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-1186bfa9aa",
+    "text": "Я слышала про сундучок на реке…"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-afef2e4133",
+    "text": "А почему мама Мусы боялась?"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-95b13f9f5e",
+    "text": "А что сделала мама Мусы?"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-eda5b32ff4",
+    "text": "И она правда опустила его в реку?"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-b2b210b76d",
+    "text": "А куда его принесла вода?"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-4e7b0207a4",
+    "text": "А кто кормил его во дворце?"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-6cca93deeb",
+    "text": "И он вернулся к маме?!"
+   },
+   {
+    "id": "ru/musa-on-the-river/player-girl-07770d75de",
+    "text": "Я буду уповать на Аллаха, любить маму и слушаться её!"
+   }
+  ],
+  "text": "Нет, бабушка, расскажи мне!\n\nЯ слышала про сундучок на реке…\n\nА почему мама Мусы боялась?\n\nА что сделала мама Мусы?\n\nИ она правда опустила его в реку?\n\nА куда его принесла вода?\n\nА кто кормил его во дворце?\n\nИ он вернулся к маме?!\n\nЯ буду уповать на Аллаха, любить маму и слушаться её!"
+ },
+ {
+  "id": "ru__isa-in-the-cradle__player-girl__01",
+  "lang": "ru",
+  "enc": "isa-in-the-cradle",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-0c52e65ce3",
+    "text": "Мама Исы, мир ему?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-eb04d83c1d",
+    "text": "Нет, а кто она?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-5d8c99f919",
+    "text": "А что случилось с Марьям?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-d85abebdde",
+    "text": "Сына? Но ведь у неё не было мужа?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-d65506b2af",
+    "text": "А где родился Иса, мир ему?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-da1a16812c",
+    "text": "Финики? Как финики в оазисе?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-a7dcff1271",
+    "text": "А что сказали люди, когда увидели её с малышом?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-efad3b9b54",
+    "text": "На малыша?! Разве младенец умеет говорить?"
+   },
+   {
+    "id": "ru/isa-in-the-cradle/player-girl-4585431512",
+    "text": "Я буду доброй к маме и буду любить всех пророков Аллаха!"
+   }
+  ],
+  "text": "Мама Исы, мир ему?\n\nНет, а кто она?\n\nА что случилось с Марьям?\n\nСына? Но ведь у неё не было мужа?\n\nА где родился Иса, мир ему?\n\nФиники? Как финики в оазисе?\n\nА что сказали люди, когда увидели её с малышом?\n\nНа малыша?! Разве младенец умеет говорить?\n\nЯ буду доброй к маме и буду любить всех пророков Аллаха!"
+ },
+ {
+  "id": "ru__muhammad-the-trustworthy__player-girl__01",
+  "lang": "ru",
+  "enc": "muhammad-the-trustworthy",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-9da7515a96",
+    "text": "Правдивый и надёжный!"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-4f5a26b4c5",
+    "text": "Нет, как?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-2c90bfb662",
+    "text": "А они правда ему верили?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-dca1532bd5",
+    "text": "А как к нему пришло откровение?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-ce0539fca6",
+    "text": "А он умел читать?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-fe120010ac",
+    "text": "А что сказала ему Хадиджа?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-1892ac8d66",
+    "text": "А как он обращался с детьми?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-470eb90eab",
+    "text": "А зачем Аллах его послал?"
+   },
+   {
+    "id": "ru/muhammad-the-trustworthy/player-girl-4b1fd031bd",
+    "text": "О Аллах, благослови и приветствуй нашего Пророка Мухаммада! Я буду правдивой и надёжной."
+   }
+  ],
+  "text": "Правдивый и надёжный!\n\nНет, как?\n\nА они правда ему верили?\n\nА как к нему пришло откровение?\n\nА он умел читать?\n\nА что сказала ему Хадиджа?\n\nА как он обращался с детьми?\n\nА зачем Аллах его послал?\n\nО Аллах, благослови и приветствуй нашего Пророка Мухаммада! Я буду правдивой и надёжной."
+ },
+ {
+  "id": "ru__yunus-and-the-whale__player-girl__01",
+  "lang": "ru",
+  "enc": "yunus-and-the-whale",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-9745f4475f",
+    "text": "Да, пророк, которого проглотил большой кит!"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-1b34e82cf2",
+    "text": "Почему Юнус, мир ему, ушёл от своего народа?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-702c00cb7d",
+    "text": "А что случилось на корабле?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-f3ec506c46",
+    "text": "Во чреве кита?! И что сделал Юнус, мир ему?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-a4c9e7643e",
+    "text": "И Аллах ответил на его мольбу?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-39a6a2032f",
+    "text": "А что случилось с народом Юнуса потом?"
+   },
+   {
+    "id": "ru/yunus-and-the-whale/player-girl-79a4ec9731",
+    "text": "Я выучу эту мольбу и буду повторять её в каждой трудности: нет божества, кроме Тебя, Пречист Ты, воистину я был несправедливым!"
+   }
+  ],
+  "text": "Да, пророк, которого проглотил большой кит!\n\nПочему Юнус, мир ему, ушёл от своего народа?\n\nА что случилось на корабле?\n\nВо чреве кита?! И что сделал Юнус, мир ему?\n\nИ Аллах ответил на его мольбу?\n\nА что случилось с народом Юнуса потом?\n\nЯ выучу эту мольбу и буду повторять её в каждой трудности: нет божества, кроме Тебя, Пречист Ты, воистину я был несправедливым!"
+ },
+ {
+  "id": "ru__sulayman-and-the-ant__player-girl__01",
+  "lang": "ru",
+  "enc": "sulayman-and-the-ant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-376d8ea576",
+    "text": "Он понимал язык птиц и животных!"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-07bbaed650",
+    "text": "А что случилось в истории про муравья?"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-f6b5acdcb7",
+    "text": "И что сделал муравей?"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-8807561941",
+    "text": "И Сулейман, мир ему, услышал его?"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-5d2a22a6a0",
+    "text": "А что сказал Сулейман, мир ему, после того как улыбнулся?"
+   },
+   {
+    "id": "ru/sulayman-and-the-ant/player-girl-d9dd61a1a3",
+    "text": "Хвала Аллаху за Его милости! Я буду беречь каждое маленькое создание и никогда не обижу его!"
+   }
+  ],
+  "text": "Он понимал язык птиц и животных!\n\nА что случилось в истории про муравья?\n\nИ что сделал муравей?\n\nИ Сулейман, мир ему, услышал его?\n\nА что сказал Сулейман, мир ему, после того как улыбнулся?\n\nХвала Аллаху за Его милости! Я буду беречь каждое маленькое создание и никогда не обижу его!"
+ },
+ {
+  "id": "ru__salih-and-the-camel__player-girl__01",
+  "lang": "ru",
+  "enc": "salih-and-the-camel",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/salih-and-the-camel/player-girl-5fbc7402f9",
+    "text": "Да, Аллах послал к ним Своего пророка Салиха, мир ему!"
+   },
+   {
+    "id": "ru/salih-and-the-camel/player-girl-28249c6c41",
+    "text": "Нет, расскажите мне о них!"
+   },
+   {
+    "id": "ru/salih-and-the-camel/player-girl-ba09b3273f",
+    "text": "К чему призывал Салих, мир ему, свой народ?"
+   },
+   {
+    "id": "ru/salih-and-the-camel/player-girl-c078447e89",
+    "text": "В чём было испытание с этой верблюдицей?"
+   },
+   {
+    "id": "ru/salih-and-the-camel/player-girl-d10f44a7d0",
+    "text": "Сохранили ли самудяне это обещание?"
+   },
+   {
+    "id": "ru/salih-and-the-camel/player-girl-48fb2defc9",
+    "text": "Я буду слушаться Аллаха, сдерживать обещания и беречь каждое животное!"
+   }
+  ],
+  "text": "Да, Аллах послал к ним Своего пророка Салиха, мир ему!\n\nНет, расскажите мне о них!\n\nК чему призывал Салих, мир ему, свой народ?\n\nВ чём было испытание с этой верблюдицей?\n\nСохранили ли самудяне это обещание?\n\nЯ буду слушаться Аллаха, сдерживать обещания и беречь каждое животное!"
+ },
+ {
+  "id": "ru__ayyub-the-patient__player-girl__01",
+  "lang": "ru",
+  "enc": "ayyub-the-patient",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/ayyub-the-patient/player-girl-2713263dd6",
+    "text": "Терпеть и просить Аллаха об исцелении!"
+   },
+   {
+    "id": "ru/ayyub-the-patient/player-girl-5c4103ea1d",
+    "text": "Грустить и не знать, что делать"
+   },
+   {
+    "id": "ru/ayyub-the-patient/player-girl-7cd8c1d9b8",
+    "text": "Какое испытание прошёл Аюб, мир ему?"
+   },
+   {
+    "id": "ru/ayyub-the-patient/player-girl-94faa9720b",
+    "text": "И Аллах ответил на мольбу Аюба, мир ему?"
+   },
+   {
+    "id": "ru/ayyub-the-patient/player-girl-38a619dc4e",
+    "text": "А что Аллах даровал Аюбу, мир ему, после исцеления?"
+   },
+   {
+    "id": "ru/ayyub-the-patient/player-girl-19bef3e063",
+    "text": "Если я заболею или устану, я буду терпеть и молиться: о Господь, Ты — Милосерднейший!"
+   }
+  ],
+  "text": "Терпеть и просить Аллаха об исцелении!\n\nГрустить и не знать, что делать\n\nКакое испытание прошёл Аюб, мир ему?\n\nИ Аллах ответил на мольбу Аюба, мир ему?\n\nА что Аллах даровал Аюбу, мир ему, после исцеления?\n\nЕсли я заболею или устану, я буду терпеть и молиться: о Господь, Ты — Милосерднейший!"
+ },
+ {
+  "id": "ru__owners-of-the-garden__player-girl__01",
+  "lang": "ru",
+  "enc": "owners-of-the-garden",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/owners-of-the-garden/player-girl-db8c3b6e4c",
+    "text": "Да, щедрость приносит благословение!"
+   },
+   {
+    "id": "ru/owners-of-the-garden/player-girl-13d55ef2fb",
+    "text": "Да! А что за история о хозяевах сада?"
+   },
+   {
+    "id": "ru/owners-of-the-garden/player-girl-dfd2b017cf",
+    "text": "Что поклялись сделать хозяева сада?"
+   },
+   {
+    "id": "ru/owners-of-the-garden/player-girl-4e31677802",
+    "text": "И что они увидели, когда пришли в сад?"
+   },
+   {
+    "id": "ru/owners-of-the-garden/player-girl-6ed6c83103",
+    "text": "А что они сделали, когда поняли свою ошибку?"
+   },
+   {
+    "id": "ru/owners-of-the-garden/player-girl-9e78ef7ca6",
+    "text": "Я всегда буду говорить «ин ша Аллах», делиться с другими и обращаться к Аллаху, если ошибусь!"
+   }
+  ],
+  "text": "Да, щедрость приносит благословение!\n\nДа! А что за история о хозяевах сада?\n\nЧто поклялись сделать хозяева сада?\n\nИ что они увидели, когда пришли в сад?\n\nА что они сделали, когда поняли свою ошибку?\n\nЯ всегда буду говорить «ин ша Аллах», делиться с другими и обращаться к Аллаху, если ошибусь!"
+ },
+ {
+  "id": "ru__abu-ayyub-the-host__player-girl__01",
+  "lang": "ru",
+  "enc": "abu-ayyub-the-host",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural Russian, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "ru/abu-ayyub-the-host/player-girl-c7fa3e4a2d",
+    "text": "Встречу с улыбкой и усажу на лучшее место!"
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/player-girl-722f8649fc",
+    "text": "Угощу его едой и водой!"
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/player-girl-a9147b10c4",
+    "text": "Как жители Медины встретили Пророка мир ему?"
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/player-girl-1cb5f13fe4",
+    "text": "Какую вежливость проявил Абу Аюб к Пророку мир ему у себя дома?"
+   },
+   {
+    "id": "ru/abu-ayyub-the-host/player-girl-0e108b0eec",
+    "text": "Я буду встречать каждого гостя с улыбкой и уважением и делиться тем, что у меня есть!"
+   }
+  ],
+  "text": "Встречу с улыбкой и усажу на лучшее место!\n\nУгощу его едой и водой!\n\nКак жители Медины встретили Пророка мир ему?\n\nКакую вежливость проявил Абу Аюб к Пророку мир ему у себя дома?\n\nЯ буду встречать каждого гостя с улыбкой и уважением и делиться тем, что у меня есть!"
+ }
+]

@@ -31,7 +31,7 @@ WHISPER = {'ar': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'ru': 'mobiusla
 
 
 def norm(t):
-    t = t.lower()
+    t = t.lower().replace('300', 'ثلاث مئة')          # Whisper writes the number in digits
     t = re.sub('[ً-ْٰـ]', '', t)                       # tashkeel, dagger alif, tatweel
     t = re.sub('[إأآٱا]', 'ا', t).replace('ى', 'ي').replace('ة', 'ه').replace('ё', 'е')
     return re.sub(r'[^a-z0-9äöüßàâçéèêëîïôûùÿœæа-яء-ي]', '', t)
@@ -171,7 +171,7 @@ def write_checked(b, take, res, per_line=False):
         xp = np.pad(load(dst), (int(SR * 0.3), int(SR * 0.3)))
         seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False)
         r['heard'] = ''.join(sg.text for sg in seg).strip()
-        r['score'], r['why'] = check(r['want'], r['heard'])
+        r['score'], r['why'] = check(r['want'], r['heard'], lang=b['lang'])
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
         ok &= not r['why']
     out = {'ok': ok, 'lines': res}

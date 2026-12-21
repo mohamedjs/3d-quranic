@@ -15,13 +15,26 @@
   Cache-Control: no-cache
   Content-Type: application/manifest+json
 
-# Models, audio, pictures: cache a day, then revalidate
+# Models, audio, pictures: cache a day, then show the copy while checking for a new one
 /models/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /audio/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /illustrations/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Textures, fonts, the Draco decoder, icons: they hardly ever change. /data/* is left to the
+# default (always revalidated): the stories must match the code that reads them.
+/textures/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/draco/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/fonts/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/ui/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/icons/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
 
 /*
   X-Content-Type-Options: nosniff

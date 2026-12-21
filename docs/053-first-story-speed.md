@@ -1,5 +1,5 @@
 # 053 — Faster first load and first story (web, Android, iOS)
-Status: Ready     Builds on: docs/019, docs/041
+Status: Implemented     Builds on: docs/019, docs/041
 
 ## 1. Goal
 Phones on a weak connection wait too long for the title and may get silent gaps in the first story. Measured on the
@@ -26,6 +26,7 @@ Today `loadGlbRig(url)` sends HEAD + GET and parses/merges again for EVERY NPC (
   or material: a shared one must not be broken for the other clones. Each NPC must still animate and talk independently.
 
 ### B. Plants download after the title — `src/game/world/World.jsx`
+**Already true on main (`revealed` gate): no change was needed.** Original note:
 `<LateVegetation/>` (and so `loadAllEnvModels()`) must not start until the store's `revealed` is true, except in the
 `eagerVeg` quality-reload path, which stays exactly as it is. Player model, title and shader compile then have the
 connection to themselves. Plants still compile hidden and then appear.

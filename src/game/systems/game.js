@@ -17,6 +17,7 @@ import { createCoins } from '../world/coins.js';
 import { createAutowalk } from './autowalk.js';
 import { PRESETS, LEVELS } from './quality.js';
 import { trackStory, trackStart } from '../../telemetry.js';
+import { wantOffline } from '../../pwa/pwa.js';
 import { initPWA } from '../../pwa/pwa.js';
 import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 
@@ -180,7 +181,16 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   // story of the category they are in (the last one picked / finished; the first category by
   // default) — an open one first, else the first in order still waiting for its coins. A
   // finished category hands over to the next one that has something to do.
-  let target = null;
+  let target = null, prepared = '';
+  // the story ahead changed (or its language): get its voices now, while the child walks to it
+  function prepareStory() {
+    if (mode !== 'explore') return;
+    const key = `${target.enc.id}|${save.settings.lang}|${save.settings.voice}`;
+    if (key === prepared) return;
+    prepared = key;
+    refs.dialogue?.prepare(target.enc);
+    wantOffline({ lang: save.settings.lang, story: target.enc.id });
+  }
   const curCategory = () => (prog.category(save.category) ? save.category : prog.categories[0]?.id);
   function nextStory() {
     const chosen = save.chosen && npcById(save.chosen);
@@ -197,6 +207,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   function updateObjective({ sync = false } = {}) {
     target = nextStory();
     if (!target) { ui.objective([S().explore, S().exploreSub]); return; }
+    prepareStory();
     coins.want([target.enc.id], true);
     if (sync) coins.ensure(target.enc.id);
     if (target.state === 'gated') {

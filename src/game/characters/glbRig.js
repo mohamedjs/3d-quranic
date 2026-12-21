@@ -15,16 +15,52 @@ import {
 } from '../shaders/characterMaterial.js';
 import { useGame } from '../systems/store.js';
 import { PRESETS } from '../systems/quality.js';
-import { gltfLoader } from '../world/loaders.js';
+import { gltfLoader, fetchRetry } from '../world/loaders.js';
+import { clone as cloneSkinned } from 'three/addons/utils/SkeletonUtils.js';
 
 // Resolves to a rig, or null when the file is absent (so the caller falls back quietly).
 export async function loadGlbRig(url, targetHeight) {
-  try {
-    const head = await fetch(url, { method: 'HEAD' });
-    if (!head.ok || /text\/html/i.test(head.headers.get('content-type') || '')) return null;
-  } catch { return null; }
-  const gltf = await gltfLoader().loadAsync(url);   // a present-but-broken file should fail loudly
-  return new GlbRig(gltf, targetHeight);
+  const shading = PRESETS[useGame.getState().quality]?.shading ?? 'toon';
+  const tpl = await loadTemplate(url, shading);
+  return tpl && new GlbRig(instantiate(tpl), targetHeight);
+}
+
+// One download, one parse and one mesh merge per character file, however many people in the village
+// wear it (grandma.glb: 6 of the cast near the first story). Every rig is a clone with its own bones
+// and mixer; geometry and materials are shared, so nothing here may dispose or edit them.
+const templates = new Map();
+function loadTemplate(url, shading) {
+  const key = `${url}|${shading}`;
+  if (!templates.has(key)) {
+    const p = (async () => {
+      let res;
+      try { res = await fetchRetry(url); } catch { return null; }
+      if (!res.ok || /text\/html/i.test(res.headers.get('content-type') || '')) return null;
+      const gltf = await gltfLoader().parseAsync(await res.arrayBuffer(), '');   // a present-but-broken file should fail loudly
+      ensureCharacterTextures(shading);
+      assembleCharacterMeshes(gltf.scene, shading);
+      return { scene: gltf.scene, animations: gltf.animations };
+    })();
+    templates.set(key, p);
+    const forget = () => { if (templates.get(key) === p) templates.delete(key); };
+    p.then(t => { if (!t) forget(); }, forget);        // absent or failed: the next caller tries again
+  }
+  return templates.get(key);
+}
+
+function instantiate({ scene, animations }) {
+  const model = cloneSkinned(scene);
+  // the clone gives each mesh its own skeleton: meshes that shared one share it again
+  // (one bone texture and one bone update per character, as in the file)
+  const src = [], dst = [], shared = new Map();
+  scene.traverse(o => { if (o.isSkinnedMesh) src.push(o); });
+  model.traverse(o => { if (o.isSkinnedMesh) dst.push(o); });
+  dst.forEach((m, i) => {
+    const s = src[i].skeleton;
+    if (shared.has(s)) m.skeleton = shared.get(s); else shared.set(s, m.skeleton);
+    registerCharacterMesh(m);
+  });
+  return { scene: model, animations };
 }
 
 // clip names the character files use: player idle/walk/run/talk · farmer idle/walk/talk ·
@@ -199,7 +235,6 @@ function assembleCharacterMeshes(model, shading) {
     skinned.scale.copy(first.scale);
     first.parent.add(skinned);
     skinned.bind(first.skeleton, first.bindMatrix);
-    registerCharacterMesh(skinned);
 
     for (const { mesh } of items) { mesh.parent?.remove(mesh); mesh.geometry?.dispose(); }
   }
@@ -208,9 +243,6 @@ function assembleCharacterMeshes(model, shading) {
 class GlbRig {
   constructor(gltf, targetHeight) {
     const model = gltf.scene;
-    const shading = PRESETS[useGame.getState().quality]?.shading ?? 'toon';
-    ensureCharacterTextures(shading);
-    assembleCharacterMeshes(model, shading);
     this.hulls = [];
 
     const box = new THREE.Box3().setFromObject(model), h = box.max.y - box.min.y || 1;

@@ -641,7 +641,7 @@ export class UI {
       if (!navigator.onLine) { status.textContent = S.dlNeedNet; return; }
       dl.disabled = true; bar.hidden = false; status.textContent = S.dlBusy;
       try {
-        const r = await downloadAllStories({ data: this.data, reciter: st.reciter, onProgress: (d, t) => {
+        const r = await downloadAllStories({ data: this.data, reciter: st.reciter, lang: st.lang, onProgress: (d, t) => {
           bar.firstElementChild.style.width = `${Math.round((d / Math.max(1, t)) * 100)}%`; status.textContent = `${S.dlBusy} ${d} / ${t}`;
         } });
         status.textContent = r.failed ? S.dlSome : S.dlDone;

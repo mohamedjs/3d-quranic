@@ -4,10 +4,10 @@
  *   self.__VERSION  = '<hash of that list>'
  *
  * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
- *   illustrations and the recorded voice lines of the first stories; the other stories' voice lines
- *   (`late`) follow in the background once the game is ready (backfill). Files already cached with the same revision are
- *   kept across versions (an update only downloads what changed). Core files must all arrive;
- *   an audio/illustration that fails is fetched again at runtime.
+ *   Voice lines and illustrations are listed but not installed: they are kept the first time they are
+ *   used, and the page asks for the ones it needs next (backfill: the story ahead in a browser tab,
+ *   every story in the child's language in the installed game). Files already cached with the same
+ *   revision are kept across versions (an update only downloads what changed).
  * · runtime: Quran API JSON (our /api/quran proxy or api.quran.com) → stale-while-revalidate; recitation mp3s → cache-first with
  *   Range support (a story played once works offline); Google Fonts → cached.
  * · updates: a new version installs in the background and WAITS; the page shows «تحديث جديد
@@ -38,8 +38,8 @@ const AUDIO_HOSTS = /(^|\.)(verses\.quran\.com|audio\.qurancdn\.com|everyayah\.c
 
 async function precache() {
   const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
-  const todo = PRECACHE.filter(e => !e.late && !have.has(keyFor(e)));   // `late` voice lines: backfill() after activation
-  let i = 0, failed = [];
+  const todo = PRECACHE.filter(e => e.core && !have.has(keyFor(e)));   // voices and pictures: when used, or backfill()
+  let i = 0; const failed = [];
   const worker = async () => {
     while (i < todo.length) {
       const e = todo[i++];
@@ -52,36 +52,42 @@ async function precache() {
   };
   // Keep concurrency modest (2) so initial precache does not starve mobile main-thread I/O.
   await Promise.all(Array.from({ length: 2 }, worker));
-  const core = failed.filter(e => e.core);
-  if (core.length) throw new Error('precache failed: ' + core.map(e => e.url).join(', '));
+  if (failed.length) throw new Error('precache failed: ' + failed.map(e => e.url).join(', '));
 }
 
-// The voice lines of the later stories (`late`) are fetched ONE file at a time after the worker
-// is active, pausing whenever the page reports user interaction (`PAUSE_BACKFILL`) so background
-// voice downloads never compete with taps, dialogue or recitation.
-let backfilling = null, pausedUntil = 0;
+// Voice lines (and pictures) the page asked for, ONE file at a time, pausing whenever the page reports
+// user interaction (`PAUSE_BACKFILL`) so background downloads never compete with taps, dialogue or
+// recitation. { lang, stories }: only that language's voices; `stories` = ids, or null for every
+// story and the illustrations (the installed game). A newer request replaces the running one.
+let job = 0, pausedUntil = 0;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function waitIfPaused() {
   while (Date.now() < pausedUntil) {
     await sleep(Math.min(pausedUntil - Date.now() + 50, 2500));
   }
 }
-function backfill() {
-  if (backfilling) return backfilling;
-  backfilling = (async () => {
-    const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
-    const todo = PRECACHE.filter(e => e.late && !have.has(keyFor(e)));
-    for (let i = 0; i < todo.length; i++) {
-      await waitIfPaused();
-      const e = todo[i];
-      try {
-        const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
-        if (r.ok) await cache.put(keyFor(e), await unredirect(r));
-      } catch (err) { /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
-      await sleep(80);
-    }
-  })().finally(() => { backfilling = null; });
-  return backfilling;
+const voiceFile = url => { const m = /^audio\/(?:(en|ru|de|fr)\/)?([^/]+)\//.exec(url); return m && { lang: m[1] || 'ar', story: m[2] }; };
+async function backfill({ lang, stories = [] }) {
+  if (!lang) return;
+  const my = ++job, all = stories === null, only = new Set([...(stories ?? []), 'narrator']);
+  const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
+  const todo = PRECACHE.filter(e => {
+    if (e.core || have.has(keyFor(e))) return false;
+    const v = voiceFile(e.url);
+    return v ? v.lang === lang && (all || only.has(v.story)) : all;
+  });
+  let failed = 0;
+  for (const e of todo) {
+    await waitIfPaused();
+    if (my !== job) return;
+    try {
+      const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
+      if (!r.ok) throw new Error(r.status);
+      await cache.put(keyFor(e), await unredirect(r));
+    } catch (err) { failed++; /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
+    await sleep(80);
+  }
+  if (all && todo.length && !failed) for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'BACKFILL_DONE' });
 }
 
 // A new version waits for the child to tap «تحديث» — but only when a page is actually running on
@@ -102,11 +108,10 @@ self.addEventListener('activate', e => {
     await self.clients.claim();
     for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'SW_ACTIVE', version: VERSION });
   })());
-  backfill();   // not waited on: activation (and every fetch) must never wait for the later stories
 });
 self.addEventListener('message', e => {
   if (e.data?.type === 'SKIP_WAITING') self.skipWaiting();
-  if (e.data?.type === 'BACKFILL') e.waitUntil(backfill());
+  if (e.data?.type === 'BACKFILL') e.waitUntil(backfill(e.data));
   if (e.data?.type === 'PAUSE_BACKFILL') pausedUntil = Math.max(pausedUntil, Date.now() + (e.data.ms || 2000));
   if (e.data?.type === 'VERSION') e.source?.postMessage({ type: 'VERSION', version: VERSION, files: PRECACHE.length });
 });

@@ -4,6 +4,7 @@
 import { QuranService, verseKeys } from '../game/systems/quran.js';
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
 import { trackAppStore } from '../telemetry.js';
+import { PAINTED } from '../game/ui/scenes.js';
 
 const $ = id => document.getElementById(id);
 // inside the Android app (Capacitor) the files are already on the phone: no service worker, no install popup
@@ -14,13 +15,23 @@ const supported = !isNativeApp() && typeof navigator !== 'undefined' && 'service
 let deferredInstall = null, onInstallable = null;
 if (typeof window !== 'undefined') {
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; onInstallable?.(); });
-  addEventListener('appinstalled', () => { deferredInstall = null; pwa.onInstallChange?.(); });
+  addEventListener('appinstalled', () => { deferredInstall = null; pwa.onInstallChange?.(); installed = true; askOffline(); });
 }
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
 const isSafari = () => /safari/i.test(navigator.userAgent) && !/crios|fxios|edgios|opios|chrome|android/i.test(navigator.userAgent);
 export const isStandalone = () => matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true;
 
 export const pwa = { registration: null, version: null, ready: false, supported };
+
+// What the service worker keeps for later: in a browser tab the voices of the story ahead, in the
+// installed game every story in the child's language (so it plays without internet).
+let want = null, installed = false;
+function askOffline() {
+  if (!supported || !want || !pwa.registration) return;
+  const msg = { type: 'BACKFILL', lang: want.lang, stories: installed || isStandalone() ? null : [want.story] };
+  navigator.serviceWorker.ready.then(r => r.active?.postMessage(msg)).catch(() => {});
+}
+export function wantOffline(w) { want = w; askOffline(); }
 
 // S(): the current language's strings · toast(text, ms) · busy(): true while a story / verse / sheet
 // is on screen (the install popup waits for a calm moment)
@@ -111,7 +122,6 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
 
   // ---- service worker ----------------------------------------------------------------------
   if (!supported) return;
-  const hadController = !!navigator.serviceWorker.controller;
   let reloading = false, asked = false;
   const offerUpdate = reg => {
     const u = $('update'); if (!u || !reg.waiting) return;
@@ -124,8 +134,8 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
   navigator.serviceWorker.addEventListener('message', e => {
     if (e.data?.type === 'SW_ACTIVE') {
       pwa.version = e.data.version; pwa.ready = true;
-      if (!hadController && !asked) toast(S().offlineReady, 4000);        // first install: the whole game is now cached
     }
+    if (e.data?.type === 'BACKFILL_DONE') toast(S().offlineReady, 4000);   // installed game: every story is now on the device
   });
   // Pause background voice-line caching in the service worker for 2 s after any tap/key so
   // background I/O and Cache Storage puts never contend with active player interactions.
@@ -153,11 +163,8 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
         w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(reg); });
       });
       if (navigator.serviceWorker.controller) pwa.ready = true;
-      // the later stories' voice lines download in the background one file at a time when idle;
-      // ask again on every visit in case the browser stopped the worker before it finished
-      waitUntilCalm(2000, 5000).then(() => {
-        navigator.serviceWorker.ready.then(r => r.active?.postMessage({ type: 'BACKFILL' })).catch(() => {});
-      });
+      // asked again on every visit in case the browser stopped the worker before it finished
+      waitUntilCalm(2000, 5000).then(askOffline);
       // look for a new version now and then (and when the app comes back to the foreground)
       setInterval(() => reg.update().catch(() => {}), 30 * 60e3);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
@@ -170,10 +177,9 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
 // ---- download every story for offline play -------------------------------------------------
 // Fetches exactly what the stories use — each chapter's info, the verses (text, word timings,
 // translation, audio link) for the chosen reciter, the Arabic tafsir, and the recitation mp3s —
-// a few at a time (gentle on Quran.com). The service worker keeps every response. Local voice
-// lines and illustrations are precached already; they are re-requested so any the precache
-// missed are filled in too.
-export async function downloadAllStories({ data, reciter, onProgress }) {
+// a few at a time (gentle on Quran.com). The service worker keeps every response. Of the local voice
+// lines only the current language's, plus the illustrations.
+export async function downloadAllStories({ data, reciter, lang, onProgress }) {
   if (!supported) throw new Error('no service worker');
   if (!navigator.onLine) throw new Error('offline');
   await navigator.serviceWorker.ready;                                   // responses are only kept once it controls the page
@@ -190,7 +196,8 @@ export async function downloadAllStories({ data, reciter, onProgress }) {
   ];
   const audio = [];
   for (const k of keys) jobs.push(async () => { const v = await QuranService.getVerse(k, reciter); if (v.audioUrl) audio.push(v.audioUrl); });
-  const local = await fetch('./audio/manifest.json').then(r => r.json()).then(m => [...new Set(Object.values(m).filter(f => typeof f === 'string' && f.startsWith('audio/')))].map(f => './' + f)).catch(() => []);
+  const local = await fetch('./audio/manifest.json').then(r => r.json()).then(m => [...new Set(Object.values(m).filter(f => typeof f === 'string' && f.startsWith('audio/') && (/^audio\/(en|ru|de|fr)\//.exec(f)?.[1] ?? 'ar') === lang))].map(f => './' + f)).catch(() => []);
+  local.push(...PAINTED.map(n => `./illustrations/${n}.webp`));
   let done = 0, failed = 0, total = jobs.length + keys.size + local.length;
   const tick = () => onProgress?.(done, total, failed);
   const run = async (list, n) => {

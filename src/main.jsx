@@ -6,6 +6,7 @@ import './pwa/pwa.js';          // listens for beforeinstallprompt from the firs
 import { initDevPerfObservers } from './perf.js';
 import { initIntro } from './game/systems/intro.js';
 import { restoreSave } from './game/systems/saveBackup.js';
+import { askFirstChoice, closeFirstChoice } from './game/ui/firstChoice.js';
 
 initIntro();
 initDevPerfObservers();
@@ -21,8 +22,8 @@ if (window.Capacitor?.isNativePlatform?.()) {
 
 const msg = document.querySelector('#loading p');
 // the save is read while the game chunk loads, so a lost one must be back before that
-restoreSave().then(() => import('./game/components/Game.jsx'))
+restoreSave().then(() => { askFirstChoice(); return import('./game/components/Game.jsx'); })   // first start: the language, while the game loads behind it
   .then(({ Game }) => {
     createRoot(document.getElementById('root')).render(<Game />);
   })
-  .catch(e => { if (msg) { msg.textContent = 'Something went wrong while loading — تعذّر تحميل اللعبة:\n' + (e?.message || e); msg.style.whiteSpace = 'pre-line'; } });
+  .catch(e => { closeFirstChoice(); if (msg) { msg.textContent = 'Something went wrong while loading — تعذّر تحميل اللعبة:\n' + (e?.message || e); msg.style.whiteSpace = 'pre-line'; } });

@@ -67,7 +67,7 @@ export const STR = {
     supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
     supText: 'دفعة اختيارية لمرة واحدة تساعدنا على تطوير اللعبة. كل القصص متاحة بدونها.',
     supPay: 'ادعم بـ {price}', supThanks: 'شكرًا لدعمكم!',
-    supPending: 'الدفع قيد الانتظار، وسيكتمل من Google Play.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
+    supPending: 'الدفع قيد الانتظار، وسيكتمل من المتجر.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
   },
   en: {
     title: 'Quran Journey', alt: 'رحلة مع القرآن', tagline: 'Explore · Listen · Learn · Grow', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continue', newGame: 'New Journey', settings: 'Settings',
@@ -95,7 +95,7 @@ export const STR = {
     supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
     supText: 'An optional one-time payment that helps us improve the game. Every story is available without it.',
     supPay: 'Support with {price}', supThanks: 'Thank you for your support!',
-    supPending: 'The payment is pending. Google Play will complete it.', supError: 'The payment did not go through. Please try again.',
+    supPending: 'The payment is pending. The store will complete it.', supError: 'The payment did not go through. Please try again.',
   },
   ru: {
     title: 'Путешествие с Кораном', alt: 'رحلة مع القرآن', tagline: 'Исследуй · Слушай · Учись · Расти', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Продолжить путешествие', newGame: 'Новое путешествие', settings: 'Настройки',
@@ -123,7 +123,7 @@ export const STR = {
     supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
     supText: 'Необязательный разовый платёж, который помогает развивать игру. Все истории доступны и без него.',
     supPay: 'Поддержать: {price}', supThanks: 'Спасибо за поддержку!',
-    supPending: 'Платёж ожидает завершения в Google Play.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
+    supPending: 'Платёж ожидает завершения в магазине приложений.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
   },
   de: {
     title: 'Reise mit dem Koran', alt: 'رحلة مع القرآن', tagline: 'Entdecken · Zuhören · Lernen · Wachsen', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Reise fortsetzen', newGame: 'Neue Reise', settings: 'Einstellungen',
@@ -151,7 +151,7 @@ export const STR = {
     supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
     supText: 'Eine freiwillige einmalige Zahlung, die uns hilft, das Spiel zu verbessern. Alle Geschichten gibt es auch ohne sie.',
     supPay: 'Mit {price} unterstützen', supThanks: 'Danke für eure Unterstützung!',
-    supPending: 'Die Zahlung steht noch aus. Google Play schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
+    supPending: 'Die Zahlung steht noch aus. Der App-Store schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
   },
   fr: {
     title: 'Voyage avec le Coran', alt: 'رحلة مع القرآن', tagline: 'Explore · Écoute · Apprends · Grandis', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continuer le voyage', newGame: 'Nouveau voyage', settings: 'Réglages',
@@ -179,7 +179,7 @@ export const STR = {
     supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
     supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
     supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
-    supPending: 'Le paiement est en attente. Google Play le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
+    supPending: 'Le paiement est en attente. La boutique le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
   },
 };
 
@@ -692,7 +692,7 @@ export class UI {
     return this.openPanel(S.settings, f);
   }
 
-  // Separate overlay card for «Support the game» (Android parents only). Lives outside the settings
+  // Separate overlay card for «Support the game» (for parents, in the phone apps only). Lives outside the settings
   // <form> and preserves Settings' closePanel so Escape / Android back closes this card first and Settings second.
   supportCard(prod) {
     const prev = $('support');

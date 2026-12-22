@@ -1,4 +1,4 @@
-# App Store listing — English and Russian (iOS 1.0.2)
+# App Store listing — English and Russian (iOS 1.0.3)
 
 Paste each field into App Store Connect for the matching language (App Information for name and
 subtitle; the version page for the rest). Screenshots: leave empty — the Arabic set is used.
@@ -13,7 +13,7 @@ description 4000.
 **Subtitle:** Quran stories in a 3D village
 
 **Promotional text:**
-A calm 3D village where your child walks, meets Grandma and Grandpa, hears the stories of the Quran and listens to the verses recited. No ads, no purchases.
+A calm 3D village where your child walks, meets Grandma and Grandpa, hears the stories of the Quran and listens to the verses recited. No ads.
 
 **Keywords:**
 quran,islam,islamic,muslim,prophet,stories,kids,children,arabic,learn,education,bedtime,sahaba
@@ -35,10 +35,12 @@ WHY YOU'LL LOVE IT
 • Questions after each story, and coins that unlock new stories
 • Five voiced languages: Arabic, English, Russian, German and French
 • Stories work without internet; listening to the verses needs a connection
-• No ads and no purchases
+• No ads. Every story is free; the only payment is an optional one for parents who want to support the game
 
 **What's New:**
-• The App Store page is now available in English and Russian
+• The game loads faster
+• Choose your language the first time you open the game
+• Parents can support the game with an optional one-time payment in Settings
 
 ## Russian
 
@@ -47,7 +49,7 @@ WHY YOU'LL LOVE IT
 **Subtitle:** Истории пророков для детей
 
 **Promotional text:**
-Спокойная 3D-деревня, где ребёнок гуляет, встречает бабушку и дедушку, слушает истории Корана и чтение аятов. Без рекламы и покупок.
+Спокойная 3D-деревня, где ребёнок гуляет, встречает бабушку и дедушку, слушает истории Корана и чтение аятов. Без рекламы.
 
 **Keywords:**
 коран,ислам,пророки,истории,дети,мусульман,аяты,сура
@@ -69,7 +71,9 @@ WHY YOU'LL LOVE IT
 • Вопросы после каждой истории и монеты, открывающие новые истории
 • Пять языков с озвучкой: арабский, английский, русский, немецкий и французский
 • Истории работают без интернета; для прослушивания аятов нужно подключение
-• Без рекламы и без покупок
+• Без рекламы. Все истории бесплатны; единственный платёж — необязательный, для родителей, которые хотят поддержать игру
 
 **What's New:**
-• Страница игры в App Store теперь доступна на английском и русском языках
+• Игра загружается быстрее
+• Язык можно выбрать при первом запуске
+• Родители могут поддержать игру необязательным разовым платежом в настройках

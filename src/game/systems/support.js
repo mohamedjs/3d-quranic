@@ -1,10 +1,12 @@
-// One-time «Support the game» payment through Google Play (Android only).
+// One-time «Support the game» payment through Google Play or the App Store (phone apps only).
 // The only file in the app that imports @capgo/native-purchases.
 // No telemetry, no storage, no logging of purchase tokens or order ids.
 
 export const PRODUCT_ID = 'support_game';
 
-const isAndroid = () => typeof window !== 'undefined' && window.Capacitor?.getPlatform?.() === 'android';
+const platform = () => (typeof window !== 'undefined' && window.Capacitor?.getPlatform?.()) || 'web';
+const isAndroid = () => platform() === 'android';
+const hasStore = () => isAndroid() || platform() === 'ios';
 
 // Dev-only fake via ?support=paid|cancelled|pending|error|none (stripped from production builds).
 function devFake() {
@@ -24,7 +26,7 @@ let productReq = null;
 
 export function supportAvailable() {
   if (import.meta.env.DEV && devFake()) return true;
-  return isAndroid();
+  return hasStore();
 }
 
 export function loadProduct() {
@@ -32,7 +34,7 @@ export function loadProduct() {
     const fake = devFake();
     if (fake) return Promise.resolve(fake === 'none' ? null : { price: '100 EGP' });
   }
-  if (!isAndroid()) return Promise.resolve(null);
+  if (!hasStore()) return Promise.resolve(null);
   if (productReq) return productReq;
   productReq = billing(NP => NP.getProduct({ productIdentifier: PRODUCT_ID, productType: 'inapp' }))
     .then(res => {
@@ -44,6 +46,7 @@ export function loadProduct() {
   return productReq;
 }
 
+// Android only: on iOS the plugin itself finishes every transaction, late ones included.
 export async function finishLeftovers() {
   if (!isAndroid()) return;
   try {
@@ -75,15 +78,16 @@ export async function buy() {
       return fake === 'none' ? 'error' : fake;
     }
   }
-  if (!isAndroid()) return 'error';
+  if (!hasStore()) return 'error';
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       await purchaseOnce();
       return 'paid';
     } catch (err) {
-      const code = err?.code;
-      if (code === 'USER_CANCELED') return 'cancelled';
-      if (code === 'PURCHASE_PENDING') return 'pending';
+      // Android gives a code; iOS gives only a message (@capgo/native-purchases 8.11.2).
+      const code = err?.code, message = err?.message ?? '';
+      if (code === 'USER_CANCELED' || /^user cancelled$/i.test(message)) return 'cancelled';
+      if (code === 'PURCHASE_PENDING' || /^transaction pending$/i.test(message)) return 'pending';
       if (code === 'ITEM_ALREADY_OWNED' && attempt === 0) {
         await finishLeftovers();
         continue;

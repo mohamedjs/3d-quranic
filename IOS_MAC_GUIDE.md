@@ -24,6 +24,10 @@ Reply to Mohamed in Egyptian Arabic.
   is about 250 MB; that is fine for the App Store.
 - Includes the INP/CLS speed work (self-hosted fonts) and recorded voices only — a notice shows if voices can't play.
 
+## Version 1.0.3 (branch `ios-support`): «ادعم اللعبة»
+Work from branch **`ios-support`**, not `ios`: `ios-speed` plus an optional one-time payment at the end of Settings.
+Follow **`docs/057-ios-support-the-game.md`**; where it differs from the steps below (written for 1.0.0), it wins.
+
 ## Rules
 - Never type Mohamed's Apple ID password or a 2FA code, and never accept agreements for him. When Xcode or App Store
   Connect asks for a sign-in, a code, or agreement acceptance, stop and ask him to do it.
@@ -123,7 +127,7 @@ app has telemetry switched off). No tracking.
 • أسئلة بعد كل قصة، وعملات تفتح قصصًا جديدة
 • خمس لغات بالأصوات: العربية والإنجليزية والروسية والألمانية والفرنسية
 • القصص تعمل بدون إنترنت، والاستماع إلى الآيات يحتاج إلى اتصال
-• بدون إعلانات وبدون مشتريات
+• بدون إعلانات، وكل القصص مجانية. الدفعة الوحيدة اختيارية، للأهل الذين يحبون دعم اللعبة
 ```
 - Keywords: `قرآن,قصص,أطفال,أنبياء,صحابة,إسلامي,تعليمي,Quran,stories,kids,Islamic,prophets`
 - Support URL and Marketing URL: `https://3d-quranic.pages.dev`

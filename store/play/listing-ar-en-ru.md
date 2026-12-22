@@ -3,7 +3,7 @@
 Google Play has no keywords field: search uses the name, the short description and the full description, so the words
 people type are written into them naturally. Limits: name 30, short 80, full 4000. Default language: Arabic.
 True for 1.0.6 and 1.0.7: no line says "no purchases". Languages without their own images use the Arabic ones.
-Not entered in Play Console yet.
+Saved as a draft in Play Console on 2026-12-22 (ar, en-US, ru-RU). Not sent for review yet.
 
 ## Arabic (ar, default)
 **Name:** رحلة مع القرآن: قصص للأطفال

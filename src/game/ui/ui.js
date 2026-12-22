@@ -6,6 +6,7 @@ import { canDownload, verseOnly, downloadAllStories, offlineMissing, offlineKey 
 import { pwa, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
 import { isMobile } from '../systems/quality.js';
+import { supportAvailable, loadProduct, buy } from '../systems/support.js';
 
 // ---- UI kit assets (public/ui) -------------------------------------------------------------
 // The icon + ornament sprites are injected inline so <use href="#i-…"> works everywhere and
@@ -63,6 +64,10 @@ export const STR = {
     difficulty: 'مستوى الصعوبة', diffNote: 'يُطبَّق على القصص التي لم تُفتح بعد', gateObj: 'اجمع العملات', gatePrep: 'نجهّز العملات على الطريق…', gateOpen: 'فتحت القصة! 🎉',
     gateLine: n => `اجمع ${n === 1 ? 'عملة واحدة أخرى' : n === 2 ? 'عملتين أخريين' : n <= 10 ? `${arDigits(n)} عملات أخرى` : `${arDigits(n)} عملة أخرى`} على الطريق لتفتح القصة!`,
     stGated: 'اجمع العملات', stChain: 'بعد القصة السابقة', catEmpty: 'قصص هذا القسم قريبًا إن شاء الله', coinsWord: 'عملة',
+    supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
+    supText: 'دفعة اختيارية لمرة واحدة تساعدنا على تطوير اللعبة. كل القصص متاحة بدونها.',
+    supPay: 'ادعم بـ {price}', supThanks: 'شكرًا لدعمكم!',
+    supPending: 'الدفع قيد الانتظار، وسيكتمل من Google Play.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
   },
   en: {
     title: 'Quran Journey', alt: 'رحلة مع القرآن', tagline: 'Explore · Listen · Learn · Grow', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continue', newGame: 'New Journey', settings: 'Settings',
@@ -87,6 +92,10 @@ export const STR = {
     difficulty: 'Difficulty', diffNote: 'Applies to the stories that are not open yet', gateObj: 'Collect coins', gatePrep: 'Laying out the coins on the way…', gateOpen: 'Story unlocked! 🎉',
     gateLine: n => `Collect ${n} more coin${n === 1 ? '' : 's'} on the way to open the story!`,
     stGated: 'Collect coins', stChain: 'After the previous story', catEmpty: 'Stories for this section are coming soon, in sha Allah', coinsWord: 'coins',
+    supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
+    supText: 'An optional one-time payment that helps us improve the game. Every story is available without it.',
+    supPay: 'Support with {price}', supThanks: 'Thank you for your support!',
+    supPending: 'The payment is pending. Google Play will complete it.', supError: 'The payment did not go through. Please try again.',
   },
   ru: {
     title: 'Путешествие с Кораном', alt: 'رحلة مع القرآن', tagline: 'Исследуй · Слушай · Учись · Расти', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Продолжить путешествие', newGame: 'Новое путешествие', settings: 'Настройки',
@@ -111,6 +120,10 @@ export const STR = {
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
     gateLine: n => `Собери ещё ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'монету' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'монеты' : 'монет'} на пути, чтобы открыть историю!`,
     stGated: 'Собери монеты', stChain: 'После предыдущей истории', catEmpty: 'Истории этого раздела скоро появятся, ин ша Аллах', coinsWord: 'монет',
+    supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
+    supText: 'Необязательный разовый платёж, который помогает развивать игру. Все истории доступны и без него.',
+    supPay: 'Поддержать: {price}', supThanks: 'Спасибо за поддержку!',
+    supPending: 'Платёж ожидает завершения в Google Play.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
   },
   de: {
     title: 'Reise mit dem Koran', alt: 'رحلة مع القرآن', tagline: 'Entdecken · Zuhören · Lernen · Wachsen', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Reise fortsetzen', newGame: 'Neue Reise', settings: 'Einstellungen',
@@ -135,6 +148,10 @@ export const STR = {
     difficulty: 'Schwierigkeit', diffNote: 'Gilt für die Geschichten, die noch nicht offen sind', gateObj: 'Sammle Münzen', gatePrep: 'Die Münzen werden auf den Weg gelegt…', gateOpen: 'Geschichte freigeschaltet! 🎉',
     gateLine: n => `Sammle noch ${n === 1 ? 'eine Münze' : `${n} Münzen`} auf dem Weg, um die Geschichte zu öffnen!`,
     stGated: 'Sammle Münzen', stChain: 'Nach der vorigen Geschichte', catEmpty: 'Die Geschichten dieses Bereichs kommen bald, in scha Allah', coinsWord: 'Münzen',
+    supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
+    supText: 'Eine freiwillige einmalige Zahlung, die uns hilft, das Spiel zu verbessern. Alle Geschichten gibt es auch ohne sie.',
+    supPay: 'Mit {price} unterstützen', supThanks: 'Danke für eure Unterstützung!',
+    supPending: 'Die Zahlung steht noch aus. Google Play schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
   },
   fr: {
     title: 'Voyage avec le Coran', alt: 'رحلة مع القرآن', tagline: 'Explore · Écoute · Apprends · Grandis', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continuer le voyage', newGame: 'Nouveau voyage', settings: 'Réglages',
@@ -159,6 +176,10 @@ export const STR = {
     difficulty: 'Difficulté', diffNote: 'S’applique aux histoires pas encore ouvertes', gateObj: 'Ramasse des pièces', gatePrep: 'On pose les pièces sur le chemin…', gateOpen: 'Histoire ouverte ! 🎉',
     gateLine: n => `Ramasse encore ${n === 1 ? 'une pièce' : `${n} pièces`} sur le chemin pour ouvrir l’histoire !`,
     stGated: 'Ramasse des pièces', stChain: 'Après l’histoire précédente', catEmpty: 'Les histoires de cette partie arrivent bientôt, in cha Allah', coinsWord: 'pièces',
+    supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
+    supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
+    supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
+    supPending: 'Le paiement est en attente. Google Play le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
   },
 };
 
@@ -612,6 +633,7 @@ export class UI {
       <label class="row">${si('music', 'violet')}<span class="lb">${esc(S.music)}</span><input type="checkbox" name="music"></label>
       ${isStandalone() ? `<div class="inst">${si('check', 'green')}<span class="lb">${esc(S.installed)}</span></div>` : canInstall() ? `<div class="inst">${si('download', 'teal')}<span class="lb">${esc(S.installRow)}</span><button type="button" class="inst-go">${esc(S.installNow)}</button></div>` : ''}
       ${canDownload(pwa.supported) ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(verseOnly() ? S.dlHintApp : S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
+      <div class="sup-row" hidden>${si('heart', 'coral')}<span class="lb">${esc(S.supRow)}</span><button type="button" class="sup-go">${esc(S.supOpen)}</button></div>
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
     f.lang.value = st.lang; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
@@ -659,7 +681,100 @@ export class UI {
       if (m.count) { st.offlineReady = null; this.persist(); return; }
       if (!dl.disabled) f.querySelector('.dl-status').textContent = S.dlDone;
     }).catch(() => {});
+    const sup = f.querySelector('.sup-row');
+    if (sup && supportAvailable()) {
+      loadProduct().then(prod => {
+        if (!prod || !f.isConnected) return;
+        sup.hidden = false;
+        sup.querySelector('.sup-go').onclick = () => this.supportCard(prod);
+      });
+    }
     return this.openPanel(S.settings, f);
+  }
+
+  // Separate overlay card for «Support the game» (Android parents only). Lives outside the settings
+  // <form> and preserves Settings' closePanel so Escape / Android back closes this card first and Settings second.
+  supportCard(prod) {
+    const prev = $('support');
+    if (prev && !prev.dataset.closing) return;
+    prev?.remove();
+    const S = this.S, ar = this.save.settings.lang === 'ar';
+    const num = n => (ar ? arDigits(n) : String(n));
+    const el = document.createElement('div'); el.id = 'support';
+    el.innerHTML = `<div class="card" role="dialog" aria-modal="true" aria-labelledby="sup-title">
+      <header>${si('heart', 'coral')}<h3 id="sup-title">${esc(S.supRow)}</h3><button type="button" class="x" aria-label="${esc(S.close)}">${icon('close')}</button></header>
+      <div class="sup-body"></div></div>`;
+    document.body.append(el);
+    const body = el.querySelector('.sup-body');
+    let closed = false, busy = false;
+    const prevClose = this.closePanel;
+    const close = () => {
+      if (closed) return;
+      closed = true;
+      this.closePanel = prevClose;
+      el.dataset.closing = '1';
+      el.classList.remove('show');
+      setTimeout(() => el.remove(), 220);
+    };
+    this.closePanel = close;
+    el.querySelector('.x').onclick = close;
+    el.onclick = e => { if (e.target === el) close(); };
+
+    const shuffle = arr => {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    };
+    const payLabel = esc(S.supPay).replace('{price}', `<bdi>${esc(prod.price)}</bdi>`);
+    const runPay = async btn => {
+      if (busy || closed) return;
+      busy = true; btn.disabled = true;
+      const res = await buy();
+      busy = false;
+      if (closed) return;
+      if (res === 'paid') showEnd(S.supThanks, 'ok');
+      else if (res === 'pending') showEnd(S.supPending, '');
+      else if (res === 'error') showError();
+      else showPay();
+    };
+    const showPay = () => {
+      body.innerHTML = `<p class="sup-text">${esc(S.supText)}</p>
+        <button type="button" class="sup-pay">${payLabel}</button>`;
+      const btn = body.querySelector('.sup-pay');
+      btn.onclick = () => runPay(btn);
+    };
+    const showError = () => {
+      body.innerHTML = `<p class="sup-msg err">${esc(S.supError)}</p>
+        <button type="button" class="sup-pay">${payLabel}</button>`;
+      const btn = body.querySelector('.sup-pay');
+      btn.onclick = () => runPay(btn);
+    };
+    const showEnd = (text, cls) => {
+      body.innerHTML = `<p class="sup-msg${cls ? ' ' + cls : ''}">${esc(text)}</p>
+        <button type="button" class="sup-done">${esc(S.close)}</button>`;
+      body.querySelector('.sup-done').onclick = close;
+    };
+    const showGate = prev => {
+      let a, b;
+      do { a = 6 + Math.floor(Math.random() * 4); b = 6 + Math.floor(Math.random() * 4); }
+      while (prev && a === prev[0] && b === prev[1]);
+      const ans = a * b;
+      const wrong = shuffle([...new Set([
+        (a - 1) * b, (a + 1) * b, a * (b - 1), a * (b + 1),
+        ans - 2, ans + 2, ans - 6, ans + 6, ans - 10, ans + 10,
+      ].filter(n => n > 0 && n !== ans))]).slice(0, 3);
+      const opts = shuffle([ans, ...wrong]);
+      body.innerHTML = `<p class="sup-gate">${esc(S.supGate)}</p>
+        <p class="sup-eq">${esc(num(a))} × ${esc(num(b))} = ${ar ? '؟' : '?'}</p>
+        <div class="sup-opts">${opts.map(v => `<button type="button" class="sup-opt" data-v="${v}">${esc(num(v))}</button>`).join('')}</div>`;
+      for (const btn of body.querySelectorAll('.sup-opt')) {
+        btn.onclick = () => { if (+btn.dataset.v === ans) showPay(); else showGate([a, b]); };
+      }
+    };
+    showGate(null);
+    requestAnimationFrame(() => el.classList.add('show'));
   }
 
   // "New in the journey": the same card as the reward, with the message we posted in news.json.

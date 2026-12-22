@@ -146,8 +146,8 @@ body.touch #talk kbd { font-size: 0; } body.touch #talk kbd::before { content: n
   background: var(--c-tile); box-shadow: var(--clay-sm); font-weight: 700; color: var(--c-ink); }
 .settings > label.row { grid-template-columns: auto 1fr auto; }
 .settings > label > select, .settings > label > input[type=range], .settings > label > small.note { grid-column: 1 / -1; }
-.settings .si { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 14px; color: #fff; font-size: 20px; box-shadow: var(--clay-color); }
-.settings .si.teal { background: var(--c-teal); } .settings .si.gold { background: var(--c-gold); color: #4a2e05; } .settings .si.coral { background: var(--c-coral); }
+.settings .si, #support .si { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 14px; color: #fff; font-size: 20px; box-shadow: var(--clay-color); flex: none; }
+.settings .si.teal { background: var(--c-teal); } .settings .si.gold { background: var(--c-gold); color: #4a2e05; } .settings .si.coral, #support .si.coral { background: var(--c-coral); }
 .settings .si.green { background: var(--c-green); } .settings .si.sky { background: var(--c-sky); } .settings .si.violet { background: var(--c-violet); }
 .settings select { appearance: none; -webkit-appearance: none; width: 100%; padding: 11px 40px 11px 14px; border: 0; border-radius: 16px; color: var(--c-ink); font-weight: 700;
   background: var(--c-bg2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231f8277'%3E%3Cpath d='M12 16L6 10H18L12 16Z'/%3E%3C/svg%3E") no-repeat right 12px center / 22px;
@@ -225,8 +225,56 @@ html[dir="rtl"] .settings input[type=checkbox]:checked::before { transform: tran
 #install-pop .x:active { box-shadow: var(--clay-well); }
 body.touch #install-pop { bottom: auto; top: calc(var(--sa-t) + 12px); transform: translate(-50%, -30px) scale(.94); }
 body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
-.settings .inst { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 22px; background: var(--c-tile); box-shadow: var(--clay-sm); font-weight: 700; color: var(--c-ink); }
-.settings .inst-go { padding: 10px 18px; border-radius: 999px; background: var(--c-teal); color: #fff; font-weight: 800; box-shadow: var(--clay-color); white-space: nowrap; }
+.settings .inst, .settings .sup-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 22px; background: var(--c-tile); box-shadow: var(--clay-sm); font-weight: 700; color: var(--c-ink); }
+.settings .inst-go, .settings .sup-go { padding: 10px 18px; border-radius: 999px; background: var(--c-teal); color: #fff; font-weight: 800; box-shadow: var(--clay-color); white-space: nowrap; }
+.settings .sup-go:hover { filter: brightness(1.05); }
+.settings .sup-go:active { transform: scale(.96); }
+.settings .sup-go:disabled { opacity: .55; cursor: not-allowed; }
+
+/* ---- support the game card (Android parents only, outside Settings form) -------------------------- */
+#support { position: fixed; inset: 0; z-index: 16; display: grid; place-items: center;
+  padding: max(16px, var(--sa-t)) max(16px, var(--sa-r)) max(16px, var(--sa-b)) max(16px, var(--sa-l));
+  background: rgba(38, 22, 8, .54); opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+#support.show { opacity: 1; pointer-events: auto; }
+#support .card { width: min(400px, 100%); max-height: calc(100dvh - 32px - var(--sa-t) - var(--sa-b)); overflow: auto;
+  padding: 20px 22px 24px; border-radius: 34px; background: var(--c-bg); color: var(--c-ink); box-shadow: var(--clay);
+  transform: scale(.94); transition: transform .22s cubic-bezier(.3, 1.4, .5, 1); }
+#support.show .card { transform: none; }
+#support header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+#support h3 { flex: 1; min-width: 0; margin: 0; font: 800 22px/1.3 var(--ui); color: var(--c-ink); text-align: start; }
+#support .x { width: 42px; height: 42px; flex: none; display: grid; place-items: center; border-radius: 50%;
+  border: 0; color: #fff; background: var(--c-coral); box-shadow: var(--clay-color); font-size: 20px; }
+#support .x:hover { filter: brightness(1.06); }
+#support .x:active { transform: scale(.92); }
+#support .sup-body { text-align: center; }
+#support .sup-gate { margin: 0 0 8px; color: var(--c-dim); font-size: 15px; font-weight: 700; }
+#support .sup-eq { margin: 0 0 18px; font: 800 30px/1.3 var(--ui); color: var(--c-ink); }
+#support .sup-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#support .sup-opt { min-height: 54px; padding: 10px; border: 0; border-radius: 20px; background: var(--c-tile);
+  color: var(--c-ink); box-shadow: var(--clay-sm); font: 800 22px/1.2 var(--ui); }
+#support .sup-opt:hover { background: #fff; transform: translateY(-2px); }
+#support .sup-opt:active { box-shadow: var(--clay-well); transform: scale(.97); }
+#support .sup-text { margin: 0 0 20px; font-size: 16px; line-height: 1.7; font-weight: 600; color: var(--c-ink); }
+#support .sup-msg { margin: 4px 0 20px; font-size: 17px; line-height: 1.65; font-weight: 800; color: var(--c-ink); }
+#support .sup-msg.ok { color: var(--c-green-d); font-size: 20px; }
+#support .sup-msg.err { color: var(--c-coral-d); }
+#support .sup-pay { width: 100%; min-height: 52px; padding: 12px 22px; border: 0; border-radius: 999px;
+  background: var(--c-teal); color: #fff; font: 800 18px/1.3 var(--ui); box-shadow: var(--clay-color); }
+#support .sup-pay:hover:not(:disabled) { filter: brightness(1.05); transform: translateY(-1px); }
+#support .sup-pay:active:not(:disabled) { transform: scale(.98); }
+#support .sup-pay:disabled { opacity: .55; cursor: default; }
+#support .sup-done { min-width: 150px; min-height: 46px; padding: 10px 26px; border: 0; border-radius: 999px;
+  background: var(--c-bg2); color: var(--c-ink); font: 800 16px/1.2 var(--ui); box-shadow: var(--clay-sm); }
+#support .sup-done:active { box-shadow: var(--clay-well); transform: scale(.97); }
+@media (max-width: 420px) {
+  .settings .sup-row { grid-template-columns: auto 1fr; }
+  .settings .sup-go { grid-column: 1 / -1; justify-self: stretch; text-align: center; }
+  #support .card { padding: 16px 16px 20px; border-radius: 28px; }
+  #support h3 { font-size: 19px; }
+  #support .sup-eq { font-size: 26px; margin-bottom: 14px; }
+  #support .sup-opt { min-height: 48px; font-size: 20px; }
+  #support .sup-pay { font-size: 16px; }
+}
 
 /* the longer name «رحلة مع القرآن» stays on one line on phones */
 @media (max-width: 700px) { #title h1 { white-space: nowrap; font-size: clamp(38px, 12vw, 72px); } }

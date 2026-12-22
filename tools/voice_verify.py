@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Check that every recorded voice line says exactly its text (and nothing of its neighbours).
 
-    python3 tools/voice_verify.py [--lang=ar|en|ru] [--only=story,story] [--out=report.json] [--jobs=3] [--public=dir] [--ids=file]
+    python3 tools/voice_verify.py [--lang=ar|en|ru] [--only=story,story] [--out=report.json] [--jobs=3] [--public=dir] [--ids=file] [--girl]
+
+--girl checks the girl hero's takes (tools/voice_lines_girl.json).
 
 For each line of tools/voice_lines*.json it transcribes the mp3 the manifest maps that text to
 (faster-whisper large-v3-turbo, cpu int8, NO initial prompt: an honest check) and aligns the heard
@@ -94,7 +96,7 @@ def check(want, heard, lang=None):
 def main():
     lang = arg('lang', 'ar')
     only = set(filter(None, (arg('only') or '').split(',')))
-    lines = json.loads((ROOT / ('tools/voice_lines.json' if lang == 'ar' else f'tools/voice_lines_{lang}.json')).read_text())
+    lines = json.loads((ROOT / ('tools/voice_lines_girl.json' if '--girl' in sys.argv else 'tools/voice_lines.json' if lang == 'ar' else f'tools/voice_lines_{lang}.json')).read_text())
     PUB = Path(arg('public', str(ROOT / 'public')))       # --public=<dir>: check another copy (e.g. a git export)
     manifest = json.loads((PUB / 'audio/manifest.json').read_text())
     ids = set(Path(arg('ids')).read_text().split()) if arg('ids') else None   # --ids=<file>: only these line ids
@@ -104,7 +106,7 @@ def main():
     model = WhisperModel(MODEL, device='cpu', compute_type='int8', cpu_threads=max(1, 12 // jobs), num_workers=jobs)
 
     def one(L):
-        f = manifest.get(L['text'])                   # the line's own take (what the game plays for that speaker)
+        f = manifest.get(f"{L['enc']}/{L['speaker']}|{L['text']}") or manifest.get(L['text'])                   # the line's own take (what the game plays for that speaker)
         if isinstance(f, str) and (PUB / f'audio/{L["id"]}.mp3').exists(): f = f'audio/{L["id"]}.mp3'
         if not isinstance(f, str):
             return {**L, 'file': None, 'heard': '', 'score': 0, 'why': ['no recording in the manifest']}

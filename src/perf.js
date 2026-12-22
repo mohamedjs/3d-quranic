@@ -46,7 +46,7 @@ export function initDevPerfObservers() {
   try {
     new PerformanceObserver(list => {
       for (const e of list.getEntries()) {
-        const scripts = (e.scripts || [])
+        const scripts = [...(e.scripts || [])]   // a copy: the browser hands a read-only list, sorting it in place throws
           .sort((a, b) => b.duration - a.duration)
           .slice(0, 3)
           .map(s => `${(s.sourceURL || s.invoker || 'script').split('/').pop()}:${s.sourceFunctionName || s.invokerType}(${s.duration.toFixed(0)}ms)`)

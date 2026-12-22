@@ -6,13 +6,14 @@ import { markers } from '../npc/NPC.jsx';
 import { Sound, Voice } from './audio.js';
 import { primeAudio, playRecitation } from './recitation.js';
 import { DEFAULT_RECITER } from './quran.js';
-import { UI, STR, MEDAL, arDigits } from '../ui/ui.js';
+import { UI, STR, MEDAL, arDigits, setHeroLook } from '../ui/ui.js';
 import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, QUALITY_RELOAD_WHY_KEY, qualityReloadState, qualityStepped, queryQuality } from './store.js';
 import { clearBootMarker, mayReloadForContext } from './qualityGuard.js';
 import { refs } from './refs.js';
 import { wind } from '../shaders/wind.js';
 import { ZOOM_DEFAULT, ZOOM_MIN, ZOOM_MAX } from '../camera/CameraRig.js';
 import { createGuide } from './guide.js';
+import { GIRL } from './girlLines.js';
 import { createCoins } from '../world/coins.js';
 import { createAutowalk } from './autowalk.js';
 import { PRESETS, LEVELS } from './quality.js';
@@ -25,13 +26,14 @@ import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 const SAVE_KEY = 'quran-journey-v1';
 const fresh = () => ({ done: [], points: 0, discovered: [], pos: null, seenHint: false, seenStickHint: false, coins: [], chosen: null, unlocked: [],
   difficulty: 'easy', opened: [], category: null,
-  settings: { lang: 'ar', reciter: DEFAULT_RECITER, voice: true, meaning: true, auto: true, volume: 0.7, music: false, quality: 'lite', zoom: ZOOM_DEFAULT, path: true } });
+  settings: { lang: 'ar', reciter: DEFAULT_RECITER, voice: true, meaning: true, auto: true, volume: 0.7, music: false, quality: 'lite', zoom: ZOOM_DEFAULT, path: true, hero: null } });
 function loadSave() {
   const f = fresh();
   try {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
     if (s) {
       const r = { ...f, ...s, settings: { ...f.settings, ...s.settings } };
+      if (!r.settings.hero && (r.done?.length || r.pos || r.seenHint || r.seenStickHint)) r.settings.hero = 'boy';   // played before the boy/girl choice existed: stay the boy, no picker
       if (!PRESETS[r.settings.quality]) r.settings.quality = 'lite';   // old 'auto' or invalid saves load as Lite
       return r;
     }
@@ -128,7 +130,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     } catch { /* private mode */ }
     useGame.setState({ warm: false });
     ui.showQualityReloadOverlay(save.settings.lang, why);
-    const cleaned = why === 'lang' ? keepVoices({ lang: save.settings.lang }) : null;
+    const cleaned = why === 'lang' ? keepVoices({ lang: save.settings.lang, hero: save.settings.hero }) : null;
     requestAnimationFrame(() => requestAnimationFrame(async () => { await cleaned; location.reload(); }));
   }
   const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => {
@@ -137,8 +139,13 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     applySettings();
   } });
   ui.prog = prog;
+  // Boy or girl: the player model, the child's dialogue portrait and voice
+  function applyHero() { setHeroLook(save.settings.hero); refs.setHero?.(save.settings.hero); }
+  // First start only (no hero saved yet): pick a boy or a girl before the journey begins
+  const withHero = go => save.settings.hero ? go() : ui.heroPicker(h => { save.settings.hero = h; persist(); applyHero(); go(); });
   let lastLang = null;
   function applySettings({ skipLang = false } = {}) {
+    applyHero();
     if (refs.dialogue) refs.dialogue.autoAdvance = save.settings.auto !== false;
     Voice.enabled = save.settings.voice; Sound.setVolume(save.settings.volume); Sound.setMusic(save.settings.music);
     if (!skipLang && save.settings.lang !== lastLang) { lastLang = save.settings.lang; ui.applyLang(); }
@@ -167,7 +174,12 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   } });
   player.onManual = () => auto.stop('manual');
   const toggleWalk = () => { if (mode === 'explore') auto.toggle(); };
-  const t = o => { const l = save.settings.lang; return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; };
+  const t = o => {
+    const l = save.settings.lang;
+    const used = o?.[l] != null ? l : (l !== 'ar' && o?.en != null ? 'en' : o?.ar != null ? 'ar' : null);
+    const text = used ? o[used] : '';
+    return typeof text === 'string' && save.settings.hero === 'girl' ? GIRL[used]?.[text] ?? text : text;   // bubbles and the narrator talk to a girl
+  };
   let timeScale = 1, timeTarget = 1;
 
   // Narrator: tells the child where to go (voiced lines in public/audio, text from encounters.json)
@@ -191,11 +203,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   // the story ahead changed (or its language): get its voices now, while the child walks to it
   function prepareStory() {
     if (mode !== 'explore') return;
-    const key = `${target.enc.id}|${save.settings.lang}|${save.settings.voice}`;
+    const key = `${target.enc.id}|${save.settings.lang}|${save.settings.voice}|${save.settings.hero}`;
     if (key === prepared) return;
     prepared = key;
     refs.dialogue?.prepare(target.enc);
-    wantOffline({ lang: save.settings.lang, story: target.enc.id });
+    wantOffline({ lang: save.settings.lang, hero: save.settings.hero, story: target.enc.id });
   }
   const curCategory = () => (prog.category(save.category) ? save.category : prog.categories[0]?.id);
   function nextStory() {
@@ -452,14 +464,14 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
       }, 0));
     }, 0));
   }
-  $('btn-continue').onclick = () => begin(false);
+  $('btn-continue').onclick = () => withHero(() => begin(false));
   // New Journey: pick the difficulty first (Easy 20 % · Medium 50 % · Hard 90 % of each story's coins)
-  $('btn-new').onclick = () => ui.difficultyPicker(d => begin(true, d));
+  $('btn-new').onclick = () => withHero(() => ui.difficultyPicker(d => begin(true, d)));
   $('btn-settings').onclick = () => ui.settings(() => { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } location.reload(); }, { canChangeQuality: canChangeQuality() });
   $('btn-continue').hidden = !(save.done.length || save.pos);
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;
-  ui.applyLang(); refreshNpcs();
+  ui.applyLang(); applyHero(); refreshNpcs();
   const titleShot = () => {
     const p = player.pos, f = new THREE.Vector3(Math.sin(player.facing), 0, Math.cos(player.facing)), s = new THREE.Vector3(f.z, 0, -f.x);
     return { stiffness: 0.6, pos: p.clone().addScaledVector(f, -4.2).addScaledVector(s, -1.6).add(new THREE.Vector3(0, 1.55, 0)), look: p.clone().addScaledVector(f, 40).add(new THREE.Vector3(0, 5, 0)) };
@@ -468,7 +480,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     rig.shot = titleShot(); rig.snap();
     setMode('title');
   }
-  initPWA({ S, toast: (text, ms) => ui.toast(text, ms), offline: () => ({ data, lang: save.settings.lang, reciter: save.settings.reciter }), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
+  initPWA({ S, toast: (text, ms) => ui.toast(text, ms), offline: () => ({ data, lang: save.settings.lang, reciter: save.settings.reciter, hero: save.settings.hero }), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
   if (!resumeExplore) $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
 
   // Resume straight into explore after a quality-change reload (same spot, same story progress, no title flash).

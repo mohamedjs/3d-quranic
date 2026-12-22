@@ -6,16 +6,30 @@
 // Never gated on voice audio — every line waits for a tap (or reading time), so a missing clip is harmless.
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
-import { portrait } from '../ui/ui.js';
+import { portrait, heroLook } from '../ui/ui.js';
+import { GIRL } from './girlLines.js';
 
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
 
 const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, role: { ar: '', en: '', ru: '', de: '', fr: '' } };
 
+// tools/voice_lines.py speaker_ids(): a single-character story whose character has no id in the data
+// (Hamdan, Amina, Salim…) gets the id "main" in cast.js, but its recordings are named after the character.
+const nameVoice = c => {
+  const n = (c?.name?.en ?? '').toLowerCase();
+  return n.includes('hamdan') ? 'hamdan' : n.includes('amina') ? 'amina' : n.includes('salim') ? 'farmer' : 'grandma';
+};
+const voiceId = (enc, id) => (id === 'main' ? nameVoice(enc.characters?.find(c => c.id === 'main') ?? enc.character) : id);
+
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
-  t(o) { const l = this.lang(); return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; }
+  t(o) {
+    const l = this.lang();
+    const used = o?.[l] != null ? l : (l !== 'ar' && o?.en != null ? 'en' : o?.ar != null ? 'ar' : null);
+    const text = used ? o[used] : '';
+    return typeof text === 'string' && heroLook() === 'girl' ? GIRL[used]?.[text] ?? text : text;   // her own words, and what is said to her, in the feminine
+  }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player
   async run(enc, group) {
@@ -69,8 +83,18 @@ export class Story {
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
-  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
-  voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
+  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's).
+  // The girl hero speaks with her own takes ("<story>/player-girl"); audio.js falls back to the boy's take
+  // for a line she has no recording of yet (other languages).
+  // A story with one character and no host id (Hamdan, Amina) names its voice from the character, as
+  // tools/voice_lines.py does: the lines said to the girl there are only under that speaker's keys.
+  voiceOf() {
+    if (!this.enc) return undefined;
+    const id = voiceId(this.enc, this.speaker ?? this.enc.host);
+    if (!id) return undefined;
+    const sp = id === 'grandma' ? 'zainab' : id === 'player' && heroLook() === 'girl' ? 'player-girl' : id;
+    return `${this.enc.id}/${sp}`;
+  }
 
   // What the encounter will say, in order, as Voice.prefetch() wants it: the same t() and voiceOf()
   // as when it is spoken. Of a choice only the first answer (the one picked by itself).

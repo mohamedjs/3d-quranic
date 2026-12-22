@@ -3,6 +3,7 @@
 // (iOS Safari). "Download every story for offline play" (Settings) is in offline.js.
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
 import { trackAppStore } from '../telemetry.js';
+import { heroOf } from './voiceFiles.js';
 import { offlineMissing } from './offline.js';
 
 const $ = id => document.getElementById(id);
@@ -27,7 +28,7 @@ export const pwa = { registration: null, version: null, ready: false, supported 
 let want = null, installed = false;
 function askOffline() {
   if (!supported || !want || !pwa.registration) return;
-  const msg = { type: 'BACKFILL', lang: want.lang, stories: installed || isStandalone() ? null : [want.story] };
+  const msg = { type: 'BACKFILL', lang: want.lang, hero: heroOf(want.hero), stories: installed || isStandalone() ? null : [want.story] };
   navigator.serviceWorker.ready.then(r => r.active?.postMessage(msg)).catch(() => {});
 }
 export function wantOffline(w) { want = w; askOffline(); }
@@ -45,7 +46,7 @@ export async function installApp() {
   pwa.onInstallChange?.();
   return outcome === 'accepted';
 }
-// offline(): { data, lang, reciter } of the game being played
+// offline(): { data, lang, reciter, hero } of the game being played
 export function initPWA({ S, toast, offline, busy = () => false, delay = 2500 }) {
   // ---- install ---------------------------------------------------------------------------
   const btn = $('btn-install');

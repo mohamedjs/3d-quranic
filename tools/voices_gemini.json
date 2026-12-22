@@ -31,5 +31,9 @@
   "aunt": {
     "voice": "Aoede",
     "profile": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children."
+  },
+  "player-girl": {
+    "voice": "Zephyr",
+    "profile": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths."
   }
 }

@@ -1,8 +1,9 @@
 // Settings → "download the game": puts everything the stories need on the device for the language
 // and reciter in use, and only says so when every piece is really stored:
-//   · the voices of that language and the illustrations (our own files, from Cloudflare)
+//   · the voices of that language (the chosen hero's own lines), the hero's model and the illustrations (our own files, from Cloudflare)
 //   · the Quran text, word timings, translation / tafsir and the recitation mp3s of every verse used
 // `store` is where they are kept: the service worker's caches on the web.
+import { heroOf } from './voiceFiles.js';
 import { quranPath, fetchQuran, verseAudio, quranUrls, verseKeys } from '../game/systems/quran.js';
 
 const API = 'qj-quran-api', AUDIO = 'qj-quran-audio', STAMPS = 'qj-quran-stamps';   // same names as sw.js
@@ -41,8 +42,8 @@ const webStore = {
 };
 const store = webStore;
 
-export const offlineKey = ({ lang, reciter }) => `${lang}|${reciter}`;
-export const keepVoices = want => Promise.resolve().then(() => store.keepVoices(want)).catch(e => console.warn('offline:', e.message || e));
+export const offlineKey = ({ lang, reciter, hero }) => `${lang}|${reciter}|${heroOf(hero)}`;
+export const keepVoices = want => Promise.resolve().then(() => store.keepVoices({ ...want, hero: heroOf(want.hero) })).catch(e => console.warn('offline:', e.message || e));
 
 // every Quran answer the stories ask for in this language
 function quranPaths({ data, lang, reciter }) {
@@ -65,7 +66,7 @@ export async function offlineMissing(want) {
     const j = await store.json(p), url = j && verseAudio(j);
     if (!j) paths.push(p); else if (url && !(await store.hasAudio(url))) audio.push(url);
   }
-  const files = await store.missingFiles({ lang: want.lang });
+  const files = await store.missingFiles({ lang: want.lang, hero: heroOf(want.hero) });
   return { files, paths, audio, verses: verses.length, count: files.length + paths.length + audio.length };
 }
 

@@ -1,6 +1,6 @@
 /* Quran Journey — service worker (hand-written, no Workbox: npm could not install it here).
  * Built by tools/vite-pwa.js, which prepends
- *   self.__PRECACHE = [{ url, rev, size, core }]   (paths relative to this file)
+ *   self.__PRECACHE = [{ url, rev, size, core, hero? }]   (paths relative to this file; hero: only for the boy or the girl)
  *   self.__VERSION  = '<hash of that list>'
  *
  * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
@@ -60,7 +60,7 @@ async function precache() {
 
 // Voice lines (and pictures) the page asked for, ONE file at a time, pausing whenever the page reports
 // user interaction (`PAUSE_BACKFILL`) so background downloads never compete with taps, dialogue or
-// recitation. { lang, stories }: only that language's voices; `stories` = ids, or null for every
+// recitation. { lang, hero, stories }: only that language's voices and that hero's lines and model; `stories` = ids, or null for every
 // story and the illustrations (the installed game). A newer request replaces the running one.
 let job = 0, pausedUntil = 0;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -70,25 +70,26 @@ async function waitIfPaused() {
   }
 }
 const voiceFile = url => { const m = /^audio\/(?:(en|ru|de|fr)\/)?([^/]+)\//.exec(url); return m && { lang: m[1] || 'ar', story: m[2] }; };
-// The device keeps the voices of the language in use only: the others are dropped.
-async function keepVoices({ lang }) {
+// The device keeps the voices of the language and hero in use only: the others are dropped.
+const forHero = (e, hero) => !e.hero || !hero || e.hero === hero;
+async function keepVoices({ lang, hero }) {
   const cache = await caches.open(SHELL);
-  for (const r of await cache.keys()) { const v = voiceFile(r.url.slice(scope.href.length)); if (v && v.lang !== lang) await cache.delete(r); }
+  for (const r of await cache.keys()) { const v = voiceFile(r.url.slice(scope.href.length)), e = v && byUrl.get(r.url.split('?')[0]); if (v && (v.lang !== lang || (e && !forHero(e, hero)))) await cache.delete(r); }
 }
 // Everything the game needs offline in this language that is not stored yet (urls)
-async function missing({ lang }) {
+async function missing({ lang, hero }) {
   const have = new Set((await (await caches.open(SHELL)).keys()).map(r => r.url));
-  return PRECACHE.filter(e => { const v = voiceFile(e.url); return (!v || v.lang === lang) && !have.has(keyFor(e)); }).map(e => e.url);
+  return PRECACHE.filter(e => { const v = voiceFile(e.url); return (!v || v.lang === lang) && forHero(e, hero) && !have.has(keyFor(e)); }).map(e => e.url);
 }
-async function backfill({ lang, stories = [] }) {
+async function backfill({ lang, hero, stories = [] }) {
   if (!lang) return;
-  const my = ++job; await keepVoices({ lang });
+  const my = ++job; await keepVoices({ lang, hero });
   const all = stories === null, only = new Set([...(stories ?? []), 'narrator']);
   const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
   const todo = PRECACHE.filter(e => {
-    if (e.core || have.has(keyFor(e))) return false;
+    if (e.core || have.has(keyFor(e)) || !forHero(e, hero)) return false;
     const v = voiceFile(e.url);
-    return v ? v.lang === lang && (all || only.has(v.story)) : all;
+    return v ? v.lang === lang && (all || only.has(v.story)) : all || (!!e.hero && e.hero === hero);   // the hero's model is always kept
   });
   let failed = 0;
   for (const e of todo) {

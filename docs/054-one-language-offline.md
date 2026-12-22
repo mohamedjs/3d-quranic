@@ -17,3 +17,12 @@ and make the download button put the whole game on the device, recitation includ
 - `store` in `offline.js` is where things are kept; the native apps have their own (no service worker there).
 - A file missing on the server comes back from Cloudflare as the index page with status 200: `sw.js` refuses
   `text/html` for anything that is not a page, so it is never stored as a voice.
+
+## With the girl (branch feat/girl-speed)
+- `src/pwa/voiceFiles.js` says which hero each recording is for: the girl's takes and the feminine lines said to her, or
+  the boy's takes and the masculine lines; the rest is shared. The build tags the service worker's list (`hero`), so
+  prefetch, `BACKFILL`, `MISSING` and `KEEP_VOICES` take only the chosen hero's; a boy's take is used where the girl has
+  no recording. The hero's model (`player.glb` / `player_girl.glb`) is kept the same way, no longer both at install.
+- `offlineReady` = `"<lang>|<reciter>|<hero>"`. Switching hero fetches the new voices for the story ahead.
+- Changing another setting before the first-start picker no longer picks the boy silently (a new child who set the
+  language first never saw the boy / girl question).

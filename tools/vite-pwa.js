@@ -7,9 +7,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { voiceHeroes, bare } from '../src/pwa/voiceFiles.js';
 
 const SKIP = [/^assets\/draco_/, /^models\/README/, /^textures\/env\/(1024|2048)\//, /^textures\/v4\/(1024|2048)\//, /^models\/env\/.*_hi\.glb$/, /(^|\/)\.[^/]+$/, /\.map$/, /^_(headers|redirects)$/];   // Cloudflare Pages config & lazy High/Ultra env textures, never precached
-const OPTIONAL = [/^audio\/(?!manifest\.json)/, /^illustrations\//, /^icons\/(?!icon-192)/];   // listed, but cached when used or when the page asks (sw.js backfill)
+const HERO_MODEL = { 'models/player.glb': 'boy', 'models/player_girl.glb': 'girl' };   // only the chosen one is kept
+const OPTIONAL = [/^models\/player(_girl)?\.glb$/, /^audio\/(?!manifest\.json)/, /^illustrations\//, /^icons\/(?!icon-192)/];   // listed, but cached when used or when the page asks (sw.js backfill)
 const md5 = buf => crypto.createHash('md5').update(buf).digest('hex').slice(0, 10);
 
 function walk(dir, base = dir, out = []) {
@@ -78,8 +80,10 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
         }
       }
       manifestOut = versionVoices(config.root, files);
+      const heroes = manifestOut ? voiceHeroes(JSON.parse(manifestOut)) : new Map();
+      const heroTag = u => { const h = HERO_MODEL[u] ?? heroes.get(bare(u)); return h && h !== 'both' ? { hero: h } : {}; };
       const list = [...files].filter(([u]) => !SKIP.some(re => re.test(u)) && u !== 'sw.js')
-        .map(([url, { size, rev }]) => ({ url, rev, size, core: !OPTIONAL.some(re => re.test(url)) }))
+        .map(([url, { size, rev }]) => ({ url, rev, size, core: !OPTIONAL.some(re => re.test(url)), ...heroTag(url) }))
         .sort((a, b) => (a.core !== b.core ? (a.core ? -1 : 1) : a.url.localeCompare(b.url)));
       const version = md5(JSON.stringify(list.map(e => e.url + e.rev)));
       const total = list.reduce((a, e) => a + e.size, 0), core = list.filter(e => e.core).reduce((a, e) => a + e.size, 0);

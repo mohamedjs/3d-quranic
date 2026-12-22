@@ -19,6 +19,10 @@ if (window.Capacitor?.isNativePlatform?.()) {
     else App.minimizeApp();
   })).catch(() => {});
 }
+// Android app: consume any unfinished «Support the game» purchase so Google Play does not refund it after 3 days.
+if (window.Capacitor?.getPlatform?.() === 'android') {
+  setTimeout(() => { import('./game/systems/support.js').then(m => m.finishLeftovers()).catch(() => {}); }, 6000);
+}
 
 const msg = document.querySelector('#loading p');
 // the save is read while the game chunk loads, so a lost one must be back before that

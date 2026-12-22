@@ -612,6 +612,472 @@
 
 ---
 
+<!-- seven-stories:start -->
+# القصص السبع الجديدة (22 ديسمبر 2026)
+
+أربع قصص أنبياء (بعد قصة أيّوب عليه السلام) وثلاث قصص من العشرة المبشّرين بالجنة (بعد قصة أبي أيّوب الأنصاري رضي الله عنه).
+
+- ترتيب الفتح (الأنبياء): … ← أيّوب عليه السلام والصبر الجميل ← آدم عليه السلام: الأسماء والتوبة ← شعيب عليه السلام والميزان العادل ← داود عليه السلام: الجبال والطير تسبّح معه ← زكريّا عليه السلام والدعاء الخفيّ
+- ترتيب الفتح (الصحابة): … ← أبو أيّوب الأنصاري: إكرام الضيف ← عبد الرحمن بن عوف: أين السوق؟ ← أبو عبيدة بن الجرّاح: أمينُ الأمّة ← سعد بن أبي وقّاص: حارسُ الليل
+- طريقة التحقّق: نصوص الآيات وترجمتها من واجهة Quran.com، والأحاديث من نسخة مفتوحة لكتب الحديث بنفس ترقيم sunnah.com (‏fawazahmed0/hadith-api). صفحات sunnah.com نفسها لم تُفتح لأنها ترفض القراءة الآلية؛ يرجى فتح الروابط عند المراجعة.
+- «العشرة المبشّرون بالجنة»: الترمذي 3747 (صحيح).
+- الفتاة: تُخاطَب بصيغة المؤنّث (`src/game/systems/girlLines.js`)؛ لا تتغيّر الآيات والأحاديث.
+
+## 10) آدم عليه السلام: الأسماء والتوبة — Adam: The Names and the Repentance
+
+- **المعرّف:** `adam-and-the-repentance` · **الفئة/الترتيب:** prophets / 10 · **يُفتح بعد:** `ayyub-the-patient` · **المنطقة:** `oasis`
+- **الشخصيات والمواضع:** الخالة سلمى (-84.0, 12.0) facing 1.35 · الشيخ يونس (-84.6, 14.6) facing 1.6
+- **الآيات المتلوّة:** 2:37–2:37 — https://quran.com/2/37
+- **توجيه الراوي:** اذهب إلى الخالة سلمى والشيخ يونس شرق الواحة، قرب الطريق الشماليّ. — Go to Aunt Salma and Sheikh Younis east of the oasis, near the northern path.
+- **التحية:** أهلًا يا حبيبي! تعالَ نحكِ لك عن أوّل إنسانٍ خلقه الله. · **بعد الانتهاء:** إذا أخطأت فقل: أستغفر الله، وأصلح خطأك. · **رسالة القفل:** أهلًا يا حبيبي! اسمع أولًا قصة «أيّوب عليه السلام والصبر الجميل» عند النهر والحقول، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Qur'an 38:71 & 32:7 — created from clay
+  - Qur'an 2:30–38 — the names, the angels' prostration, the slip and the repentance
+  - Qur'an 7:19–25 — the tree and the du'a of Adam and his wife
+  - Qur'an 20:115–122 — he forgot; then his Lord chose him, accepted his repentance and guided him
+  - Tafsir Ibn Kathir — Surat al-Baqarah (2:31, 2:37)
+
+**نقاط تحتاج نظر المراجع:**
+
+- القصة من القرآن وحده (2:30–38، 7:19–25، 20:115–122، 32:7، 38:71) مع تفسير ابن كثير؛ لم يُستعمل شيء من الإسرائيليات (الحيّة، الطاووس، مكان الهبوط).
+- قيل «أسماء الأشياء كلّها» في معنى «وعلّم آدم الأسماء كلّها» على ما في ابن كثير.
+- «أمر الله الملائكة أن يسجدوا لآدم تكريمًا له» — يرجى تأكيد كفاية العبارة للأطفال (سجود تكريم لا عبادة).
+- الشجرة لم تُسمَّ، والخطأ منسوب إليهما معًا لا إلى حوّاء، ولم يُذكر بدوّ السوءات (7:22، 20:121).
+- صورة `garden` بستان أخضر عامّ، تظهر مع ذكر سُكنى آدم وزوجه الجنّة: هل يُقبل ذلك، أم تُحذف الصورة؟
+- ملاحظة البيانات (`_note`): Qur'an only: 2:30–38, 7:19–25, 20:115–122, 32:7, 38:71, with Tafsir Ibn Kathir on 2:31 and 2:37. Left out for children: the uncovering in 7:22 and 20:121. The kind of tree is not named, and no report blames his wife: the Qur'an says both slipped and both repented. Isra'iliyyat (the serpent, the peacock, the place of descent) are not used. His du'a is quoted only in the Qur'an's words (7:23). Verse 2:37 is played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | الخالة سلمى | أهلًا يا حبيبي! انظر إلى هذا الطين تحت النخيل… من الطين خلق الله أوّل إنسان: آدم عليه السلام، أبا الناس جميعًا. | Hello, my darling! Look at this clay under the palms… From clay Allah created the first human: Adam, peace be upon him, the father of all people. | سطر |
+| 2 | الشيخ يونس | هل تعرف ماذا علّم الله آدم عليه السلام؟ | Do you know what Allah taught Adam, peace be upon him? | سؤال |
+| 3 | الطفل | علّمه الأسماء! | He taught him the names! | الطفل |
+| 4 | الشيخ يونس | ↳ أحسنت يا بُنيّ! علّمه أسماء الأشياء كلّها. | Well done, my boy! He taught him the names of all things. | ردّ |
+| 5 | الطفل | لا، ماذا علّمه؟ | No, what did He teach him? | الطفل |
+| 6 | الشيخ يونس | ↳ علّمه أسماء الأشياء كلّها، فالعلم هديّةٌ عظيمة من الله. | He taught him the names of all things. Knowledge is a great gift from Allah. | ردّ |
+| 7 | الطفل | وهل عرفت الملائكة هذه الأسماء؟ | Did the angels know these names? | الطفل |
+| 8 | الشيخ يونس | ↳ لا. سألهم الله عنها، فقالوا إنّهم لا يعلمون إلا ما علّمهم الله. فأخبرهم آدم بالأسماء. | No. Allah asked them, and they said they knew only what He had taught them. Then Adam told them the names. | ردّ |
+| 9 | الخالة سلمى | ↳ ثم أمر الله الملائكة أن يسجدوا لآدم تكريمًا له، فسجدوا. أمّا إبليس فتكبّر ورفض. | Then Allah told the angels to bow down to Adam to honour him, and they did. But Iblis was proud and refused. | ردّ |
+| 10 | الطفل | وأين كان يعيش آدم؟ | Where did Adam live? | الطفل |
+| 11 | الخالة سلمى | ↳ أسكنه الله هو وزوجه الجنّة، يأكلان منها ما شاءا، إلا شجرةً واحدة نهاهما الله عنها. | Allah let him and his wife live in the Garden and eat whatever they liked, except from one tree that He told them to stay away from. | ردّ 🖼 `garden` |
+| 12 | الخالة سلمى | ماذا علّم الله آدم عليه السلام؟ | What did Allah teach Adam, peace be upon him? | اختبار |
+| 13 | الطفل | ✓ الأسماء كلّها | All the names | خيار |
+| 14 | الطفل | ✗ بناء السفن | How to build ships | خيار |
+| 15 | الطفل | ✗ لغة الطيور | The language of the birds | خيار |
+| 16 | الخالة سلمى | تلميح: تذكّر بماذا أخبر آدمُ الملائكة… | Remember what Adam told the angels… | تلميح |
+| 17 | الخالة سلمى | ثناء: أحسنت يا حبيبي! ونحن أيضًا نتعلّم كلّ يومٍ شيئًا جديدًا. | Well done, my darling! And we too learn something new every day. | ثناء |
+| 18 | الطفل | وهل أكل من الشجرة؟ | Did he eat from the tree? | الطفل |
+| 19 | الشيخ يونس | ↳ وسوس لهما الشيطان وكذب عليهما، فنسي آدم، وأكلا من الشجرة. | Shaytan whispered to them both and lied to them. Adam forgot, and they both ate from the tree. | ردّ 🖼 `garden` |
+| 20 | الخالة سلمى | ↳ لكنّهما ندما في الحال، ولم يتكبّرا مثل إبليس. | But they were sorry at once. They were not proud like Iblis. | ردّ |
+| 21 | الطفل | وماذا قالا لله؟ | What did they say to Allah? | الطفل |
+| 22 | الشيخ يونس | ↳ قالا: «رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ». | They said: “Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.” | ردّ |
+| 23 | الخالة سلمى | ↳ فغفر الله لهما وتاب عليهما. ثم نزلا إلى الأرض ليعيشا فيها، ووعدهم الله بالهدى. | And Allah forgave them. Then they went down to live on the earth, and Allah promised to send guidance. | ردّ |
+| 24 | الشيخ يونس | تعالَ نسمع كيف قبل الله توبة آدم، من سورة البقرة. | Come, let's hear how Allah accepted Adam's repentance, from Surat al-Baqarah. | سطر |
+| 25 | — | [تلاوة 2:37–2:37] |  | آيات |
+| 26 | الشيخ يونس | فماذا نتعلّم من قصة آدم عليه السلام؟ | So what do we learn from the story of Adam, peace be upon him? | اختبار |
+| 27 | الطفل | ✓ إذا أخطأنا نعترف ونستغفر الله | When we make a mistake, we admit it and ask Allah to forgive us | خيار |
+| 28 | الطفل | ✗ إذا أخطأنا نُخفي الخطأ ونكذب | When we make a mistake, we hide it and lie | خيار |
+| 29 | الطفل | ✗ إذا أخطأنا نلوم غيرنا | When we make a mistake, we blame someone else | خيار |
+| 30 | الشيخ يونس | تلميح: تذكّر ماذا قال آدم وزوجه بعد الخطأ… | Remember what Adam and his wife said after their mistake… | تلميح |
+| 31 | الشيخ يونس | ثناء: ممتاز يا بُنيّ! باب التوبة مفتوح، والله غفورٌ رحيم. | Excellent, my boy! The door of repentance is open, and Allah is Forgiving and Merciful. | ثناء |
+| 32 | الطفل | إذا أخطأتُ سأقول: أستغفر الله، وأصلح خطئي! | If I make a mistake, I'll say “Astaghfirullah” and put it right! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة آدم عليه السلام والتوبة. | You learned the story of Adam, peace be upon him, and repentance. | مكافأة |
+
+## 11) شعيب عليه السلام والميزان العادل — Shu'ayb and the Fair Scale
+
+- **المعرّف:** `shuayb-and-the-fair-scale` · **الفئة/الترتيب:** prophets / 11 · **يُفتح بعد:** `adam-and-the-repentance` · **المنطقة:** `desert`
+- **الشخصيات والمواضع:** العمّ حمدان (90.0, -18.0) facing -2.83 · الجدّ سالم (92.6, -18.4) facing -2.6
+- **الآيات المتلوّة:** 26:181–26:183 — https://quran.com/26/181
+- **توجيه الراوي:** اذهب إلى العمّ حمدان والجدّ سالم على طريق الصحراء، شرق القرية. — Go to Uncle Hamdan and Grandpa Salim on the desert road, east of the village.
+- **التحية:** أهلًا يا بُنيّ! تعالَ أُرِكَ ميزاني، وأحكِ لك قصة نبيٍّ علّم الناس العدل في البيع. · **بعد الانتهاء:** كن عادلًا، وأعطِ كلّ واحدٍ حقّه كاملًا. · **رسالة القفل:** أهلًا يا بُنيّ! اسمع أولًا قصة «آدم عليه السلام: الأسماء والتوبة» شرق الواحة، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Qur'an 11:84–95 — Shu'ayb and the people of Madyan
+  - Qur'an 7:85–93
+  - Qur'an 26:176–190 — give full measure
+  - Tafsir Ibn Kathir — Surat ash-Shu'ara (26:181–183)
+
+**نقاط تحتاج نظر المراجع:**
+
+- ذُكر جزاء المكذّبين بإجمال («فخسروا كلّ شيء») دون وصف الرجفة والصيحة ويوم الظلّة.
+- «القليل الحلال خيرٌ من الكثير الذي يأتي بالغشّ» تبسيط لمعنى 11:86 «بقيّت الله خيرٌ لكم» — يرجى تأكيده.
+- «هذه أموالنا، نفعل بها ما نشاء!» حكاية بالمعنى لما في 11:87.
+- لم يُتعرَّض لكونه الشيخ الكبير في قصة موسى (28:23) لأنّ فيه خلافًا.
+- ملاحظة البيانات (`_note`): Qur'an only: 7:85–93, 11:84–95, 26:176–190, with Tafsir Ibn Kathir. Left out for children: the details of the punishment (the earthquake, the cry, the day of the shadow) and the threat of stoning; the story only says that those who refused lost everything and Allah saved the believers. Whether he is the old man of Madyan in the story of Musa (28:23–28) is disputed and is not mentioned. Verses 26:181–183 are played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | العمّ حمدان | أهلًا يا بُنيّ! هذا ميزاني، وهو أهمّ شيءٍ عند التاجر. وقصتنا اليوم عن نبيّ الله شعيب عليه السلام، الذي علّم الناس العدل في الميزان. | Hello, my boy! This is my scale, the most important thing a trader has. Today's story is about Allah's prophet Shu'ayb, peace be upon him, who taught people to weigh fairly. | سطر 🖼 `scale` |
+| 2 | الجدّ سالم | هل تعرف يا بُنيّ كيف يغشّ بعض الناس في الميزان؟ | Do you know, my boy, how some people cheat with a scale? | سؤال |
+| 3 | الطفل | يعطون الناس أقلّ من حقّهم! | They give people less than they paid for! | الطفل |
+| 4 | الجدّ سالم | ↳ أحسنت يا بُنيّ! يدفع المشتري ثمن الكيل كاملًا، ثم يأخذ أقلّ منه. وهذا ظلم. | Well done, my boy! The buyer pays for a full measure but gets less. That is unfair. | ردّ 🖼 `scale` |
+| 5 | الطفل | لا، كيف يغشّون؟ | No, how do they cheat? | الطفل |
+| 6 | الجدّ سالم | ↳ يدفع المشتري ثمن الكيل كاملًا، فيعطونه أقلّ منه ولا يخبرونه. وهذا ظلم. | The buyer pays for a full measure, but they give him less and don't tell him. That is unfair. | ردّ 🖼 `scale` |
+| 7 | الطفل | وهل كان قوم شعيب يغشّون؟ | Did Shu'ayb's people cheat? | الطفل |
+| 8 | العمّ حمدان | ↳ نعم. كانوا يعيشون في مكانٍ اسمه مَدْيَن، وكانوا في خيرٍ كثير، ومع ذلك كانوا يُنقصون الكيل والميزان. | Yes. They lived in a place called Madyan and had plenty of good things, yet they still gave short measure and short weight. | ردّ 🖼 `souk` |
+| 9 | الجدّ سالم | ↳ وكانوا يعبدون غير الله. فأرسل الله إليهم شعيبًا عليه السلام، وهو واحدٌ منهم. | And they worshipped others besides Allah. So Allah sent them Shu'ayb, peace be upon him, who was one of their own people. | ردّ |
+| 10 | الطفل | وماذا قال لهم؟ | What did he tell them? | الطفل |
+| 11 | الجدّ سالم | ↳ دعاهم إلى عبادة الله وحده، وأن يوفوا الكيل والميزان، ولا يُنقصوا الناس أشياءهم. | He called them to worship Allah alone, to give full measure and weight, and not to keep back what belongs to people. | ردّ |
+| 12 | العمّ حمدان | ↳ وعلّمهم أنّ القليل الحلال الذي يبقى لهم خيرٌ من الكثير الذي يأتي بالغشّ. | He taught them that the little they earn honestly is better than a lot that comes from cheating. | ردّ |
+| 13 | العمّ حمدان | بماذا أمر شعيبٌ عليه السلام قومه؟ | What did Shu'ayb, peace be upon him, tell his people to do? | اختبار 🖼 `scale` |
+| 14 | الطفل | ✓ أن يوفوا الكيل والميزان | To give full measure and weight | خيار |
+| 15 | الطفل | ✗ أن يبنوا سفينةً كبيرة | To build a big ship | خيار |
+| 16 | الطفل | ✗ أن يتركوا البيع كلّه | To stop trading altogether | خيار |
+| 17 | العمّ حمدان | تلميح: انظر إلى الميزان في يدي… | Look at the scale in my hand… | تلميح |
+| 18 | العمّ حمدان | ثناء: أحسنت يا بُنيّ! التاجر الصادق يعطي الحقّ كاملًا. | Well done, my boy! An honest trader always gives the full amount. | ثناء |
+| 19 | الطفل | وهل سمعوا كلامه؟ | Did they listen to him? | الطفل |
+| 20 | الجدّ سالم | ↳ آمن به بعضهم، وسخر منه الآخرون وقالوا: هذه أموالنا، نفعل بها ما نشاء! | Some of them believed him. The others made fun of him and said: this is our money, and we'll do what we like with it! | ردّ |
+| 21 | العمّ حمدان | ↳ فصبر عليهم، وأخبرهم أنّه لا يريد إلا الإصلاح ما استطاع، وتوكّل على الله. | He was patient with them. He told them he only wanted to put things right as best he could, and he put his trust in Allah. | ردّ |
+| 22 | الطفل | وكيف انتهت القصة؟ | How did the story end? | الطفل |
+| 23 | الجدّ سالم | ↳ نجّى الله شعيبًا والذين آمنوا معه برحمته. أمّا الذين أصرّوا على الظلم فخسروا كلّ شيء. | Allah saved Shu'ayb and those who believed with him, by His mercy. But those who kept on being unfair lost everything. | ردّ |
+| 24 | العمّ حمدان | تعالَ نسمع ماذا قال شعيبٌ عليه السلام لقومه، من سورة الشعراء. | Come, let's hear what Shu'ayb, peace be upon him, said to his people, from Surat ash-Shu'ara. | سطر |
+| 25 | — | [تلاوة 26:181–26:183] |  | آيات |
+| 26 | الجدّ سالم | فماذا نتعلّم من قصة شعيبٍ عليه السلام؟ | So what do we learn from the story of Shu'ayb, peace be upon him? | اختبار |
+| 27 | الطفل | ✓ ألّا نغشّ أحدًا، وأن نعطي كلّ واحدٍ حقّه | Never to cheat anyone, and to give everyone what is theirs | خيار |
+| 28 | الطفل | ✗ أن نغشّ إذا لم يرنا أحد | To cheat when nobody sees us | خيار |
+| 29 | الطفل | ✗ أن نأخذ أكثر من حقّنا | To take more than our share | خيار |
+| 30 | الجدّ سالم | تلميح: تذكّر الميزان العادل: كفّتان متساويتان… | Think of the fair scale: both sides level… | تلميح |
+| 31 | الجدّ سالم | ثناء: ممتاز يا بُنيّ! والله يرانا دائمًا، حتى في اللعب وفي المدرسة. | Excellent, my boy! Allah always sees us, even when we play and when we are at school. | ثناء |
+| 32 | الطفل | لن أغشّ أبدًا، لا في اللعب ولا في الدراسة! | I will never cheat, not in games and not at school! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة شعيب عليه السلام والميزان العادل. | You learned the story of Shu'ayb, peace be upon him, and the fair scale. | مكافأة |
+
+## 12) داود عليه السلام: الجبال والطير تسبّح معه — Dawud: The Mountains and Birds Sing Praise
+
+- **المعرّف:** `dawud-and-the-mountains` · **الفئة/الترتيب:** prophets / 12 · **يُفتح بعد:** `shuayb-and-the-fair-scale` · **المنطقة:** `mountains`
+- **الشخصيات والمواضع:** الشيخ يونس (0.0, 150.0) facing 3.14 · الخالة سلمى (2.6, 150.4) facing -2.9
+- **الآيات المتلوّة:** 34:10–34:11 — https://quran.com/34/10
+- **توجيه الراوي:** اصعد إلى الشيخ يونس والخالة سلمى عند التلال، في آخر طريق الشمال. — Go up to Sheikh Younis and Aunt Salma by the hills, at the end of the north road.
+- **التحية:** السلام عليكم يا بُنيّ! اسمع صوت الطيور فوق التلال… تعالَ نحكِ لك عن نبيٍّ كانت تسبّح معه. · **بعد الانتهاء:** سبّح الله كثيرًا، وأتقن عملك. · **رسالة القفل:** أهلًا يا بُنيّ! اسمع أولًا قصة «شعيب عليه السلام والميزان العادل» على طريق الصحراء، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Qur'an 34:10–11 & 34:13 — mountains and birds, iron made soft, work in gratitude
+  - Qur'an 21:79–80 — the mountains and birds, and the making of armour
+  - Qur'an 38:17–20 — evening and sunrise
+  - Qur'an 17:55 — the Zabur; 2:251 — kingship and wisdom; 17:44 — everything glorifies Allah
+  - Sahih al-Bukhari 2072 (https://sunnah.com/bukhari:2072) — he ate from the work of his own hands
+  - Tafsir Ibn Kathir — Surat Saba (34:10–11)
+
+**نقاط تحتاج نظر المراجع:**
+
+- «جعل الله الجبال تسبّح مع داود» من 21:79 و34:10 و38:18؛ ولم تُذكر روايات جمال الصوت ولا كيفية لين الحديد لأنّ ما وجدناه فيها ليس مرفوعًا.
+- «أمر الله آل داود أن يعملوا شكرًا» من 34:13.
+- لم تُذكر قصة الخصمين (38:21–25) ولا قتل جالوت.
+- «أطيب الطعام ما يكسبه الإنسان بعمله» من معنى حديث البخاري 2072.
+- ملاحظة البيانات (`_note`): Qur'an 34:10–13, 21:79–80, 38:17–20, 17:44, 17:55, 2:251 and Bukhari 2072. Left out for children: his fight with Jalut (2:251) and the two disputants (38:21–25). The Isra'iliyyat about him are not used. How the iron became soft in his hands is not described beyond the Qur'an's words. Verses 34:10–11 are played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | الشيخ يونس | السلام عليكم يا بُنيّ! ما أجمل الصباح عند الجبال! هنا أتذكّر نبيّ الله داود عليه السلام، الذي أعطاه الله الزبور والحكمة والمُلك. | Assalamu alaykum, my boy! How beautiful the morning is by the mountains! It makes me think of Allah's prophet Dawud, peace be upon him. Allah gave him the Zabur, wisdom and a kingdom. | سطر 🖼 `mountain_birds` |
+| 2 | الخالة سلمى | هل تعرف مَن كان يسبّح الله مع داود عليه السلام؟ | Do you know who praised Allah together with Dawud, peace be upon him? | سؤال |
+| 3 | الطفل | الجبال والطيور! | The mountains and the birds! | الطفل |
+| 4 | الخالة سلمى | ↳ أحسنت يا حبيبي! كانت تسبّح معه في الصباح والمساء. | Well done, my darling! They praised Allah with him, morning and evening. | ردّ 🖼 `mountain_birds` |
+| 5 | الطفل | لا، مَن كان يسبّح معه؟ | No, who was it? | الطفل |
+| 6 | الخالة سلمى | ↳ الجبال والطيور! كانت تسبّح معه في الصباح والمساء. | The mountains and the birds! They praised Allah with him, morning and evening. | ردّ 🖼 `mountain_birds` |
+| 7 | الطفل | الجبال تسبّح! كيف ذلك؟ | Mountains that praise Allah! How? | الطفل |
+| 8 | الشيخ يونس | ↳ كلّ شيءٍ يسبّح بحمد الله، لكنّنا لا نفهم تسبيحه. وجعل الله الجبال تسبّح مع داود، وهذا من فضل الله عليه. | Everything praises Allah, but we don't understand how. And Allah made the mountains praise Him along with Dawud. That was a special gift. | ردّ 🖼 `mountain_birds` |
+| 9 | الطفل | وماذا أعطاه الله أيضًا؟ | What else did Allah give him? | الطفل |
+| 10 | الخالة سلمى | ↳ ألان الله له الحديد! والحديد صلبٌ جدًّا كما تعرف. | Allah made iron soft for him! And iron is very hard, as you know. | ردّ |
+| 11 | الشيخ يونس | ↳ وعلّمه أن يصنع منه دروعًا، أي ثيابًا من حلقات الحديد تحمي الناس من الأذى. | And He taught him to make armour from it: shirts of iron rings that keep people safe from harm. | ردّ |
+| 12 | الشيخ يونس | ماذا ألان الله لداود عليه السلام؟ | What did Allah make soft for Dawud, peace be upon him? | اختبار |
+| 13 | الطفل | ✓ الحديد | Iron | خيار |
+| 14 | الطفل | ✗ الخشب | Wood | خيار |
+| 15 | الطفل | ✗ الزجاج | Glass | خيار |
+| 16 | الشيخ يونس | تلميح: تذكّر من أيّ شيءٍ كان يصنع الدروع… | Remember what he made the armour from… | تلميح |
+| 17 | الشيخ يونس | ثناء: أحسنت يا بُنيّ! ألان الله له الحديد، فأتقن صنعته. | Well done, my boy! Allah made iron soft for him, and he did his work with great care. | ثناء |
+| 18 | الطفل | كان مَلِكًا، فلماذا يعمل بيده؟ | He was a king, so why did he work with his hands? | الطفل |
+| 19 | الخالة سلمى | ↳ لأنّ أطيب الطعام ما يكسبه الإنسان بعمله. وقد أخبرنا النبيّ ﷺ أنّ داود كان يأكل من عمل يده. | Because the best food is the food you earn yourself. The Prophet ﷺ told us that Dawud ate from the work of his own hands. | ردّ |
+| 20 | الشيخ يونس | ↳ وأمر الله آل داود أن يعملوا شكرًا له. فالشكر يكون بالعمل أيضًا، لا بالكلام فقط. | And Allah told the family of Dawud to work in gratitude to Him. So we say thank you with what we do, not only with words. | ردّ |
+| 21 | الشيخ يونس | تعالَ نسمع الآيات من سورة سبأ عن الجبال والطير والحديد. | Come, let's hear the verses from Surat Saba about the mountains, the birds and the iron. | سطر |
+| 22 | — | [تلاوة 34:10–34:11] |  | آيات |
+| 23 | الخالة سلمى | فماذا نتعلّم من قصة داود عليه السلام؟ | So what do we learn from the story of Dawud, peace be upon him? | اختبار |
+| 24 | الطفل | ✓ أن نذكر الله كثيرًا، ونتقن عملنا ونشكره | To remember Allah often, do our work well, and thank Him | خيار |
+| 25 | الطفل | ✗ أن نترك العمل للآخرين | To leave the work to others | خيار |
+| 26 | الطفل | ✗ أن نتكبّر بما عندنا | To show off what we have | خيار |
+| 27 | الخالة سلمى | تلميح: تذكّر: كان مَلِكًا، ومع ذلك ماذا كان يفعل بيديه؟ | Remember: he was a king, and yet what did he do with his hands? | تلميح |
+| 28 | الخالة سلمى | ثناء: ممتاز يا حبيبي! سبحان الله وبحمده. | Excellent, my darling! Subhanallahi wa bihamdih: glory and praise be to Allah. | ثناء |
+| 29 | الطفل | سبحان الله! سأسبّح الله كلّ صباحٍ مع الطيور! | Subhanallah! I will praise Allah every morning with the birds! | الطفل |
+| 30 | — | المكافأة (50 نقطة): تعلّمت قصة داود عليه السلام والجبال التي تسبّح. | You learned the story of Dawud, peace be upon him, and the mountains that praise Allah. | مكافأة |
+
+## 13) زكريّا عليه السلام والدعاء الخفيّ — Zakariyya and the Quiet Du'a
+
+- **المعرّف:** `zakariyya-and-the-quiet-dua` · **الفئة/الترتيب:** prophets / 13 · **يُفتح بعد:** `dawud-and-the-mountains` · **المنطقة:** `fields`
+- **الشخصيات والمواضع:** الجدّ سالم (15.0, 107.0) facing -1.57 · الجدّة آمنة (15.4, 109.6) facing -1.8
+- **الآيات المتلوّة:** 21:89–21:90 — https://quran.com/21/89
+- **توجيه الراوي:** اذهب إلى الجدّ سالم والجدّة آمنة في حقول الشمال، بعد الجسر وشرق الطريق. — Go to Grandpa Salim and Grandma Amina in the northern fields, past the bridge and east of the road.
+- **التحية:** أهلًا يا بُنيّ! تعالَ نحكِ لك عن دعاءٍ هادئ سمعه الله. · **بعد الانتهاء:** ادعُ الله ولو بصوتٍ خفيّ، فهو يسمعك. · **رسالة القفل:** أهلًا يا بُنيّ! اسمع أولًا قصة «داود عليه السلام: الجبال والطير تسبّح معه» عند التلال، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Qur'an 19:2–15 — the quiet call and the good news of Yahya
+  - Qur'an 3:37–41 — Maryam's provision and Zakariyya's du'a
+  - Qur'an 21:89–90 — his du'a and the answer
+  - Sahih Muslim 2379 (https://sunnah.com/muslim:2379) — Zakariyya was a carpenter
+  - Tafsir Ibn Kathir — Surat Maryam (19:2–11), Surat al-Anbiya' (21:89–90)
+
+**نقاط تحتاج نظر المراجع:**
+
+- «كان نجّارًا» من صحيح مسلم 2379.
+- «شابَ شعره» و«النداء الخفيّ» من 19:3–4؛ ولم يُذكر عمرٌ محدّد.
+- «نادته الملائكة وهو قائمٌ يصلّي» من 3:39؛ «لم يُسمَّ أحدٌ بهذا الاسم قبله» من 19:7 على أحد الوجهين في التفسير — يرجى التأكيد.
+- «صار نبيًّا مثل أبيه» من 3:39.
+- لم يُذكر مقتل زكريّا ويحيى عليهما السلام.
+- ملاحظة البيانات (`_note`): Qur'an 19:2–15, 3:37–41, 21:89–90 and Muslim 2379 (he was a carpenter). Left out for children: the killing of Zakariyya and Yahya (not in the Qur'an or the authentic hadith used here), exact ages, and the details of his wife's childlessness beyond 'they had no child'. The three days without speaking are told as a sign, not an illness (19:10). His du'a is quoted only in the Qur'an's words. Verses 21:89–90 are played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | الجدّ سالم | أهلًا يا بُنيّ! قصتنا اليوم عن نبيّ الله زكريّا عليه السلام. كان نجّارًا يأكل من عمل يده، وكان يدعو الله كثيرًا. | Hello, my boy! Today's story is about Allah's prophet Zakariyya, peace be upon him. He was a carpenter who worked with his own hands, and he called on Allah often. | سطر |
+| 2 | الجدّة آمنة | هل سمعتَ من قبل عن زكريّا عليه السلام يا حبيبي؟ | Have you heard of Zakariyya, peace be upon him, before, my darling? | سؤال |
+| 3 | الطفل | نعم، هو الذي اعتنى بمريم! | Yes, he looked after Maryam! | الطفل |
+| 4 | الجدّة آمنة | ↳ أحسنت يا حبيبي! كفل مريم عليها السلام واعتنى بها وهي صغيرة. | Well done, my darling! He took care of Maryam, peace be upon her, when she was little. | ردّ |
+| 5 | الطفل | لا، مَن هو؟ | No, who is he? | الطفل |
+| 6 | الجدّة آمنة | ↳ هو نبيٌّ كريم، كفل مريم عليها السلام واعتنى بها وهي صغيرة. | He was a noble prophet who took care of Maryam, peace be upon her, when she was little. | ردّ |
+| 7 | الطفل | وكيف كانت مريم في رعايته؟ | What was it like when he looked after Maryam? | الطفل |
+| 8 | الجدّة آمنة | ↳ كان كلّما دخل عليها مكان عبادتها وجد عندها طعامًا! فسألها من أين جاء، فأخبرته أنّه من عند الله. | Every time he went to her in her place of prayer, he found food with her! He asked where it came from, and she told him it was from Allah. | ردّ |
+| 9 | الجدّ سالم | ↳ هناك دعا زكريّا ربّه وطلب ولدًا صالحًا. كان شيخًا كبيرًا، ولم يكن عنده أولاد. | Right there, Zakariyya called on his Lord and asked for a good child. He was a very old man, and he had no children. | ردّ |
+| 10 | الطفل | وهل دعا بصوتٍ عالٍ؟ | Did he pray out loud? | الطفل |
+| 11 | الجدّ سالم | ↳ لا، بل نادى ربّه نداءً خفيًّا، بينه وبين الله. فالله يسمع الهمس! | No, he called on his Lord quietly, just between him and Allah. Allah hears even a whisper! | ردّ 🖼 `lamp_out` |
+| 12 | الجدّة آمنة | ↳ ومع أنّ شعره صار أبيض، لم يفقد الأمل في ربّه أبدًا. | And although his hair had turned white, he never lost hope in his Lord. | ردّ |
+| 13 | الجدّة آمنة | كيف دعا زكريّا عليه السلام ربّه؟ | How did Zakariyya, peace be upon him, call on his Lord? | اختبار |
+| 14 | الطفل | ✓ بصوتٍ خفيّ وقلبٍ مليءٍ بالأمل | In a quiet voice, with a heart full of hope | خيار |
+| 15 | الطفل | ✗ وهو يصرخ في السوق | By shouting in the market | خيار |
+| 16 | الطفل | ✗ لم يدعُ لأنّه كبير السنّ | He didn't, because he was old | خيار |
+| 17 | الجدّة آمنة | تلميح: تذكّر: مَن يسمع الهمس؟ | Remember: who hears a whisper? | تلميح |
+| 18 | الجدّة آمنة | ثناء: أحسنت يا حبيبي! الله قريب، يسمعنا في كلّ وقت. | Well done, my darling! Allah is near, and He hears us at all times. | ثناء |
+| 19 | الطفل | وهل استجاب الله له؟ | Did Allah answer him? | الطفل |
+| 20 | الجدّة آمنة | ↳ نعم! نادته الملائكة وهو قائمٌ يصلّي، وبشّرته بولدٍ اسمه يحيى! | Yes! The angels called to him while he stood praying, and gave him the good news of a son named Yahya! | ردّ |
+| 21 | الجدّ سالم | ↳ والله هو الذي سمّاه يحيى، ولم يُسمَّ أحدٌ بهذا الاسم قبله! | It was Allah who named him Yahya, and nobody had ever had that name before! | ردّ |
+| 22 | الطفل | وكيف كان يحيى حين كبر؟ | What was Yahya like when he grew up? | الطفل |
+| 23 | الجدّ سالم | ↳ آتاه الله الحكمة وهو صغير، وكان رحيمًا تقيًّا، بارًّا بأبيه وأمّه. وصار نبيًّا مثل أبيه. | Allah gave him wisdom while he was still a child. He was gentle and good, and kind to his mother and father. And he became a prophet like his father. | ردّ |
+| 24 | الجدّة آمنة | تعالَ نسمع دعاء زكريّا عليه السلام، وكيف استجاب الله له، من سورة الأنبياء. | Come, let's hear the du'a of Zakariyya, peace be upon him, and how Allah answered him, from Surat al-Anbiya. | سطر |
+| 25 | — | [تلاوة 21:89–21:90] |  | آيات |
+| 26 | الجدّ سالم | فماذا نتعلّم من قصة زكريّا عليه السلام؟ | So what do we learn from the story of Zakariyya, peace be upon him? | اختبار |
+| 27 | الطفل | ✓ أن ندعو الله دائمًا ولا نفقد الأمل | To always call on Allah and never lose hope | خيار |
+| 28 | الطفل | ✗ أن نتوقّف عن الدعاء إذا تأخّر ما نريد | To stop praying if what we want takes time | خيار |
+| 29 | الطفل | ✗ أن نطلب الأشياء الصعبة من الناس فقط | To ask only people for the hard things | خيار |
+| 30 | الجدّ سالم | تلميح: تذكّر: كان كبيرًا في السنّ، فهل ترك الدعاء؟ | Remember: he was very old. Did he stop praying? | تلميح |
+| 31 | الجدّ سالم | ثناء: ممتاز يا بُنيّ! والله يعطينا ما فيه الخير لنا، في الوقت المناسب. | Excellent, my boy! Allah gives us what is good for us, at the right time. | ثناء |
+| 32 | الطفل | سأدعو الله الليلة بصوتٍ خفيّ، وأنا متأكّدٌ أنّه يسمعني! | Tonight I'll make a quiet du'a, and I'm sure Allah hears me! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة زكريّا عليه السلام والدعاء الخفيّ. | You learned the story of Zakariyya, peace be upon him, and the quiet du'a. | مكافأة |
+
+## 14) عبد الرحمن بن عوف: أين السوق؟ — Abdur-Rahman ibn Awf: Where Is the Market?
+
+- **المعرّف:** `abdur-rahman-and-the-market` · **الفئة/الترتيب:** companions / 6 · **يُفتح بعد:** `abu-ayyub-the-host` · **المنطقة:** `village`
+- **الشخصيات والمواضع:** العمّ حمدان (-18.0, -34.5) facing 1.57 · الخالة سلمى (-18.4, -37.1) facing 1.3
+- **الآيات المتلوّة:** 62:10–62:10 — https://quran.com/62/10
+- **توجيه الراوي:** زُر العمّ حمدان والخالة سلمى جنوب غرب القرية، غرب الشارع. — Visit Uncle Hamdan and Aunt Salma in the south-west of the village, west of the street.
+- **التحية:** أهلًا يا بُنيّ! تعالَ أحكِ لك قصة تاجرٍ صادقٍ كريم من أصحاب النبيّ ﷺ. · **بعد الانتهاء:** اعمل بصدق، واشكر مَن يساعدك، وأعطِ مَن يحتاج. · **رسالة القفل:** أهلًا يا بُنيّ! اسمع أولًا قصة «أبو أيّوب الأنصاري: إكرام الضيف» جنوب شرق القرية، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Sahih al-Bukhari 2048 (https://sunnah.com/bukhari:2048) & 2049 (https://sunnah.com/bukhari:2049) — the brotherhood with Sa'd ibn al-Rabi', the offer of half his wealth, the prayer for blessing and the way to the market
+  - Sahih al-Bukhari 3780 (https://sunnah.com/bukhari:3780) — the same story: he kept going to the market every morning
+  - Jami' at-Tirmidhi 3747 — sahih (https://sunnah.com/tirmidhi:3747) — the ten promised Paradise
+  - Jami' at-Tirmidhi 3750 — hasan (https://sunnah.com/tirmidhi:3750) — the garden he left to the Mothers of the Believers
+  - Qur'an 59:8
+  - Qur'an 62:10
+  - Tafsir Ibn Kathir — Surat al-Jumu'ah (62:10)
+
+**نقاط تحتاج نظر المراجع:**
+
+- حُذف من حديث البخاري عرضُ سعد في شأن زوجتيه، وزواجُ عبد الرحمن والمهر والوليمة؛ وقيل فقط إنّه عرض نصف ماله.
+- «أوصى بحديقةٍ لزوجات النبيّ ﷺ، فبيعت بأربعمئة ألف» — الترمذي 3750 (حسن)؛ لم تُذكر العملة لأنّ الرواية لا تذكرها.
+- قصة القافلة و«يدخل الجنّة حبوًا» لم تُستعمل لأنها لا تثبت.
+- ملاحظة البيانات (`_note`): Bukhari 2048, 2049 and 3780, Tirmidhi 3747 (sahih) and 3750 (hasan), Qur'an 59:8 and 62:10. Left out for children: Sa'd's offer about his two wives, Abdur-Rahman's marriage, the dowry and the wedding feast in the same hadiths. Not used: the caravan of 700 camels and 'he will enter Paradise crawling' (not authentic). No companion is quoted as direct dialogue. Verse 62:10 is played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | العمّ حمدان | أهلًا يا بُنيّ! أنا تاجر، وأحبّ قصص التجّار الصادقين. وقصتنا اليوم عن واحدٍ من العشرة المبشّرين بالجنة: عبد الرحمن بن عوف رضي الله عنه. | Hello, my boy! I am a trader, and I love stories about honest traders. Today's story is about one of the ten who were promised Paradise: Abdur-Rahman ibn Awf, may Allah be pleased with him. | سطر |
+| 2 | الخالة سلمى | هل سمعتَ بعبد الرحمن بن عوف من قبل يا حبيبي؟ | Have you heard of Abdur-Rahman ibn Awf before, my darling? | سؤال |
+| 3 | الطفل | نعم، هاجر من مكة إلى المدينة! | Yes, he emigrated from Makkah to Madinah! | الطفل |
+| 4 | الخالة سلمى | ↳ أحسنت يا حبيبي! ترك المهاجرون بيوتهم وأموالهم في مكة، وجاؤوا إلى المدينة لأجل الله. | Well done, my darling! The emigrants left their homes and their wealth in Makkah and came to Madinah for the sake of Allah. | ردّ |
+| 5 | الطفل | لا، احكيا لي عنه! | No, tell me about him! | الطفل |
+| 6 | الخالة سلمى | ↳ كان من المهاجرين: تركوا بيوتهم وأموالهم في مكة، وجاؤوا إلى المدينة لأجل الله. | He was one of the emigrants. They left their homes and their wealth in Makkah and came to Madinah for the sake of Allah. | ردّ |
+| 7 | الطفل | وكيف عاش في المدينة بعيدًا عن بيته؟ | How did he live in Madinah, far from his home? | الطفل |
+| 8 | العمّ حمدان | ↳ آخى النبيّ ﷺ بينه وبين رجلٍ من أهل المدينة اسمه سعد بن الربيع رضي الله عنه، فصارا أخوين في الله. | The Prophet ﷺ made him a brother to a man of Madinah named Sa'd ibn al-Rabi', may Allah be pleased with him. They became brothers for the sake of Allah. | ردّ 🖼 `house_door` |
+| 9 | الخالة سلمى | ↳ وكان سعدٌ غنيًّا كريمًا، فعرض على أخيه الجديد أن يعطيه نصف ماله! | Sa'd was rich and generous, and he offered his new brother half of everything he owned! | ردّ 🖼 `house_door` |
+| 10 | الطفل | نصف ماله كلّه! وهل أخذه عبد الرحمن؟ | Half of everything! Did Abdur-Rahman take it? | الطفل |
+| 11 | الخالة سلمى | ↳ لا، بل دعا الله أن يبارك لسعدٍ في أهله وماله، ثم طلب أن يدلّوه على السوق. | No. He asked Allah to bless Sa'd's family and his wealth, and then he asked them to show him the way to the market. | ردّ |
+| 12 | العمّ حمدان | ↳ شكر أخاه بأجمل دعاء، وفضّل أن يعمل بنفسه! | He thanked his brother with the most beautiful prayer, and chose to work for himself! | ردّ |
+| 13 | العمّ حمدان | ماذا طلب عبد الرحمن رضي الله عنه بعد أن دعا لأخيه؟ | What did Abdur-Rahman, may Allah be pleased with him, ask for after praying for his brother? | اختبار |
+| 14 | الطفل | ✓ أن يدلّوه على السوق | To be shown the way to the market | خيار |
+| 15 | الطفل | ✗ أن يعطوه بيتًا كبيرًا | To be given a big house | خيار |
+| 16 | الطفل | ✗ أن يعودوا به إلى مكة | To be taken back to Makkah | خيار |
+| 17 | العمّ حمدان | تلميح: تذكّر أين يبيع الناس ويشترون… | Think of the place where people buy and sell… | تلميح |
+| 18 | العمّ حمدان | ثناء: أحسنت يا بُنيّ! أراد أن يعمل ويكسب رزقه بنفسه. | Well done, my boy! He wanted to work and earn his own living. | ثناء |
+| 19 | الطفل | وماذا فعل في السوق؟ | What did he do at the market? | الطفل |
+| 20 | العمّ حمدان | ↳ باع واشترى، ورجع في ذلك اليوم ومعه ربحٌ من الأقط والسمن. والأقط لبنٌ مجفّف. | He bought and sold, and that day he came home with his profit: some butter and dried yoghurt. | ردّ 🖼 `souk` |
+| 21 | الخالة سلمى | ↳ وحمله إلى أهل البيت الذي يسكن فيه. ثم صار يذهب إلى السوق كلّ صباح. | He took it to the family he was staying with. And after that he went to the market every morning. | ردّ 🖼 `souk` |
+| 22 | الطفل | وماذا فعل بماله حين كثر؟ | And what did he do when he had plenty? | الطفل |
+| 23 | العمّ حمدان | ↳ كان كريمًا. أوصى بحديقةٍ لزوجات النبيّ ﷺ، فبيعت بأربعمئة ألف! | He was generous. He left a garden to the wives of the Prophet ﷺ, and it was sold for four hundred thousand! | ردّ |
+| 24 | الخالة سلمى | نصلّي أولًا، ثم نعمل ونطلب من فضل الله. تعالَ نسمع آيةً من سورة الجمعة بصوت الشيخ. | First we pray, then we work and seek the bounty of Allah. Come, let's hear a verse from Surat al-Jumu'ah in the sheikh's voice. | سطر |
+| 25 | — | [تلاوة 62:10–62:10] |  | آيات |
+| 26 | الخالة سلمى | فماذا نتعلّم من قصة عبد الرحمن بن عوف رضي الله عنه؟ | So what do we learn from the story of Abdur-Rahman ibn Awf, may Allah be pleased with him? | اختبار |
+| 27 | الطفل | ✓ أن نعمل بصدق، وندعو لمن يساعدنا، ونكون كرماء | To work honestly, pray for those who help us, and be generous | خيار |
+| 28 | الطفل | ✗ أن ننتظر من الناس كلّ شيء | To wait for people to give us everything | خيار |
+| 29 | الطفل | ✗ ألّا نشكر أحدًا | Not to thank anyone | خيار |
+| 30 | الخالة سلمى | تلميح: تذكّر بماذا دعا لأخيه، وإلى أين ذهب بعدها… | Remember what he prayed for his brother, and where he went next… | تلميح |
+| 31 | الخالة سلمى | ثناء: ممتاز يا حبيبي! العمل الصادق والدعاء والكرم تجمع لنا خيرًا كثيرًا. | Excellent, my darling! Honest work, prayer and generosity bring us so much good. | ثناء |
+| 32 | الطفل | سأجتهد في عملي، وأدعو بالبركة لكلّ مَن يساعدني! | I will do my work well, and ask Allah to bless everyone who helps me! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة عبد الرحمن بن عوف والعمل الصادق. | You learned the story of Abdur-Rahman ibn Awf and honest work. | مكافأة |
+
+## 15) أبو عبيدة بن الجرّاح: أمينُ الأمّة — Abu Ubayda ibn al-Jarrah: The Trustworthy One
+
+- **المعرّف:** `abu-ubayda-the-trustworthy` · **الفئة/الترتيب:** companions / 7 · **يُفتح بعد:** `abdur-rahman-and-the-market` · **المنطقة:** `fields`
+- **الشخصيات والمواضع:** الجدّة آمنة (-12.0, 88.0) facing 1.57 · الجدّ سالم (-12.4, 90.7) facing 1.9
+- **الآيات المتلوّة:** 23:8–23:11 — https://quran.com/23/8
+- **توجيه الراوي:** اذهب إلى الجدّة آمنة والجدّ سالم شمال النهر، بعد الجسر وغرب الطريق. — Go to Grandma Amina and Grandpa Salim north of the river, past the bridge and west of the road.
+- **التحية:** أهلًا يا حبيبي! تعالَ نحكِ لك عن رجلٍ كان كلّ الناس يثقون به. · **بعد الانتهاء:** احفظ الأمانة، يثق بك الناس. · **رسالة القفل:** أهلًا يا حبيبي! اسمع أولًا قصة «عبد الرحمن بن عوف: أين السوق؟» جنوب غرب القرية، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Sahih al-Bukhari 3744 (https://sunnah.com/bukhari:3744) — every nation has a trustworthy one, and ours is Abu Ubayda
+  - Sahih al-Bukhari 4380 (https://sunnah.com/bukhari:4380) & 3745 (https://sunnah.com/bukhari:3745), Sahih Muslim 2420a (https://sunnah.com/muslim:2420a) — the people of Najran ask for a trustworthy man
+  - Sahih al-Bukhari 4360 (https://sunnah.com/bukhari:4360) — the journey to the coast, the dates and the great fish
+  - Jami' at-Tirmidhi 3747 — sahih (https://sunnah.com/tirmidhi:3747) — the ten promised Paradise
+  - Qur'an 23:8–11
+  - Tafsir Ibn Kathir — Surat al-Mu'minun (23:8–11)
+
+**نقاط تحتاج نظر المراجع:**
+
+- لم تُذكر المباهلة/الملاعنة في حديث نجران (البخاري 4380).
+- السفر إلى الساحل كان بعثًا (سريّة)؛ قيل للأطفال «أرسله النبيّ ﷺ قائدًا على ثلاثمئة رجل نحو ساحل البحر» (البخاري 4360).
+- «الحوت مثل الجبل الصغير» ترجمةٌ لـ«مثل الظَّرِب».
+- رواية قتله أباه يوم بدر لم تُستعمل.
+- ملاحظة البيانات (`_note`): Bukhari 3744, 3745, 4360, 4380, Muslim 2420, Tirmidhi 3747 (sahih), Qur'an 23:8–11. Left out for children: the mubahala (mutual curse) in Bukhari 4380 and that the journey to the coast was a military expedition ('a group of three hundred men'). Popular reports about Abu Ubayda and his father at Badr are not used. No companion is quoted as direct dialogue. Verses 23:8–11 are played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | الجدّة آمنة | أهلًا يا حبيبي! قصتنا اليوم عن أبي عبيدة بن الجرّاح رضي الله عنه. هو من العشرة المبشّرين بالجنة، وله لقبٌ جميل جدًّا. | Hello, my darling! Today's story is about Abu Ubayda ibn al-Jarrah, may Allah be pleased with him. He is one of the ten who were promised Paradise, and he has a very beautiful title. | سطر |
+| 2 | الجدّ سالم | لقبه «أمين هذه الأمّة». هل تعرف معنى الأمين يا بُنيّ؟ | He is called “the trustworthy one of this ummah”. Do you know what trustworthy means, my boy? | سؤال |
+| 3 | الطفل | الذي يحفظ الأمانة ولا يكذب! | Someone who keeps a trust and never lies! | الطفل |
+| 4 | الجدّ سالم | ↳ أحسنت يا بُنيّ! تعطيه شيئًا ليحفظه، فيردّه إليك كما هو. | Well done, my boy! You give him something to look after, and he gives it back just as it was. | ردّ |
+| 5 | الطفل | لا، ما معنى الأمين؟ | No, what does it mean? | الطفل |
+| 6 | الجدّ سالم | ↳ الأمين يصدق دائمًا، وإذا أعطيته شيئًا ليحفظه ردّه إليك كما هو. | He always tells the truth, and if you give him something to look after, he gives it back just as it was. | ردّ |
+| 7 | الطفل | ومَن أعطاه هذا اللقب؟ | Who gave him that title? | الطفل |
+| 8 | الجدّة آمنة | ↳ النبيّ ﷺ نفسه! جاء إليه رجالٌ من نجران، وطلبوا أن يرسل معهم رجلًا أمينًا. | The Prophet ﷺ himself! Men came to him from Najran and asked him to send a trustworthy man back with them. | ردّ |
+| 9 | الجدّ سالم | ↳ فوعدهم برجلٍ أمينٍ حقًّا. وتطلّع الصحابة، وكلٌّ منهم يرجو أن يكون هو! | He promised them a man who was truly trustworthy. All the companions looked up, each one hoping to be chosen! | ردّ |
+| 10 | الطفل | ومَن اختار النبيّ ﷺ؟ | And who did the Prophet ﷺ choose? | الطفل |
+| 11 | الجدّة آمنة | ↳ اختار أبا عبيدة رضي الله عنه. فلمّا قام، أخبرهم النبيّ ﷺ أنّه أمين هذه الأمّة. | He chose Abu Ubayda, may Allah be pleased with him. When he stood up, the Prophet ﷺ told them that this was the trustworthy one of this ummah. | ردّ |
+| 12 | الجدّ سالم | ماذا طلب أهل نجران من النبيّ ﷺ؟ | What did the people of Najran ask the Prophet ﷺ for? | اختبار |
+| 13 | الطفل | ✓ رجلًا أمينًا يذهب معهم | A trustworthy man to go with them | خيار |
+| 14 | الطفل | ✗ قافلةً من الجِمال | A caravan of camels | خيار |
+| 15 | الطفل | ✗ سلّةً من التمر | A basket of dates | خيار |
+| 16 | الجدّ سالم | تلميح: تذكّر لقب أبي عبيدة رضي الله عنه… | Remember the title of Abu Ubayda, may Allah be pleased with him… | تلميح |
+| 17 | الجدّ سالم | ثناء: أحسنت يا بُنيّ! فالأمانة أغلى من المال. | Well done, my boy! Being trustworthy is worth more than money. | ثناء |
+| 18 | الطفل | وهل عندكما قصةٌ أخرى عنه؟ | Do you have another story about him? | الطفل |
+| 19 | الجدّ سالم | ↳ نعم! أرسله النبيّ ﷺ قائدًا على ثلاثمئة رجلٍ نحو ساحل البحر، فقلّ الطعام في الطريق. | Yes! The Prophet ﷺ sent him to the sea coast, leading three hundred men, and on the way their food began to run out. | ردّ |
+| 20 | الجدّة آمنة | ↳ فجمع أبو عبيدة ما معهم من التمر، وأعطاهم منه كلّ يومٍ قليلًا قليلًا، حتى صار نصيب الواحد تمرةً واحدة! | So Abu Ubayda gathered all the dates they had and shared them out little by little, until each man got a single date a day! | ردّ 🖼 `best_dates` |
+| 21 | الطفل | تمرة واحدة فقط! وماذا أكلوا بعد ذلك؟ | Only one date! What did they eat after that? | الطفل |
+| 22 | الجدّ سالم | ↳ وصلوا إلى البحر، فوجدوا حوتًا ضخمًا مثل الجبل الصغير! فأكلوا منه ثماني عشرة ليلة. | They reached the sea and found a fish as big as a small mountain! They ate from it for eighteen nights. | ردّ 🖼 `whale_ribs` |
+| 23 | الجدّة آمنة | ↳ ثم نصبوا ضلعين من أضلاعه، فمرّت الناقة تحتهما ولم تلمسهما! وهكذا رزقهم الله. | Then they stood two of its ribs upright, and a camel walked under them without touching them! That is how Allah provided for them. | ردّ 🖼 `whale_ribs` |
+| 24 | الجدّة آمنة | وقد وعد الله الذين يحفظون الأمانة بالفردوس. تعالَ نسمع الآيات من سورة المؤمنون بصوت الشيخ. | Allah has promised al-Firdaws, the highest garden of Paradise, to those who keep their trusts. Come, let's hear the verses from Surat al-Mu'minun in the sheikh's voice. | سطر |
+| 25 | — | [تلاوة 23:8–23:11] |  | آيات |
+| 26 | الجدّة آمنة | فماذا نتعلّم من قصة أبي عبيدة رضي الله عنه؟ | So what do we learn from the story of Abu Ubayda, may Allah be pleased with him? | اختبار |
+| 27 | الطفل | ✓ أن نحفظ الأمانة، ونقتسم ما عندنا مع الآخرين | To keep our trusts, and share what we have with others | خيار |
+| 28 | الطفل | ✗ أن نأكل نصيب غيرنا | To eat other people's share | خيار |
+| 29 | الطفل | ✗ أن ننسى ما وعدنا به | To forget what we promised | خيار |
+| 30 | الجدّة آمنة | تلميح: تذكّر لقبه، وكيف قسّم التمر… | Remember his title, and how he shared out the dates… | تلميح |
+| 31 | الجدّة آمنة | ثناء: ممتاز يا حبيبي! ما أجمل أن يقول الناس عنك: هذا أمين. | Excellent, my darling! How lovely when people say of you: this one can be trusted. | ثناء |
+| 32 | الطفل | سأحفظ كلّ أمانة، وأردّها إلى صاحبها كما هي! | I will look after everything I am trusted with, and give it back just as it was! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة أبي عبيدة بن الجرّاح أمين الأمّة. | You learned the story of Abu Ubayda ibn al-Jarrah, the trustworthy one of the ummah. | مكافأة |
+
+## 16) سعد بن أبي وقّاص: حارسُ الليل — Sa'd ibn Abi Waqqas: The Night Guard
+
+- **المعرّف:** `saad-the-night-guard` · **الفئة/الترتيب:** companions / 8 · **يُفتح بعد:** `abu-ubayda-the-trustworthy` · **المنطقة:** `village`
+- **الشخصيات والمواضع:** الشيخ يونس (-35.0, 1.5) facing 2.6 · العمّ حمدان (-37.4, 0.4) facing 2.3
+- **الآيات المتلوّة:** 5:67–5:67 (الكلمات 15–18 فقط) — https://quran.com/5/67
+- **توجيه الراوي:** اذهب إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية، شمال طريق الواحة. — Go to Sheikh Younis and Uncle Hamdan at the western edge of the village, north of the oasis road.
+- **التحية:** السلام عليكم يا بُنيّ! تعالَ نحكِ لك عن رجلٍ سهر الليل ليحرس مَن يحبّ. · **بعد الانتهاء:** بادر إلى مساعدة مَن تحبّ، ولا تنتظر أن يطلب منك. · **رسالة القفل:** أهلًا يا بُنيّ! اسمع أولًا قصة «أبو عبيدة بن الجرّاح: أمينُ الأمّة» شمال النهر، ثم تعالَ إلينا.
+- **المصادر (تظهر في اللعبة):**
+  - Sahih al-Bukhari 2885 (https://sunnah.com/bukhari:2885) & 7231 (https://sunnah.com/bukhari:7231) — Sa'd comes to guard the Prophet ﷺ at night
+  - Sahih Muslim 2410b (https://sunnah.com/muslim:2410b) — he feared for him, and the Prophet ﷺ prayed for him, then slept
+  - Sahih al-Bukhari 5659 (https://sunnah.com/bukhari:5659) — the Prophet ﷺ visits Sa'd in his illness and prays for his healing
+  - Jami' at-Tirmidhi 3046 — hasan (https://sunnah.com/tirmidhi:3046) — he was guarded until 5:67 came down
+  - Jami' at-Tirmidhi 3747 — sahih (https://sunnah.com/tirmidhi:3747) — the ten promised Paradise
+  - Qur'an 5:67
+  - Tafsir Ibn Kathir — Surat al-Ma'idah (5:67)
+
+**نقاط تحتاج نظر المراجع:**
+
+- «تمنّى أن يحرسه رجلٌ صالح» و«جئت أحرسك» ذُكرا بالمعنى (البخاري 2885، 7231؛ مسلم 2410)، والدعاء له من رواية مسلم.
+- حديث «اللهمّ استجب لسعدٍ إذا دعاك» (الترمذي 3751) لم يُستعمل لاختلاف العلماء في درجته؛ ذُكر بدلًا منه دعاؤه له بالشفاء في مرضه (البخاري 5659).
+- ترك الحراسة بعد نزول 5:67 من الترمذي 3046 (حسن). وتُتلى الكلمات 15–18 فقط «والله يعصمك من الناس».
+- صورة `night_house` بيتٌ عامّ في الليل، وليست تصويرًا لبيت النبيّ ﷺ.
+- ملاحظة البيانات (`_note`): Bukhari 2885, 5659 and 7231, Muslim 2410b, Tirmidhi 3046 (hasan) and 3747 (sahih). Not used: Tirmidhi 3751 (the prayer that Sa'd's du'a be answered), because its grading is disputed; Bukhari 5659 is told instead. Left out for children: Sa'd's battles and archery, his mother's hunger strike (Muslim 1748), and what threatened the Prophet ﷺ in Madinah. The Prophet's ﷺ wish and Sa'd's words are told indirectly. Only the words «وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ» (words 15–18 of 5:67) are played.
+
+**الحوار كاملًا:**
+
+| # | المتكلّم | النص | English | النوع |
+|---|---|---|---|---|
+| 1 | الشيخ يونس | السلام عليكم يا بُنيّ! تخيّل المدينة في ليلةٍ هادئة: الناس نائمون، ورجلٌ واحدٌ يمشي في الظلام نحو بيت النبيّ ﷺ… ليحرسه! | Assalamu alaykum, my boy! Imagine Madinah on a quiet night. Everyone is asleep, and one man is walking through the dark towards the house of the Prophet ﷺ… to guard him! | سطر 🖼 `night_house` |
+| 2 | العمّ حمدان | هل تعرف مَن هو هذا الحارس يا بُنيّ؟ | Do you know who this guard is, my boy? | سؤال |
+| 3 | الطفل | سعد بن أبي وقّاص! | Sa'd ibn Abi Waqqas! | الطفل |
+| 4 | العمّ حمدان | ↳ صحيح! سعد بن أبي وقّاص رضي الله عنه، واحدٌ من العشرة المبشّرين بالجنة. | That's right! Sa'd ibn Abi Waqqas, may Allah be pleased with him, one of the ten who were promised Paradise. | ردّ |
+| 5 | الطفل | لا، مَن كان هذا الرجل؟ | No, who was that man? | الطفل |
+| 6 | العمّ حمدان | ↳ إنّه سعد بن أبي وقّاص رضي الله عنه، واحدٌ من العشرة المبشّرين بالجنة. | It was Sa'd ibn Abi Waqqas, may Allah be pleased with him, one of the ten who were promised Paradise. | ردّ |
+| 7 | الطفل | ولماذا جاء في الليل؟ | Why did he come at night? | الطفل |
+| 8 | الشيخ يونس | ↳ في تلك الليلة سهر النبيّ ﷺ ولم ينم، وتمنّى أن يحرسه رجلٌ صالحٌ من أصحابه. | That night the Prophet ﷺ lay awake, and he wished that a good man from among his companions would guard him. | ردّ 🖼 `night_house` |
+| 9 | العمّ حمدان | ↳ ولم يطلب أحدٌ من سعدٍ شيئًا! شعر في قلبه بالخوف على النبيّ ﷺ، فجاء من نفسه. | And nobody had asked Sa'd! He felt worried for the Prophet ﷺ in his heart, so he came all by himself. | ردّ 🖼 `night_house` |
+| 10 | الطفل | وماذا حدث حين وصل؟ | What happened when he arrived? | الطفل |
+| 11 | العمّ حمدان | ↳ سمع النبيّ ﷺ صوت سلاحه، فسأل مَن هناك. فأجابه سعدٌ بأنّه جاء ليحرسه. | The Prophet ﷺ heard his gear clinking and asked who was there. Sa'd answered that he had come to guard him. | ردّ 🖼 `night_house` |
+| 12 | الشيخ يونس | ↳ فدعا له النبيّ ﷺ، ثم نام نومًا عميقًا. | The Prophet ﷺ prayed for him, and then he slept soundly. | ردّ 🖼 `night_house` |
+| 13 | الشيخ يونس | لماذا جاء سعدٌ رضي الله عنه في تلك الليلة؟ | Why did Sa'd, may Allah be pleased with him, come that night? | اختبار |
+| 14 | الطفل | ✓ ليحرس النبيّ ﷺ، لأنّه خاف عليه | To guard the Prophet ﷺ, because he was worried about him | خيار |
+| 15 | الطفل | ✗ ليبحث عن ناقته | To look for his camel | خيار |
+| 16 | الطفل | ✗ ليشتري طعامًا | To buy some food | خيار |
+| 17 | الشيخ يونس | تلميح: تذكّر ماذا شعر سعدٌ في قلبه… | Remember what Sa'd felt in his heart… | تلميح |
+| 18 | الشيخ يونس | ثناء: أحسنت يا بُنيّ! مَن يحبّ أحدًا يهتمّ به. | Well done, my boy! When you love someone, you look after them. | ثناء |
+| 19 | الطفل | وهل دعا النبيّ ﷺ لسعدٍ مرّةً أخرى؟ | Did the Prophet ﷺ pray for Sa'd another time? | الطفل |
+| 20 | الشيخ يونس | ↳ نعم! مرض سعدٌ مرّةً مرضًا شديدًا، فزاره النبيّ ﷺ، ومسح على وجهه، ودعا الله أن يشفيه. | Yes! Once Sa'd was very ill. The Prophet ﷺ visited him, gently wiped his face, and asked Allah to heal him. | ردّ |
+| 21 | العمّ حمدان | ↳ فشفاه الله! هكذا كانوا يهتمّون بعضهم ببعض. | And Allah healed him! See how they cared for each other. | ردّ |
+| 22 | الطفل | وهل ظلّ أصحابه يحرسونه كلّ ليلة؟ | Did his companions keep guarding him every night? | الطفل |
+| 23 | الشيخ يونس | ↳ كانوا يحرسونه، حتى أنزل الله: «وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ». فطلب منهم أن ينصرفوا، لأنّ الله يحفظه. | They guarded him until Allah sent down: “And Allah will protect you from the people.” Then he told them they could leave, because Allah was protecting him. | ردّ |
+| 24 | الشيخ يونس | تعالَ نسمع هذه الكلمات من سورة المائدة بصوت القارئ. | Come, let's hear these words from Surat al-Ma'idah, recited for us. | سطر |
+| 25 | — | [تلاوة 5:67–5:67، الكلمات 15–18] شرح مبسّط: والله يحميك ويحفظك من أذى الناس. | And Allah will protect you and keep you safe from people. | آيات |
+| 26 | العمّ حمدان | فماذا نتعلّم من قصة سعدٍ رضي الله عنه؟ | So what do we learn from the story of Sa'd, may Allah be pleased with him? | اختبار |
+| 27 | الطفل | ✓ أن نهتمّ بمن نحبّ، ونساعدهم قبل أن يطلبوا | To care for those we love, and help them before they ask | خيار |
+| 28 | الطفل | ✗ أن نترك المحتاج وحده | To leave someone in need all alone | خيار |
+| 29 | الطفل | ✗ أن نساعد الناس ليمدحونا فقط | To help people only so that they praise us | خيار |
+| 30 | العمّ حمدان | تلميح: تذكّر: هل طلب أحدٌ من سعدٍ أن يأتي؟ | Remember: did anyone ask Sa'd to come? | تلميح |
+| 31 | العمّ حمدان | ثناء: ممتاز يا بُنيّ! والله هو الحافظ، يحفظنا ليلًا ونهارًا. | Excellent, my boy! And it is Allah who protects us, by night and by day. | ثناء |
+| 32 | الطفل | سأساعد أبي وأمّي قبل أن يطلبا منّي! | I will help my mum and dad before they even ask! | الطفل |
+| 33 | — | المكافأة (50 نقطة): تعلّمت قصة سعد بن أبي وقّاص حارس الليل. | You learned the story of Sa'd ibn Abi Waqqas, the night guard. | مكافأة |
+
+## مواضع الرواة في القصص السبع
+
+| القصة | الشخصية | الموضع (x, z) | facing | المكان |
+|---|---|---|---|---|
+| `adam-and-the-repentance` | الخالة سلمى | (-84.0, 12.0) | 1.35 | شرق الواحة، جنوب الطريق الشماليّ |
+| `adam-and-the-repentance` | الشيخ يونس | (-84.6, 14.6) | 1.6 | شرق الواحة، جنوب الطريق الشماليّ |
+| `shuayb-and-the-fair-scale` | العمّ حمدان | (90.0, -18.0) | -2.83 | شمال طريق الصحراء |
+| `shuayb-and-the-fair-scale` | الجدّ سالم | (92.6, -18.4) | -2.6 | شمال طريق الصحراء |
+| `dawud-and-the-mountains` | الشيخ يونس | (0.0, 150.0) | 3.14 | آخر الطريق الشماليّ عند التلال |
+| `dawud-and-the-mountains` | الخالة سلمى | (2.6, 150.4) | -2.9 | آخر الطريق الشماليّ عند التلال |
+| `zakariyya-and-the-quiet-dua` | الجدّ سالم | (15.0, 107.0) | -1.57 | شمال النهر، شرق الطريق |
+| `zakariyya-and-the-quiet-dua` | الجدّة آمنة | (15.4, 109.6) | -1.8 | شمال النهر، شرق الطريق |
+| `abdur-rahman-and-the-market` | العمّ حمدان | (-18.0, -34.5) | 1.57 | جنوب غرب القرية، غرب الشارع |
+| `abdur-rahman-and-the-market` | الخالة سلمى | (-18.4, -37.1) | 1.3 | جنوب غرب القرية، غرب الشارع |
+| `abu-ubayda-the-trustworthy` | الجدّة آمنة | (-12.0, 88.0) | 1.57 | شمال النهر، غرب الطريق |
+| `abu-ubayda-the-trustworthy` | الجدّ سالم | (-12.4, 90.7) | 1.9 | شمال النهر، غرب الطريق |
+| `saad-the-night-guard` | الشيخ يونس | (-35.0, 1.5) | 2.6 | طرف القرية الغربيّ، شمال طريق الواحة |
+| `saad-the-night-guard` | العمّ حمدان | (-37.4, 0.4) | 2.3 | طرف القرية الغربيّ، شمال طريق الواحة |
+
+## صور القصص السبع
+
+صور معاد استخدامها: `house_door`، `best_dates`، `night_house`، `lamp_out`. صور جديدة خفيفة مرسومة بالكود في `src/game/ui/scenes.js` (بلا ملفات)، أماكن وأشياء وحيوانات فقط:
+
+| المفتاح | القصة | المحتوى |
+|---|---|---|
+| `souk` | عبد الرحمن، شعيب | أكشاك سوق في الصباح: سلال وجِرار، بلا أشخاص |
+| `whale_ribs` | أبو عبيدة | شاطئ البحر وضلعان كبيران يمرّ بينهما جمل بلا راكب |
+| `garden` | آدم | بستان أخضر وجدول وشجرة مثمرة منفردة |
+| `scale` | شعيب | ميزان بكفّتين متساويتين |
+| `mountain_birds` | داود | جبال وقت الشروق وطيور في السماء |
+<!-- seven-stories:end -->
+
 # مواضع الرواة المستخدمة (Positions used)
 
 كل موضع جديد على أرضٍ مفتوحة ويبعد ≥ 3 م عن أيّ راوٍ آخر (فُحص آليًا مقابل مصادمات القرية والترعة والماء والميل). موقف اللاعب = أمام المضيف بمسافة `stage.distance`.

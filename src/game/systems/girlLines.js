@@ -8,6 +8,7 @@ export const GIRL_AR = {
   'سأساعد مَن يحتاج، وأكون رحيمًا بالأيتام!': 'سأساعد مَن يحتاج، وأكون رحيمةً بالأيتام!',
   'سأكون بارًّا بأمّي، وأحبّ كلّ أنبياء الله!': 'سأكون بارّةً بأمّي، وأحبّ كلّ أنبياء الله!',
   'اللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقًا أمينًا.': 'اللهمّ صلِّ وسلّم على نبيّنا محمد! سأكون صادقةً أمينةً.',
+  'سأدعو الله الليلة بصوتٍ خفيّ، وأنا متأكّدٌ أنّه يسمعني!': 'سأدعو الله الليلة بصوتٍ خفيّ، وأنا متأكّدةٌ أنّه يسمعني!',
   // said to her: people-of-the-elephant
   'تعالَ يا حبيبي! اجلس معنا، فعندنا لك حكاية.': 'تعالَي يا حبيبتي! اجلسي معنا، فعندنا لكِ حكاية.',
   'بارك الله فيك يا حبيبي. تذكّر: الله أقوى من كل شيء، فتوكّل عليه.': 'بارك الله فيكِ يا حبيبتي. تذكّري: الله أقوى من كل شيء، فتوكّلي عليه.',
@@ -326,6 +327,97 @@ export const GIRL_AR = {
   'تذكّر كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ ﷺ وأكرمه…': 'تذكّري كيف رحّب أبو أيّوب رضي الله عنه بالنبيّ ﷺ وأكرمه…',
   'ممتاز يا حبيبي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن.': 'ممتاز يا حبيبتي! إكرام الضيف والمشاركة من أجمل أخلاق المؤمن.',
   'أهلًا يا بُنيّ! اسمع أولًا قصة «عليّ بن أبي طالب: ليلةُ الهجرة والأمانات» غرب الساحة، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «عليّ بن أبي طالب: ليلةُ الهجرة والأمانات» غرب الساحة، ثم تعالَي إلينا.',
+  // said to her: abdur-rahman-and-the-market
+  'أهلًا يا بُنيّ! تعالَ أحكِ لك قصة تاجرٍ صادقٍ كريم من أصحاب النبيّ ﷺ.': 'أهلًا يا بُنيّتي! تعالَي أحكِ لكِ قصة تاجرٍ صادقٍ كريم من أصحاب النبيّ ﷺ.',
+  'أهلًا يا بُنيّ! اسمع أولًا قصة «أبو أيّوب الأنصاري: إكرام الضيف» جنوب شرق القرية، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «أبو أيّوب الأنصاري: إكرام الضيف» جنوب شرق القرية، ثم تعالَي إلينا.',
+  'اعمل بصدق، واشكر مَن يساعدك، وأعطِ مَن يحتاج.': 'اعملي بصدق، واشكري مَن يساعدكِ، وأعطي مَن يحتاج.',
+  'أهلًا يا بُنيّ! أنا تاجر، وأحبّ قصص التجّار الصادقين. وقصتنا اليوم عن واحدٍ من العشرة المبشّرين بالجنة: عبد الرحمن بن عوف رضي الله عنه.': 'أهلًا يا بُنيّتي! أنا تاجر، وأحبّ قصص التجّار الصادقين. وقصتنا اليوم عن واحدٍ من العشرة المبشّرين بالجنة: عبد الرحمن بن عوف رضي الله عنه.',
+  'هل سمعتَ بعبد الرحمن بن عوف من قبل يا حبيبي؟': 'هل سمعتِ بعبد الرحمن بن عوف من قبل يا حبيبتي؟',
+  'أحسنت يا حبيبي! ترك المهاجرون بيوتهم وأموالهم في مكة، وجاؤوا إلى المدينة لأجل الله.': 'أحسنتِ يا حبيبتي! ترك المهاجرون بيوتهم وأموالهم في مكة، وجاؤوا إلى المدينة لأجل الله.',
+  'تذكّر أين يبيع الناس ويشترون…': 'تذكّري أين يبيع الناس ويشترون…',
+  'أحسنت يا بُنيّ! أراد أن يعمل ويكسب رزقه بنفسه.': 'أحسنتِ يا بُنيّتي! أراد أن يعمل ويكسب رزقه بنفسه.',
+  'نصلّي أولًا، ثم نعمل ونطلب من فضل الله. تعالَ نسمع آيةً من سورة الجمعة بصوت الشيخ.': 'نصلّي أولًا، ثم نعمل ونطلب من فضل الله. تعالَي نسمع آيةً من سورة الجمعة بصوت الشيخ.',
+  'تذكّر بماذا دعا لأخيه، وإلى أين ذهب بعدها…': 'تذكّري بماذا دعا لأخيه، وإلى أين ذهب بعدها…',
+  'ممتاز يا حبيبي! العمل الصادق والدعاء والكرم تجمع لنا خيرًا كثيرًا.': 'ممتاز يا حبيبتي! العمل الصادق والدعاء والكرم تجمع لنا خيرًا كثيرًا.',
+  'زُر العمّ حمدان والخالة سلمى جنوب غرب القرية': 'زوري العمّ حمدان والخالة سلمى جنوب غرب القرية',
+  // said to her: abu-ubayda-the-trustworthy
+  'أهلًا يا حبيبي! تعالَ نحكِ لك عن رجلٍ كان كلّ الناس يثقون به.': 'أهلًا يا حبيبتي! تعالَي نحكِ لكِ عن رجلٍ كان كلّ الناس يثقون به.',
+  'أهلًا يا حبيبي! اسمع أولًا قصة «عبد الرحمن بن عوف: أين السوق؟» جنوب غرب القرية، ثم تعالَ إلينا.': 'أهلًا يا حبيبتي! اسمعي أولًا قصة «عبد الرحمن بن عوف: أين السوق؟» جنوب غرب القرية، ثم تعالَي إلينا.',
+  'احفظ الأمانة، يثق بك الناس.': 'احفظي الأمانة، يثق بكِ الناس.',
+  'أهلًا يا حبيبي! قصتنا اليوم عن أبي عبيدة بن الجرّاح رضي الله عنه. هو من العشرة المبشّرين بالجنة، وله لقبٌ جميل جدًّا.': 'أهلًا يا حبيبتي! قصتنا اليوم عن أبي عبيدة بن الجرّاح رضي الله عنه. هو من العشرة المبشّرين بالجنة، وله لقبٌ جميل جدًّا.',
+  'لقبه «أمين هذه الأمّة». هل تعرف معنى الأمين يا بُنيّ؟': 'لقبه «أمين هذه الأمّة». هل تعرفين معنى الأمين يا بُنيّتي؟',
+  'أحسنت يا بُنيّ! تعطيه شيئًا ليحفظه، فيردّه إليك كما هو.': 'أحسنتِ يا بُنيّتي! تعطينه شيئًا ليحفظه، فيردّه إليكِ كما هو.',
+  'الأمين يصدق دائمًا، وإذا أعطيته شيئًا ليحفظه ردّه إليك كما هو.': 'الأمين يصدق دائمًا، وإذا أعطيتِه شيئًا ليحفظه ردّه إليكِ كما هو.',
+  'تذكّر لقب أبي عبيدة رضي الله عنه…': 'تذكّري لقب أبي عبيدة رضي الله عنه…',
+  'أحسنت يا بُنيّ! فالأمانة أغلى من المال.': 'أحسنتِ يا بُنيّتي! فالأمانة أغلى من المال.',
+  'وقد وعد الله الذين يحفظون الأمانة بالفردوس. تعالَ نسمع الآيات من سورة المؤمنون بصوت الشيخ.': 'وقد وعد الله الذين يحفظون الأمانة بالفردوس. تعالَي نسمع الآيات من سورة المؤمنون بصوت الشيخ.',
+  'تذكّر لقبه، وكيف قسّم التمر…': 'تذكّري لقبه، وكيف قسّم التمر…',
+  'ممتاز يا حبيبي! ما أجمل أن يقول الناس عنك: هذا أمين.': 'ممتاز يا حبيبتي! ما أجمل أن يقول الناس عنكِ: هذه أمينة.',
+  'اذهب إلى الجدّة آمنة والجدّ سالم شمال النهر': 'اذهبي إلى الجدّة آمنة والجدّ سالم شمال النهر',
+  // said to her: saad-the-night-guard
+  'السلام عليكم يا بُنيّ! تعالَ نحكِ لك عن رجلٍ سهر الليل ليحرس مَن يحبّ.': 'السلام عليكم يا بُنيّتي! تعالَي نحكِ لكِ عن رجلٍ سهر الليل ليحرس مَن يحبّ.',
+  'أهلًا يا بُنيّ! اسمع أولًا قصة «أبو عبيدة بن الجرّاح: أمينُ الأمّة» شمال النهر، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «أبو عبيدة بن الجرّاح: أمينُ الأمّة» شمال النهر، ثم تعالَي إلينا.',
+  'بادر إلى مساعدة مَن تحبّ، ولا تنتظر أن يطلب منك.': 'بادري إلى مساعدة مَن تحبّين، ولا تنتظري أن يطلب منكِ.',
+  'السلام عليكم يا بُنيّ! تخيّل المدينة في ليلةٍ هادئة: الناس نائمون، ورجلٌ واحدٌ يمشي في الظلام نحو بيت النبيّ ﷺ… ليحرسه!': 'السلام عليكم يا بُنيّتي! تخيّلي المدينة في ليلةٍ هادئة: الناس نائمون، ورجلٌ واحدٌ يمشي في الظلام نحو بيت النبيّ ﷺ… ليحرسه!',
+  'هل تعرف مَن هو هذا الحارس يا بُنيّ؟': 'هل تعرفين مَن هو هذا الحارس يا بُنيّتي؟',
+  'تذكّر ماذا شعر سعدٌ في قلبه…': 'تذكّري ماذا شعر سعدٌ في قلبه…',
+  'أحسنت يا بُنيّ! مَن يحبّ أحدًا يهتمّ به.': 'أحسنتِ يا بُنيّتي! مَن يحبّ أحدًا يهتمّ به.',
+  'تعالَ نسمع هذه الكلمات من سورة المائدة بصوت القارئ.': 'تعالَي نسمع هذه الكلمات من سورة المائدة بصوت القارئ.',
+  'تذكّر: هل طلب أحدٌ من سعدٍ أن يأتي؟': 'تذكّري: هل طلب أحدٌ من سعدٍ أن يأتي؟',
+  'ممتاز يا بُنيّ! والله هو الحافظ، يحفظنا ليلًا ونهارًا.': 'ممتاز يا بُنيّتي! والله هو الحافظ، يحفظنا ليلًا ونهارًا.',
+  'اذهب إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية': 'اذهبي إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية',
+  // said to her: adam-and-the-repentance
+  'أهلًا يا حبيبي! تعالَ نحكِ لك عن أوّل إنسانٍ خلقه الله.': 'أهلًا يا حبيبتي! تعالَي نحكِ لكِ عن أوّل إنسانٍ خلقه الله.',
+  'أهلًا يا حبيبي! اسمع أولًا قصة «أيّوب عليه السلام والصبر الجميل» عند النهر والحقول، ثم تعالَ إلينا.': 'أهلًا يا حبيبتي! اسمعي أولًا قصة «أيّوب عليه السلام والصبر الجميل» عند النهر والحقول، ثم تعالَي إلينا.',
+  'إذا أخطأت فقل: أستغفر الله، وأصلح خطأك.': 'إذا أخطأتِ فقولي: أستغفر الله، وأصلحي خطأكِ.',
+  'أهلًا يا حبيبي! انظر إلى هذا الطين تحت النخيل… من الطين خلق الله أوّل إنسان: آدم عليه السلام، أبا الناس جميعًا.': 'أهلًا يا حبيبتي! انظري إلى هذا الطين تحت النخيل… من الطين خلق الله أوّل إنسان: آدم عليه السلام، أبا الناس جميعًا.',
+  'هل تعرف ماذا علّم الله آدم عليه السلام؟': 'هل تعرفين ماذا علّم الله آدم عليه السلام؟',
+  'أحسنت يا بُنيّ! علّمه أسماء الأشياء كلّها.': 'أحسنتِ يا بُنيّتي! علّمه أسماء الأشياء كلّها.',
+  'تذكّر بماذا أخبر آدمُ الملائكة…': 'تذكّري بماذا أخبر آدمُ الملائكة…',
+  'أحسنت يا حبيبي! ونحن أيضًا نتعلّم كلّ يومٍ شيئًا جديدًا.': 'أحسنتِ يا حبيبتي! ونحن أيضًا نتعلّم كلّ يومٍ شيئًا جديدًا.',
+  'تعالَ نسمع كيف قبل الله توبة آدم، من سورة البقرة.': 'تعالَي نسمع كيف قبل الله توبة آدم، من سورة البقرة.',
+  'تذكّر ماذا قال آدم وزوجه بعد الخطأ…': 'تذكّري ماذا قال آدم وزوجه بعد الخطأ…',
+  'ممتاز يا بُنيّ! باب التوبة مفتوح، والله غفورٌ رحيم.': 'ممتاز يا بُنيّتي! باب التوبة مفتوح، والله غفورٌ رحيم.',
+  'اذهب إلى الخالة سلمى والشيخ يونس شرق الواحة': 'اذهبي إلى الخالة سلمى والشيخ يونس شرق الواحة',
+  // said to her: shuayb-and-the-fair-scale
+  'أهلًا يا بُنيّ! تعالَ أُرِكَ ميزاني، وأحكِ لك قصة نبيٍّ علّم الناس العدل في البيع.': 'أهلًا يا بُنيّتي! تعالَي أُرِكِ ميزاني، وأحكِ لكِ قصة نبيٍّ علّم الناس العدل في البيع.',
+  'أهلًا يا بُنيّ! اسمع أولًا قصة «آدم عليه السلام: الأسماء والتوبة» شرق الواحة، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «آدم عليه السلام: الأسماء والتوبة» شرق الواحة، ثم تعالَي إلينا.',
+  'كن عادلًا، وأعطِ كلّ واحدٍ حقّه كاملًا.': 'كوني عادلة، وأعطي كلّ واحدٍ حقّه كاملًا.',
+  'أهلًا يا بُنيّ! هذا ميزاني، وهو أهمّ شيءٍ عند التاجر. وقصتنا اليوم عن نبيّ الله شعيب عليه السلام، الذي علّم الناس العدل في الميزان.': 'أهلًا يا بُنيّتي! هذا ميزاني، وهو أهمّ شيءٍ عند التاجر. وقصتنا اليوم عن نبيّ الله شعيب عليه السلام، الذي علّم الناس العدل في الميزان.',
+  'هل تعرف يا بُنيّ كيف يغشّ بعض الناس في الميزان؟': 'هل تعرفين يا بُنيّتي كيف يغشّ بعض الناس في الميزان؟',
+  'أحسنت يا بُنيّ! يدفع المشتري ثمن الكيل كاملًا، ثم يأخذ أقلّ منه. وهذا ظلم.': 'أحسنتِ يا بُنيّتي! يدفع المشتري ثمن الكيل كاملًا، ثم يأخذ أقلّ منه. وهذا ظلم.',
+  'انظر إلى الميزان في يدي…': 'انظري إلى الميزان في يدي…',
+  'أحسنت يا بُنيّ! التاجر الصادق يعطي الحقّ كاملًا.': 'أحسنتِ يا بُنيّتي! التاجر الصادق يعطي الحقّ كاملًا.',
+  'تعالَ نسمع ماذا قال شعيبٌ عليه السلام لقومه، من سورة الشعراء.': 'تعالَي نسمع ماذا قال شعيبٌ عليه السلام لقومه، من سورة الشعراء.',
+  'تذكّر الميزان العادل: كفّتان متساويتان…': 'تذكّري الميزان العادل: كفّتان متساويتان…',
+  'ممتاز يا بُنيّ! والله يرانا دائمًا، حتى في اللعب وفي المدرسة.': 'ممتاز يا بُنيّتي! والله يرانا دائمًا، حتى في اللعب وفي المدرسة.',
+  'اذهب إلى العمّ حمدان والجدّ سالم على طريق الصحراء': 'اذهبي إلى العمّ حمدان والجدّ سالم على طريق الصحراء',
+  // said to her: dawud-and-the-mountains
+  'السلام عليكم يا بُنيّ! اسمع صوت الطيور فوق التلال… تعالَ نحكِ لك عن نبيٍّ كانت تسبّح معه.': 'السلام عليكم يا بُنيّتي! اسمعي صوت الطيور فوق التلال… تعالَي نحكِ لكِ عن نبيٍّ كانت تسبّح معه.',
+  'أهلًا يا بُنيّ! اسمع أولًا قصة «شعيب عليه السلام والميزان العادل» على طريق الصحراء، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «شعيب عليه السلام والميزان العادل» على طريق الصحراء، ثم تعالَي إلينا.',
+  'سبّح الله كثيرًا، وأتقن عملك.': 'سبّحي الله كثيرًا، وأتقني عملكِ.',
+  'السلام عليكم يا بُنيّ! ما أجمل الصباح عند الجبال! هنا أتذكّر نبيّ الله داود عليه السلام، الذي أعطاه الله الزبور والحكمة والمُلك.': 'السلام عليكم يا بُنيّتي! ما أجمل الصباح عند الجبال! هنا أتذكّر نبيّ الله داود عليه السلام، الذي أعطاه الله الزبور والحكمة والمُلك.',
+  'هل تعرف مَن كان يسبّح الله مع داود عليه السلام؟': 'هل تعرفين مَن كان يسبّح الله مع داود عليه السلام؟',
+  'أحسنت يا حبيبي! كانت تسبّح معه في الصباح والمساء.': 'أحسنتِ يا حبيبتي! كانت تسبّح معه في الصباح والمساء.',
+  'تذكّر من أيّ شيءٍ كان يصنع الدروع…': 'تذكّري من أيّ شيءٍ كان يصنع الدروع…',
+  'أحسنت يا بُنيّ! ألان الله له الحديد، فأتقن صنعته.': 'أحسنتِ يا بُنيّتي! ألان الله له الحديد، فأتقن صنعته.',
+  'تعالَ نسمع الآيات من سورة سبأ عن الجبال والطير والحديد.': 'تعالَي نسمع الآيات من سورة سبأ عن الجبال والطير والحديد.',
+  'تذكّر: كان مَلِكًا، ومع ذلك ماذا كان يفعل بيديه؟': 'تذكّري: كان مَلِكًا، ومع ذلك ماذا كان يفعل بيديه؟',
+  'ممتاز يا حبيبي! سبحان الله وبحمده.': 'ممتاز يا حبيبتي! سبحان الله وبحمده.',
+  'اصعد إلى الشيخ يونس والخالة سلمى عند التلال': 'اصعدي إلى الشيخ يونس والخالة سلمى عند التلال',
+  // said to her: zakariyya-and-the-quiet-dua
+  'أهلًا يا بُنيّ! تعالَ نحكِ لك عن دعاءٍ هادئ سمعه الله.': 'أهلًا يا بُنيّتي! تعالَي نحكِ لكِ عن دعاءٍ هادئ سمعه الله.',
+  'أهلًا يا بُنيّ! اسمع أولًا قصة «داود عليه السلام: الجبال والطير تسبّح معه» عند التلال، ثم تعالَ إلينا.': 'أهلًا يا بُنيّتي! اسمعي أولًا قصة «داود عليه السلام: الجبال والطير تسبّح معه» عند التلال، ثم تعالَي إلينا.',
+  'ادعُ الله ولو بصوتٍ خفيّ، فهو يسمعك.': 'ادعي الله ولو بصوتٍ خفيّ، فهو يسمعكِ.',
+  'أهلًا يا بُنيّ! قصتنا اليوم عن نبيّ الله زكريّا عليه السلام. كان نجّارًا يأكل من عمل يده، وكان يدعو الله كثيرًا.': 'أهلًا يا بُنيّتي! قصتنا اليوم عن نبيّ الله زكريّا عليه السلام. كان نجّارًا يأكل من عمل يده، وكان يدعو الله كثيرًا.',
+  'هل سمعتَ من قبل عن زكريّا عليه السلام يا حبيبي؟': 'هل سمعتِ من قبل عن زكريّا عليه السلام يا حبيبتي؟',
+  'أحسنت يا حبيبي! كفل مريم عليها السلام واعتنى بها وهي صغيرة.': 'أحسنتِ يا حبيبتي! كفل مريم عليها السلام واعتنى بها وهي صغيرة.',
+  'تذكّر: مَن يسمع الهمس؟': 'تذكّري: مَن يسمع الهمس؟',
+  'أحسنت يا حبيبي! الله قريب، يسمعنا في كلّ وقت.': 'أحسنتِ يا حبيبتي! الله قريب، يسمعنا في كلّ وقت.',
+  'تعالَ نسمع دعاء زكريّا عليه السلام، وكيف استجاب الله له، من سورة الأنبياء.': 'تعالَي نسمع دعاء زكريّا عليه السلام، وكيف استجاب الله له، من سورة الأنبياء.',
+  'تذكّر: كان كبيرًا في السنّ، فهل ترك الدعاء؟': 'تذكّري: كان كبيرًا في السنّ، فهل ترك الدعاء؟',
+  'ممتاز يا بُنيّ! والله يعطينا ما فيه الخير لنا، في الوقت المناسب.': 'ممتاز يا بُنيّتي! والله يعطينا ما فيه الخير لنا، في الوقت المناسب.',
+  'اذهب إلى الجدّ سالم والجدّة آمنة في حقول الشمال': 'اذهبي إلى الجدّ سالم والجدّة آمنة في حقول الشمال',
   // said to her: narrator
   'قصةٌ جديدة تنتظرك!': 'قصةٌ جديدة تنتظركِ!',
   'اذهب إلى بيت الجدّة زينب عند الترعة، فهي والجدّ سالم جالسان على المصطبة ينتظرانك.': 'اذهبي إلى بيت الجدّة زينب عند الترعة، فهي والجدّ سالم جالسان على المصطبة ينتظرانكِ.',
@@ -354,6 +446,13 @@ export const GIRL_AR = {
   'اذهب إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر.': 'اذهبي إلى الشيخ يونس والجدّة آمنة على الضفّة الشمالية للنهر، شرق الجسر.',
   'اذهب إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.': 'اذهبي إلى الخالة سلمى والجدّ سالم شمال غرب بحيرة الواحة، بين النخيل.',
   'زُر العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.': 'زوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.',
+  'زُر العمّ حمدان والخالة سلمى جنوب غرب القرية، غرب الشارع.': 'زوري العمّ حمدان والخالة سلمى جنوب غرب القرية، غرب الشارع.',
+  'اذهب إلى الجدّة آمنة والجدّ سالم شمال النهر، بعد الجسر وغرب الطريق.': 'اذهبي إلى الجدّة آمنة والجدّ سالم شمال النهر، بعد الجسر وغرب الطريق.',
+  'اذهب إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية، شمال طريق الواحة.': 'اذهبي إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية، شمال طريق الواحة.',
+  'اذهب إلى الخالة سلمى والشيخ يونس شرق الواحة، قرب الطريق الشماليّ.': 'اذهبي إلى الخالة سلمى والشيخ يونس شرق الواحة، قرب الطريق الشماليّ.',
+  'اذهب إلى العمّ حمدان والجدّ سالم على طريق الصحراء، شرق القرية.': 'اذهبي إلى العمّ حمدان والجدّ سالم على طريق الصحراء، شرق القرية.',
+  'اصعد إلى الشيخ يونس والخالة سلمى عند التلال، في آخر طريق الشمال.': 'اصعدي إلى الشيخ يونس والخالة سلمى عند التلال، في آخر طريق الشمال.',
+  'اذهب إلى الجدّ سالم والجدّة آمنة في حقول الشمال، بعد الجسر وشرق الطريق.': 'اذهبي إلى الجدّ سالم والجدّة آمنة في حقول الشمال، بعد الجسر وشرق الطريق.',
 };
 
 export const GIRL_EN = {
@@ -431,6 +530,43 @@ export const GIRL_EN = {
   "Hello, my boy! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!": "Hello, my girl! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!",
   "Wonderful, my boy! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.": "Wonderful, my girl! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.",
   "Well done, my boy! He respected and honoured the Prophet ﷺ with all his heart.": "Well done, my girl! He respected and honoured the Prophet ﷺ with all his heart.",
+  // said to her: abdur-rahman-and-the-market
+  'Hello, my boy! Come and hear about an honest, generous trader among the companions of the Prophet ﷺ.': 'Hello, my girl! Come and hear about an honest, generous trader among the companions of the Prophet ﷺ.',
+  'Hello, my boy! First hear “Abu Ayyub al-Ansari: Honouring the Guest” in the south-east of the village, then come to us.': 'Hello, my girl! First hear “Abu Ayyub al-Ansari: Honouring the Guest” in the south-east of the village, then come to us.',
+  "Hello, my boy! I am a trader, and I love stories about honest traders. Today's story is about one of the ten who were promised Paradise: Abdur-Rahman ibn Awf, may Allah be pleased with him.": "Hello, my girl! I am a trader, and I love stories about honest traders. Today's story is about one of the ten who were promised Paradise: Abdur-Rahman ibn Awf, may Allah be pleased with him.",
+  'Well done, my boy! He wanted to work and earn his own living.': 'Well done, my girl! He wanted to work and earn his own living.',
+  // said to her: abu-ubayda-the-trustworthy
+  'He is called “the trustworthy one of this ummah”. Do you know what trustworthy means, my boy?': 'He is called “the trustworthy one of this ummah”. Do you know what trustworthy means, my girl?',
+  'Well done, my boy! You give him something to look after, and he gives it back just as it was.': 'Well done, my girl! You give him something to look after, and he gives it back just as it was.',
+  'Well done, my boy! Being trustworthy is worth more than money.': 'Well done, my girl! Being trustworthy is worth more than money.',
+  // said to her: saad-the-night-guard
+  'Assalamu alaykum, my boy! Come and hear about a man who stayed up at night to guard someone he loved.': 'Assalamu alaykum, my girl! Come and hear about a man who stayed up at night to guard someone he loved.',
+  'Hello, my boy! First hear “Abu Ubayda ibn al-Jarrah: The Trustworthy One” north of the river, then come to us.': 'Hello, my girl! First hear “Abu Ubayda ibn al-Jarrah: The Trustworthy One” north of the river, then come to us.',
+  'Assalamu alaykum, my boy! Imagine Madinah on a quiet night. Everyone is asleep, and one man is walking through the dark towards the house of the Prophet ﷺ… to guard him!': 'Assalamu alaykum, my girl! Imagine Madinah on a quiet night. Everyone is asleep, and one man is walking through the dark towards the house of the Prophet ﷺ… to guard him!',
+  'Do you know who this guard is, my boy?': 'Do you know who this guard is, my girl?',
+  'Well done, my boy! When you love someone, you look after them.': 'Well done, my girl! When you love someone, you look after them.',
+  'Excellent, my boy! And it is Allah who protects us, by night and by day.': 'Excellent, my girl! And it is Allah who protects us, by night and by day.',
+  // said to her: adam-and-the-repentance
+  'Well done, my boy! He taught him the names of all things.': 'Well done, my girl! He taught him the names of all things.',
+  'Excellent, my boy! The door of repentance is open, and Allah is Forgiving and Merciful.': 'Excellent, my girl! The door of repentance is open, and Allah is Forgiving and Merciful.',
+  // said to her: shuayb-and-the-fair-scale
+  'Hello, my boy! Come and see my scale, and hear about a prophet who taught people to trade fairly.': 'Hello, my girl! Come and see my scale, and hear about a prophet who taught people to trade fairly.',
+  'Hello, my boy! First hear “Adam: The Names and the Repentance” east of the oasis, then come to us.': 'Hello, my girl! First hear “Adam: The Names and the Repentance” east of the oasis, then come to us.',
+  "Hello, my boy! This is my scale, the most important thing a trader has. Today's story is about Allah's prophet Shu'ayb, peace be upon him, who taught people to weigh fairly.": "Hello, my girl! This is my scale, the most important thing a trader has. Today's story is about Allah's prophet Shu'ayb, peace be upon him, who taught people to weigh fairly.",
+  'Do you know, my boy, how some people cheat with a scale?': 'Do you know, my girl, how some people cheat with a scale?',
+  'Well done, my boy! The buyer pays for a full measure but gets less. That is unfair.': 'Well done, my girl! The buyer pays for a full measure but gets less. That is unfair.',
+  'Well done, my boy! An honest trader always gives the full amount.': 'Well done, my girl! An honest trader always gives the full amount.',
+  'Excellent, my boy! Allah always sees us, even when we play and when we are at school.': 'Excellent, my girl! Allah always sees us, even when we play and when we are at school.',
+  // said to her: dawud-and-the-mountains
+  'Assalamu alaykum, my boy! Listen to the birds above the hills… come and hear about a prophet they used to praise Allah with.': 'Assalamu alaykum, my girl! Listen to the birds above the hills… come and hear about a prophet they used to praise Allah with.',
+  "Hello, my boy! First hear “Shu'ayb and the Fair Scale” on the desert road, then come to us.": "Hello, my girl! First hear “Shu'ayb and the Fair Scale” on the desert road, then come to us.",
+  "Assalamu alaykum, my boy! How beautiful the morning is by the mountains! It makes me think of Allah's prophet Dawud, peace be upon him. Allah gave him the Zabur, wisdom and a kingdom.": "Assalamu alaykum, my girl! How beautiful the morning is by the mountains! It makes me think of Allah's prophet Dawud, peace be upon him. Allah gave him the Zabur, wisdom and a kingdom.",
+  'Well done, my boy! Allah made iron soft for him, and he did his work with great care.': 'Well done, my girl! Allah made iron soft for him, and he did his work with great care.',
+  // said to her: zakariyya-and-the-quiet-dua
+  'Hello, my boy! Come and hear about a quiet prayer that Allah heard.': 'Hello, my girl! Come and hear about a quiet prayer that Allah heard.',
+  'Hello, my boy! First hear “Dawud: The Mountains and Birds Sing Praise” by the hills, then come to us.': 'Hello, my girl! First hear “Dawud: The Mountains and Birds Sing Praise” by the hills, then come to us.',
+  "Hello, my boy! Today's story is about Allah's prophet Zakariyya, peace be upon him. He was a carpenter who worked with his own hands, and he called on Allah often.": "Hello, my girl! Today's story is about Allah's prophet Zakariyya, peace be upon him. He was a carpenter who worked with his own hands, and he called on Allah often.",
+  'Excellent, my boy! Allah gives us what is good for us, at the right time.': 'Excellent, my girl! Allah gives us what is good for us, at the right time.',
 };
 
 export const GIRL_FR = {
@@ -552,6 +688,34 @@ export const GIRL_FR = {
   "Bonjour, mon grand ! Viens écouter l'histoire de l'hôte le plus accueillant de Médine : Abu Ayyub al-Ansari, qu'Allah l'agrée.": "Bonjour, ma grande ! Viens écouter l'histoire de l'hôte le plus accueillant de Médine : Abu Ayyub al-Ansari, qu'Allah l'agrée.",
   "Bonjour, mon petit ! Si tu veux écouter « Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts », c'est à l'ouest de la place ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts », c'est à l'ouest de la place ! Et après, n'hésite pas à revenir nous voir !",
   "Bonjour, mon grand ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !": "Bonjour, ma grande ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !",
+  // said to her: abdur-rahman-and-the-market
+  "Bonjour, mon grand ! Viens écouter l'histoire d'un marchand honnête et généreux, un compagnon du Prophète ﷺ.": "Bonjour, ma grande ! Viens écouter l'histoire d'un marchand honnête et généreux, un compagnon du Prophète ﷺ.",
+  "Bonjour, mon petit ! Si tu veux écouter « Abu Ayyub al-Ansari : honorer l'invité », c'est au sud-est du village ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Abu Ayyub al-Ansari : honorer l'invité », c'est au sud-est du village ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon grand ! Je suis marchand, et j'adore les histoires de marchands honnêtes. Aujourd'hui, on va te parler d'un des dix à qui le Paradis a été promis : Abdur-Rahman ibn Awf, qu'Allah l'agrée.": "Bonjour, ma grande ! Je suis marchand, et j'adore les histoires de marchands honnêtes. Aujourd'hui, on va te parler d'un des dix à qui le Paradis a été promis : Abdur-Rahman ibn Awf, qu'Allah l'agrée.",
+  // said to her: abu-ubayda-the-trustworthy
+  "Bonjour, mon chéri ! Viens, on va te parler d'un homme à qui tout le monde pouvait faire confiance.": "Bonjour, ma chérie ! Viens, on va te parler d'un homme à qui tout le monde pouvait faire confiance.",
+  "Bonjour, mon chéri ! Si tu veux écouter « Abdur-Rahman ibn Awf : où est le marché ? », c'est au sud-ouest du village ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma chérie ! Si tu veux écouter « Abdur-Rahman ibn Awf : où est le marché ? », c'est au sud-ouest du village ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon chéri ! Aujourd'hui, on va te parler d'Abu Ubayda ibn al-Jarrah, qu'Allah l'agrée. C'est un des dix à qui le Paradis a été promis, et il a un très beau surnom.": "Bonjour, ma chérie ! Aujourd'hui, on va te parler d'Abu Ubayda ibn al-Jarrah, qu'Allah l'agrée. C'est un des dix à qui le Paradis a été promis, et il a un très beau surnom.",
+  // said to her: saad-the-night-guard
+  "Assalamou alaykoum, mon grand ! Viens, on va te parler d'un homme qui a veillé la nuit pour protéger quelqu'un qu'il aimait.": "Assalamou alaykoum, ma grande ! Viens, on va te parler d'un homme qui a veillé la nuit pour protéger quelqu'un qu'il aimait.",
+  "Bonjour, mon petit ! Si tu veux écouter « Abu Ubayda ibn al-Jarrah : l'homme de confiance », c'est au nord de la rivière ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Abu Ubayda ibn al-Jarrah : l'homme de confiance », c'est au nord de la rivière ! Et après, n'hésite pas à revenir nous voir !",
+  'Assalamou alaykoum, mon grand ! Imagine Médine par une nuit calme. Tout le monde dort, et un seul homme marche dans le noir vers la maison du Prophète ﷺ… pour le protéger !': 'Assalamou alaykoum, ma grande ! Imagine Médine par une nuit calme. Tout le monde dort, et un seul homme marche dans le noir vers la maison du Prophète ﷺ… pour le protéger !',
+  // said to her: adam-and-the-repentance
+  "Bonjour, mon chéri ! Viens, on va te parler du tout premier homme qu'Allah a créé.": "Bonjour, ma chérie ! Viens, on va te parler du tout premier homme qu'Allah a créé.",
+  "Bonjour, mon chéri ! Si tu veux écouter « Ayyub (Job) et la belle patience », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma chérie ! Si tu veux écouter « Ayyub (Job) et la belle patience », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon chéri ! Regarde cette argile sous les palmiers… C'est avec de l'argile qu'Allah a créé le premier homme : Adam, que la paix soit sur lui, le père de tous les humains.": "Bonjour, ma chérie ! Regarde cette argile sous les palmiers… C'est avec de l'argile qu'Allah a créé le premier homme : Adam, que la paix soit sur lui, le père de tous les humains.",
+  // said to her: shuayb-and-the-fair-scale
+  "Bonjour, mon grand ! Viens voir ma balance, et écoute l'histoire d'un prophète qui apprenait aux gens à vendre honnêtement.": "Bonjour, ma grande ! Viens voir ma balance, et écoute l'histoire d'un prophète qui apprenait aux gens à vendre honnêtement.",
+  "Bonjour, mon petit ! Si tu veux écouter « Adam : les noms et le repentir », c'est à l'est de l'oasis ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Adam : les noms et le repentir », c'est à l'est de l'oasis ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon grand ! Voici ma balance, c'est ce qu'un marchand a de plus important. Aujourd'hui, on va te parler du prophète Shu'ayb, que la paix soit sur lui, qui apprenait aux gens à peser honnêtement.": "Bonjour, ma grande ! Voici ma balance, c'est ce qu'un marchand a de plus important. Aujourd'hui, on va te parler du prophète Shu'ayb, que la paix soit sur lui, qui apprenait aux gens à peser honnêtement.",
+  // said to her: dawud-and-the-mountains
+  "Assalamou alaykoum, mon grand ! Écoute les oiseaux au-dessus des collines… Viens, on va te parler d'un prophète avec qui ils glorifiaient Allah.": "Assalamou alaykoum, ma grande ! Écoute les oiseaux au-dessus des collines… Viens, on va te parler d'un prophète avec qui ils glorifiaient Allah.",
+  "Bonjour, mon petit ! Si tu veux écouter « Shu'ayb et la balance juste », c'est sur la route du désert ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Shu'ayb et la balance juste », c'est sur la route du désert ! Et après, n'hésite pas à revenir nous voir !",
+  'Assalamou alaykoum, mon grand ! Que le matin est beau près des montagnes ! Ici, je pense au prophète Dawud, que la paix soit sur lui. Allah lui a donné le Zabur, la sagesse et un royaume.': 'Assalamou alaykoum, ma grande ! Que le matin est beau près des montagnes ! Ici, je pense au prophète Dawud, que la paix soit sur lui. Allah lui a donné le Zabur, la sagesse et un royaume.',
+  // said to her: zakariyya-and-the-quiet-dua
+  "Bonjour, mon petit ! Viens, on va te parler d'une invocation à voix basse qu'Allah a entendue.": "Bonjour, ma petite ! Viens, on va te parler d'une invocation à voix basse qu'Allah a entendue.",
+  "Bonjour, mon petit ! Si tu veux écouter « Dawud : les montagnes et les oiseaux glorifient Allah », c'est près des collines ! Et après, n'hésite pas à revenir nous voir !": "Bonjour, ma petite ! Si tu veux écouter « Dawud : les montagnes et les oiseaux glorifient Allah », c'est près des collines ! Et après, n'hésite pas à revenir nous voir !",
+  "Bonjour, mon petit ! Aujourd'hui, on va te parler du prophète Zakariyya, que la paix soit sur lui. Il était charpentier, il travaillait de ses mains, et il invoquait souvent Allah.": "Bonjour, ma petite ! Aujourd'hui, on va te parler du prophète Zakariyya, que la paix soit sur lui. Il était charpentier, il travaillait de ses mains, et il invoquait souvent Allah.",
 };
 
 export const GIRL_DE = {
@@ -659,6 +823,43 @@ export const GIRL_DE = {
   "Hallo, mein Junge! Wenn ich für den Handel reise, freue ich mich immer, wenn jemand seine Tür mit einem Lächeln öffnet. Heute erzählen wir von der herzlichsten Gastfreundschaft in Medina!": "Hallo, mein Mädchen! Wenn ich für den Handel reise, freue ich mich immer, wenn jemand seine Tür mit einem Lächeln öffnet. Heute erzählen wir von der herzlichsten Gastfreundschaft in Medina!",
   "Wunderbar, mein Junge! Genau so hat Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ geehrt, als er in Medina ankam.": "Wunderbar, mein Mädchen! Genau so hat Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ geehrt, als er in Medina ankam.",
   "Gut gemacht, mein Junge! Er hat den Propheten ﷺ von ganzem Herzen respektiert und geehrt.": "Gut gemacht, mein Mädchen! Er hat den Propheten ﷺ von ganzem Herzen respektiert und geehrt.",
+  // said to her: abdur-rahman-and-the-market
+  'Hallo, mein Junge! Komm und hör von einem ehrlichen, großzügigen Händler unter den Gefährten des Propheten ﷺ.': 'Hallo, mein Mädchen! Komm und hör von einem ehrlichen, großzügigen Händler unter den Gefährten des Propheten ﷺ.',
+  'Hallo, mein Junge! Hör dir zuerst „Abu Ayyub al-Ansari: Den Gast ehren“ im Südosten des Dorfes an, dann komm zu uns.': 'Hallo, mein Mädchen! Hör dir zuerst „Abu Ayyub al-Ansari: Den Gast ehren“ im Südosten des Dorfes an, dann komm zu uns.',
+  'Hallo, mein Junge! Ich bin Händler und mag Geschichten über ehrliche Händler. Heute geht es um einen der zehn, denen das Paradies versprochen wurde: Abdur-Rahman ibn Auf, möge Allah Wohlgefallen an ihm haben.': 'Hallo, mein Mädchen! Ich bin Händler und mag Geschichten über ehrliche Händler. Heute geht es um einen der zehn, denen das Paradies versprochen wurde: Abdur-Rahman ibn Auf, möge Allah Wohlgefallen an ihm haben.',
+  'Gut gemacht, mein Junge! Er wollte arbeiten und sein Brot selbst verdienen.': 'Gut gemacht, mein Mädchen! Er wollte arbeiten und sein Brot selbst verdienen.',
+  // said to her: abu-ubayda-the-trustworthy
+  'Er heißt „der Vertrauenswürdige dieser Gemeinschaft“. Weißt du, was vertrauenswürdig bedeutet, mein Junge?': 'Er heißt „der Vertrauenswürdige dieser Gemeinschaft“. Weißt du, was vertrauenswürdig bedeutet, mein Mädchen?',
+  'Gut gemacht, mein Junge! Du gibst ihm etwas zum Aufbewahren, und er gibt es dir genauso zurück.': 'Gut gemacht, mein Mädchen! Du gibst ihm etwas zum Aufbewahren, und er gibt es dir genauso zurück.',
+  'Gut gemacht, mein Junge! Vertrauen ist mehr wert als Geld.': 'Gut gemacht, mein Mädchen! Vertrauen ist mehr wert als Geld.',
+  // said to her: saad-the-night-guard
+  'Assalamu alaikum, mein Junge! Komm und hör von einem Mann, der nachts wach blieb, um jemanden zu bewachen, den er liebte.': 'Assalamu alaikum, mein Mädchen! Komm und hör von einem Mann, der nachts wach blieb, um jemanden zu bewachen, den er liebte.',
+  'Hallo, mein Junge! Hör dir zuerst „Abu Ubayda ibn al-Dscharrah: Der Vertrauenswürdige“ nördlich vom Fluss an, dann komm zu uns.': 'Hallo, mein Mädchen! Hör dir zuerst „Abu Ubayda ibn al-Dscharrah: Der Vertrauenswürdige“ nördlich vom Fluss an, dann komm zu uns.',
+  'Assalamu alaikum, mein Junge! Stell dir Medina in einer ruhigen Nacht vor. Alle schlafen, und ein einziger Mann geht durch die Dunkelheit zum Haus des Propheten ﷺ… um ihn zu bewachen!': 'Assalamu alaikum, mein Mädchen! Stell dir Medina in einer ruhigen Nacht vor. Alle schlafen, und ein einziger Mann geht durch die Dunkelheit zum Haus des Propheten ﷺ… um ihn zu bewachen!',
+  'Weißt du, wer dieser Wächter ist, mein Junge?': 'Weißt du, wer dieser Wächter ist, mein Mädchen?',
+  'Gut gemacht, mein Junge! Wer jemanden liebt, kümmert sich um ihn.': 'Gut gemacht, mein Mädchen! Wer jemanden liebt, kümmert sich um ihn.',
+  'Ausgezeichnet, mein Junge! Und Allah ist es, der uns beschützt, bei Nacht und bei Tag.': 'Ausgezeichnet, mein Mädchen! Und Allah ist es, der uns beschützt, bei Nacht und bei Tag.',
+  // said to her: adam-and-the-repentance
+  'Gut gemacht, mein Junge! Er lehrte ihn die Namen aller Dinge.': 'Gut gemacht, mein Mädchen! Er lehrte ihn die Namen aller Dinge.',
+  'Ausgezeichnet, mein Junge! Die Tür der Reue steht offen, und Allah ist vergebend und barmherzig.': 'Ausgezeichnet, mein Mädchen! Die Tür der Reue steht offen, und Allah ist vergebend und barmherzig.',
+  // said to her: shuayb-and-the-fair-scale
+  'Hallo, mein Junge! Schau dir meine Waage an und hör von einem Propheten, der die Menschen fairen Handel lehrte.': 'Hallo, mein Mädchen! Schau dir meine Waage an und hör von einem Propheten, der die Menschen fairen Handel lehrte.',
+  'Hallo, mein Junge! Hör dir zuerst „Adam: Die Namen und die Reue“ östlich der Oase an, dann komm zu uns.': 'Hallo, mein Mädchen! Hör dir zuerst „Adam: Die Namen und die Reue“ östlich der Oase an, dann komm zu uns.',
+  'Hallo, mein Junge! Das ist meine Waage, das Wichtigste für einen Händler. Heute geht es um Allahs Propheten Schuaib, Friede sei mit ihm, der die Menschen lehrte, gerecht zu wiegen.': 'Hallo, mein Mädchen! Das ist meine Waage, das Wichtigste für einen Händler. Heute geht es um Allahs Propheten Schuaib, Friede sei mit ihm, der die Menschen lehrte, gerecht zu wiegen.',
+  'Weißt du, mein Junge, wie manche Leute mit der Waage betrügen?': 'Weißt du, mein Mädchen, wie manche Leute mit der Waage betrügen?',
+  'Gut gemacht, mein Junge! Der Käufer bezahlt das volle Maß, bekommt aber weniger. Das ist ungerecht.': 'Gut gemacht, mein Mädchen! Der Käufer bezahlt das volle Maß, bekommt aber weniger. Das ist ungerecht.',
+  'Gut gemacht, mein Junge! Ein ehrlicher Händler gibt immer die volle Menge.': 'Gut gemacht, mein Mädchen! Ein ehrlicher Händler gibt immer die volle Menge.',
+  'Ausgezeichnet, mein Junge! Allah sieht uns immer, auch beim Spielen und in der Schule.': 'Ausgezeichnet, mein Mädchen! Allah sieht uns immer, auch beim Spielen und in der Schule.',
+  // said to her: dawud-and-the-mountains
+  'Assalamu alaikum, mein Junge! Hör mal, die Vögel über den Hügeln… Komm, wir erzählen dir von einem Propheten, mit dem sie Allah lobten.': 'Assalamu alaikum, mein Mädchen! Hör mal, die Vögel über den Hügeln… Komm, wir erzählen dir von einem Propheten, mit dem sie Allah lobten.',
+  'Hallo, mein Junge! Hör dir zuerst „Schuaib und die gerechte Waage“ am Wüstenweg an, dann komm zu uns.': 'Hallo, mein Mädchen! Hör dir zuerst „Schuaib und die gerechte Waage“ am Wüstenweg an, dann komm zu uns.',
+  'Assalamu alaikum, mein Junge! Wie schön der Morgen bei den Bergen ist! Hier denke ich an Allahs Propheten Dawud, Friede sei mit ihm. Allah gab ihm den Zabur, Weisheit und ein Königreich.': 'Assalamu alaikum, mein Mädchen! Wie schön der Morgen bei den Bergen ist! Hier denke ich an Allahs Propheten Dawud, Friede sei mit ihm. Allah gab ihm den Zabur, Weisheit und ein Königreich.',
+  'Gut gemacht, mein Junge! Allah machte das Eisen für ihn weich, und er arbeitete sehr sorgfältig.': 'Gut gemacht, mein Mädchen! Allah machte das Eisen für ihn weich, und er arbeitete sehr sorgfältig.',
+  // said to her: zakariyya-and-the-quiet-dua
+  'Hallo, mein Junge! Komm und hör von einem leisen Bittgebet, das Allah gehört hat.': 'Hallo, mein Mädchen! Komm und hör von einem leisen Bittgebet, das Allah gehört hat.',
+  'Hallo, mein Junge! Hör dir zuerst „Dawud: Berge und Vögel loben Allah“ bei den Hügeln an, dann komm zu uns.': 'Hallo, mein Mädchen! Hör dir zuerst „Dawud: Berge und Vögel loben Allah“ bei den Hügeln an, dann komm zu uns.',
+  'Hallo, mein Junge! Heute geht es um Allahs Propheten Zakariyya, Friede sei mit ihm. Er war Zimmermann, arbeitete mit seinen eigenen Händen und betete oft zu Allah.': 'Hallo, mein Mädchen! Heute geht es um Allahs Propheten Zakariyya, Friede sei mit ihm. Er war Zimmermann, arbeitete mit seinen eigenen Händen und betete oft zu Allah.',
+  'Ausgezeichnet, mein Junge! Allah gibt uns das, was gut für uns ist, zur richtigen Zeit.': 'Ausgezeichnet, mein Mädchen! Allah gibt uns das, was gut für uns ist, zur richtigen Zeit.',
 };
 
 export const GIRL_RU = {
@@ -845,6 +1046,51 @@ export const GIRL_RU = {
   "Замечательно, сынок! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину.": "Замечательно, доченька! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину.",
   "Молодец, сынок! Он уважал и почитал Пророка ﷺ всем сердцем.": "Молодец, доченька! Он уважал и почитал Пророка ﷺ всем сердцем.",
   "Отлично, мой милый! Гостеприимство и щедрость — прекрасные качества верующего.": "Отлично, моя милая! Гостеприимство и щедрость — прекрасные качества верующего.",
+  // said to her: abdur-rahman-and-the-market
+  'Здравствуй, сынок! Подойди, послушай о честном и щедром торговце из сподвижников Пророка ﷺ.': 'Здравствуй, доченька! Подойди, послушай о честном и щедром торговце из сподвижников Пророка ﷺ.',
+  'Здравствуй, сынок! Сначала послушай историю «Абу Аюб аль-Ансари: гостеприимство» на юго-востоке деревни, а потом приходи к нам.': 'Здравствуй, доченька! Сначала послушай историю «Абу Аюб аль-Ансари: гостеприимство» на юго-востоке деревни, а потом приходи к нам.',
+  'Здравствуй, сынок! Я торговец и люблю истории о честных торговцах. Сегодня мы расскажем об одном из десяти, кого обрадовали вестью о Рае: об Абдуррахмане ибн Ауфе, да будет доволен им Аллах.': 'Здравствуй, доченька! Я торговец и люблю истории о честных торговцах. Сегодня мы расскажем об одном из десяти, кого обрадовали вестью о Рае: об Абдуррахмане ибн Ауфе, да будет доволен им Аллах.',
+  'Молодец, сынок! Он хотел трудиться и сам зарабатывать на жизнь.': 'Молодец, доченька! Он хотел трудиться и сам зарабатывать на жизнь.',
+  // said to her: abu-ubayda-the-trustworthy
+  'Здравствуй, мой хороший! Подойди, мы расскажем о человеке, которому все доверяли.': 'Здравствуй, моя хорошая! Подойди, мы расскажем о человеке, которому все доверяли.',
+  'Здравствуй, мой хороший! Сначала послушай историю «Абдуррахман ибн Ауф: где здесь рынок?» на юго-западе деревни, а потом приходи к нам.': 'Здравствуй, моя хорошая! Сначала послушай историю «Абдуррахман ибн Ауф: где здесь рынок?» на юго-западе деревни, а потом приходи к нам.',
+  'Здравствуй, мой хороший! Сегодня мы расскажем об Абу Убайде ибн аль-Джаррахе, да будет доволен им Аллах. Он один из десяти, кого обрадовали вестью о Рае, и у него очень красивое прозвище.': 'Здравствуй, моя хорошая! Сегодня мы расскажем об Абу Убайде ибн аль-Джаррахе, да будет доволен им Аллах. Он один из десяти, кого обрадовали вестью о Рае, и у него очень красивое прозвище.',
+  'Его называют «надёжный человек этой общины». Ты знаешь, что значит «надёжный», сынок?': 'Его называют «надёжный человек этой общины». Ты знаешь, что значит «надёжный», доченька?',
+  'Молодец, сынок! Ты даёшь ему вещь на хранение, и он возвращает её такой же, какой она была.': 'Молодец, доченька! Ты даёшь ему вещь на хранение, и он возвращает её такой же, какой она была.',
+  'Молодец, сынок! Надёжность дороже денег.': 'Молодец, доченька! Надёжность дороже денег.',
+  'Отлично, мой хороший! Как прекрасно, когда о тебе говорят: на него можно положиться.': 'Отлично, моя хорошая! Как прекрасно, когда о тебе говорят: на неё можно положиться.',
+  // said to her: saad-the-night-guard
+  'Ассаляму алейкум, сынок! Подойди, послушай о человеке, который не спал ночью, охраняя того, кого любил.': 'Ассаляму алейкум, доченька! Подойди, послушай о человеке, который не спал ночью, охраняя того, кого любил.',
+  'Здравствуй, сынок! Сначала послушай историю «Абу Убайда ибн аль-Джаррах: самый надёжный» к северу от реки, а потом приходи к нам.': 'Здравствуй, доченька! Сначала послушай историю «Абу Убайда ибн аль-Джаррах: самый надёжный» к северу от реки, а потом приходи к нам.',
+  'Ассаляму алейкум, сынок! Представь себе Медину тихой ночью. Все спят, и только один человек идёт в темноте к дому Пророка ﷺ… чтобы охранять его!': 'Ассаляму алейкум, доченька! Представь себе Медину тихой ночью. Все спят, и только один человек идёт в темноте к дому Пророка ﷺ… чтобы охранять его!',
+  'Ты знаешь, кто этот страж, сынок?': 'Ты знаешь, кто этот страж, доченька?',
+  'Молодец, сынок! Кто любит, тот заботится.': 'Молодец, доченька! Кто любит, тот заботится.',
+  'Отлично, сынок! А хранит нас Аллах, и ночью, и днём.': 'Отлично, доченька! А хранит нас Аллах, и ночью, и днём.',
+  // said to her: adam-and-the-repentance
+  'Здравствуй, мой милый! Подойди, мы расскажем о самом первом человеке, которого создал Аллах.': 'Здравствуй, моя милая! Подойди, мы расскажем о самом первом человеке, которого создал Аллах.',
+  'Здравствуй, мой милый! Сначала послушай историю «Аюб, мир ему, и прекрасное терпение» у реки и полей, а потом приходи к нам.': 'Здравствуй, моя милая! Сначала послушай историю «Аюб, мир ему, и прекрасное терпение» у реки и полей, а потом приходи к нам.',
+  'Здравствуй, мой милый! Посмотри на эту глину под пальмами… Из глины Аллах создал первого человека — Адама, мир ему, отца всех людей.': 'Здравствуй, моя милая! Посмотри на эту глину под пальмами… Из глины Аллах создал первого человека — Адама, мир ему, отца всех людей.',
+  'Молодец, сынок! Он научил его именам всех вещей.': 'Молодец, доченька! Он научил его именам всех вещей.',
+  'Отлично, сынок! Дверь покаяния открыта, Аллах — Прощающий, Милосердный.': 'Отлично, доченька! Дверь покаяния открыта, Аллах — Прощающий, Милосердный.',
+  // said to her: shuayb-and-the-fair-scale
+  'Здравствуй, сынок! Посмотри на мои весы и послушай о пророке, который учил людей честно торговать.': 'Здравствуй, доченька! Посмотри на мои весы и послушай о пророке, который учил людей честно торговать.',
+  'Здравствуй, сынок! Сначала послушай историю «Адам, мир ему: имена и покаяние» к востоку от оазиса, а потом приходи к нам.': 'Здравствуй, доченька! Сначала послушай историю «Адам, мир ему: имена и покаяние» к востоку от оазиса, а потом приходи к нам.',
+  'Будь справедливым и отдавай каждому его долю полностью.': 'Будь справедливой и отдавай каждому его долю полностью.',
+  'Здравствуй, сынок! Это мои весы — самая важная вещь для торговца. Сегодня мы расскажем о пророке Аллаха Шуайбе, мир ему, который учил людей взвешивать честно.': 'Здравствуй, доченька! Это мои весы — самая важная вещь для торговца. Сегодня мы расскажем о пророке Аллаха Шуайбе, мир ему, который учил людей взвешивать честно.',
+  'Ты знаешь, сынок, как некоторые обманывают на весах?': 'Ты знаешь, доченька, как некоторые обманывают на весах?',
+  'Молодец, сынок! Покупатель платит за полную меру, а получает меньше. Это несправедливо.': 'Молодец, доченька! Покупатель платит за полную меру, а получает меньше. Это несправедливо.',
+  'Молодец, сынок! Честный торговец отдаёт всё сполна.': 'Молодец, доченька! Честный торговец отдаёт всё сполна.',
+  'Отлично, сынок! Аллах видит нас всегда, даже в игре и в школе.': 'Отлично, доченька! Аллах видит нас всегда, даже в игре и в школе.',
+  // said to her: dawud-and-the-mountains
+  'Ассаляму алейкум, сынок! Послушай птиц над холмами… Подойди, мы расскажем о пророке, вместе с которым они славили Аллаха.': 'Ассаляму алейкум, доченька! Послушай птиц над холмами… Подойди, мы расскажем о пророке, вместе с которым они славили Аллаха.',
+  'Здравствуй, сынок! Сначала послушай историю «Шуайб, мир ему, и честные весы» на дороге в пустыню, а потом приходи к нам.': 'Здравствуй, доченька! Сначала послушай историю «Шуайб, мир ему, и честные весы» на дороге в пустыню, а потом приходи к нам.',
+  'Ассаляму алейкум, сынок! Как прекрасно утро у гор! Здесь я вспоминаю пророка Аллаха Дауда, мир ему. Аллах дал ему Забур, мудрость и царство.': 'Ассаляму алейкум, доченька! Как прекрасно утро у гор! Здесь я вспоминаю пророка Аллаха Дауда, мир ему. Аллах дал ему Забур, мудрость и царство.',
+  'Молодец, сынок! Аллах сделал для него железо мягким, и он работал очень старательно.': 'Молодец, доченька! Аллах сделал для него железо мягким, и он работал очень старательно.',
+  // said to her: zakariyya-and-the-quiet-dua
+  'Здравствуй, сынок! Подойди, мы расскажем о тихой мольбе, которую услышал Аллах.': 'Здравствуй, доченька! Подойди, мы расскажем о тихой мольбе, которую услышал Аллах.',
+  'Здравствуй, сынок! Сначала послушай историю «Дауд, мир ему: горы и птицы славят Аллаха» у холмов, а потом приходи к нам.': 'Здравствуй, доченька! Сначала послушай историю «Дауд, мир ему: горы и птицы славят Аллаха» у холмов, а потом приходи к нам.',
+  'Здравствуй, сынок! Сегодня мы расскажем о пророке Аллаха Закарии, мир ему. Он был плотником, трудился своими руками и часто взывал к Аллаху.': 'Здравствуй, доченька! Сегодня мы расскажем о пророке Аллаха Закарии, мир ему. Он был плотником, трудился своими руками и часто взывал к Аллаху.',
+  'Отлично, сынок! Аллах даёт нам то, что для нас лучше, и в нужное время.': 'Отлично, доченька! Аллах даёт нам то, что для нас лучше, и в нужное время.',
 };
 
 export const GIRL = { ar: GIRL_AR, en: GIRL_EN, fr: GIRL_FR, de: GIRL_DE, ru: GIRL_RU };

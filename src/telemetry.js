@@ -10,17 +10,22 @@
 //   start : a story was started (story_id, detail = difficulty)
 //   story : a story was finished (story_id, num = stories done, detail = difficulty)
 //   time  : active (visible) play time so far in this launch (num = seconds, detail = average fps), sent when hidden
+//   appstore : the App Store card on iPhone/iPad (detail = shown / tap / close)
 //   crash : uncaught error / rejected promise / React error — short message only, at most 5 per launch, no repeats
-// Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost unless
+// Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost and branch previews unless
 // localStorage['quran-journey-telemetry'] = '1'. The public key can only INSERT; reading is done in the Supabase
 // dashboard (views in the private `stats` schema: daily · stories · sources · audience · crashes).
 const URL_ = 'https://jyxlaiyiymcahxjlwyzi.supabase.co/rest/v1/play_events';
 const KEY = 'sb_publishable_2XbnPlF49_8BE32etSn_6g__P60BFMs';   // public by design: it can only INSERT rows
 const VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev';
 
-const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+const native = !!window.Capacitor?.isNativePlatform?.();          // the apps run on host "localhost" too: they are not a dev machine
+const local = !native && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+const preview = /\.3d-quranic\.pages\.dev$/.test(location.hostname);   // Cloudflare branch previews are tests, not players
 const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { return null; } return v; };
-const enabled = !local || store('quran-journey-telemetry') === '1';
+// The Android app sends too: Google Play's Data safety answers list these anonymous numbers (app interactions, crash
+// logs, diagnostics, approximate location, a random id; for analytics; checked in Play Console 2026-12-22).
+const enabled = (!local && !preview) || store('quran-journey-telemetry') === '1';
 function uuid() {   // random per page load, kept in memory only (links a story start to its finish)
   if (crypto.randomUUID) try { return crypto.randomUUID(); } catch { /* insecure context */ }
   const b = new Uint8Array(16); crypto.getRandomValues(b); b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;
@@ -45,7 +50,6 @@ function device() {
   const os_family = /Android/.test(ua) ? 'android' : /(iPhone|iPod)/.test(ua) || ipad ? 'ios' : /Windows/.test(ua) ? 'windows'
     : /CrOS/.test(ua) ? 'chromeos' : /Mac OS X/.test(ua) ? 'macos' : /Linux/.test(ua) ? 'linux' : 'other';
   const phone = /Mobi|iPhone|iPod|Android.*Mobile/.test(ua), tablet = ipad || (/Android/.test(ua) && !/Mobile/.test(ua));
-  const native = !!window.Capacitor?.isNativePlatform?.();
   const pwa = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true;
   // 'android-app' / 'ios-app' — the native shell says which (an iOS app is coming, docs/018)
   return { platform: native ? `${window.Capacitor.getPlatform()}-app` : pwa ? 'pwa' : 'web', device_class: tablet ? 'tablet' : phone ? 'phone' : 'desktop', os_family };
@@ -107,6 +111,7 @@ const diff = extra => (extra?.difficulty != null ? clip(`difficulty=${extra.diff
 export function trackStory(id, extra = {}) { send('story', { story_id: clip(id, 64), num: int(extra.done), detail: diff(extra) }); }
 let readySent = false;
 export function trackReady() { if (readySent) return; readySent = true; send('ready', { num: int(performance.now()) }); }
+export function trackAppStore(what) { send('appstore', { detail: clip(what, 12) }); }
 export function trackStart(id, extra = {}) { send('start', { story_id: clip(id, 64), detail: diff(extra), lang: extra.lang }); }
 
 // active play time: counts only while the page is visible; reported whenever it gets hidden/closed

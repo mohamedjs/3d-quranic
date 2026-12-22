@@ -150,10 +150,11 @@ export function World() {
   // LITE: every placed model (village, canal, story props and the trees from <Vegetation/>) goes
   // into ONE merged-chunk set, so a 24 m cell costs minimal draw calls whatever it holds
   const [treePl, setTreePl] = useState(null);
+  // (until the late models arrive, only what the core set can draw)
   const litePl = useMemo(() => (lite ? [
     ...world.village.placements.map(p => ({ ...p, blocker: !VILLAGE_DRESSING.has(p.model) })),
     ...world.canal.placements, ...world.props, ...world.storySets.placements, ...(treePl ?? []),
-  ] : null), [lite, world, treePl]);
+  ].filter(p => all || core[p.model]) : null), [lite, world, treePl, all, core]);
 
   // Non-Lite: split major village architecture (camera blockers) from dressing props, which are
   // merged per chunk × material on EVERY tier to keep draw calls down.

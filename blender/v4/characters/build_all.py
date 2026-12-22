@@ -1,12 +1,19 @@
 """Entry point: build v4 cast, export Draco-6 GLBs (no .blend, no outlines), render PBR previews."""
+import os
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True
 
-ROOT = '/var/www/html/old/3d-quranic/'
+ROOT = str(Path(__file__).resolve().parents[3]) + '/'
 HERE = ROOT + 'blender/v4/characters/'
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
+
+if '--' in sys.argv:
+    for _arg in sys.argv[sys.argv.index('--') + 1:]:
+        if _arg.startswith('--preview-dir='):
+            os.environ['QURAN_PREVIEW_DIR'] = _arg.split('=', 1)[1]
 
 import lib as L
 import cast

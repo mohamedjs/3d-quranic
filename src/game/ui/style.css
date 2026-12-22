@@ -571,6 +571,10 @@ body.touch .worldmap .npc { width: 30px; height: 30px; margin: -15px 0 0 -15px; 
   #difficulty .card { padding: 14px 12px 10px; } #difficulty h2 { font-size: 21px; } #difficulty .hint { font-size: 12.5px; margin-bottom: 10px; }
   #difficulty .opts { gap: 7px; } #difficulty .lv { padding: 9px 4px; } #difficulty .lv b { font-size: 18px; } #difficulty .lv em { font-size: 17px; } #difficulty .lv small { font-size: 11px; }
 }
+#difficulty.hero .opts { grid-template-columns: repeat(2, 1fr); max-width: 380px; margin: 0 auto; }
+#difficulty.hero .lv { padding: 14px 8px 10px; gap: 6px; }
+#difficulty .lv .pic svg { display: block; width: 104px; height: 104px; border-radius: 50%; }
+@media (max-width: 430px), (max-height: 420px) { #difficulty .lv .pic svg { width: 80px; height: 80px; } }
 .settings small.note { font-weight: 500; color: var(--ink-dim); font-size: 12px; }
 /* story sheet: category tabs */
 .st-tabs { display: flex; gap: 8px; margin: 0 0 12px; overflow-x: auto; scrollbar-width: none; padding: 2px; }

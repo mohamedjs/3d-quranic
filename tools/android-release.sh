@@ -21,9 +21,9 @@ if [ ! -f "$PROPS" ]; then
 fi
 npm run build
 npx cap sync android
-# Google Play caps the bundle at 200 MB: the German and French voices are not shipped in the app,
-# it plays them from https://3d-quranic.pages.dev (see REMOTE_VOICE in src/game/systems/audio.js).
-rm -rf android/app/src/main/assets/public/audio/de android/app/src/main/assets/public/audio/fr
+# Google Play caps the bundle at 200 MB: only the boy's Arabic voices are shipped in the app, the others come
+# from https://3d-quranic.pages.dev and stay on the phone (src/game/systems/voiceStore.js).
+node tools/android-voices.mjs
 (cd android && ./gradlew bundleRelease)
 OUT=android/app/build/outputs/bundle/release/app-release.aab
 cp "$OUT" ~/Downloads/rehla-ma3-alquran.aab

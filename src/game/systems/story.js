@@ -7,22 +7,37 @@
 import { sceneSVG } from '../ui/scenes.js';
 import { Voice } from './audio.js';
 import { whenBack } from './appAway.js';
-import { portrait } from '../ui/ui.js';
+import { portrait, heroLook } from '../ui/ui.js';
+import { GIRL } from './girlLines.js';
 
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
 
 const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, role: { ar: '', en: '', ru: '', de: '', fr: '' } };
 
+// tools/voice_lines.py speaker_ids(): a single-character story whose character has no id in the data
+// (Hamdan, Amina, Salim…) gets the id "main" in cast.js, but its recordings are named after the character.
+const nameVoice = c => {
+  const n = (c?.name?.en ?? '').toLowerCase();
+  return n.includes('hamdan') ? 'hamdan' : n.includes('amina') ? 'amina' : n.includes('salim') ? 'farmer' : 'grandma';
+};
+const voiceId = (enc, id) => (id === 'main' ? nameVoice(enc.characters?.find(c => c.id === 'main') ?? enc.character) : id);
+
 export class Story {
   constructor({ lang, hooks }) { this.lang = lang; this.hooks = hooks; }
-  t(o) { const l = this.lang(); return o?.[l] ?? (l !== 'ar' ? o?.en : null) ?? o?.ar ?? ''; }
+  t(o) {
+    const l = this.lang();
+    const used = o?.[l] != null ? l : (l !== 'ar' && o?.en != null ? 'en' : o?.ar != null ? 'ar' : null);
+    const text = used ? o[used] : '';
+    return typeof text === 'string' && heroLook() === 'girl' ? GIRL[used]?.[text] ?? text : text;   // her own words, and what is said to her, in the feminine
+  }
 
   // group: { setTalking(id|null) } — the encounter's cast plus the player
   async run(enc, group) {
     const d = box(); d.hidden = false; d.dir = this.lang() === 'ar' ? 'rtl' : 'ltr';
     $('.name').innerHTML = `<span class="portrait"></span><span class="nm"><small></small><b></b></span>`;
     delete d.dataset.lesson;
+    this.script = this.linesOf(enc); this.at = 0;
     this.enc = enc; this.group = group; this.speaker = undefined;
     requestAnimationFrame(() => d.classList.add('show'));
     try {
@@ -69,8 +84,42 @@ export class Story {
     this.hooks.speaker?.(id);
   }
   talk(on) { this.group?.setTalking(on ? this.speaker : null); }
-  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
-  voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
+  // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's).
+  // The girl hero speaks with her own takes ("<story>/player-girl"); audio.js falls back to the boy's take
+  // for a line she has no recording of yet (other languages).
+  // A story with one character and no host id (Hamdan, Amina) names its voice from the character, as
+  // tools/voice_lines.py does: the lines said to the girl there are only under that speaker's keys.
+  voiceOf() {
+    if (!this.enc) return undefined;
+    const id = voiceId(this.enc, this.speaker ?? this.enc.host);
+    if (!id) return undefined;
+    const sp = id === 'grandma' ? 'zainab' : id === 'player' && heroLook() === 'girl' ? 'player-girl' : id;
+    return `${this.enc.id}/${sp}`;
+  }
+
+  // What the encounter will say, in order, as Voice.prefetch() wants it: the same t() and voiceOf()
+  // as when it is spoken. Of a choice only the first answer (the one picked by itself).
+  linesOf(enc) {
+    const keep = [this.enc, this.speaker], out = [];
+    const add = (o, id) => { this.speaker = id; const text = this.t(o); if (typeof text === 'string' && text) out.push({ text, who: this.voiceOf() }); };
+    this.enc = enc;
+    try {
+      for (const s of enc.steps) {
+        if (s.type === 'verses' || s.type === 'reward') continue;
+        const who = s.speaker ?? enc.host, asking = who === 'player';
+        if (s.type !== 'choice' || !asking) add(s, who);
+        if (s.type === 'choice') {
+          const o = s.options?.[0]; if (!o) continue;
+          add(o, 'player');
+          for (const r of [].concat(o.reply ?? [])) add(r, r.speaker ?? (asking ? enc.host : who));
+        }
+        if (s.type === 'question' && s.praise) add(s.praise, who);
+      }
+    } finally { [this.enc, this.speaker] = keep; }
+    return out;
+  }
+  // a story the child is heading to: its first lines, fetched while he walks and collects coins
+  prepare(enc) { Voice.prefetch(this.linesOf(enc).slice(0, 6)); }
 
   scene(name) {
     const el = document.getElementById('scene');
@@ -104,6 +153,8 @@ export class Story {
     this.stopLine?.();  // a hint may still be typing when the next line starts
     this.talk(true);
     const t0 = performance.now(), spoken = Voice.speak(text, this.lang(), this.voiceOf()); this.lastSpoken = spoken;
+    const i = this.script?.findIndex((l, k) => k >= this.at && l.text === text) ?? -1;
+    if (i >= 0) { this.at = i + 1; Voice.prefetch(this.script.slice(i + 1, i + 4)); }
     this.setLineText(text, ''); next.hidden = true;
     let n = 0, full = false, finished = false, autoTimer = 0;
     return new Promise(resolve => {

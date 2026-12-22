@@ -146,6 +146,18 @@ export const LATE_MODELS = new Set([
   'grass_a', 'grass_b', 'grass_c', 'reeds', 'papyrus', 'wildflowers',
 ]);
 
+// Lite (the level every phone starts on) also leaves the dressing for later: it draws every placed
+// model from one merged set that is rebuilt anyway when the trees arrive, so the bridge, rocks, ruins,
+// bushes and story-spot props join then. About 0.8 MB less to wait for before the title.
+const LITE_LATE_MODELS = [
+  'river_bridge', 'ph_stone_fire_pit', 'boulder', 'rock_small', 'bush_a', 'bush_b',
+  'ph_painted_wooden_bench', 'ph_wicker_basket_01', 'ph_wooden_stool_02', 'ph_brass_diya_lantern',
+  'ph_ceramic_pot', 'ph_brass_pot_01', 'oasis_arish',
+  'ruins_arch', 'ruins_wall_a', 'ruins_wall_b', 'ruins_wall_c', 'ruins_column',
+];
+const isLite = () => !!(PRESETS[useGame.getState().detail] ?? PRESETS.lite).lite;
+const lateModels = () => (isLite() ? [...LITE_LATE_MODELS, ...LATE_MODELS] : [...LATE_MODELS]);
+
 let corePromise, allPromise;
 async function loadSet(names) {
   const initTier = useGame.getState().detail;
@@ -180,7 +192,7 @@ async function loadSet(names) {
   return out;
 }
 
-// Core set: everything except LATE_MODELS. The world is built from it.
+// Core set: everything except the late models. The world is built from it.
 export function loadEnvModels() {
   corePromise ??= (async () => {
     // Ensure the core 512px foliage atlas is ready before first render; upgrade lazily on Med–Ultra
@@ -188,20 +200,30 @@ export function loadEnvModels() {
     const detailPreset = PRESETS[initTier] ?? PRESETS.lite;
     const initRes = detailPreset.texRes ?? 512;
     const initShading = detailPreset.shading ?? 'toon';
+    const late = new Set(lateModels());
+    const names = ENV_MODELS.filter(n => !late.has(n));
+    if (isLite()) {
+      // nothing in Lite's core set uses the foliage atlas, and the walls are painted in vertex
+      // colours until their textures arrive: the models that hold the title back go first
+      const core = await loadSet(names);
+      ensureBuildingTextures(initShading);
+      return core;
+    }
     getFoliageAlbedo();
     if (initRes >= 1024) upgradeFoliageAtlas(initRes, detailPreset.waterMode === 'ultra' ? 8 : 4);
     ensureBuildingTextures(initShading);
-    return loadSet(ENV_MODELS.filter(n => !LATE_MODELS.has(n)));
+    return loadSet(names);
   })();
   return corePromise;
 }
 
-// Core + plants (one object, the same model entries as the core set). Starts after the core set.
+// Core + late models (one object, the same model entries as the core set). Starts after the core set.
 export function loadAllEnvModels() {
-  // The plants are decoration: if they still can't be downloaded after the retries, the game goes on
+  // They are decoration: if they still can't be downloaded after the retries, the game goes on
   // without them (null) instead of stopping a child mid-play.
   allPromise ??= loadEnvModels().then(async core => {
-    try { return { ...core, ...(await loadSet([...LATE_MODELS])) }; }
+    getFoliageAlbedo();                                // before the models: their materials pick it up
+    try { return { ...core, ...(await loadSet(lateModels())) }; }
     catch (e) { console.warn('[vegetation] plants not loaded', e); return null; }
   });
   return allPromise;

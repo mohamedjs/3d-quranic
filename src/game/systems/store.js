@@ -30,6 +30,7 @@ const initialPicked = Boolean(queryQuality || (savedQuality && savedQuality !== 
 
 export const QUALITY_RELOAD_KEY = 'rehla-quality-reload';
 export const QUALITY_RELOAD_MODE_KEY = 'rehla-quality-reload-mode';
+export const QUALITY_RELOAD_WHY_KEY = 'rehla-quality-reload-why';   // 'lang': the language changed, not the graphics (index.html picks the text)
 
 export const qualityReloadState = (() => {
   try {
@@ -43,6 +44,7 @@ export function clearQualityReloadFlag() {
   try {
     sessionStorage.removeItem(QUALITY_RELOAD_KEY);
     sessionStorage.removeItem(QUALITY_RELOAD_MODE_KEY);
+    sessionStorage.removeItem(QUALITY_RELOAD_WHY_KEY);
   } catch { /* ignore */ }
 }
 

@@ -183,6 +183,7 @@ html[dir="rtl"] .settings input[type=checkbox]:checked::before { transform: tran
 #difficulty .lv:hover, #difficulty .lv:focus-visible { transform: translateY(-3px); border: 0; }
 #difficulty .lv:active { box-shadow: var(--clay-well); transform: scale(.97); }
 #difficulty .lv.easy { background: #e3f6e7; } #difficulty .lv.medium { background: #fff0cc; } #difficulty .lv.hard { background: #ffe2d8; }
+#difficulty .lv.boy { background: #dcf0f3; } #difficulty .lv.girl { background: #fbe4e2; }
 #difficulty .lv.cur { box-shadow: var(--clay-sm), 0 0 0 3px var(--c-teal); }
 #difficulty .lv b { color: var(--c-ink); } #difficulty .lv small { color: var(--c-dim); }
 #difficulty .lv em { color: var(--c-ink); }
@@ -230,3 +231,5 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 
 /* the longer name «رحلة مع القرآن» stays on one line on phones */
 @media (max-width: 700px) { #title h1 { white-space: nowrap; font-size: clamp(38px, 12vw, 72px); } }
+/* App Store card (iPhone / iPad in the browser) */
+#install-pop.appstore .go { text-decoration: none; background: #111; }

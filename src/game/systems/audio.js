@@ -1,9 +1,8 @@
 // Ambience is synthesised (wind, water, birds, footsteps) so the game ships no audio files.
 // Character voices play pre-recorded mp3s from public/audio/manifest.json. Quran recitation NEVER goes
 // through here — it is recorded audio played by recitation.js.
-import { isNativeApp } from '../../pwa/pwa.js';
 import { waitUntilCalm, yieldToMain } from './yield.js';
-const REMOTE_VOICE = /^audio\/(de|fr)\//;   // played from the website in the Android app
+import { isRemote, voiceBlob } from './voiceStore.js';
 import { isAway, onAway, whenBack } from './appAway.js';
 let ctx, master, amb, water, music, noiseBuf, ambStarted = false;
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -187,9 +186,12 @@ export const Voice = {
   },
   // `who` ("<story>/<speaker>") picks that speaker's own take when two characters say the same
   // words (the build adds "<story>/<speaker>|<text>" keys for those); else the text alone.
+  // The girl hero ("<story>/player-girl") has her own keys; a line she has no take of yet
+  // plays the boy's take, so a missing recording never leaves her silent.
   async recorded(text, who) {
     const m = await this.loadManifest(), own = who && m[who + '|' + text];
-    return (typeof own === 'string' && own) || (typeof m[text] === 'string' && m[text]) || null;
+    const boy = who?.endsWith('/player-girl') && m[who.slice(0, -5) + '|' + text];
+    return (typeof own === 'string' && own) || (typeof boy === 'string' && boy) || (typeof m[text] === 'string' && m[text]) || null;
   },
   // Plays one clip on the voice element. Resolves { ok: true } when it played to its end,
   // { ok: false, cancelled: true } when cut off by a newer line/cancel,
@@ -264,6 +266,32 @@ export const Voice = {
       whenBack().then(playNow);   // a line asked for in the background waits for the return
     });
   },
+  // Fetch lines that are about to be spoken, so a weak connection leaves no silence between them.
+  // items: [{ text, who }] in the order they will be said. The newest call replaces what is still
+  // queued. Failures are silent: speak() then plays the file straight from its URL.
+  _blobs: new Map(),             // file → Promise<Blob|null>, oldest first
+  _queue: [],
+  _fetching: 0,
+  async prefetch(items) {
+    if (!this.enabled || !items?.length) return;
+    const m = await this.loadManifest();
+    if (this.manifestFailed || !m) return;
+    const files = await Promise.all(items.map(i => this.recorded(i.text, i.who)));
+    this._queue = [...new Set(files)].filter(f => f && !this._blobs.has(f));
+    this._pump();
+  },
+  _pump() {
+    while (this._fetching < 2 && this._queue.length) {
+      const f = this._queue.shift();
+      if (this._blobs.has(f)) continue;
+      this._fetching++;
+      const p = isRemote(f).then(far => (far ? voiceBlob(f) : fetch('./' + f, { priority: 'low' }).then(r => (r.ok ? r.blob() : null)))).catch(() => null)
+        .then(b => { if (!b) this._blobs.delete(f); return b; });
+      this._blobs.set(f, p);
+      if (this._blobs.size > 12) this._blobs.delete(this._blobs.keys().next().value);
+      p.then(() => { this._fetching--; this._pump(); });
+    }
+  },
   // Resolves when the line has been spoken: true = recorded clip played to the end,
   // false = nothing was voiced (disabled, blocked by autoplay, missing/failed, or interrupted).
   async speak(text, lang, who) {
@@ -277,10 +305,15 @@ export const Voice = {
         : `missing from manifest (${who || lang || 'unknown'}): ${text.slice(0, 60)}`);
       return false;
     }
-    // The Android app is capped at 200 MB on Google Play, so its German and French voices are not
-    // bundled (tools/android-release.sh strips them) and play from the website instead.
-    const url = REMOTE_VOICE.test(file) && isNativeApp() ? 'https://3d-quranic.pages.dev/' + file : './' + file;
+    // already here, or on its way: worth a short wait; else the plain URL. A voice that is not inside the
+    // Android app has no plain URL: it is fetched (and kept) now if nobody asked for it yet.
+    const remote = await isRemote(file);
+    const blob = await Promise.race([this._blobs.get(file) ?? (remote ? voiceBlob(file) : undefined), new Promise(r => setTimeout(r, remote ? 8000 : 2500))]);
+    if (my0 !== token) return false;
+    if (remote && !blob) { this._notifyUnavailable(`not on the phone and no connection: ${file}`); return false; }
+    const url = blob ? URL.createObjectURL(blob) : './' + file;
     const res = await this.clip(url, 1, my0);
+    if (blob) URL.revokeObjectURL(url);
     if (res.ok) return true;
     if (my0 !== token || res.cancelled || res.blocked) return false;
     this._notifyUnavailable(res.reason || `failed to play ${file}`);

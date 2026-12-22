@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "fr__to-girl__zainab__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/people-of-the-elephant/zainab-1426cef433",
+    "text": "Bienvenue, ma chérie ! Viens t'asseoir ici, devant notre maison. Papi Salim et moi, on parlait justement d'une belle histoire qu'Allah nous raconte dans le Coran."
+   },
+   {
+    "id": "fr/isa-in-the-cradle/zainab-13e418099d",
+    "text": "Bonjour, ma chérie ! Assieds-toi ici, à l'ombre. Tu vois les palmiers et les dattes fraîches ? Dans le Coran, il y a une sourate qui s'appelle « Maryam », avec l'histoire d'un palmier béni."
+   }
+  ],
+  "text": "Bienvenue, ma chérie ! Viens t'asseoir ici, devant notre maison. Papi Salim et moi, on parlait justement d'une belle histoire qu'Allah nous raconte dans le Coran.\n\nBonjour, ma chérie ! Assieds-toi ici, à l'ombre. Tu vois les palmiers et les dattes fraîches ? Dans le Coran, il y a une sourate qui s'appelle « Maryam », avec l'histoire d'un palmier béni."
+ },
+ {
+  "id": "fr__people-of-the-elephant__player-girl__01",
+  "lang": "fr",
+  "enc": "people-of-the-elephant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/people-of-the-elephant/player-girl-bc91c78a84",
+    "text": "Non — raconte-la-moi, s'il te plaît !"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-474792a913",
+    "text": "J'ai entendu parler d'un grand éléphant… mais quelle est l'histoire ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-24950d3ae2",
+    "text": "Papi, j'ai entendu le nom « Abraha ». Qui était Abraha ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-cf1f4dedea",
+    "text": "Et pourquoi voulait-il détruire la Kaaba ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-79a5a08a34",
+    "text": "Qu'a dit Abdul-Muttalib à Abraha ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-1117d1c4a6",
+    "text": "Et qu'a fait l'éléphant quand ils l'ont tourné vers La Mecque ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-e6e1679288",
+    "text": "Mamie, c'est quoi les oiseaux Ababil ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-b4751eb40e",
+    "text": "Que veut dire « comme de la paille mâchée » ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-b5ba1d6a7d",
+    "text": "Et quand le Prophète, paix et salut sur lui, est-il né ?"
+   },
+   {
+    "id": "fr/people-of-the-elephant/player-girl-77b2ae5748",
+    "text": "Je m'en souviendrai toujours : Allah est plus fort que tout !"
+   }
+  ],
+  "text": "Non — raconte-la-moi, s'il te plaît !\n\nJ'ai entendu parler d'un grand éléphant… mais quelle est l'histoire ?\n\nPapi, j'ai entendu le nom « Abraha ». Qui était Abraha ?\n\nEt pourquoi voulait-il détruire la Kaaba ?\n\nQu'a dit Abdul-Muttalib à Abraha ?\n\nEt qu'a fait l'éléphant quand ils l'ont tourné vers La Mecque ?\n\nMamie, c'est quoi les oiseaux Ababil ?\n\nQue veut dire « comme de la paille mâchée » ?\n\nEt quand le Prophète, paix et salut sur lui, est-il né ?\n\nJe m'en souviendrai toujours : Allah est plus fort que tout !"
+ },
+ {
+  "id": "fr__quraysh-journeys__player-girl__01",
+  "lang": "fr",
+  "enc": "quraysh-journeys",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/quraysh-journeys/player-girl-c607815166",
+    "text": "Oui !"
+   },
+   {
+    "id": "fr/quraysh-journeys/player-girl-a20b0d9882",
+    "text": "Où est-ce qu'ils voyageaient ?"
+   }
+  ],
+  "text": "Oui !\n\nOù est-ce qu'ils voyageaient ?"
+ },
+ {
+  "id": "fr__to-girl__amina__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/yusuf-dream/amina-d926b7464c",
+    "text": "Assalamou alaykoum, ma chérie ! Assieds-toi ici, à l'ombre des palmiers."
+   },
+   {
+    "id": "fr/threads-of-dawn/amina-717db49f69",
+    "text": "Bonjour, ma chérie ! Je regardais le ciel par cette fenêtre avant l'aube. Tu savais qu'il y a un verset du Coran sur un fil blanc et un fil noir ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/amina-898899e7c0",
+    "text": "Bonjour, ma chérie ! Approche. Tu vois cette lampe qui brille près de la porte ? On a pour toi l'histoire d'une lampe qu'on a éteinte exprès !"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/amina-12abe9ac36",
+    "text": "Non, ma chérie. Sa femme lui a dit : « On n'a que le repas des enfants. » Juste un tout petit peu, assez pour les petits."
+   },
+   {
+    "id": "fr/ali-and-the-trusts/amina-e19db3d543",
+    "text": "Bonjour, ma chérie ! Si ton copain te prêtait son jouet en te disant : « Garde-le bien jusqu'à ce que je revienne »… tu ferais quoi ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/amina-f40019b5df",
+    "text": "Bonjour, ma chérie ! Il y a très, très longtemps, ici en Égypte, au bord du Nil, un petit bébé est né, et il est devenu un grand prophète : Musa, que la paix soit sur lui."
+   }
+  ],
+  "text": "Assalamou alaykoum, ma chérie ! Assieds-toi ici, à l'ombre des palmiers.\n\nBonjour, ma chérie ! Je regardais le ciel par cette fenêtre avant l'aube. Tu savais qu'il y a un verset du Coran sur un fil blanc et un fil noir ?\n\nBonjour, ma chérie ! Approche. Tu vois cette lampe qui brille près de la porte ? On a pour toi l'histoire d'une lampe qu'on a éteinte exprès !\n\nNon, ma chérie. Sa femme lui a dit : « On n'a que le repas des enfants. » Juste un tout petit peu, assez pour les petits.\n\nBonjour, ma chérie ! Si ton copain te prêtait son jouet en te disant : « Garde-le bien jusqu'à ce que je revienne »… tu ferais quoi ?\n\nBonjour, ma chérie ! Il y a très, très longtemps, ici en Égypte, au bord du Nil, un petit bébé est né, et il est devenu un grand prophète : Musa, que la paix soit sur lui."
+ },
+ {
+  "id": "fr__yusuf-dream__player-girl__01",
+  "lang": "fr",
+  "enc": "yusuf-dream",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/yusuf-dream/player-girl-4d4db22768",
+    "text": "Oui, parfois !"
+   },
+   {
+    "id": "fr/yusuf-dream/player-girl-05df62d918",
+    "text": "Non, je les oublie"
+   }
+  ],
+  "text": "Oui, parfois !\n\nNon, je les oublie"
+ },
+ {
+  "id": "fr__threads-of-dawn__player-girl__01",
+  "lang": "fr",
+  "enc": "threads-of-dawn",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/threads-of-dawn/player-girl-ddc4e4bead",
+    "text": "Oui, Mamie, raconte !"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-62759283bc",
+    "text": "Des fils ? Comme des fils à coudre ?"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-e86423af6a",
+    "text": "Et qu'est-ce que les gens ont fait quand ils ont entendu ce verset ?"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-ff59db41ea",
+    "text": "Un vrai fil sur sa jambe ? Il pouvait le voir dans le noir ?"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-2c9285cf50",
+    "text": "Et comment ont-ils appris le vrai sens ?"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-533812e6bc",
+    "text": "Alors quand est-ce qu'on arrête le suhur ?"
+   },
+   {
+    "id": "fr/threads-of-dawn/player-girl-cf211f8a7f",
+    "text": "Je regarderai l'horizon à l'aube pour voir le fil blanc !"
+   }
+  ],
+  "text": "Oui, Mamie, raconte !\n\nDes fils ? Comme des fils à coudre ?\n\nEt qu'est-ce que les gens ont fait quand ils ont entendu ce verset ?\n\nUn vrai fil sur sa jambe ? Il pouvait le voir dans le noir ?\n\nEt comment ont-ils appris le vrai sens ?\n\nAlors quand est-ce qu'on arrête le suhur ?\n\nJe regarderai l'horizon à l'aube pour voir le fil blanc !"
+ },
+ {
+  "id": "fr__to-girl__farmer__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/qays-the-fasting-farmer/farmer-38785caa7c",
+    "text": "Bonjour, ma grande ! Regarde, le soleil se couche : c'est l'heure où les fermiers rentrent chez eux. Tu sais qu'un verset du Coran a été révélé à cause d'un fermier qui jeûnait ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/farmer-37db726b3e",
+    "text": "Bonjour, ma petite ! Dans notre village, on remercie Allah pour ce puits : on y boit, et on arrose nos plantes. Imagine une ville entière avec un seul puits d'eau douce !"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/farmer-58afed012f",
+    "text": "Bonjour, ma petite ! Nous, les fermiers, on sait bien que l'eau est précieuse : elle donne la vie à la terre. Et l'eau est au cœur d'une grande histoire du Coran : celle de Nuh, que la paix soit sur lui."
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/farmer-e2e1733e67",
+    "text": "Bonjour, ma petite ! Tu te souviens de l'histoire des gens de l'Éléphant ? Cette même année, un enfant béni est né à La Mecque : Muhammad, paix et salut sur lui, le dernier des prophètes et des messagers."
+   },
+   {
+    "id": "fr/salih-and-the-camel/farmer-abdc4a7713",
+    "text": "Bonjour, ma grande ! Ici, près de cette piste de sable, Oncle Hamdan et moi, on s'est rappelé l'histoire d'un peuple très ancien, les « Thamud »."
+   }
+  ],
+  "text": "Bonjour, ma grande ! Regarde, le soleil se couche : c'est l'heure où les fermiers rentrent chez eux. Tu sais qu'un verset du Coran a été révélé à cause d'un fermier qui jeûnait ?\n\nBonjour, ma petite ! Dans notre village, on remercie Allah pour ce puits : on y boit, et on arrose nos plantes. Imagine une ville entière avec un seul puits d'eau douce !\n\nBonjour, ma petite ! Nous, les fermiers, on sait bien que l'eau est précieuse : elle donne la vie à la terre. Et l'eau est au cœur d'une grande histoire du Coran : celle de Nuh, que la paix soit sur lui.\n\nBonjour, ma petite ! Tu te souviens de l'histoire des gens de l'Éléphant ? Cette même année, un enfant béni est né à La Mecque : Muhammad, paix et salut sur lui, le dernier des prophètes et des messagers.\n\nBonjour, ma grande ! Ici, près de cette piste de sable, Oncle Hamdan et moi, on s'est rappelé l'histoire d'un peuple très ancien, les « Thamud »."
+ },
+ {
+  "id": "fr__qays-the-fasting-farmer__player-girl__01",
+  "lang": "fr",
+  "enc": "qays-the-fasting-farmer",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-da591dd3ce",
+    "text": "Oui, Papi, raconte !"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-22d198cb1a",
+    "text": "Un fermier qui jeûnait ? Comme toi, Papi ?"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-fa2614b6f4",
+    "text": "C'était quoi, cette règle, Papi ?"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-0fab79307a",
+    "text": "Et qui était le fermier qui jeûnait ?"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-b1b0f84182",
+    "text": "Que s'est-il passé à l'heure de rompre le jeûne ?"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-2de2fab29a",
+    "text": "Le pauvre ! Il a dû continuer à jeûner le lendemain ?"
+   },
+   {
+    "id": "fr/qays-the-fasting-farmer/player-girl-5800a20cd6",
+    "text": "Alhamdulillah, Allah est si miséricordieux avec nous !"
+   }
+  ],
+  "text": "Oui, Papi, raconte !\n\nUn fermier qui jeûnait ? Comme toi, Papi ?\n\nC'était quoi, cette règle, Papi ?\n\nEt qui était le fermier qui jeûnait ?\n\nQue s'est-il passé à l'heure de rompre le jeûne ?\n\nLe pauvre ! Il a dû continuer à jeûner le lendemain ?\n\nAlhamdulillah, Allah est si miséricordieux avec nous !"
+ },
+ {
+  "id": "fr__to-girl__aunt__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/best-dates/aunt-7fec88e652",
+    "text": "Bonjour, ma petite ! Regarde ces régimes, comme les dattes sont belles quand elles mûrissent ! Papi Salim et moi, on parlait justement d'une histoire de dattes, et d'un verset du Coran révélé à ce sujet."
+   },
+   {
+    "id": "fr/best-dates/aunt-848dde2c7e",
+    "text": "Si quelqu'un t'offrait des dattes sèches et cassées en cadeau, tu serais contente ?"
+   },
+   {
+    "id": "fr/best-dates/aunt-c60e6509de",
+    "text": "Alors, ma petite, chaque fois que tu fais une aumône ou un cadeau, choisis le meilleur : la belle datte bien charnue, pas la sèche et cassée."
+   },
+   {
+    "id": "fr/luqman-wisdom/aunt-67350b87b1",
+    "text": "Bonjour, ma chérie ! Mamie Amina et moi, on parlait justement des bonnes manières. Dans le Coran, il y a toute une sourate qui s'appelle « Luqman », pleine des conseils d'un père sage à son fils."
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/aunt-8f9db5adab",
+    "text": "Bonjour, ma chérie ! Je suis Tante Salma, je m'occupe du verger. Je regardais les palmiers avec Mamie Amina quand on a vu une file de toutes petites fourmis… et ça nous a fait penser à l'histoire du prophète Sulayman, que la paix soit sur lui, et de la fourmi."
+   },
+   {
+    "id": "fr/owners-of-the-garden/aunt-1a8ed6269a",
+    "text": "Bonjour, ma chérie ! Je m'occupais du verger avec Papi Salim, et ça m'a rappelé une histoire étonnante de la sourate al-Qalam : « Les propriétaires du jardin »."
+   }
+  ],
+  "text": "Bonjour, ma petite ! Regarde ces régimes, comme les dattes sont belles quand elles mûrissent ! Papi Salim et moi, on parlait justement d'une histoire de dattes, et d'un verset du Coran révélé à ce sujet.\n\nSi quelqu'un t'offrait des dattes sèches et cassées en cadeau, tu serais contente ?\n\nAlors, ma petite, chaque fois que tu fais une aumône ou un cadeau, choisis le meilleur : la belle datte bien charnue, pas la sèche et cassée.\n\nBonjour, ma chérie ! Mamie Amina et moi, on parlait justement des bonnes manières. Dans le Coran, il y a toute une sourate qui s'appelle « Luqman », pleine des conseils d'un père sage à son fils.\n\nBonjour, ma chérie ! Je suis Tante Salma, je m'occupe du verger. Je regardais les palmiers avec Mamie Amina quand on a vu une file de toutes petites fourmis… et ça nous a fait penser à l'histoire du prophète Sulayman, que la paix soit sur lui, et de la fourmi.\n\nBonjour, ma chérie ! Je m'occupais du verger avec Papi Salim, et ça m'a rappelé une histoire étonnante de la sourate al-Qalam : « Les propriétaires du jardin »."
+ },
+ {
+  "id": "fr__best-dates__player-girl__01",
+  "lang": "fr",
+  "enc": "best-dates",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/best-dates/player-girl-728cb922d5",
+    "text": "Non, c'est quoi ?"
+   },
+   {
+    "id": "fr/best-dates/player-girl-cd3813c93d",
+    "text": "Une grappe de dattes !"
+   },
+   {
+    "id": "fr/best-dates/player-girl-1f1989d0ec",
+    "text": "Qu'est-ce qu'ils faisaient de leurs dattes ?"
+   },
+   {
+    "id": "fr/best-dates/player-girl-45ae43210f",
+    "text": "Comme c'est beau ! Tous les régimes étaient bons ?"
+   },
+   {
+    "id": "fr/best-dates/player-girl-2566e2f702",
+    "text": "Qu'est-ce qu'Allah a révélé à ce sujet ?"
+   },
+   {
+    "id": "fr/best-dates/player-girl-5420ff698e",
+    "text": "Qu'a dit al-Bara' après ça ?"
+   },
+   {
+    "id": "fr/best-dates/player-girl-116d482a54",
+    "text": "Je vais choisir le plus beau régime et le donner à quelqu'un qui en a besoin !"
+   }
+  ],
+  "text": "Non, c'est quoi ?\n\nUne grappe de dattes !\n\nQu'est-ce qu'ils faisaient de leurs dattes ?\n\nComme c'est beau ! Tous les régimes étaient bons ?\n\nQu'est-ce qu'Allah a révélé à ce sujet ?\n\nQu'a dit al-Bara' après ça ?\n\nJe vais choisir le plus beau régime et le donner à quelqu'un qui en a besoin !"
+ },
+ {
+  "id": "fr__to-girl__hamdan__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/houses-by-their-doors/hamdan-a5d205d16c",
+    "text": "Bonjour, ma petite ! Regarde cette belle porte en bois."
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/hamdan-bdf6209198",
+    "text": "Bonjour, ma petite ! Moi, j'adore voyager. Mais aujourd'hui, je vais te parler d'un voyage très spécial : l'Hégire, quand notre Prophète Muhammad, paix et salut sur lui, a quitté La Mecque pour Médine."
+   },
+   {
+    "id": "fr/umar-and-the-widow/hamdan-632c910617",
+    "text": "Bonjour, ma petite ! Viens, entre les étals. Tu sais que le chef des croyants, Umar ibn al-Khattab, qu'Allah l'agrée, allait lui-même au marché, au milieu des gens ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/hamdan-bf05ad0aac",
+    "text": "Bonjour, ma petite ! Aujourd'hui, on va te parler du prophète Ibrahim, que la paix soit sur lui, l'ami intime du Tout Miséricordieux. C'était un jeune homme intelligent, qui réfléchissait beaucoup et qui aimait Allah."
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/hamdan-b549e95fac",
+    "text": "Bonjour, ma grande ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !"
+   }
+  ],
+  "text": "Bonjour, ma petite ! Regarde cette belle porte en bois.\n\nBonjour, ma petite ! Moi, j'adore voyager. Mais aujourd'hui, je vais te parler d'un voyage très spécial : l'Hégire, quand notre Prophète Muhammad, paix et salut sur lui, a quitté La Mecque pour Médine.\n\nBonjour, ma petite ! Viens, entre les étals. Tu sais que le chef des croyants, Umar ibn al-Khattab, qu'Allah l'agrée, allait lui-même au marché, au milieu des gens ?\n\nBonjour, ma petite ! Aujourd'hui, on va te parler du prophète Ibrahim, que la paix soit sur lui, l'ami intime du Tout Miséricordieux. C'était un jeune homme intelligent, qui réfléchissait beaucoup et qui aimait Allah.\n\nBonjour, ma grande ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !"
+ },
+ {
+  "id": "fr__houses-by-their-doors__player-girl__01",
+  "lang": "fr",
+  "enc": "houses-by-their-doors",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/houses-by-their-doors/player-girl-d6491efbbc",
+    "text": "Par la porte, bien sûr !"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-c0e57056bd",
+    "text": "Par la fenêtre !"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-9cdcce361c",
+    "text": "Pas par la porte ? C'était quand ?"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-41822daa1d",
+    "text": "Et ensuite, que s'est-il passé ?"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-7039380d63",
+    "text": "Qu'est-ce qu'Allah a révélé ?"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-4bd8ecdc2e",
+    "text": "Alors c'est quoi, la vraie piété ?"
+   },
+   {
+    "id": "fr/houses-by-their-doors/player-girl-ab55522e24",
+    "text": "À partir d'aujourd'hui, je passerai toujours par la porte, et je dirai Bismillah !"
+   }
+  ],
+  "text": "Par la porte, bien sûr !\n\nPar la fenêtre !\n\nPas par la porte ? C'était quand ?\n\nEt ensuite, que s'est-il passé ?\n\nQu'est-ce qu'Allah a révélé ?\n\nAlors c'est quoi, la vraie piété ?\n\nÀ partir d'aujourd'hui, je passerai toujours par la porte, et je dirai Bismillah !"
+ },
+ {
+  "id": "fr__to-girl__sheikh__01",
+  "lang": "fr",
+  "enc": "to-girl",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/the-new-qibla/sheikh-3554f82c96",
+    "text": "Assalamou alaykoum, ma grande ! Nous voici dans une grande cour, un bel endroit pour prier."
+   },
+   {
+    "id": "fr/companions-of-the-cave/sheikh-da5cc0caa0",
+    "text": "Assalamou alaykoum, ma petite ! Ces collines tranquilles me font penser à une sourate qu'on lit souvent, la sourate Al-Kahf. Elle raconte l'histoire incroyable de jeunes croyants : les gens de la Caverne."
+   },
+   {
+    "id": "fr/yunus-and-the-whale/sheikh-89ab579bff",
+    "text": "Assalamou alaykoum, ma petite ! Je suis Cheikh Younis, le maître du village. Mon nom me fait toujours penser à une grande histoire du Coran : celle du prophète Yunus, que la paix soit sur lui."
+   },
+   {
+    "id": "fr/ayyub-the-patient/sheikh-b3694f12a0",
+    "text": "Assalamou alaykoum, ma grande ! Le bruit de l'eau fraîche est tellement apaisant ici ! Mamie Amina et moi, on parlait justement du prophète Ayyub, que la paix soit sur lui."
+   }
+  ],
+  "text": "Assalamou alaykoum, ma grande ! Nous voici dans une grande cour, un bel endroit pour prier.\n\nAssalamou alaykoum, ma petite ! Ces collines tranquilles me font penser à une sourate qu'on lit souvent, la sourate Al-Kahf. Elle raconte l'histoire incroyable de jeunes croyants : les gens de la Caverne.\n\nAssalamou alaykoum, ma petite ! Je suis Cheikh Younis, le maître du village. Mon nom me fait toujours penser à une grande histoire du Coran : celle du prophète Yunus, que la paix soit sur lui.\n\nAssalamou alaykoum, ma grande ! Le bruit de l'eau fraîche est tellement apaisant ici ! Mamie Amina et moi, on parlait justement du prophète Ayyub, que la paix soit sur lui."
+ },
+ {
+  "id": "fr__the-new-qibla__player-girl__01",
+  "lang": "fr",
+  "enc": "the-new-qibla",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/the-new-qibla/player-girl-4188eb8972",
+    "text": "Vers la Kaaba, à La Mecque !"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-d3abf3f872",
+    "text": "Je ne sais pas…"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-624820b89d",
+    "text": "Vers où priaient-ils ?"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-fb0845b3fe",
+    "text": "Quelle qibla le Prophète, paix et salut sur lui, aimait-il ?"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-68d27e852c",
+    "text": "Comment les gens ont-ils su que la qibla avait changé ?"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-e138d07568",
+    "text": "Et qu'est-ce qu'ils ont fait, au milieu de leur prière ?"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-48a07ab62f",
+    "text": "Et les prières des gens morts avant que la qibla change ?"
+   },
+   {
+    "id": "fr/the-new-qibla/player-girl-6f07dfca7d",
+    "text": "Quand je prierai, je me tournerai vers la Kaaba, et j'obéirai vite à Allah !"
+   }
+  ],
+  "text": "Vers la Kaaba, à La Mecque !\n\nJe ne sais pas…\n\nVers où priaient-ils ?\n\nQuelle qibla le Prophète, paix et salut sur lui, aimait-il ?\n\nComment les gens ont-ils su que la qibla avait changé ?\n\nEt qu'est-ce qu'ils ont fait, au milieu de leur prière ?\n\nEt les prières des gens morts avant que la qibla change ?\n\nQuand je prierai, je me tournerai vers la Kaaba, et j'obéirai vite à Allah !"
+ },
+ {
+  "id": "fr__the-guest-and-the-lamp__player-girl__01",
+  "lang": "fr",
+  "enc": "the-guest-and-the-lamp",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-c646c97612",
+    "text": "Non ! Pourquoi ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-a2c905924a",
+    "text": "Pour pouvoir dormir ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-9c2fa6687a",
+    "text": "Que de l'eau ?! Et qu'est-ce que le Prophète, paix et salut sur lui, a fait ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-85a0cc5015",
+    "text": "Ils avaient beaucoup à manger ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-808d5eab8b",
+    "text": "Oh là là ! Et qu'est-ce qu'ils ont fait ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-3f7615d4d1",
+    "text": "Et pourquoi a-t-on éteint la lampe ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-c33ee898b1",
+    "text": "Et eux… qu'est-ce qu'ils ont mangé ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-8f2f332e50",
+    "text": "Que s'est-il passé le matin ?"
+   },
+   {
+    "id": "fr/the-guest-and-the-lamp/player-girl-987ca3c003",
+    "text": "Je vais partager mon repas avec nos invités et mes amis !"
+   }
+  ],
+  "text": "Non ! Pourquoi ?\n\nPour pouvoir dormir ?\n\nQue de l'eau ?! Et qu'est-ce que le Prophète, paix et salut sur lui, a fait ?\n\nIls avaient beaucoup à manger ?\n\nOh là là ! Et qu'est-ce qu'ils ont fait ?\n\nEt pourquoi a-t-on éteint la lampe ?\n\nEt eux… qu'est-ce qu'ils ont mangé ?\n\nQue s'est-il passé le matin ?\n\nJe vais partager mon repas avec nos invités et mes amis !"
+ },
+ {
+  "id": "fr__companions-of-the-cave__player-girl__01",
+  "lang": "fr",
+  "enc": "companions-of-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/companions-of-the-cave/player-girl-115795714c",
+    "text": "Des jeunes qui ont dormi dans une grotte pendant des années !"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-aaa9e60074",
+    "text": "Non — raconte-moi, Cheikh !"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-ba58fea0fd",
+    "text": "Pourquoi sont-ils allés dans la caverne ?"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-490e5885b3",
+    "text": "Qu'est-ce qu'ils ont dit en entrant dans la caverne ?"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-199737e2b5",
+    "text": "Comment Allah les a-t-il protégés dans la caverne ?"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-29da585cc4",
+    "text": "Combien d'années ont-ils dormi ? Et combien étaient-ils ?"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-82ddac5728",
+    "text": "Et que s'est-il passé quand ils se sont réveillés ?"
+   },
+   {
+    "id": "fr/companions-of-the-cave/player-girl-f6d2f4aedc",
+    "text": "Notre Seigneur, donne-nous de Ta part une miséricorde et guide-nous ! Je resterai toujours fidèle à ma foi."
+   }
+  ],
+  "text": "Des jeunes qui ont dormi dans une grotte pendant des années !\n\nNon — raconte-moi, Cheikh !\n\nPourquoi sont-ils allés dans la caverne ?\n\nQu'est-ce qu'ils ont dit en entrant dans la caverne ?\n\nComment Allah les a-t-il protégés dans la caverne ?\n\nCombien d'années ont-ils dormi ? Et combien étaient-ils ?\n\nEt que s'est-il passé quand ils se sont réveillés ?\n\nNotre Seigneur, donne-nous de Ta part une miséricorde et guide-nous ! Je resterai toujours fidèle à ma foi."
+ },
+ {
+  "id": "fr__luqman-wisdom__player-girl__01",
+  "lang": "fr",
+  "enc": "luqman-wisdom",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/luqman-wisdom/player-girl-dceb0422ac",
+    "text": "Dire et faire ce qui est juste, avec douceur et au bon moment ?"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-265f61db00",
+    "text": "Non — apprends-moi !"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-e075b61739",
+    "text": "Par quoi Luqman a-t-il commencé ?"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-79f461d3e1",
+    "text": "Qu'est-ce qu'il lui a conseillé sur la prière et la patience ?"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-7074217b99",
+    "text": "Et qu'est-ce qu'il lui a dit sur la façon de traiter les gens ?"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-cf4eb85906",
+    "text": "Et comment lui a-t-il conseillé de marcher et de parler ?"
+   },
+   {
+    "id": "fr/luqman-wisdom/player-girl-cc717a6a89",
+    "text": "Je vais prier, respecter mes parents, marcher calmement et parler doucement !"
+   }
+  ],
+  "text": "Dire et faire ce qui est juste, avec douceur et au bon moment ?\n\nNon — apprends-moi !\n\nPar quoi Luqman a-t-il commencé ?\n\nQu'est-ce qu'il lui a conseillé sur la prière et la patience ?\n\nEt qu'est-ce qu'il lui a dit sur la façon de traiter les gens ?\n\nEt comment lui a-t-il conseillé de marcher et de parler ?\n\nJe vais prier, respecter mes parents, marcher calmement et parler doucement !"
+ },
+ {
+  "id": "fr__abu-bakr-the-cave__player-girl__01",
+  "lang": "fr",
+  "enc": "abu-bakr-the-cave",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-febd498fa1",
+    "text": "Abu Bakr as-Siddiq ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-985a9f8a25",
+    "text": "Non, c'était qui ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-6682c41c45",
+    "text": "Pourquoi l'appelait-on « as-Siddiq » ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-3267678367",
+    "text": "Pourquoi le Prophète, paix et salut sur lui, a-t-il quitté La Mecque ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-c1eca12236",
+    "text": "Comment Abu Bakr s'est-il préparé au voyage ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-7504d15c14",
+    "text": "Où se sont-ils cachés ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-8330993146",
+    "text": "Quelqu'un est venu les chercher ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-f09e858e79",
+    "text": "Sont-ils arrivés à Médine ?"
+   },
+   {
+    "id": "fr/abu-bakr-the-cave/player-girl-f7d517c12c",
+    "text": "Quand j'ai peur, je me souviendrai : Allah est avec nous !"
+   }
+  ],
+  "text": "Abu Bakr as-Siddiq ?\n\nNon, c'était qui ?\n\nPourquoi l'appelait-on « as-Siddiq » ?\n\nPourquoi le Prophète, paix et salut sur lui, a-t-il quitté La Mecque ?\n\nComment Abu Bakr s'est-il préparé au voyage ?\n\nOù se sont-ils cachés ?\n\nQuelqu'un est venu les chercher ?\n\nSont-ils arrivés à Médine ?\n\nQuand j'ai peur, je me souviendrai : Allah est avec nous !"
+ },
+ {
+  "id": "fr__umar-and-the-widow__player-girl__01",
+  "lang": "fr",
+  "enc": "umar-and-the-widow",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/umar-and-the-widow/player-girl-e0533b1d9d",
+    "text": "Un compagnon du Prophète, paix et salut sur lui?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-80b2979ad5",
+    "text": "Comment était-il avec les gens ?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-5d4eba84d6",
+    "text": "Et qu'est-ce qui s'est passé au marché ?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-cad56808c6",
+    "text": "Umar a continué son chemin ?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-358adc30b1",
+    "text": "Personne n'a dit qu'il lui avait trop donné ?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-41e3bb2e10",
+    "text": "Pourquoi c'était si important pour Umar ?"
+   },
+   {
+    "id": "fr/umar-and-the-widow/player-girl-a308bb0b8d",
+    "text": "J'aiderai ceux qui en ont besoin, et je serai gentille avec les orphelins !"
+   }
+  ],
+  "text": "Un compagnon du Prophète, paix et salut sur lui?\n\nComment était-il avec les gens ?\n\nEt qu'est-ce qui s'est passé au marché ?\n\nUmar a continué son chemin ?\n\nPersonne n'a dit qu'il lui avait trop donné ?\n\nPourquoi c'était si important pour Umar ?\n\nJ'aiderai ceux qui en ont besoin, et je serai gentille avec les orphelins !"
+ },
+ {
+  "id": "fr__uthman-and-the-well__player-girl__01",
+  "lang": "fr",
+  "enc": "uthman-and-the-well",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/uthman-and-the-well/player-girl-add4c5496c",
+    "text": "Non, Papi, raconte !"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-fbafcb897c",
+    "text": "Un puits à Médine ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-8c335c8d2d",
+    "text": "Pourquoi ce puits était-il si important ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-e6bd3c68c9",
+    "text": "Qu'a dit le Prophète, paix et salut sur lui?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-84830be6c2",
+    "text": "Qui l'a acheté ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-d983872336",
+    "text": "Uthman était généreux d'autres façons aussi ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-c734157f60",
+    "text": "Papi, comment la récompense du don grandit ?"
+   },
+   {
+    "id": "fr/uthman-and-the-well/player-girl-d7b14c10d4",
+    "text": "Je donnerai de l'eau à ceux qui ont soif et je partagerai ce que j'ai !"
+   }
+  ],
+  "text": "Non, Papi, raconte !\n\nUn puits à Médine ?\n\nPourquoi ce puits était-il si important ?\n\nQu'a dit le Prophète, paix et salut sur lui?\n\nQui l'a acheté ?\n\nUthman était généreux d'autres façons aussi ?\n\nPapi, comment la récompense du don grandit ?\n\nJe donnerai de l'eau à ceux qui ont soif et je partagerai ce que j'ai !"
+ },
+ {
+  "id": "fr__ali-and-the-trusts__player-girl__01",
+  "lang": "fr",
+  "enc": "ali-and-the-trusts",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-3dda1b23ed",
+    "text": "Je le garderais bien et je le lui rendrais comme il était !"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-0e1f417f2c",
+    "text": "Le garder pour moi ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-1fa489cf1f",
+    "text": "Qui était Ali ibn Abi Talib ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-de1278bbd5",
+    "text": "Comment les gens de La Mecque appelaient le Prophète, paix et salut sur lui?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-0c9aca36a7",
+    "text": "Qu'est-ce qui s'est passé la nuit de l'Hégire ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-35557c407e",
+    "text": "Ali n'avait pas peur ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-f972f61a73",
+    "text": "Et les objets que le Prophète, paix et salut sur lui, gardait, qu'est-ce qu'ils sont devenus ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-f70191aa3a",
+    "text": "Même aux gens qui lui faisaient du mal ? Il leur a rendu leurs affaires ?"
+   },
+   {
+    "id": "fr/ali-and-the-trusts/player-girl-49b8009c52",
+    "text": "Je garderai toujours bien ce qu'on me confie, et je le rendrai !"
+   }
+  ],
+  "text": "Je le garderais bien et je le lui rendrais comme il était !\n\nLe garder pour moi ?\n\nQui était Ali ibn Abi Talib ?\n\nComment les gens de La Mecque appelaient le Prophète, paix et salut sur lui?\n\nQu'est-ce qui s'est passé la nuit de l'Hégire ?\n\nAli n'avait pas peur ?\n\nEt les objets que le Prophète, paix et salut sur lui, gardait, qu'est-ce qu'ils sont devenus ?\n\nMême aux gens qui lui faisaient du mal ? Il leur a rendu leurs affaires ?\n\nJe garderai toujours bien ce qu'on me confie, et je le rendrai !"
+ },
+ {
+  "id": "fr__nuh-and-the-ark__player-girl__01",
+  "lang": "fr",
+  "enc": "nuh-and-the-ark",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-a8d094d67f",
+    "text": "Un prophète qui a construit un bateau ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-b5c4ccd0a5",
+    "text": "Non, raconte-moi !"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-5f1bf226bd",
+    "text": "Pourquoi Allah l'a-t-il envoyé ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-43e99df260",
+    "text": "Toutes ces années ?! Ils l'ont cru ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-24f178d60c",
+    "text": "Qu'est-ce qu'Allah lui a dit de faire ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-45a5d6b286",
+    "text": "Qui est monté avec lui sur le bateau ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-546ce65211",
+    "text": "Et ensuite ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-6c8a0d2290",
+    "text": "Où le bateau s'est-il arrêté ?"
+   },
+   {
+    "id": "fr/nuh-and-the-ark/player-girl-716bac5013",
+    "text": "Je dirai « Bismillah » et je continuerai à faire le bien avec patience, comme Nuh, que la paix soit sur lui !"
+   }
+  ],
+  "text": "Un prophète qui a construit un bateau ?\n\nNon, raconte-moi !\n\nPourquoi Allah l'a-t-il envoyé ?\n\nToutes ces années ?! Ils l'ont cru ?\n\nQu'est-ce qu'Allah lui a dit de faire ?\n\nQui est monté avec lui sur le bateau ?\n\nEt ensuite ?\n\nOù le bateau s'est-il arrêté ?\n\nJe dirai « Bismillah » et je continuerai à faire le bien avec patience, comme Nuh, que la paix soit sur lui !"
+ },
+ {
+  "id": "fr__ibrahim-and-the-fire__player-girl__01",
+  "lang": "fr",
+  "enc": "ibrahim-and-the-fire",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-d3a392f472",
+    "text": "Des idoles ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-d96df3e6bb",
+    "text": "Non, quoi ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-971fda94bf",
+    "text": "Qu'est-ce qu'Ibrahim leur a dit ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-9e9d70866c",
+    "text": "Ils l'ont écouté ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-575f653020",
+    "text": "Pourquoi a-t-il laissé la grande idole ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-c4d7648f1f",
+    "text": "Ils ont cru après ça ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-473c4c7ea7",
+    "text": "Et le feu, qu'est-ce qu'il a fait ?"
+   },
+   {
+    "id": "fr/ibrahim-and-the-fire/player-girl-740ce036a5",
+    "text": "Allah nous suffit, et Il est le meilleur garant !"
+   }
+  ],
+  "text": "Des idoles ?\n\nNon, quoi ?\n\nQu'est-ce qu'Ibrahim leur a dit ?\n\nIls l'ont écouté ?\n\nPourquoi a-t-il laissé la grande idole ?\n\nIls ont cru après ça ?\n\nEt le feu, qu'est-ce qu'il a fait ?\n\nAllah nous suffit, et Il est le meilleur garant !"
+ },
+ {
+  "id": "fr__musa-on-the-river__player-girl__01",
+  "lang": "fr",
+  "enc": "musa-on-the-river",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/musa-on-the-river/player-girl-22be25690d",
+    "text": "Non, Mamie, raconte !"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-3c6a31af96",
+    "text": "J'ai entendu parler d'un coffre sur le fleuve…"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-e412cc2623",
+    "text": "Pourquoi la maman de Musa avait peur ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-d79d9ae249",
+    "text": "Et qu'est-ce qu'elle a fait, la maman de Musa ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-ed3a3f5862",
+    "text": "Elle l'a vraiment posé sur le fleuve ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-85025fcefa",
+    "text": "Où est-ce que l'eau l'a emmené ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-1a8ebee902",
+    "text": "Et qui l'a nourri au palais ?"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-9039f57bd7",
+    "text": "Et il est retourné chez sa mère ?!"
+   },
+   {
+    "id": "fr/musa-on-the-river/player-girl-4563d67d50",
+    "text": "Je ferai confiance à Allah, et j'aimerai ma maman et je l'écouterai !"
+   }
+  ],
+  "text": "Non, Mamie, raconte !\n\nJ'ai entendu parler d'un coffre sur le fleuve…\n\nPourquoi la maman de Musa avait peur ?\n\nEt qu'est-ce qu'elle a fait, la maman de Musa ?\n\nElle l'a vraiment posé sur le fleuve ?\n\nOù est-ce que l'eau l'a emmené ?\n\nEt qui l'a nourri au palais ?\n\nEt il est retourné chez sa mère ?!\n\nJe ferai confiance à Allah, et j'aimerai ma maman et je l'écouterai !"
+ },
+ {
+  "id": "fr__isa-in-the-cradle__player-girl__01",
+  "lang": "fr",
+  "enc": "isa-in-the-cradle",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-fa2fc96c10",
+    "text": "La mère d'Isa, que la paix soit sur lui ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-fa78377072",
+    "text": "Non — qui était-ce ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-f07cee2543",
+    "text": "Que s'est-il passé pour Maryam ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-408406be81",
+    "text": "Un fils ? Mais elle n'avait pas de mari ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-5edf611a5d",
+    "text": "Où Isa, que la paix soit sur lui, est-il né ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-d3863b2733",
+    "text": "Des dattes ? Comme les dattes ici, à l'oasis ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-7a60f0aa90",
+    "text": "Qu'ont dit les gens en la voyant avec le bébé ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-3c5e74c992",
+    "text": "Le bébé ?! Un bébé peut parler ?"
+   },
+   {
+    "id": "fr/isa-in-the-cradle/player-girl-6f8d664dcc",
+    "text": "Je serai gentille avec ma maman, et j'aimerai tous les prophètes d'Allah !"
+   }
+  ],
+  "text": "La mère d'Isa, que la paix soit sur lui ?\n\nNon — qui était-ce ?\n\nQue s'est-il passé pour Maryam ?\n\nUn fils ? Mais elle n'avait pas de mari ?\n\nOù Isa, que la paix soit sur lui, est-il né ?\n\nDes dattes ? Comme les dattes ici, à l'oasis ?\n\nQu'ont dit les gens en la voyant avec le bébé ?\n\nLe bébé ?! Un bébé peut parler ?\n\nJe serai gentille avec ma maman, et j'aimerai tous les prophètes d'Allah !"
+ },
+ {
+  "id": "fr__muhammad-the-trustworthy__player-girl__01",
+  "lang": "fr",
+  "enc": "muhammad-the-trustworthy",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-f8276642cc",
+    "text": "Le Véridique, le Digne de confiance !"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-4cc3b6a330",
+    "text": "Non — comment ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-9391e9d2a0",
+    "text": "Ils le croyaient vraiment ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-b715f87c8b",
+    "text": "Comment la révélation lui est-elle venue la première fois ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-b81c0824a3",
+    "text": "Il savait lire ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-81afe12343",
+    "text": "Que lui a dit Khadija ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-8725a993a2",
+    "text": "Comment se comportait-il avec les enfants ?"
+   },
+   {
+    "id": "fr/muhammad-the-trustworthy/player-girl-56769dd35e",
+    "text": "Ô Allah, prie sur notre Prophète Muhammad et salue-le ! Je serai sincère et digne de confiance."
+   }
+  ],
+  "text": "Le Véridique, le Digne de confiance !\n\nNon — comment ?\n\nIls le croyaient vraiment ?\n\nComment la révélation lui est-elle venue la première fois ?\n\nIl savait lire ?\n\nQue lui a dit Khadija ?\n\nComment se comportait-il avec les enfants ?\n\nÔ Allah, prie sur notre Prophète Muhammad et salue-le ! Je serai sincère et digne de confiance."
+ },
+ {
+  "id": "fr__yunus-and-the-whale__player-girl__01",
+  "lang": "fr",
+  "enc": "yunus-and-the-whale",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-4ab9468f37",
+    "text": "Oui, un prophète avalé par une grosse baleine !"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-cac86fc981",
+    "text": "Non — raconte-moi !"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-29e70c2b06",
+    "text": "Pourquoi Yunus, que la paix soit sur lui, a-t-il quitté son peuple ?"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-40a2d86a54",
+    "text": "Que s'est-il passé sur le bateau ?"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-bf5c5c9837",
+    "text": "Dans la baleine ?! Qu'a fait Yunus, que la paix soit sur lui ?"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-2f68aa4d44",
+    "text": "Allah a-t-il répondu à sa prière ?"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-0476f2d5bf",
+    "text": "Et qu'est-il arrivé au peuple de Yunus ensuite ?"
+   },
+   {
+    "id": "fr/yunus-and-the-whale/player-girl-905fa69726",
+    "text": "Je vais apprendre cette invocation par cœur et la dire à chaque fois que c'est difficile : Pas de divinité à part Toi, gloire à Toi, j'ai été vraiment parmi les injustes !"
+   }
+  ],
+  "text": "Oui, un prophète avalé par une grosse baleine !\n\nNon — raconte-moi !\n\nPourquoi Yunus, que la paix soit sur lui, a-t-il quitté son peuple ?\n\nQue s'est-il passé sur le bateau ?\n\nDans la baleine ?! Qu'a fait Yunus, que la paix soit sur lui ?\n\nAllah a-t-il répondu à sa prière ?\n\nEt qu'est-il arrivé au peuple de Yunus ensuite ?\n\nJe vais apprendre cette invocation par cœur et la dire à chaque fois que c'est difficile : Pas de divinité à part Toi, gloire à Toi, j'ai été vraiment parmi les injustes !"
+ },
+ {
+  "id": "fr__sulayman-and-the-ant__player-girl__01",
+  "lang": "fr",
+  "enc": "sulayman-and-the-ant",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-99b1ffc5a7",
+    "text": "Il comprenait le langage des oiseaux et des animaux !"
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-d178f52921",
+    "text": "Que s'est-il passé dans l'histoire de la fourmi ?"
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-7d5c5d26b8",
+    "text": "Qu'a fait la fourmi ?"
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-a327aad1de",
+    "text": "Sulayman, que la paix soit sur lui, l'a-t-il entendue ?"
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-b15e919809",
+    "text": "Qu'a dit Sulayman, que la paix soit sur lui, après avoir souri ?"
+   },
+   {
+    "id": "fr/sulayman-and-the-ant/player-girl-b5565e344d",
+    "text": "Louange à Allah pour tout ce qu'Il nous donne ! Je serai douce avec toutes les petites bêtes, et je ne leur ferai jamais de mal !"
+   }
+  ],
+  "text": "Il comprenait le langage des oiseaux et des animaux !\n\nQue s'est-il passé dans l'histoire de la fourmi ?\n\nQu'a fait la fourmi ?\n\nSulayman, que la paix soit sur lui, l'a-t-il entendue ?\n\nQu'a dit Sulayman, que la paix soit sur lui, après avoir souri ?\n\nLouange à Allah pour tout ce qu'Il nous donne ! Je serai douce avec toutes les petites bêtes, et je ne leur ferai jamais de mal !"
+ },
+ {
+  "id": "fr__salih-and-the-camel__player-girl__01",
+  "lang": "fr",
+  "enc": "salih-and-the-camel",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/salih-and-the-camel/player-girl-3297f1348c",
+    "text": "Oui — Allah leur a envoyé Son prophète Salih, que la paix soit sur lui !"
+   },
+   {
+    "id": "fr/salih-and-the-camel/player-girl-e4decd2093",
+    "text": "Non — parle-moi d'eux !"
+   },
+   {
+    "id": "fr/salih-and-the-camel/player-girl-c15017f8a0",
+    "text": "À quoi Salih, que la paix soit sur lui, appelait-il son peuple ?"
+   },
+   {
+    "id": "fr/salih-and-the-camel/player-girl-9cbeb8c39d",
+    "text": "Quelle était l'épreuve avec cette chamelle ?"
+   },
+   {
+    "id": "fr/salih-and-the-camel/player-girl-971003439b",
+    "text": "Le peuple de Thamud a-t-il tenu cette promesse ?"
+   },
+   {
+    "id": "fr/salih-and-the-camel/player-girl-3f4f882517",
+    "text": "J'obéirai à Allah, je tiendrai ma promesse, et je serai douce avec tous les animaux que je croise !"
+   }
+  ],
+  "text": "Oui — Allah leur a envoyé Son prophète Salih, que la paix soit sur lui !\n\nNon — parle-moi d'eux !\n\nÀ quoi Salih, que la paix soit sur lui, appelait-il son peuple ?\n\nQuelle était l'épreuve avec cette chamelle ?\n\nLe peuple de Thamud a-t-il tenu cette promesse ?\n\nJ'obéirai à Allah, je tiendrai ma promesse, et je serai douce avec tous les animaux que je croise !"
+ },
+ {
+  "id": "fr__ayyub-the-patient__player-girl__01",
+  "lang": "fr",
+  "enc": "ayyub-the-patient",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/ayyub-the-patient/player-girl-84738eee69",
+    "text": "Rester patients et prier Allah de nous guérir !"
+   },
+   {
+    "id": "fr/ayyub-the-patient/player-girl-7d17a76c22",
+    "text": "Être triste et ne pas savoir quoi faire"
+   },
+   {
+    "id": "fr/ayyub-the-patient/player-girl-b72ba9dbed",
+    "text": "Quelle épreuve Ayyub, que la paix soit sur lui, a-t-il traversée ?"
+   },
+   {
+    "id": "fr/ayyub-the-patient/player-girl-0d09932bdc",
+    "text": "Allah a-t-il répondu à la prière d'Ayyub, que la paix soit sur lui ?"
+   },
+   {
+    "id": "fr/ayyub-the-patient/player-girl-5038f7b41d",
+    "text": "Qu'est-ce qu'Allah a donné à Ayyub, que la paix soit sur lui, après l'avoir guéri ?"
+   },
+   {
+    "id": "fr/ayyub-the-patient/player-girl-b6a591a334",
+    "text": "Chaque fois que je serai malade ou fatiguée, je serai patiente et je prierai : ô Seigneur, Tu es le plus Miséricordieux !"
+   }
+  ],
+  "text": "Rester patients et prier Allah de nous guérir !\n\nÊtre triste et ne pas savoir quoi faire\n\nQuelle épreuve Ayyub, que la paix soit sur lui, a-t-il traversée ?\n\nAllah a-t-il répondu à la prière d'Ayyub, que la paix soit sur lui ?\n\nQu'est-ce qu'Allah a donné à Ayyub, que la paix soit sur lui, après l'avoir guéri ?\n\nChaque fois que je serai malade ou fatiguée, je serai patiente et je prierai : ô Seigneur, Tu es le plus Miséricordieux !"
+ },
+ {
+  "id": "fr__owners-of-the-garden__player-girl__01",
+  "lang": "fr",
+  "enc": "owners-of-the-garden",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/owners-of-the-garden/player-girl-7eb1313c05",
+    "text": "Oui — le partage met de la bénédiction dans notre subsistance !"
+   },
+   {
+    "id": "fr/owners-of-the-garden/player-girl-9510dc25ce",
+    "text": "Oui ! Et quelle est l'histoire des propriétaires du jardin ?"
+   },
+   {
+    "id": "fr/owners-of-the-garden/player-girl-1c32788726",
+    "text": "Qu'ont juré les propriétaires du jardin ?"
+   },
+   {
+    "id": "fr/owners-of-the-garden/player-girl-a470df870e",
+    "text": "Qu'ont-ils trouvé en arrivant au jardin ?"
+   },
+   {
+    "id": "fr/owners-of-the-garden/player-girl-aa847970fa",
+    "text": "Qu'ont-ils fait quand ils ont compris leur erreur ?"
+   },
+   {
+    "id": "fr/owners-of-the-garden/player-girl-5dee314fb0",
+    "text": "Je dirai toujours « in cha Allah », je partagerai avec les autres, et je reviendrai vers Allah si je fais une erreur !"
+   }
+  ],
+  "text": "Oui — le partage met de la bénédiction dans notre subsistance !\n\nOui ! Et quelle est l'histoire des propriétaires du jardin ?\n\nQu'ont juré les propriétaires du jardin ?\n\nQu'ont-ils trouvé en arrivant au jardin ?\n\nQu'ont-ils fait quand ils ont compris leur erreur ?\n\nJe dirai toujours « in cha Allah », je partagerai avec les autres, et je reviendrai vers Allah si je fais une erreur !"
+ },
+ {
+  "id": "fr__abu-ayyub-the-host__player-girl__01",
+  "lang": "fr",
+  "enc": "abu-ayyub-the-host",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard French, Arabic names said the Arabic way, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-f08a470e05",
+    "text": "Je l'accueille avec le sourire et je lui donne la meilleure place !"
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-5354019c3d",
+    "text": "Je lui offre gentiment à manger et à boire !"
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-735264977c",
+    "text": "Comment les gens de Médine ont-ils accueilli le Prophète, paix et salut sur lui, à son arrivée ?"
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-c32d95dfe7",
+    "text": "Comment Abu Ayyub se comportait-il avec le Prophète, paix et salut sur lui, chez lui ?"
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-ad3fce298b",
+    "text": "Et que s'est-il passé le matin ?"
+   },
+   {
+    "id": "fr/abu-ayyub-the-host/player-girl-097fcdb858",
+    "text": "J'accueillerai tous nos invités avec le sourire et de bonnes manières, et je partagerai ce que j'ai !"
+   }
+  ],
+  "text": "Je l'accueille avec le sourire et je lui donne la meilleure place !\n\nJe lui offre gentiment à manger et à boire !\n\nComment les gens de Médine ont-ils accueilli le Prophète, paix et salut sur lui, à son arrivée ?\n\nComment Abu Ayyub se comportait-il avec le Prophète, paix et salut sur lui, chez lui ?\n\nEt que s'est-il passé le matin ?\n\nJ'accueillerai tous nos invités avec le sourire et de bonnes manières, et je partagerai ce que j'ai !"
+ }
+]

@@ -7,7 +7,8 @@ import { Sound, Voice } from './audio.js';
 import { primeAudio, playRecitation } from './recitation.js';
 import { DEFAULT_RECITER } from './quran.js';
 import { UI, STR, MEDAL, arDigits } from '../ui/ui.js';
-import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, qualityReloadState, qualityStepped, queryQuality } from './store.js';
+import { firstChoice } from '../ui/firstChoice.js';
+import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, QUALITY_RELOAD_WHY_KEY, qualityReloadState, qualityStepped, queryQuality } from './store.js';
 import { clearBootMarker, mayReloadForContext } from './qualityGuard.js';
 import { refs } from './refs.js';
 import { wind } from '../shaders/wind.js';
@@ -17,6 +18,8 @@ import { createCoins } from '../world/coins.js';
 import { createAutowalk } from './autowalk.js';
 import { PRESETS, LEVELS } from './quality.js';
 import { trackStory, trackStart } from '../../telemetry.js';
+import { wantOffline } from '../../pwa/pwa.js';
+import { keepVoices } from '../../pwa/offline.js';
 import { initPWA } from '../../pwa/pwa.js';
 import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 
@@ -104,7 +107,9 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   }
 
   // ---- UI + story ---------------------------------------------------------------------
-  function triggerQualityReload(force = false) {
+  // Restart with the loading screen, progress kept: new graphics quality, or a new language (`why` 'lang':
+  // only the chosen language's voices are loaded and kept on the device, so the old one's leave first).
+  function triggerQualityReload(force = false, why = 'quality') {
     if (reloadingForQuality || (!force && !canChangeQuality())) return;
     reloadingForQuality = true;
     const fromTitle = mode === 'title' || (mode === 'loading' && !resumeExplore);
@@ -120,12 +125,15 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
       sessionStorage.setItem(QUALITY_RELOAD_KEY, '1');
       if (fromTitle) sessionStorage.setItem(QUALITY_RELOAD_MODE_KEY, 'title');
       else sessionStorage.removeItem(QUALITY_RELOAD_MODE_KEY);
+      sessionStorage.setItem(QUALITY_RELOAD_WHY_KEY, why);
     } catch { /* private mode */ }
     useGame.setState({ warm: false });
-    ui.showQualityReloadOverlay(save.settings.lang);
-    requestAnimationFrame(() => requestAnimationFrame(() => { location.reload(); }));
+    ui.showQualityReloadOverlay(save.settings.lang, why);
+    const cleaned = why === 'lang' ? keepVoices({ lang: save.settings.lang }) : null;
+    requestAnimationFrame(() => requestAnimationFrame(async () => { await cleaned; location.reload(); }));
   }
   const ui = new UI({ mapCanvas, data, save, persist, onSettings: opts => {
+    if (opts?.langChanged) { triggerQualityReload(false, 'lang'); return; }
     if (opts?.qualityChanged) { triggerQualityReload(); return; }
     applySettings();
   } });
@@ -180,7 +188,16 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   // story of the category they are in (the last one picked / finished; the first category by
   // default) — an open one first, else the first in order still waiting for its coins. A
   // finished category hands over to the next one that has something to do.
-  let target = null;
+  let target = null, prepared = '';
+  // the story ahead changed (or its language): get its voices now, while the child walks to it
+  function prepareStory() {
+    if (mode !== 'explore') return;
+    const key = `${target.enc.id}|${save.settings.lang}|${save.settings.voice}`;
+    if (key === prepared) return;
+    prepared = key;
+    refs.dialogue?.prepare(target.enc);
+    wantOffline({ lang: save.settings.lang, story: target.enc.id });
+  }
   const curCategory = () => (prog.category(save.category) ? save.category : prog.categories[0]?.id);
   function nextStory() {
     const chosen = save.chosen && npcById(save.chosen);
@@ -197,6 +214,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   function updateObjective({ sync = false } = {}) {
     target = nextStory();
     if (!target) { ui.objective([S().explore, S().exploreSub]); return; }
+    prepareStory();
     coins.want([target.enc.id], true);
     if (sync) coins.ensure(target.enc.id);
     if (target.state === 'gated') {
@@ -346,6 +364,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     if (kind === 'settings') await ui.settings(resetProgress, { canChangeQuality: canChangeQuality() });
     if (reloadingForQuality) return;
     setMode('explore'); player.enabled = true;
+    if (kind === 'settings' && target) prepareStory();             // voice settings changed: the story ahead needs other files
     if (pick) chooseStory(pick);
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
     if (replay) { player.enabled = false; await recite(replay, true); player.enabled = true; }
@@ -443,6 +462,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;
   ui.applyLang(); refreshNpcs();
+  // first visit, and the world was ready before the child chose: take the choice now
+  firstChoice.then(c => {
+    if (Object.keys(c).every(k => save.settings[k] === c[k])) return;
+    Object.assign(save.settings, c); persist(); applySettings();
+  });
   const titleShot = () => {
     const p = player.pos, f = new THREE.Vector3(Math.sin(player.facing), 0, Math.cos(player.facing)), s = new THREE.Vector3(f.z, 0, -f.x);
     return { stiffness: 0.6, pos: p.clone().addScaledVector(f, -4.2).addScaledVector(s, -1.6).add(new THREE.Vector3(0, 1.55, 0)), look: p.clone().addScaledVector(f, 40).add(new THREE.Vector3(0, 5, 0)) };
@@ -451,7 +475,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     rig.shot = titleShot(); rig.snap();
     setMode('title');
   }
-  initPWA({ S, toast: (text, ms) => ui.toast(text, ms), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
+  initPWA({ S, toast: (text, ms) => ui.toast(text, ms), offline: () => ({ data, lang: save.settings.lang, reciter: save.settings.reciter }), busy: () => mode !== 'title' && mode !== 'explore' });   // offline cache, update toast, install button
   if (!resumeExplore) $('title').hidden = false;   // reveal only once language, #btn-continue, and #btn-install are settled (zero title CLS)
 
   // Resume straight into explore after a quality-change reload (same spot, same story progress, no title flash).

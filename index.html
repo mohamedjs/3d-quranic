@@ -128,7 +128,13 @@
     if (sessionStorage.getItem('rehla-quality-reload') === '1') {
       var _saved = JSON.parse(localStorage.getItem('quran-journey-v1') || 'null');
       var _lang = (_saved && _saved.settings && _saved.settings.lang) || 'ar';
-      var _qmsg = {
+      var _qmsg = sessionStorage.getItem('rehla-quality-reload-why') === 'lang' ? {
+        ar: 'بنغيّر اللغة… لحظة واحدة',
+        en: 'Changing the language… one moment',
+        ru: 'Меняем язык… секунду',
+        de: 'Sprache wird umgestellt … einen Moment',
+        fr: 'On change la langue… un instant',
+      } : {
         ar: 'بنغيّر جودة الرسوم… لحظة واحدة',
         en: 'Changing the graphics… one moment',
         ru: 'Меняем качество графики… секунду',

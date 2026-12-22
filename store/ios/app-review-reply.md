@@ -21,7 +21,7 @@ Coins are earned only by playing. They cannot be bought.
 
 4. EXTERNAL SERVICES
 - Quran Foundation (Quran.com) API: Quran text, translations, tafsir (explanation) and recitation audio. Requests go through our own small server function hosted on Cloudflare Pages, with the public Quran.com API as a backup. Audio comes from Quran.com's audio server.
-There are no authentication, payment, advertising or analytics services in the iOS app, and it does not collect user data. The 3D world, stories and character voices are included in the app. The character voices were generated in advance with text-to-speech tools (Habibi-TTS and OmniVoice); the app does not use any AI service while running. The Quran recitation is a real recording by the reciter Mohamed Siddiq al-Minshawi, not AI.
+Apart from Apple In-App Purchase (from 1.0.3), there are no authentication, payment, advertising or analytics services in the iOS app, and it does not collect user data. The 3D world, stories and character voices are included in the app. The character voices were generated in advance with text-to-speech tools (Habibi-TTS and OmniVoice); the app does not use any AI service while running. The Quran recitation is a real recording by the reciter Mohamed Siddiq al-Minshawi, not AI.
 
 5. REGIONAL DIFFERENCES
 The app works the same way in all regions where it is available. Users can choose Arabic, English, Russian, German or French in Settings. The app is not offered in China mainland.
@@ -30,7 +30,7 @@ The app works the same way in all regions where it is available. Users can choos
 The app is not in a regulated industry. Quran text, translations, tafsir and recitations are provided through the Quran Foundation API, using our registered API access, and are credited on the title screen. The environment assets are from Poly Haven under the CC0 public domain license.
 
 7. IN-APP PURCHASE
-None. The app is completely free, with no purchases, subscriptions or ads.
+Up to 1.0.2: none. From 1.0.3: one optional consumable, `support_game`, a tip to the developer at the end of Settings behind a question for parents. It unlocks nothing; every story is free. No subscriptions or ads.
 
 Please tell us if you need anything else.
 

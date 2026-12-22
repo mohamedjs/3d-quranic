@@ -7,6 +7,7 @@ import { Sound, Voice } from './audio.js';
 import { primeAudio, playRecitation } from './recitation.js';
 import { DEFAULT_RECITER } from './quran.js';
 import { UI, STR, MEDAL, arDigits } from '../ui/ui.js';
+import { firstChoice } from '../ui/firstChoice.js';
 import { useGame, QUALITY_RELOAD_KEY, QUALITY_RELOAD_MODE_KEY, qualityReloadState, qualityStepped, queryQuality } from './store.js';
 import { clearBootMarker, mayReloadForContext } from './qualityGuard.js';
 import { refs } from './refs.js';
@@ -443,6 +444,11 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;
   ui.applyLang(); refreshNpcs();
+  // first visit, and the world was ready before the child chose: take the choice now
+  firstChoice.then(c => {
+    if (Object.keys(c).every(k => save.settings[k] === c[k])) return;
+    Object.assign(save.settings, c); persist(); applySettings();
+  });
   const titleShot = () => {
     const p = player.pos, f = new THREE.Vector3(Math.sin(player.facing), 0, Math.cos(player.facing)), s = new THREE.Vector3(f.z, 0, -f.x);
     return { stiffness: 0.6, pos: p.clone().addScaledVector(f, -4.2).addScaledVector(s, -1.6).add(new THREE.Vector3(0, 1.55, 0)), look: p.clone().addScaledVector(f, 40).add(new THREE.Vector3(0, 5, 0)) };

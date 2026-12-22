@@ -1,6 +1,7 @@
 // Installable offline app: service-worker registration, the «update available» toast, the
 // install button on the title screen (Android/desktop Chrome) or an Add-to-Home-Screen hint
 // (iOS Safari), and "download every story for offline play" (Settings).
+import { choosing } from '../game/ui/firstChoice.js';
 import { QuranService, verseKeys } from '../game/systems/quran.js';
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
 import { trackAppStore } from '../telemetry.js';
@@ -87,7 +88,7 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
       pop.querySelector('.go').onclick = () => { trackAppStore('tap'); setTimeout(() => shut(), 300); };
     };
     // the game has finished loading once the loading screen is hidden or faded out
-    const loaded = () => { const l = document.getElementById('loading'); return !l || l.hidden || l.classList.contains('gone'); };
+    const loaded = () => { const l = document.getElementById('loading'); return !choosing() && (!l || l.hidden || l.classList.contains('gone')); };
     let waiting = null;
     const openWhenLoaded = () => {
       if (waiting) return;
@@ -102,7 +103,7 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
     if (!canInstall() || isStandalone()) return;
     if (recentlyDismissed()) return clearInterval(offerTimer);
     if (supported && !pwa.ready) return;                     // wait until it really works offline
-    if (busy()) return;
+    if (busy() || choosing()) return;
     clearInterval(offerTimer); openPopup();
   }, 2000);
   onInstallable = refresh;

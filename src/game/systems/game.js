@@ -375,6 +375,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     if (kind === 'settings') await ui.settings(resetProgress, { canChangeQuality: canChangeQuality() });
     if (reloadingForQuality) return;
     setMode('explore'); player.enabled = true;
+    if (kind === 'settings' && target) prepareStory();             // voice settings changed: the story ahead needs other files
     if (pick) chooseStory(pick);
     else if (cat && cat !== (target ? prog.catOf(target.enc.id) : curCategory())) switchCategory(cat);
     if (replay) { player.enabled = false; await recite(replay, true); player.enabled = true; }

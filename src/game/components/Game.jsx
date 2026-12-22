@@ -8,10 +8,12 @@ import { useGame, usePreset, queryQuality, qualityReloadState, savedInitialPos, 
 import { SPAWN } from '../terrain/heightfield.js';
 import { PRESETS, isMobile } from '../systems/quality.js';
 import { reportCrash, isForeignError } from '../../telemetry.js';
+import { closeFirstChoice } from '../ui/firstChoice.js';
 
 // Any load/build failure is written, verbatim, on the loading screen — never a silent spinner.
 export function showError(msg) {
   clearQualityReloadFlag();
+  closeFirstChoice();
   const l = document.getElementById('loading'); if (!l) return;
   l.hidden = false; l.classList.remove('gone');
   l.querySelector('.spin').hidden = true;

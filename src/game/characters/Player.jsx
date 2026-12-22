@@ -7,6 +7,7 @@ import { loadGlbRig } from './glbRig.js';
 import { PlayerController } from './PlayerController.js';
 import { CameraRig } from '../camera/CameraRig.js';
 import { refs } from '../systems/refs.js';
+import { firstChoice, choosing } from '../ui/firstChoice.js';
 import { LAYER_NO_REFLECT } from '../systems/layers.js';
 
 const HERO_MODEL = { boy: 'models/player.glb', girl: 'models/player_girl.glb' };
@@ -54,7 +55,9 @@ export function Player({ colliders }) {
         sys.ctl.rig = g; setRig(g);
       });
     };
-    refs.setHero(savedHero());
+    // first visit, still choosing: wait, so only the chosen child's model is downloaded
+    if (choosing()) firstChoice.then(c => { if (alive) refs.setHero(c.hero); });
+    else refs.setHero(savedHero());
     return () => { alive = false; refs.setHero = null; };
   }, [sys, gl, camera, scene]);
 

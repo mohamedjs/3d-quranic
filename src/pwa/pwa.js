@@ -1,10 +1,9 @@
 // Installable offline app: service-worker registration, the «update available» toast, the
 // install button on the title screen (Android/desktop Chrome) or an Add-to-Home-Screen hint
-// (iOS Safari), and "download every story for offline play" (Settings).
-import { QuranService, verseKeys } from '../game/systems/quran.js';
+// (iOS Safari). "Download every story for offline play" (Settings) is in offline.js.
 import { waitUntilCalm, onUserInteraction } from '../game/systems/yield.js';
 import { trackAppStore } from '../telemetry.js';
-import { PAINTED } from '../game/ui/scenes.js';
+import { offlineMissing } from './offline.js';
 
 const $ = id => document.getElementById(id);
 // inside the Android app (Capacitor) the files are already on the phone: no service worker, no install popup
@@ -46,7 +45,8 @@ export async function installApp() {
   pwa.onInstallChange?.();
   return outcome === 'accepted';
 }
-export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
+// offline(): { data, lang, reciter } of the game being played
+export function initPWA({ S, toast, offline, busy = () => false, delay = 2500 }) {
   // ---- install ---------------------------------------------------------------------------
   const btn = $('btn-install');
   const refresh = () => {
@@ -135,7 +135,8 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
     if (e.data?.type === 'SW_ACTIVE') {
       pwa.version = e.data.version; pwa.ready = true;
     }
-    if (e.data?.type === 'BACKFILL_DONE') toast(S().offlineReady, 4000);   // installed game: every story is now on the device
+    // installed game: every voice of this language is now on the device; ready offline only if the verses are too
+    if (e.data?.type === 'BACKFILL_DONE') offlineMissing(offline()).then(m => { if (!m.count) toast(S().offlineReady, 4000); }).catch(() => {});
   });
   // Pause background voice-line caching in the service worker for 2 s after any tap/key so
   // background I/O and Cache Storage puts never contend with active player interactions.
@@ -172,49 +173,4 @@ export function initPWA({ S, toast, busy = () => false, delay = 2500 }) {
   };
   // after the world is up and idle, so precache never competes with load or taps
   setTimeout(register, delay);
-}
-
-// ---- download every story for offline play -------------------------------------------------
-// Fetches exactly what the stories use — each chapter's info, the verses (text, word timings,
-// translation, audio link) for the chosen reciter, the Arabic tafsir, and the recitation mp3s —
-// a few at a time (gentle on Quran.com). The service worker keeps every response. Of the local voice
-// lines only the current language's, plus the illustrations.
-export async function downloadAllStories({ data, reciter, lang, onProgress }) {
-  if (!supported) throw new Error('no service worker');
-  if (!navigator.onLine) throw new Error('offline');
-  await navigator.serviceWorker.ready;                                   // responses are only kept once it controls the page
-  if (!navigator.serviceWorker.controller) await new Promise(r => { navigator.serviceWorker.addEventListener('controllerchange', r, { once: true }); setTimeout(r, 8000); });
-  const keys = new Set(), surahs = new Set();
-  for (const e of data.encounters) for (const s of e.steps ?? []) {
-    if (s.type !== 'verses') continue;
-    for (const k of verseKeys(s.from, s.to ?? s.from)) { keys.add(k); surahs.add(+k.split(':')[0]); }
-  }
-  const jobs = [
-    () => QuranService.getReciters(),
-    ...[...surahs].map(n => () => QuranService.getSurah(n)),
-    ...[...keys].map(k => () => QuranService.getTafsir(k)),
-  ];
-  const audio = [];
-  for (const k of keys) jobs.push(async () => { const v = await QuranService.getVerse(k, reciter); if (v.audioUrl) audio.push(v.audioUrl); });
-  const local = await fetch('./audio/manifest.json').then(r => r.json()).then(m => [...new Set(Object.values(m).filter(f => typeof f === 'string' && f.startsWith('audio/') && (/^audio\/(en|ru|de|fr)\//.exec(f)?.[1] ?? 'ar') === lang))].map(f => './' + f)).catch(() => []);
-  local.push(...PAINTED.map(n => `./illustrations/${n}.webp`));
-  let done = 0, failed = 0, total = jobs.length + keys.size + local.length;
-  const tick = () => onProgress?.(done, total, failed);
-  const run = async (list, n) => {
-    let i = 0;
-    await Promise.all(Array.from({ length: n }, async () => {
-      while (i < list.length) {
-        const job = list[i++];
-        try { await job(); } catch (e) { failed++; console.warn('offline download:', e.message || e); }
-        done++; tick();
-      }
-    }));
-  };
-  tick();
-  await run(jobs, 3);
-  total = jobs.length + audio.length + local.length; tick();
-  // opaque (no-cors) like the <audio> element: the service worker stores the whole file
-  await run(audio.map(u => () => fetch(u, { mode: 'no-cors', credentials: 'omit' }).then(r => { if (r.type !== 'opaque' && !r.ok) throw new Error(`${r.status} ${u}`); return r.arrayBuffer(); })), 2);
-  await run(local.map(u => () => fetch(u).then(r => { if (!r.ok) throw new Error(`${r.status} ${u}`); return r.arrayBuffer(); })), 4);
-  return { done, total, failed, verses: keys.size, audio: audio.length };
 }

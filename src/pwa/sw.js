@@ -34,6 +34,9 @@ byUrl.set(scope.href, byUrl.get(abs('index.html')));                 // "./" is 
 // so it is rebuilt as a plain response before it is cached or served.
 const unredirect = async r => (r && r.redirected)
   ? new Response(await r.blob(), { status: r.status, statusText: r.statusText, headers: r.headers }) : r;
+// A file that is gone from the server comes back as the index page with status 200: never keep that
+// under the file's name.
+const good = (r, e) => r.ok && (/\.html$/.test(e.url) || !/text\/html/i.test(r.headers.get('content-type') || ''));
 const AUDIO_HOSTS = /(^|\.)(verses\.quran\.com|audio\.qurancdn\.com|everyayah\.com|quranicaudio\.com|download\.quranicaudio\.com|mirrors\.quranicaudio\.com|cdn\.islamic\.network)$/;
 
 async function precache() {
@@ -45,7 +48,7 @@ async function precache() {
       const e = todo[i++];
       try {
         const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
-        if (!r.ok) throw new Error(r.status);
+        if (!good(r, e)) throw new Error(r.status);
         await cache.put(keyFor(e), await unredirect(r));
       } catch (err) { failed.push(e); }
     }
@@ -67,9 +70,20 @@ async function waitIfPaused() {
   }
 }
 const voiceFile = url => { const m = /^audio\/(?:(en|ru|de|fr)\/)?([^/]+)\//.exec(url); return m && { lang: m[1] || 'ar', story: m[2] }; };
+// The device keeps the voices of the language in use only: the others are dropped.
+async function keepVoices({ lang }) {
+  const cache = await caches.open(SHELL);
+  for (const r of await cache.keys()) { const v = voiceFile(r.url.slice(scope.href.length)); if (v && v.lang !== lang) await cache.delete(r); }
+}
+// Everything the game needs offline in this language that is not stored yet (urls)
+async function missing({ lang }) {
+  const have = new Set((await (await caches.open(SHELL)).keys()).map(r => r.url));
+  return PRECACHE.filter(e => { const v = voiceFile(e.url); return (!v || v.lang === lang) && !have.has(keyFor(e)); }).map(e => e.url);
+}
 async function backfill({ lang, stories = [] }) {
   if (!lang) return;
-  const my = ++job, all = stories === null, only = new Set([...(stories ?? []), 'narrator']);
+  const my = ++job; await keepVoices({ lang });
+  const all = stories === null, only = new Set([...(stories ?? []), 'narrator']);
   const cache = await caches.open(SHELL), have = new Set((await cache.keys()).map(r => r.url));
   const todo = PRECACHE.filter(e => {
     if (e.core || have.has(keyFor(e))) return false;
@@ -82,7 +96,7 @@ async function backfill({ lang, stories = [] }) {
     if (my !== job) return;
     try {
       const r = await fetch(abs(e.url), { cache: 'no-cache', credentials: 'same-origin' });
-      if (!r.ok) throw new Error(r.status);
+      if (!good(r, e)) throw new Error(r.status);
       await cache.put(keyFor(e), await unredirect(r));
     } catch (err) { failed++; /* offline or a hiccup: fetched on demand or on the next BACKFILL */ }
     await sleep(80);
@@ -112,6 +126,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('message', e => {
   if (e.data?.type === 'SKIP_WAITING') self.skipWaiting();
   if (e.data?.type === 'BACKFILL') e.waitUntil(backfill(e.data));
+  if (e.data?.type === 'MISSING') e.waitUntil(missing(e.data).then(m => e.ports[0]?.postMessage(m)));
+  if (e.data?.type === 'KEEP_VOICES') { job++; e.waitUntil(keepVoices(e.data).then(() => e.ports[0]?.postMessage(true))); }
   if (e.data?.type === 'PAUSE_BACKFILL') pausedUntil = Math.max(pausedUntil, Date.now() + (e.data.ms || 2000));
   if (e.data?.type === 'VERSION') e.source?.postMessage({ type: 'VERSION', version: VERSION, files: PRECACHE.length });
 });
@@ -138,7 +154,8 @@ async function fromShell(req, entry) {
       // no-cache: the HTTP cache may still hold the previous recording of a file that kept its name,
       // and it must never be stored under this revision's key
       res = await unredirect(await fetch(abs(entry.url), { cache: 'no-cache', credentials: 'same-origin' }));
-      if (res.ok) cache.put(keyFor(entry), res.clone());
+      if (good(res, entry)) cache.put(keyFor(entry), res.clone());
+      else if (res.ok) return new Response(null, { status: 404 });
     } catch (e) { return Response.error(); }
   }
   if (req.method === 'HEAD') return new Response(null, { status: res.status, headers: res.headers });

@@ -18,9 +18,18 @@ export const TRANSLATION_RU = 45;  // Elmir Kuliev (Russian meaning)
 // Meanings asked for only while the game is in that language, so the cached (offline) answers of
 // the other languages keep the exact URL they always had.
 export const TRANSLATION_LOCAL = { de: 27, fr: 31 };  // Bubenheim & Elyas (German) · Muhammad Hamidullah (French)
-let localId = null;
-export const setQuranLang = lang => { localId = TRANSLATION_LOCAL[lang] ?? null; };
+let quranLang = 'ar';
+export const setQuranLang = lang => { quranLang = lang; };
 export const TAFSIR_AR = 16;       // Tafsir al-Muyassar
+// what is asked of the API, in one place: the game and the offline download (pwa/offline.js) use the same paths
+export const quranPath = {
+  reciters: () => '/resources/recitations?language=en',
+  surah: n => `/chapters/${n}?language=en`,
+  verse: (key, reciter, lang) => `/verses/by_key/${key}?words=true&word_fields=text_uthmani&fields=text_uthmani&translations=${TRANSLATION_EN},${TRANSLATION_RU}${TRANSLATION_LOCAL[lang] ? ',' + TRANSLATION_LOCAL[lang] : ''}&audio=${reciter}`,
+  tafsir: (key, id = TAFSIR_AR) => `/tafsirs/${id}/by_ayah/${key}`,
+};
+export const quranUrls = path => [PROXY_API + path, LEGACY_API + path];
+export const verseAudio = j => (j.verse.audio?.url ? absolute(j.verse.audio.url) : null);
 
 const cache = new Map();
 let proxyDown = false;                       // after one proxy failure this session goes straight to the fallback
@@ -30,11 +39,14 @@ async function fetchJson(base, path) {
   if (!/json/i.test(r.headers.get('content-type') || '')) throw new Error(`Quran.com: not JSON: ${path}`);
   return r.json();
 }
+export function fetchQuran(path) {
+  const viaProxy = proxyDown ? Promise.reject(new Error('proxy down'))
+    : fetchJson(PROXY_API, path).catch(e => { proxyDown = true; console.warn('[quran] proxy failed, using the old API:', e.message); throw e; });
+  return viaProxy.catch(() => fetchJson(LEGACY_API, path));
+}
 function get(path) {
   if (!cache.has(path)) {
-    const viaProxy = proxyDown ? Promise.reject(new Error('proxy down'))
-      : fetchJson(PROXY_API, path).catch(e => { proxyDown = true; console.warn('[quran] proxy failed, using the old API:', e.message); throw e; });
-    cache.set(path, viaProxy.catch(() => fetchJson(LEGACY_API, path))
+    cache.set(path, fetchQuran(path)
       .catch(e => { cache.delete(path); throw e; }));
   }
   return cache.get(path);
@@ -71,22 +83,22 @@ export function verseKeys(from, to = from) {
 
 export const QuranService = {
   async getReciters() {
-    const j = await get('/resources/recitations?language=en');
+    const j = await get(quranPath.reciters());
     return j.recitations.map(r => ({ id: r.id, name: r.translated_name?.name || r.reciter_name, style: r.style }));
   },
   async getSurah(n) {
-    const j = await get(`/chapters/${n}?language=en`);
+    const j = await get(quranPath.surah(n));
     const c = j.chapter;
     return { number: c.id, nameArabic: c.name_arabic, nameSimple: c.name_simple, nameTranslated: c.translated_name?.name, verses: c.verses_count, place: c.revelation_place };
   },
   async getVerse(key, reciter = DEFAULT_RECITER) {
-    const j = await get(`/verses/by_key/${key}?words=true&word_fields=text_uthmani&fields=text_uthmani&translations=${TRANSLATION_EN},${TRANSLATION_RU}${localId ? ',' + localId : ''}&audio=${reciter}`);
+    const localId = TRANSLATION_LOCAL[quranLang], j = await get(quranPath.verse(key, reciter, quranLang));
     const v = j.verse, words = v.words.filter(w => w.char_type_name === 'word').map(w => w.text_uthmani);
     return {
       key: v.verse_key, surah: +key.split(':')[0], verse: v.verse_number, arabicText: v.text_uthmani, words,
       end: v.words.find(w => w.char_type_name === 'end')?.text_uthmani ?? String(v.verse_number),
       translation: tr(v, TRANSLATION_EN), translationRu: tr(v, TRANSLATION_RU), translationLocal: localId ? tr(v, localId) : '',
-      audioUrl: v.audio?.url ? absolute(v.audio.url) : null,
+      audioUrl: verseAudio(j),
       timing: normalizeSegments(v.audio?.segments, words.length), reciter,
     };
   },
@@ -97,7 +109,7 @@ export const QuranService = {
     return { url: f.audio_url, verseTimings: (f.timestamps || []).map(t => ({ key: t.verse_key, from: t.timestamp_from, to: t.timestamp_to })) };
   },
   async getTafsir(key, id = TAFSIR_AR) {
-    const t = (await get(`/tafsirs/${id}/by_ayah/${key}`)).tafsir;
+    const t = (await get(quranPath.tafsir(key, id))).tafsir;
     return { name: t.translated_name?.name || t.resource_name, text: plain(t.text) };
   },
 };

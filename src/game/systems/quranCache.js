@@ -84,3 +84,12 @@ export function saveAudio(url) {
   saving.set(url, p);
   return p;
 }
+// for the download button (pwa/offline.js): is a fresh copy here? · save it, and say if that failed
+export async function hasAudio(url) {
+  if (!on()) return false;
+  try { return (await read(AUDIO_STORE, url))?.blob?.size > 0; } catch { return false; }
+}
+export async function savedJson(path) {   // not capped: a slow read must not look like a missing answer
+  if (!on()) return null;
+  try { return (await read(JSON_STORE, path))?.data ?? null; } catch { return null; }
+}

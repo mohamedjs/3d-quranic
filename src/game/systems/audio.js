@@ -262,6 +262,32 @@ export const Voice = {
       whenBack().then(playNow);   // a line asked for in the background waits for the return
     });
   },
+  // Fetch lines that are about to be spoken, so a weak connection leaves no silence between them.
+  // items: [{ text, who }] in the order they will be said. The newest call replaces what is still
+  // queued. Failures are silent: speak() then plays the file straight from its URL.
+  _blobs: new Map(),             // file → Promise<Blob|null>, oldest first
+  _queue: [],
+  _fetching: 0,
+  async prefetch(items) {
+    if (!this.enabled || !items?.length) return;
+    const m = await this.loadManifest();
+    if (this.manifestFailed || !m) return;
+    const files = await Promise.all(items.map(i => this.recorded(i.text, i.who)));
+    this._queue = [...new Set(files)].filter(f => f && !this._blobs.has(f));
+    this._pump();
+  },
+  _pump() {
+    while (this._fetching < 2 && this._queue.length) {
+      const f = this._queue.shift();
+      if (this._blobs.has(f)) continue;
+      this._fetching++;
+      const p = fetch('./' + f, { priority: 'low' }).then(r => (r.ok ? r.blob() : null)).catch(() => null)
+        .then(b => { if (!b) this._blobs.delete(f); return b; });
+      this._blobs.set(f, p);
+      if (this._blobs.size > 12) this._blobs.delete(this._blobs.keys().next().value);
+      p.then(() => { this._fetching--; this._pump(); });
+    }
+  },
   // Resolves when the line has been spoken: true = recorded clip played to the end,
   // false = nothing was voiced (disabled, blocked by autoplay, missing/failed, or interrupted).
   async speak(text, lang, who) {
@@ -275,7 +301,12 @@ export const Voice = {
         : `missing from manifest (${who || lang || 'unknown'}): ${text.slice(0, 60)}`);
       return false;
     }
-    const res = await this.clip('./' + file, 1, my0);
+    // already here, or on its way: worth a short wait; else the plain URL
+    const blob = await Promise.race([this._blobs.get(file), new Promise(r => setTimeout(r, 2500))]);
+    if (my0 !== token) return false;
+    const url = blob ? URL.createObjectURL(blob) : './' + file;
+    const res = await this.clip(url, 1, my0);
+    if (blob) URL.revokeObjectURL(url);
     if (res.ok) return true;
     if (my0 !== token || res.cancelled || res.blocked) return false;
     this._notifyUnavailable(res.reason || `failed to play ${file}`);

@@ -5,6 +5,7 @@ branch, run it on his iPhone, upload it to App Store Connect, fill in the App St
 Reply to Mohamed in Egyptian Arabic.
 
 ## What is already done (on the `ios` branch)
+- Branch `ios-speed` (2026-12-22): main plus the loading-speed work (docs/053, 054): one language at a time (changing it restarts the game), and Settings → download now works in the app for the verses and recitations. Not uploaded; raise the version before the next archive.
 - Capacitor 8 iOS project in `ios/App` (Swift Package Manager, no CocoaPods).
 - Bundle ID **`com.atharstudio.rehla`** (same as the new Android app). Version **1.0.2**, build **1** (1.0.0 is live on the App Store since 2026-12-17; 1.0.1 build 1 was pulled from review on 2026-12-18 and replaced by build 4 with iPad, iOS 16, the 7-day Quran cache and the news card).
   iPhone + iPad (`TARGETED_DEVICE_FAMILY = "1,2"`, from 1.0.1 build 4), iOS 16+ (`IPHONEOS_DEPLOYMENT_TARGET = 16.0`; the game does not run on iOS 15). iPad runs full screen in all four orientations (`UIRequiresFullScreen`).

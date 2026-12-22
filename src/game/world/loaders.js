@@ -45,10 +45,22 @@ for (let i = 0; i < 256; i++) {
   SRGB_TO_LIN[i] = s <= 0.04045 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
 }
 
+// Two texture arrays can use the same picture (hessian_230: tents and clothes): one download, two decodes.
+const blobs = new Map();
+function fetchBlob(url) {
+  if (!blobs.has(url)) {
+    const p = fetchRetry(url).then(res => {
+      if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+      return res.blob();
+    });
+    blobs.set(url, p);
+    const forget = () => blobs.delete(url);
+    p.then(() => setTimeout(forget, 30000), forget);
+  }
+  return blobs.get(url);
+}
 async function decodeImage(url) {
-  const res = await fetchRetry(url);
-  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  const blob = await res.blob();
+  const blob = await fetchBlob(url);
   if (typeof createImageBitmap === 'function') {
     try { return await createImageBitmap(blob); } catch { /* fallback to Image */ }
   }

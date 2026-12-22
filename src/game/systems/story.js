@@ -23,6 +23,7 @@ export class Story {
     const d = box(); d.hidden = false; d.dir = this.lang() === 'ar' ? 'rtl' : 'ltr';
     $('.name').innerHTML = `<span class="portrait"></span><span class="nm"><small></small><b></b></span>`;
     delete d.dataset.lesson;
+    this.script = this.linesOf(enc); this.at = 0;
     this.enc = enc; this.group = group; this.speaker = undefined;
     requestAnimationFrame(() => d.classList.add('show'));
     try {
@@ -72,6 +73,30 @@ export class Story {
   // "<story>/<speaker>" as tools/voice_lines.py names the recordings (grandma's voice is zainab's)
   voiceOf() { return this.enc && this.speaker ? `${this.enc.id}/${this.speaker === 'grandma' ? 'zainab' : this.speaker}` : undefined; }
 
+  // What the encounter will say, in order, as Voice.prefetch() wants it: the same t() and voiceOf()
+  // as when it is spoken. Of a choice only the first answer (the one picked by itself).
+  linesOf(enc) {
+    const keep = [this.enc, this.speaker], out = [];
+    const add = (o, id) => { this.speaker = id; const text = this.t(o); if (typeof text === 'string' && text) out.push({ text, who: this.voiceOf() }); };
+    this.enc = enc;
+    try {
+      for (const s of enc.steps) {
+        if (s.type === 'verses' || s.type === 'reward') continue;
+        const who = s.speaker ?? enc.host, asking = who === 'player';
+        if (s.type !== 'choice' || !asking) add(s, who);
+        if (s.type === 'choice') {
+          const o = s.options?.[0]; if (!o) continue;
+          add(o, 'player');
+          for (const r of [].concat(o.reply ?? [])) add(r, r.speaker ?? (asking ? enc.host : who));
+        }
+        if (s.type === 'question' && s.praise) add(s.praise, who);
+      }
+    } finally { [this.enc, this.speaker] = keep; }
+    return out;
+  }
+  // a story the child is heading to: its first lines, fetched while he walks and collects coins
+  prepare(enc) { Voice.prefetch(this.linesOf(enc).slice(0, 6)); }
+
   scene(name) {
     const el = document.getElementById('scene');
     if (!name) { el.classList.remove('show'); el.dataset.name = ''; return; }
@@ -104,6 +129,8 @@ export class Story {
     this.stopLine?.();  // a hint may still be typing when the next line starts
     this.talk(true);
     const t0 = performance.now(), spoken = Voice.speak(text, this.lang(), this.voiceOf()); this.lastSpoken = spoken;
+    const i = this.script?.findIndex((l, k) => k >= this.at && l.text === text) ?? -1;
+    if (i >= 0) { this.at = i + 1; Voice.prefetch(this.script.slice(i + 1, i + 4)); }
     this.setLineText(text, ''); next.hidden = true;
     let n = 0, full = false, finished = false, autoTimer = 0;
     return new Promise(resolve => {

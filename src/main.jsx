@@ -4,9 +4,9 @@ import './game/ui/clay.css';
 import './telemetry.js';       // anonymous play statistics (visits, crashes) — background only
 import './pwa/pwa.js';          // listens for beforeinstallprompt from the first moment
 import { initDevPerfObservers } from './perf.js';
-import { initIntro } from './game/systems/intro.js';
+import { initIntro, notifyIntroGameReady } from './game/systems/intro.js';
 import { restoreSave } from './game/systems/saveBackup.js';
-import { askFirstChoice, closeFirstChoice } from './game/ui/firstChoice.js';
+import { askFirstChoice, closeFirstChoice, choosing } from './game/ui/firstChoice.js';
 
 initIntro();
 initDevPerfObservers();
@@ -22,7 +22,11 @@ if (window.Capacitor?.isNativePlatform?.()) {
 
 const msg = document.querySelector('#loading p');
 // the save is read while the game chunk loads, so a lost one must be back before that
-restoreSave().then(() => { askFirstChoice(); return import('./game/components/Game.jsx'); })   // first start: the language, while the game loads behind it
+restoreSave().then(() => {
+  askFirstChoice();                                // first start: the choice, while the game loads behind it
+  if (choosing()) notifyIntroGameReady();          // and the intro video doesn't wait for the world, only for its own end
+  return import('./game/components/Game.jsx');
+})
   .then(({ Game }) => {
     createRoot(document.getElementById('root')).render(<Game />);
   })

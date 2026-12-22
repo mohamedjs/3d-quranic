@@ -244,3 +244,4 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 #first .langs button.cur, #first .langs button:focus-visible { outline: 0; box-shadow: var(--clay-sm), 0 0 0 3px var(--c-teal); }
 #first .langs button:active { box-shadow: var(--clay-well); transform: scale(.98); }
 @media (max-height: 460px) { #first .card { width: min(640px, 100%); padding: 14px 18px; } #first p { margin-bottom: 10px; } #first .langs { grid-template-columns: repeat(3, 1fr); gap: 10px; } #first .langs button { min-height: 48px; font-size: 18px; } }
+#first [lang]:not([lang="ar"]) { font-family: 'Nunito', 'Nunito Fallback', system-ui, sans-serif; }

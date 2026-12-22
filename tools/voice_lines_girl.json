@@ -1556,7 +1556,8 @@
 "text": "لا، مَن هو؟",
 "encs": [
 "abu-bakr-the-cave",
-"umar-and-the-widow"
+"umar-and-the-widow",
+"zakariyya-and-the-quiet-dua"
 ]
 },
 {
@@ -2313,7 +2314,8 @@
 "speaker": "player-girl",
 "text": "وهل سمعوا كلامه؟",
 "encs": [
-"ibrahim-and-the-fire"
+"ibrahim-and-the-fire",
+"shuayb-and-the-fair-scale"
 ]
 },
 {
@@ -3676,6 +3678,924 @@
 ]
 },
 {
+"id": "abdur-rahman-and-the-market/hamdan-cea21c2bc0",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "أهلًا يا بُنيّتي! أنا تاجر، وأحبّ قصص التجّار الصادقين. وقصتنا اليوم عن واحدٍ من العشرة المبشّرين بالجنة: عبد الرحمن بن عوف رضي الله عنه.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/aunt-a736de5d64",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "aunt",
+"text": "هل سمعتِ بعبد الرحمن بن عوف من قبل يا حبيبتي؟",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-f0d796cacd",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "نعم، هاجر من مكة إلى المدينة!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/aunt-7e2eb947b0",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "aunt",
+"text": "أحسنتِ يا حبيبتي! ترك المهاجرون بيوتهم وأموالهم في مكة، وجاؤوا إلى المدينة لأجل الله.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-93b0a17e43",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "لا، احكيا لي عنه!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-aa656c9de9",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "وكيف عاش في المدينة بعيدًا عن بيته؟",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-d6267ffbe2",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "نصف ماله كلّه! وهل أخذه عبد الرحمن؟",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/hamdan-2a9600f8ea",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "تذكّري أين يبيع الناس ويشترون…",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/hamdan-402919b2be",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "أحسنتِ يا بُنيّتي! أراد أن يعمل ويكسب رزقه بنفسه.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-593e3438ba",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "وماذا فعل في السوق؟",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-b5b86a092e",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "وماذا فعل بماله حين كثر؟",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/aunt-7d136c15b2",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "aunt",
+"text": "نصلّي أولًا، ثم نعمل ونطلب من فضل الله. تعالَي نسمع آيةً من سورة الجمعة بصوت الشيخ.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/aunt-9005b9d6b6",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "aunt",
+"text": "تذكّري بماذا دعا لأخيه، وإلى أين ذهب بعدها…",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/aunt-f8478f3742",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "aunt",
+"text": "ممتاز يا حبيبتي! العمل الصادق والدعاء والكرم تجمع لنا خيرًا كثيرًا.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abdur-rahman-and-the-market/player-girl-4c31837325",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "سأجتهد في عملي، وأدعو بالبركة لكلّ مَن يساعدني!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/amina-51be91aee1",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "أهلًا يا حبيبتي! قصتنا اليوم عن أبي عبيدة بن الجرّاح رضي الله عنه. هو من العشرة المبشّرين بالجنة، وله لقبٌ جميل جدًّا.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/farmer-af6f2c5ead",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "لقبه «أمين هذه الأمّة». هل تعرفين معنى الأمين يا بُنيّتي؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-1990413eeb",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "الذي يحفظ الأمانة ولا يكذب!",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/farmer-0ddb8fa74e",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "أحسنتِ يا بُنيّتي! تعطينه شيئًا ليحفظه، فيردّه إليكِ كما هو.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-1c86d58f71",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "لا، ما معنى الأمين؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/farmer-40e6fe027c",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "الأمين يصدق دائمًا، وإذا أعطيتِه شيئًا ليحفظه ردّه إليكِ كما هو.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-25add12e03",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "ومَن أعطاه هذا اللقب؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-c63f57ff36",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "ومَن اختار النبيّ ﷺ؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/farmer-8e58851444",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "تذكّري لقب أبي عبيدة رضي الله عنه…",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/farmer-20ccdc9a09",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "أحسنتِ يا بُنيّتي! فالأمانة أغلى من المال.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-3a649d88c8",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "وهل عندكما قصةٌ أخرى عنه؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-cda9aa999b",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "تمرة واحدة فقط! وماذا أكلوا بعد ذلك؟",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/amina-6e4e99a06c",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "وقد وعد الله الذين يحفظون الأمانة بالفردوس. تعالَي نسمع الآيات من سورة المؤمنون بصوت الشيخ.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/amina-96a0c44b7c",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "تذكّري لقبه، وكيف قسّم التمر…",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/amina-33fae5611f",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "ممتاز يا حبيبتي! ما أجمل أن يقول الناس عنكِ: هذه أمينة.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "abu-ubayda-the-trustworthy/player-girl-6c2b665cdc",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "سأحفظ كلّ أمانة، وأردّها إلى صاحبها كما هي!",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "saad-the-night-guard/sheikh-6df07f2369",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "السلام عليكم يا بُنيّتي! تخيّلي المدينة في ليلةٍ هادئة: الناس نائمون، ورجلٌ واحدٌ يمشي في الظلام نحو بيت النبيّ ﷺ… ليحرسه!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/hamdan-ff7fe8d759",
+"enc": "saad-the-night-guard",
+"speaker": "hamdan",
+"text": "هل تعرفين مَن هو هذا الحارس يا بُنيّتي؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-62a7473c01",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "سعد بن أبي وقّاص!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-2c4cd86916",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "لا، مَن كان هذا الرجل؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-a30ba0181d",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "ولماذا جاء في الليل؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-1b67c59f98",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "وماذا حدث حين وصل؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/sheikh-98eef25599",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "تذكّري ماذا شعر سعدٌ في قلبه…",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/sheikh-0ec632e7b6",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "أحسنتِ يا بُنيّتي! مَن يحبّ أحدًا يهتمّ به.",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-1f26133a87",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "وهل دعا النبيّ ﷺ لسعدٍ مرّةً أخرى؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-80da96f7d2",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "وهل ظلّ أصحابه يحرسونه كلّ ليلة؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/sheikh-98d5691865",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "تعالَي نسمع هذه الكلمات من سورة المائدة بصوت القارئ.",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/hamdan-ca26e78af1",
+"enc": "saad-the-night-guard",
+"speaker": "hamdan",
+"text": "تذكّري: هل طلب أحدٌ من سعدٍ أن يأتي؟",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/hamdan-bcb34920bd",
+"enc": "saad-the-night-guard",
+"speaker": "hamdan",
+"text": "ممتاز يا بُنيّتي! والله هو الحافظ، يحفظنا ليلًا ونهارًا.",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "saad-the-night-guard/player-girl-9da3c85513",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "سأساعد أبي وأمّي قبل أن يطلبا منّي!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "adam-and-the-repentance/aunt-bc2edf5ea2",
+"enc": "adam-and-the-repentance",
+"speaker": "aunt",
+"text": "أهلًا يا حبيبتي! انظري إلى هذا الطين تحت النخيل… من الطين خلق الله أوّل إنسان: آدم عليه السلام، أبا الناس جميعًا.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/sheikh-ac49c45bf6",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "هل تعرفين ماذا علّم الله آدم عليه السلام؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-8dbc62d9fc",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "علّمه الأسماء!",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/sheikh-e5b4d1dc89",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "أحسنتِ يا بُنيّتي! علّمه أسماء الأشياء كلّها.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-a6ce7aebfd",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "لا، ماذا علّمه؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-f44d41b630",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "وهل عرفت الملائكة هذه الأسماء؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-c971d41e89",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "وأين كان يعيش آدم؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/aunt-4e172e4821",
+"enc": "adam-and-the-repentance",
+"speaker": "aunt",
+"text": "تذكّري بماذا أخبر آدمُ الملائكة…",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/aunt-de886186a7",
+"enc": "adam-and-the-repentance",
+"speaker": "aunt",
+"text": "أحسنتِ يا حبيبتي! ونحن أيضًا نتعلّم كلّ يومٍ شيئًا جديدًا.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-e7ed8e9c79",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "وهل أكل من الشجرة؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-7288635aca",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "وماذا قالا لله؟",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/sheikh-bfd3912af8",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "تعالَي نسمع كيف قبل الله توبة آدم، من سورة البقرة.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/sheikh-1b69a97a47",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "تذكّري ماذا قال آدم وزوجه بعد الخطأ…",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/sheikh-6a11495e42",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "ممتاز يا بُنيّتي! باب التوبة مفتوح، والله غفورٌ رحيم.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "adam-and-the-repentance/player-girl-d1116a399d",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "إذا أخطأتُ سأقول: أستغفر الله، وأصلح خطئي!",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/hamdan-193ecabe43",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "أهلًا يا بُنيّتي! هذا ميزاني، وهو أهمّ شيءٍ عند التاجر. وقصتنا اليوم عن نبيّ الله شعيب عليه السلام، الذي علّم الناس العدل في الميزان.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/farmer-018c7a08b1",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "هل تعرفين يا بُنيّتي كيف يغشّ بعض الناس في الميزان؟",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-75c2aa42a4",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "يعطون الناس أقلّ من حقّهم!",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/farmer-0ae270c4f6",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "أحسنتِ يا بُنيّتي! يدفع المشتري ثمن الكيل كاملًا، ثم يأخذ أقلّ منه. وهذا ظلم.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-d10c84c0d9",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "لا، كيف يغشّون؟",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-c46479662d",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "وهل كان قوم شعيب يغشّون؟",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-d7951d8a39",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "وماذا قال لهم؟",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/hamdan-a9865fff3c",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "انظري إلى الميزان في يدي…",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/hamdan-1b57978b1e",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "أحسنتِ يا بُنيّتي! التاجر الصادق يعطي الحقّ كاملًا.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-0f6a33290b",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "وكيف انتهت القصة؟",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/hamdan-0da11c5dae",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "تعالَي نسمع ماذا قال شعيبٌ عليه السلام لقومه، من سورة الشعراء.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/farmer-c5ba0df7c1",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "تذكّري الميزان العادل: كفّتان متساويتان…",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/farmer-8e882b9f66",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "ممتاز يا بُنيّتي! والله يرانا دائمًا، حتى في اللعب وفي المدرسة.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "shuayb-and-the-fair-scale/player-girl-384c880a99",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "لن أغشّ أبدًا، لا في اللعب ولا في الدراسة!",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "dawud-and-the-mountains/sheikh-b9c678eafd",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "السلام عليكم يا بُنيّتي! ما أجمل الصباح عند الجبال! هنا أتذكّر نبيّ الله داود عليه السلام، الذي أعطاه الله الزبور والحكمة والمُلك.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/aunt-682b387d41",
+"enc": "dawud-and-the-mountains",
+"speaker": "aunt",
+"text": "هل تعرفين مَن كان يسبّح الله مع داود عليه السلام؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-9f568565e4",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "الجبال والطيور!",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/aunt-56c971c429",
+"enc": "dawud-and-the-mountains",
+"speaker": "aunt",
+"text": "أحسنتِ يا حبيبتي! كانت تسبّح معه في الصباح والمساء.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-540b8d53f4",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "لا، مَن كان يسبّح معه؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-dd28ee484f",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "الجبال تسبّح! كيف ذلك؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-263790764e",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "وماذا أعطاه الله أيضًا؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/sheikh-04ad24ba1c",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "تذكّري من أيّ شيءٍ كان يصنع الدروع…",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/sheikh-8394579c2c",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "أحسنتِ يا بُنيّتي! ألان الله له الحديد، فأتقن صنعته.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-baddbc119d",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "كان مَلِكًا، فلماذا يعمل بيده؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/sheikh-f9c6387eae",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "تعالَي نسمع الآيات من سورة سبأ عن الجبال والطير والحديد.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/aunt-f0aee8593d",
+"enc": "dawud-and-the-mountains",
+"speaker": "aunt",
+"text": "تذكّري: كان مَلِكًا، ومع ذلك ماذا كان يفعل بيديه؟",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/aunt-884cba3ea2",
+"enc": "dawud-and-the-mountains",
+"speaker": "aunt",
+"text": "ممتاز يا حبيبتي! سبحان الله وبحمده.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "dawud-and-the-mountains/player-girl-3b5d40d212",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "سبحان الله! سأسبّح الله كلّ صباحٍ مع الطيور!",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/farmer-5af1ef5c00",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "أهلًا يا بُنيّتي! قصتنا اليوم عن نبيّ الله زكريّا عليه السلام. كان نجّارًا يأكل من عمل يده، وكان يدعو الله كثيرًا.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/amina-155196b12c",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "amina",
+"text": "هل سمعتِ من قبل عن زكريّا عليه السلام يا حبيبتي؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-fe51ef6d99",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "نعم، هو الذي اعتنى بمريم!",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/amina-da2f56e21e",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "amina",
+"text": "أحسنتِ يا حبيبتي! كفل مريم عليها السلام واعتنى بها وهي صغيرة.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-e6c31ed160",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "وكيف كانت مريم في رعايته؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-9ac95255f9",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "وهل دعا بصوتٍ عالٍ؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/amina-1987b5a0ef",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "amina",
+"text": "تذكّري: مَن يسمع الهمس؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/amina-6e74b14327",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "amina",
+"text": "أحسنتِ يا حبيبتي! الله قريب، يسمعنا في كلّ وقت.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-efb6734f2c",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "وهل استجاب الله له؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-a0b5919d32",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "وكيف كان يحيى حين كبر؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/amina-e5da095ea0",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "amina",
+"text": "تعالَي نسمع دعاء زكريّا عليه السلام، وكيف استجاب الله له، من سورة الأنبياء.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/farmer-11684ac401",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "تذكّري: كان كبيرًا في السنّ، فهل ترك الدعاء؟",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/farmer-6e88a0f945",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "ممتاز يا بُنيّتي! والله يعطينا ما فيه الخير لنا، في الوقت المناسب.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "zakariyya-and-the-quiet-dua/player-girl-edaaed7136",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "سأدعو الله الليلة بصوتٍ خفيّ، وأنا متأكّدةٌ أنّه يسمعني!",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
 "id": "narrator/narrator-d2b4ecbcd1",
 "enc": "narrator",
 "speaker": "narrator",
@@ -3914,6 +4834,69 @@
 "enc": "narrator",
 "speaker": "narrator",
 "text": "زوري العمّ حمدان والجدّة آمنة جنوب شرق القرية، قرب البيوت.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-3e0326868e",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "زوري العمّ حمدان والخالة سلمى جنوب غرب القرية، غرب الشارع.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-224fd23225",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهبي إلى الجدّة آمنة والجدّ سالم شمال النهر، بعد الجسر وغرب الطريق.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-220abc20e9",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهبي إلى الشيخ يونس والعمّ حمدان عند الطرف الغربيّ للقرية، شمال طريق الواحة.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-eedb06f164",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهبي إلى الخالة سلمى والشيخ يونس شرق الواحة، قرب الطريق الشماليّ.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-849832e0ac",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهبي إلى العمّ حمدان والجدّ سالم على طريق الصحراء، شرق القرية.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-f8ed337dc4",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اصعدي إلى الشيخ يونس والخالة سلمى عند التلال، في آخر طريق الشمال.",
+"encs": [
+"narrator"
+]
+},
+{
+"id": "narrator/narrator-abc7faa9a2",
+"enc": "narrator",
+"speaker": "narrator",
+"text": "اذهبي إلى الجدّ سالم والجدّة آمنة في حقول الشمال، بعد الجسر وشرق الطريق.",
 "encs": [
 "narrator"
 ]

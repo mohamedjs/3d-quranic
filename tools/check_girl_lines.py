@@ -131,6 +131,8 @@ def main():
         st_dir = ROOT / ('tools/voice_studio_girl' if l == 'ar' else f'tools/voice_studio_girl_{l}')
         vl = json.loads(vl_path.read_text(encoding='utf-8'))
         bs = json.loads((st_dir / 'batches.json').read_text(encoding='utf-8'))
+        for extra_dir in sorted(ROOT.glob('tools/voice_studio_new_*')):      # studios of stories added later
+            bs += [b for b in json.loads((extra_dir / 'batches.json').read_text(encoding='utf-8')) if b['lang'] == l and b['enc'] == 'new-girl']
 
         hers = [x for x in vl if x['speaker'] == 'player-girl']
         to_her = [x for x in vl if x['speaker'] != 'player-girl']
@@ -150,7 +152,8 @@ def main():
             vl_ids = [x['id'] for x in vl]
             if len(vl_ids) != len(set(vl_ids)):
                 errors.append(f'{l}: duplicate ids in {vl_path.name}')
-            if set(vl_ids) != set(b_ids):
+            reused = {x['id'] for x in vl if x['id'] not in b_ids and any(Path(v.split('?')[0]).name == Path(x['id']).name + '.mp3' for v in manifest.values() if isinstance(v, str))}
+            if set(vl_ids) - reused != set(b_ids):
                 errors.append(f'{l}: batch line ids ({len(b_ids)}) != voice_lines_girl_{l} ({len(vl_ids)})')
             for x in vl:
                 if not x['id'].startswith(f'{l}/'):
@@ -179,9 +182,9 @@ def main():
             rel = 'audio/' + x['id'] + '.mp3'
             keys = [x['text']] if x['speaker'] == 'narrator' else [f"{enc}/{x['speaker']}|{x['text']}" for enc in x.get('encs', [x['enc']])]
             for k in keys:
-                if k in manifest:
+                if k in manifest and Path(manifest[k].split('?')[0]).name != Path(rel).name:   # recorded already: must be this very line
                     errors.append(f'{l}: girl import key collides with existing manifest key: {k!r}')
-                sim[k] = rel
+                sim.setdefault(k, rel)
 
         boy_steps = girl_steps = girl_own = girl_fem = 0
         for e in data['encounters']:

@@ -2,7 +2,7 @@
 // Apple's own stars sheet is asked for at a calm moment: only after a finished story (a replay counts, so
 // players who finished everything before this version are asked too), then again every 3 new stories. Apple decides
 // whether it really shows (at most 3 times a year per device, never in TestFlight), so nothing may depend on it.
-// openReviewPage: the App Store's «write a review» page, from the Settings row for parents.
+// openReviewPage: the App Store's «write a review» page, from the Settings row.
 import { STORE } from './news.js';
 
 const isIOS = () => typeof window !== 'undefined' && window.Capacitor?.getPlatform?.() === 'ios';

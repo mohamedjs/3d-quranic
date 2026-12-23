@@ -65,7 +65,7 @@ export const STR = {
     difficulty: 'مستوى الصعوبة', diffNote: 'يُطبَّق على القصص التي لم تُفتح بعد', gateObj: 'اجمع العملات', gatePrep: 'نجهّز العملات على الطريق…', gateOpen: 'فتحت القصة! 🎉',
     gateLine: n => `اجمع ${n === 1 ? 'عملة واحدة أخرى' : n === 2 ? 'عملتين أخريين' : n <= 10 ? `${arDigits(n)} عملات أخرى` : `${arDigits(n)} عملة أخرى`} على الطريق لتفتح القصة!`,
     stGated: 'اجمع العملات', stChain: 'بعد القصة السابقة', catEmpty: 'قصص هذا القسم قريبًا إن شاء الله', coinsWord: 'عملة',
-    rateRow: 'قيّم اللعبة', supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
+    rateRow: 'قيّم اللعبة', rateGo: 'قيّم', supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
     supText: 'دفعة اختيارية لمرة واحدة تساعدنا على تطوير اللعبة. كل القصص متاحة بدونها.',
     supPay: 'ادعم بـ {price}', supThanks: 'شكرًا لدعمكم!',
     supPending: 'الدفع قيد الانتظار، وسيكتمل من المتجر.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
@@ -93,7 +93,7 @@ export const STR = {
     difficulty: 'Difficulty', diffNote: 'Applies to the stories that are not open yet', gateObj: 'Collect coins', gatePrep: 'Laying out the coins on the way…', gateOpen: 'Story unlocked! 🎉',
     gateLine: n => `Collect ${n} more coin${n === 1 ? '' : 's'} on the way to open the story!`,
     stGated: 'Collect coins', stChain: 'After the previous story', catEmpty: 'Stories for this section are coming soon, in sha Allah', coinsWord: 'coins',
-    rateRow: 'Rate the game', supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
+    rateRow: 'Rate the game', rateGo: 'Rate', supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
     supText: 'An optional one-time payment that helps us improve the game. Every story is available without it.',
     supPay: 'Support with {price}', supThanks: 'Thank you for your support!',
     supPending: 'The payment is pending. The store will complete it.', supError: 'The payment did not go through. Please try again.',
@@ -121,7 +121,7 @@ export const STR = {
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
     gateLine: n => `Собери ещё ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'монету' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'монеты' : 'монет'} на пути, чтобы открыть историю!`,
     stGated: 'Собери монеты', stChain: 'После предыдущей истории', catEmpty: 'Истории этого раздела скоро появятся, ин ша Аллах', coinsWord: 'монет',
-    rateRow: 'Оценить игру', supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
+    rateRow: 'Оценить игру', rateGo: 'Оценить', supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
     supText: 'Необязательный разовый платёж, который помогает развивать игру. Все истории доступны и без него.',
     supPay: 'Поддержать: {price}', supThanks: 'Спасибо за поддержку!',
     supPending: 'Платёж ожидает завершения в магазине приложений.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
@@ -149,7 +149,7 @@ export const STR = {
     difficulty: 'Schwierigkeit', diffNote: 'Gilt für die Geschichten, die noch nicht offen sind', gateObj: 'Sammle Münzen', gatePrep: 'Die Münzen werden auf den Weg gelegt…', gateOpen: 'Geschichte freigeschaltet! 🎉',
     gateLine: n => `Sammle noch ${n === 1 ? 'eine Münze' : `${n} Münzen`} auf dem Weg, um die Geschichte zu öffnen!`,
     stGated: 'Sammle Münzen', stChain: 'Nach der vorigen Geschichte', catEmpty: 'Die Geschichten dieses Bereichs kommen bald, in scha Allah', coinsWord: 'Münzen',
-    rateRow: 'Das Spiel bewerten', supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
+    rateRow: 'Das Spiel bewerten', rateGo: 'Bewerten', supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
     supText: 'Eine freiwillige einmalige Zahlung, die uns hilft, das Spiel zu verbessern. Alle Geschichten gibt es auch ohne sie.',
     supPay: 'Mit {price} unterstützen', supThanks: 'Danke für eure Unterstützung!',
     supPending: 'Die Zahlung steht noch aus. Der App-Store schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
@@ -177,7 +177,7 @@ export const STR = {
     difficulty: 'Difficulté', diffNote: 'S’applique aux histoires pas encore ouvertes', gateObj: 'Ramasse des pièces', gatePrep: 'On pose les pièces sur le chemin…', gateOpen: 'Histoire ouverte ! 🎉',
     gateLine: n => `Ramasse encore ${n === 1 ? 'une pièce' : `${n} pièces`} sur le chemin pour ouvrir l’histoire !`,
     stGated: 'Ramasse des pièces', stChain: 'Après l’histoire précédente', catEmpty: 'Les histoires de cette partie arrivent bientôt, in cha Allah', coinsWord: 'pièces',
-    rateRow: 'Noter le jeu', supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
+    rateRow: 'Noter le jeu', rateGo: 'Noter', supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
     supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
     supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
     supPending: 'Le paiement est en attente. La boutique le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
@@ -635,7 +635,7 @@ export class UI {
       ${isStandalone() ? `<div class="inst">${si('check', 'green')}<span class="lb">${esc(S.installed)}</span></div>` : canInstall() ? `<div class="inst">${si('download', 'teal')}<span class="lb">${esc(S.installRow)}</span><button type="button" class="inst-go">${esc(S.installNow)}</button></div>` : ''}
       ${canDownload(pwa.supported) ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(verseOnly() ? S.dlHintApp : S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
       <div class="sup-row" hidden>${si('heart', 'coral')}<span class="lb">${esc(S.supRow)}</span><button type="button" class="sup-go">${esc(S.supOpen)}</button></div>
-      ${reviewAvailable() ? `<div class="sup-row">${si('star', 'gold')}<span class="lb">${esc(S.rateRow)}</span><button type="button" class="rate-go">${esc(S.supOpen)}</button></div>` : ''}
+      ${reviewAvailable() ? `<div class="sup-row">${si('star', 'gold')}<span class="lb">${esc(S.rateRow)}</span><button type="button" class="rate-go">${esc(S.rateGo)}</button></div>` : ''}
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
     f.lang.value = st.lang; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
@@ -688,18 +688,17 @@ export class UI {
       loadProduct().then(prod => {
         if (!prod || !f.isConnected) return;
         sup.hidden = false;
-        sup.querySelector('.sup-go').onclick = () => this.parentCard({ title: S.supRow, badge: si('heart', 'coral'), prod });
+        sup.querySelector('.sup-go').onclick = () => this.supportCard(prod);
       });
     }
     const rate = f.querySelector('.rate-go');
-    if (rate) rate.onclick = () => this.parentCard({ title: S.rateRow, badge: si('star', 'gold'), onPass: openReviewPage });
+    if (rate) rate.onclick = openReviewPage;
     return this.openPanel(S.settings, f);
   }
 
-  // Separate overlay card behind a question for parents (phone apps only): «Support the game» (`prod`), or any other
-  // action that leaves the game (`onPass`, run once the answer is right; the card then closes). Lives outside the settings
+  // Separate overlay card for «Support the game» (for parents, in the phone apps only). Lives outside the settings
   // <form> and preserves Settings' closePanel so Escape / Android back closes this card first and Settings second.
-  parentCard({ title, badge, prod = null, onPass = null }) {
+  supportCard(prod) {
     const prev = $('support');
     if (prev && !prev.dataset.closing) return;
     prev?.remove();
@@ -707,7 +706,7 @@ export class UI {
     const num = n => (ar ? arDigits(n) : String(n));
     const el = document.createElement('div'); el.id = 'support';
     el.innerHTML = `<div class="card" role="dialog" aria-modal="true" aria-labelledby="sup-title">
-      <header>${badge}<h3 id="sup-title">${esc(title)}</h3><button type="button" class="x" aria-label="${esc(S.close)}">${icon('close')}</button></header>
+      <header>${si('heart', 'coral')}<h3 id="sup-title">${esc(S.supRow)}</h3><button type="button" class="x" aria-label="${esc(S.close)}">${icon('close')}</button></header>
       <div class="sup-body"></div></div>`;
     document.body.append(el);
     const body = el.querySelector('.sup-body');
@@ -732,7 +731,7 @@ export class UI {
       }
       return arr;
     };
-    const payLabel = !prod ? '' : esc(S.supPay).replace('{price}', `<bdi>${esc(prod.price)}</bdi>`);
+    const payLabel = esc(S.supPay).replace('{price}', `<bdi>${esc(prod.price)}</bdi>`);
     const runPay = async btn => {
       if (busy || closed) return;
       busy = true; btn.disabled = true;
@@ -775,7 +774,7 @@ export class UI {
         <p class="sup-eq">${esc(num(a))} × ${esc(num(b))} = ${ar ? '؟' : '?'}</p>
         <div class="sup-opts">${opts.map(v => `<button type="button" class="sup-opt" data-v="${v}">${esc(num(v))}</button>`).join('')}</div>`;
       for (const btn of body.querySelectorAll('.sup-opt')) {
-        btn.onclick = () => { if (+btn.dataset.v !== ans) showGate([a, b]); else if (onPass) { onPass(); close(); } else showPay(); };
+        btn.onclick = () => { if (+btn.dataset.v === ans) showPay(); else showGate([a, b]); };
       }
     };
     showGate(null);

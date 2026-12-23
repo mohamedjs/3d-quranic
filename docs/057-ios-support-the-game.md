@@ -1,7 +1,7 @@
 # 057: iPhone 1.0.3 with «ادعم اللعبة»
 
 Branch `ios-support` = `ios-speed` (faster loading, language choice on the first start) + the optional payment from
-`docs/056-support-the-game.md`. The girl hero is not in this branch. Version **1.0.3**, build **1** (1.0.2 is live).
+`docs/056-support-the-game.md`. The girl hero is not in this branch. Version **1.0.3**, build **2** (1.0.2 is live).
 
 ## How it works on iPhone
 - Same product id as Android, **`support_game`**, type **Consumable**. Same screen: Settings → last row → question for
@@ -52,3 +52,11 @@ Install 1.0.3 from TestFlight, then:
 3. Add the `support_game` purchase to the **same submission** as 1.0.3; the first purchase can't be reviewed alone.
 4. Review notes: `Settings (gear on the title screen) → last row "Support the game" → "For parents" → answer the
    multiplication question → pay. It is an optional consumable tip to the developer. It unlocks nothing; every story is free.`
+
+## Rating (build 2)
+- `src/game/systems/review.js`: Apple's stars sheet after a finished story (replays count), then every 3 new stories.
+  Never on launch or on a timer. Apple shows it at most 3 times a year and **never in TestFlight**. Native side:
+  `ReviewPlugin` in `ios/App/App/SceneDelegate.swift`.
+- Settings → «قيّم اللعبة» → question for parents → the App Store's write-a-review page.
+- 1.0.3 goes out before the Paid Apps Agreement is active and before `support_game` exists, so the payment row stays
+  hidden and the store texts do not mention a payment. When both are ready, submit the purchase with the next version.

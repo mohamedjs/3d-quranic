@@ -18,6 +18,7 @@ if (typeof window !== 'undefined') {
   addEventListener('appinstalled', () => { deferredInstall = null; pwa.onInstallChange?.(); installed = true; askOffline(); });
 }
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+export const isAndroid = () => !isNativeApp() && typeof navigator !== 'undefined' && /android/i.test(navigator.userAgent);
 const isSafari = () => /safari/i.test(navigator.userAgent) && !/crios|fxios|edgios|opios|chrome|android/i.test(navigator.userAgent);
 export const isStandalone = () => matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true;
 
@@ -37,6 +38,7 @@ export function wantOffline(w) { want = w; askOffline(); }
 // is on screen (the install popup waits for a calm moment)
 const DISMISS_KEY = 'quran-journey-install-dismissed';
 export const APPSTORE_URL = 'https://apps.apple.com/app/id6847266682';
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.atharstudio.rehla';
 export const canInstall = () => !isNativeApp() && !isStandalone() && (!!deferredInstall || (isIOS() && isSafari()));
 // ask the browser to install (Android / desktop Chrome, Edge…); iOS Safari has no prompt → false
 export async function installApp() {
@@ -80,23 +82,24 @@ export function initPWA({ S, toast, offline, busy = () => false, delay = 2500 })
   }
   const recentlyDismissed = () => { try { return Date.now() - +(localStorage.getItem(DISMISS_KEY) || 0) < 7 * 864e5; } catch { return false; } };
 
-  // iPhone / iPad in the browser (or added to the home screen): the game is on the App Store now.
-  // Instead of the Add-to-Home-Screen hint, offer the real app as soon as the game has loaded, every time it is opened or the player comes back to it.
-  if (isIOS() && !isNativeApp()) {
+  // iPhone / iPad and Android in the browser (or added to the home screen): offer the real store app
+  // as soon as the game has loaded, every time it is opened or the player comes back to it.
+  const offerStoreCard = ({ url, title, text, go, track }) => {
     const shut = () => {
       if (!pop) return; const el = pop; pop = null; el.classList.remove('show'); setTimeout(() => el.remove(), 300);
     };
     const open = () => {
       if (pop) return;
+      const s = S();
       pop = document.createElement('div'); pop.id = 'install-pop'; pop.className = 'appstore'; pop.setAttribute('role', 'dialog');
-      pop.innerHTML = `<button type="button" class="x" aria-label="${S().close}"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      pop.innerHTML = `<button type="button" class="x" aria-label="${s.close}"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
         <img class="app" src="icons/icon-192.png" alt="">
-        <div class="tx"><b>${S().appStoreTitle}</b><small>${S().appStoreText}</small></div>
-        <a class="go" href="${APPSTORE_URL}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>${S().appStoreGo}</a>`;
+        <div class="tx"><b>${s[title]}</b><small>${s[text]}</small></div>
+        <a class="go" href="${url}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>${s[go]}</a>`;
       document.body.append(pop); requestAnimationFrame(() => pop?.classList.add('show'));
-      trackAppStore('shown');
-      pop.querySelector('.x').onclick = () => { trackAppStore('close'); shut(); };
-      pop.querySelector('.go').onclick = () => { trackAppStore('tap'); setTimeout(() => shut(), 300); };
+      track('shown');
+      pop.querySelector('.x').onclick = () => { track('close'); shut(); };
+      pop.querySelector('.go').onclick = () => { track('tap'); setTimeout(() => shut(), 300); };
     };
     // the game has finished loading once the loading screen is hidden or faded out
     const loaded = () => { const l = document.getElementById('loading'); return !choosing() && (!l || l.hidden || l.classList.contains('gone')); };
@@ -107,10 +110,15 @@ export function initPWA({ S, toast, offline, busy = () => false, delay = 2500 })
     };
     openWhenLoaded();                                        // right after the game loads, no other wait
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') openWhenLoaded(); });
-    addEventListener('pageshow', e => { if (e.persisted) openWhenLoaded(); });   // back from the App Store / Safari cache
+    addEventListener('pageshow', e => { if (e.persisted) openWhenLoaded(); });   // back from the store / browser cache
+  };
+  if (isIOS() && !isNativeApp()) {
+    offerStoreCard({ url: APPSTORE_URL, title: 'appStoreTitle', text: 'appStoreText', go: 'appStoreGo', track: trackAppStore });
+  } else if (isAndroid()) {
+    offerStoreCard({ url: PLAY_URL, title: 'playTitle', text: 'playText', go: 'playGo', track: w => trackAppStore(`play-${w}`) });
   }
   const offerTimer = setInterval(() => {
-    if (isIOS()) return clearInterval(offerTimer);           // iOS gets the App Store card above
+    if (isIOS() || isAndroid()) return clearInterval(offerTimer);   // iOS and Android get the store card above
     if (!canInstall() || isStandalone()) return;
     if (recentlyDismissed()) return clearInterval(offerTimer);
     if (supported && !pwa.ready) return;                     // wait until it really works offline

@@ -12,12 +12,14 @@ Branch `ios-support` = `ios-speed` (faster loading, language choice on the first
 
 ## A. App Store Connect
 Mohamed does 1–3 himself (agreement, bank, tax and terms are never done for him).
-1. Business: Paid Apps Agreement **Active**. As of 2026-12-22 it is "Pending User Info": bank in processing, U.S. tax form missing.
+1. Business: Paid Apps Agreement, bank and both U.S. tax forms are **Active** (2026-12-23).
 2. Bank account currency must be **USD** (it was saved as EGP; editable once processing ends).
 3. Enrol in the App Store Small Business Program (15% commission).
 4. App → Monetization → In-App Purchases → **+** → Consumable. Reference name `Support the game`, product ID
-   `support_game` (it can't be changed or reused later). Price: Egypt the price point closest to 100 EGP, US 4.99,
-   other countries as Apple converts. All countries.
+   `support_game` (it can't be changed or reused later). Price: US **$20.00** (base), Egypt **99.99 EGP** (fixed),
+   other countries as Apple converts. **Created 2026-12-23** (Apple ID 6851311091) with the prices and names below.
+   Available in all countries since 2026-12-23. 1.0.3 was pulled from review the same day, to test the payment on
+   TestFlight and resubmit it **together with** `support_game`.
    - ar: `ادعم اللعبة` / `دفعة اختيارية لدعم تطوير اللعبة`
    - en: `Support the game` / `Optional payment to support the game`
    - ru: `Поддержать игру` / `Необязательный платёж для поддержки`
@@ -58,5 +60,6 @@ Install 1.0.3 from TestFlight, then:
   Never on launch or on a timer. Apple shows it at most 3 times a year and **never in TestFlight**. Native side:
   `ReviewPlugin` in `ios/App/App/SceneDelegate.swift`.
 - Settings → «قيّم اللعبة» → straight to the App Store's write-a-review page.
-- 1.0.3 goes out before the Paid Apps Agreement is active and before `support_game` exists, so the payment row stays
-  hidden and the store texts do not mention a payment. When both are ready, submit the purchase with the next version.
+- 1.0.3 now ships with the payment (2026-12-23): store texts in ar/en/ru, review notes and the product's review
+  screenshot are saved, the new privacy page is live, and both were submitted together on 2026-12-23 at 20:57.
+- 1.0.3 with the payment went live on the App Store on 2026-12-24.

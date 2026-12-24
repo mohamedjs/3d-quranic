@@ -1,4 +1,5 @@
-// Fixed virtual joystick (touch devices): always shown at the bottom-left corner of the HUD
+// Fixed virtual joystick (touch devices): always shown at a bottom corner of the HUD
+// (left, or right when Settings says so)
 // (inside the safe area), a translucent teal-glass base with a thin gold ring and a gold knob,
 // dimmed until touched. Pure DOM with pointer-events none — PlayerController hit-tests it
 // (`hit`) and feeds the knob; only a touch that STARTS on it moves the child.

@@ -9,7 +9,20 @@
     "captureInput": false,
     "webContentsDebuggingEnabled": false
   },
+  "ios": {
+    "backgroundColor": "#f3e2c4",
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": false,
+    "scrollEnabled": false,
+    "allowsLinkPreview": false,
+    "webContentsDebuggingEnabled": false
+  },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 1500, "launchAutoHide": true, "launchFadeOutDuration": 200, "backgroundColor": "#f3e2c4" }
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchFadeOutDuration": 200,
+      "launchAutoHide": true,
+      "backgroundColor": "#f3e2c4"
+    }
   }
 }

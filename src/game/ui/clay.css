@@ -227,10 +227,10 @@ html[dir="rtl"] .settings input[type=checkbox]:checked::before { transform: tran
 body.touch #install-pop { bottom: auto; top: calc(var(--sa-t) + 12px); transform: translate(-50%, -30px) scale(.94); }
 body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 .settings .inst, .settings .sup-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 22px; background: var(--c-tile); box-shadow: var(--clay-sm); font-weight: 700; color: var(--c-ink); }
-.settings .inst-go, .settings .sup-go { padding: 10px 18px; border-radius: 999px; background: var(--c-teal); color: #fff; font-weight: 800; box-shadow: var(--clay-color); white-space: nowrap; }
-.settings .sup-go:hover { filter: brightness(1.05); }
-.settings .sup-go:active { transform: scale(.96); }
-.settings .sup-go:disabled { opacity: .55; cursor: not-allowed; }
+.settings .inst-go, .settings :is(.sup-go, .rate-go) { padding: 10px 18px; border-radius: 999px; background: var(--c-teal); color: #fff; font-weight: 800; box-shadow: var(--clay-color); white-space: nowrap; }
+.settings :is(.sup-go, .rate-go):hover { filter: brightness(1.05); }
+.settings :is(.sup-go, .rate-go):active { transform: scale(.96); }
+.settings :is(.sup-go, .rate-go):disabled { opacity: .55; cursor: not-allowed; }
 
 /* ---- support the game card (Android parents only, outside Settings form) -------------------------- */
 #support { position: fixed; inset: 0; z-index: 16; display: grid; place-items: center;
@@ -269,7 +269,7 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 #support .sup-done:active { box-shadow: var(--clay-well); transform: scale(.97); }
 @media (max-width: 420px) {
   .settings .sup-row { grid-template-columns: auto 1fr; }
-  .settings .sup-go { grid-column: 1 / -1; justify-self: stretch; text-align: center; }
+  .settings :is(.sup-go, .rate-go) { grid-column: 1 / -1; justify-self: stretch; text-align: center; }
   #support .card { padding: 16px 16px 20px; border-radius: 28px; }
   #support h3 { font-size: 19px; }
   #support .sup-eq { font-size: 26px; margin-bottom: 14px; }

@@ -415,7 +415,7 @@ html:not([lang="ar"]) #title .tagline2 { font-family: 'Tajawal', 'Tajawal Fallba
 @keyframes walkpulse { 50% { transform: scale(1.06); } }
 @keyframes walkstep { from { transform: rotate(-6deg); } to { transform: rotate(6deg) translateY(-1px); } }
 
-/* ---- fixed joystick (touch) — bottom-left, always there, dimmed until touched ------------------ */
+/* ---- fixed joystick (touch) — bottom-left (or right: body.stick-right below), always there, dimmed until touched ------------------ */
 #stick { display: none; }
 body.touch #hud > #stick { display: block; position: absolute; left: 16px; bottom: 18px; width: 128px; height: 128px; pointer-events: none;
   opacity: .6; transition: opacity .2s ease; }
@@ -546,6 +546,18 @@ body.touch .worldmap .npc { width: 30px; height: 30px; margin: -15px 0 0 -15px; 
   body.touch #zoom { bottom: 72px; right: 12px; } body.touch #talk { bottom: 72px; right: 78px; } }
 @media (max-width: 380px) { body.touch #dock { gap: 6px; right: 10px; } body.touch #dock button { width: 42px; height: 42px; font-size: 21px; }
   body.touch #hud > #stick { left: 10px; bottom: 14px; width: 116px; height: 116px; } body.touch #zoom { bottom: 66px; } body.touch #talk { bottom: 66px; } }
+
+/* Settings → joystick on the right: the same layout mirrored, every button on the left. Keep each distance equal to its
+   twin above (touch layout · landscape · 430 · 380) */
+body.touch.stick-right #hud > #stick { left: auto; right: 16px; }
+body.touch.stick-right #dock, body.touch.stick-right #zoom { right: auto; left: 14px; }
+body.touch.stick-right #talk { right: auto; left: 82px; }
+@media (max-height: 500px) {
+  body.touch.stick-right #zoom { flex-direction: row-reverse; left: 232px; }   /* the dock, then － ＋ 👣 */
+  body.touch.stick-right #zoom #walk { margin: 0 0 0 4px; }
+  body.touch.stick-right #talk { left: 14px; } }
+@media (max-width: 430px) { body.touch.stick-right #dock, body.touch.stick-right #zoom { left: 12px; } body.touch.stick-right #talk { left: 78px; } }
+@media (max-width: 380px) { body.touch.stick-right #dock { left: 10px; } body.touch.stick-right #hud > #stick { right: 10px; } }
 
 /* ---- difficulty + coin-gated stories + categories ------------------------------------------- */
 /* New Journey: level picker over the title screen */

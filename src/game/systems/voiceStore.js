@@ -6,9 +6,9 @@ import { voiceHeroes, voiceFile, bare, heroOf } from '../../pwa/voiceFiles.js';
 
 const native = () => typeof window !== 'undefined' && window.Capacitor?.getPlatform?.() === 'android' && typeof caches !== 'undefined';
 const CACHE = 'rehla-voices', SITE = 'https://3d-quranic.pages.dev/';
-// The girl's recordings reach the website later than the app: until then they are on the branch preview. The website
-// is always asked first, so nothing changes in the app the day they are published there.
-const PREVIEW = 'https://feat-girl-speed.3d-quranic.pages.dev/';
+// The girl and the newest stories reach the website later than the app: until then their recordings are on the branch
+// preview. The website is asked first, so nothing changes in the app the day they are published there.
+const PREVIEW = 'https://feat-seven-stories.3d-quranic.pages.dev/';
 
 let list = null;
 const voices = () => (list ??= fetch('./audio/manifest.json').then(r => r.json())
@@ -23,15 +23,15 @@ export async function isRemote(file) {
 }
 
 // A file the website does not have comes back as its index page with status 200: only audio counts.
-let previewFirst = false;             // the website said no to a girl's line: ask the preview first for the rest of this launch
+const notOnSite = new Set();          // 'story|girl' or 'story|': the website said no, ask the preview first for the rest of this launch
 async function download(file) {
-  const girl = (await voices()).heroes.get(bare(file)) === 'girl';
-  const hosts = !girl ? [SITE] : previewFirst ? [PREVIEW, SITE] : [SITE, PREVIEW];
+  const group = `${voiceFile(file).story}|${(await voices()).heroes.get(bare(file)) === 'girl' ? 'girl' : ''}`;
+  const hosts = notOnSite.has(group) ? [PREVIEW, SITE] : [SITE, PREVIEW];
   for (const host of hosts) {
     try {
       const r = await fetch(host + file);
       if (r.ok && /^audio\//i.test(r.headers.get('content-type') || '')) return r;
-      if (girl && host === SITE) previewFirst = true;
+      if (host === SITE) notOnSite.add(group);
     } catch { /* offline or a hiccup: the next host */ }
   }
   return null;

@@ -2,6 +2,7 @@
 // React layer builds the world, then calls createGame() and tick() every frame.
 import * as THREE from 'three';
 import { latestNews, markSeen } from './news.js';
+import { askReview } from './review.js';
 import { SPAWN, LOOKOUT, groundAt, waterDist, onBridge, pathDist } from '../terrain/heightfield.js';
 import { markers } from '../npc/NPC.jsx';
 import { Sound, Voice } from './audio.js';
@@ -30,7 +31,7 @@ import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 const SAVE_KEY = 'quran-journey-v1';
 const fresh = () => ({ done: [], points: 0, discovered: [], pos: null, seenHint: false, seenStickHint: false, coins: [], chosen: null, unlocked: [],
   difficulty: 'easy', opened: [], category: null,
-  settings: { lang: 'ar', reciter: DEFAULT_RECITER, voice: true, meaning: true, auto: true, volume: 0.7, music: false, quality: 'lite', zoom: ZOOM_DEFAULT, path: true, hero: null } });
+  settings: { lang: 'ar', reciter: DEFAULT_RECITER, voice: true, meaning: true, auto: true, volume: 0.7, music: false, quality: 'lite', zoom: ZOOM_DEFAULT, path: true, hero: null, stick: 'left' } });
 function loadSave() {
   const f = fresh();
   try {
@@ -150,6 +151,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   let lastLang = null;
   function applySettings({ skipLang = false } = {}) {
     applyHero();
+    document.body.classList.toggle('stick-right', save.settings.stick === 'right');   // joystick side; the buttons take the other one (style.css)
     if (refs.dialogue) refs.dialogue.autoAdvance = save.settings.auto !== false;
     Voice.enabled = save.settings.voice; Sound.setVolume(save.settings.volume); Sound.setMusic(save.settings.music);
     if (!skipLang && save.settings.lang !== lastLang) { lastLang = save.settings.lang; ui.applyLang(); }
@@ -310,7 +312,9 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     setMode(prev); Sound.mode(standalone ? 'explore' : 'dialogue'); timeTarget = standalone ? 1 : 0.6;
   }
 
+  let storyFinished = false;                                      // the running story reached its reward (replays too)
   async function grant(enc) {
+    storyFinished = true;
     if (!save.done.includes(enc.id)) { save.done.push(enc.id); save.points += enc.reward.points; trackStory(enc.id, { difficulty: save.difficulty, done: save.done.length }); }
     if (save.chosen === enc.id) save.chosen = null;                // finished the pick: back to the default order
     save.category = prog.catOf(enc.id) ?? save.category;          // carry on in this story's category
@@ -357,6 +361,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     const group = { setTalking(id) { for (const m of npc.members) m.rig.talking = m.id === id; player.rig.talking = id === 'player'; } };
     npc.marker.visible = false;                                   // refreshNpcs() restores it afterwards
     refs.activeEncounterId = npc.enc.id;
+    storyFinished = false;
     cine.frame(npc);
     try { await refs.dialogue.run(npc.enc, group); }
     catch (e) { console.error(e); ui.toast(e.message); }
@@ -366,6 +371,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     Sound.mode('explore'); timeTarget = 1;
     player.yaw = player.facing + Math.PI; player.enabled = true; setMode('explore');
     refreshNpcs(); updateObjective(); persist();
+    if (storyFinished) askReview(save.done.length);
   }
 
   async function panel(kind) {

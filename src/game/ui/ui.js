@@ -7,6 +7,8 @@ import { pwa, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
 import { isMobile } from '../systems/quality.js';
 import { supportAvailable, loadProduct, buy } from '../systems/support.js';
+import { isTouchDevice } from './joystick.js';
+import { reviewAvailable, openReviewPage } from '../systems/review.js';
 
 // ---- UI kit assets (public/ui) -------------------------------------------------------------
 // The icon + ornament sprites are injected inline so <use href="#i-…"> works everywhere and
@@ -70,10 +72,10 @@ export const STR = {
     difficulty: 'مستوى الصعوبة', diffNote: 'يُطبَّق على القصص التي لم تُفتح بعد', gateObj: 'اجمع العملات', gatePrep: 'نجهّز العملات على الطريق…', gateOpen: 'فتحت القصة! 🎉',
     gateLine: n => `اجمع ${n === 1 ? 'عملة واحدة أخرى' : n === 2 ? 'عملتين أخريين' : n <= 10 ? `${arDigits(n)} عملات أخرى` : `${arDigits(n)} عملة أخرى`} على الطريق لتفتح القصة!`,
     stGated: 'اجمع العملات', stChain: 'بعد القصة السابقة', catEmpty: 'قصص هذا القسم قريبًا إن شاء الله', coinsWord: 'عملة',
-    supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
+    stickRow: 'مكان عصا الحركة', stickLeft: 'الشمال', stickRight: 'اليمين', rateRow: 'قيّم اللعبة', rateGo: 'قيّم', supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
     supText: 'دفعة اختيارية لمرة واحدة تساعدنا على تطوير اللعبة. كل القصص متاحة بدونها.',
     supPay: 'ادعم بـ {price}', supThanks: 'شكرًا لدعمكم!',
-    supPending: 'الدفع قيد الانتظار، وسيكتمل من Google Play.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
+    supPending: 'الدفع قيد الانتظار، وسيكتمل من المتجر.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
   },
   en: {
     title: 'Quran Journey', alt: 'رحلة مع القرآن', tagline: 'Explore · Listen · Learn · Grow', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continue', newGame: 'New Journey', settings: 'Settings',
@@ -99,10 +101,10 @@ export const STR = {
     difficulty: 'Difficulty', diffNote: 'Applies to the stories that are not open yet', gateObj: 'Collect coins', gatePrep: 'Laying out the coins on the way…', gateOpen: 'Story unlocked! 🎉',
     gateLine: n => `Collect ${n} more coin${n === 1 ? '' : 's'} on the way to open the story!`,
     stGated: 'Collect coins', stChain: 'After the previous story', catEmpty: 'Stories for this section are coming soon, in sha Allah', coinsWord: 'coins',
-    supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
+    stickRow: 'Joystick side', stickLeft: 'Left', stickRight: 'Right', rateRow: 'Rate the game', rateGo: 'Rate', supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
     supText: 'An optional one-time payment that helps us improve the game. Every story is available without it.',
     supPay: 'Support with {price}', supThanks: 'Thank you for your support!',
-    supPending: 'The payment is pending. Google Play will complete it.', supError: 'The payment did not go through. Please try again.',
+    supPending: 'The payment is pending. The store will complete it.', supError: 'The payment did not go through. Please try again.',
   },
   ru: {
     title: 'Путешествие с Кораном', alt: 'رحلة مع القرآن', tagline: 'Исследуй · Слушай · Учись · Расти', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Продолжить путешествие', newGame: 'Новое путешествие', settings: 'Настройки',
@@ -128,10 +130,10 @@ export const STR = {
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
     gateLine: n => `Собери ещё ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'монету' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'монеты' : 'монет'} на пути, чтобы открыть историю!`,
     stGated: 'Собери монеты', stChain: 'После предыдущей истории', catEmpty: 'Истории этого раздела скоро появятся, ин ша Аллах', coinsWord: 'монет',
-    supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
+    stickRow: 'Сторона джойстика', stickLeft: 'Слева', stickRight: 'Справа', rateRow: 'Оценить игру', rateGo: 'Оценить', supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
     supText: 'Необязательный разовый платёж, который помогает развивать игру. Все истории доступны и без него.',
     supPay: 'Поддержать: {price}', supThanks: 'Спасибо за поддержку!',
-    supPending: 'Платёж ожидает завершения в Google Play.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
+    supPending: 'Платёж ожидает завершения в магазине приложений.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
   },
   de: {
     title: 'Reise mit dem Koran', alt: 'رحلة مع القرآن', tagline: 'Entdecken · Zuhören · Lernen · Wachsen', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Reise fortsetzen', newGame: 'Neue Reise', settings: 'Einstellungen',
@@ -157,10 +159,10 @@ export const STR = {
     difficulty: 'Schwierigkeit', diffNote: 'Gilt für die Geschichten, die noch nicht offen sind', gateObj: 'Sammle Münzen', gatePrep: 'Die Münzen werden auf den Weg gelegt…', gateOpen: 'Geschichte freigeschaltet! 🎉',
     gateLine: n => `Sammle noch ${n === 1 ? 'eine Münze' : `${n} Münzen`} auf dem Weg, um die Geschichte zu öffnen!`,
     stGated: 'Sammle Münzen', stChain: 'Nach der vorigen Geschichte', catEmpty: 'Die Geschichten dieses Bereichs kommen bald, in scha Allah', coinsWord: 'Münzen',
-    supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
+    stickRow: 'Joystick-Seite', stickLeft: 'Links', stickRight: 'Rechts', rateRow: 'Das Spiel bewerten', rateGo: 'Bewerten', supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
     supText: 'Eine freiwillige einmalige Zahlung, die uns hilft, das Spiel zu verbessern. Alle Geschichten gibt es auch ohne sie.',
     supPay: 'Mit {price} unterstützen', supThanks: 'Danke für eure Unterstützung!',
-    supPending: 'Die Zahlung steht noch aus. Google Play schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
+    supPending: 'Die Zahlung steht noch aus. Der App-Store schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
   },
   fr: {
     title: 'Voyage avec le Coran', alt: 'رحلة مع القرآن', tagline: 'Explore · Écoute · Apprends · Grandis', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Continuer le voyage', newGame: 'Nouveau voyage', settings: 'Réglages',
@@ -186,10 +188,10 @@ export const STR = {
     difficulty: 'Difficulté', diffNote: 'S’applique aux histoires pas encore ouvertes', gateObj: 'Ramasse des pièces', gatePrep: 'On pose les pièces sur le chemin…', gateOpen: 'Histoire ouverte ! 🎉',
     gateLine: n => `Ramasse encore ${n === 1 ? 'une pièce' : `${n} pièces`} sur le chemin pour ouvrir l’histoire !`,
     stGated: 'Ramasse des pièces', stChain: 'Après l’histoire précédente', catEmpty: 'Les histoires de cette partie arrivent bientôt, in cha Allah', coinsWord: 'pièces',
-    supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
+    stickRow: 'Côté du joystick', stickLeft: 'Gauche', stickRight: 'Droite', rateRow: 'Noter le jeu', rateGo: 'Noter', supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
     supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
     supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
-    supPending: 'Le paiement est en attente. Google Play le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
+    supPending: 'Le paiement est en attente. La boutique le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
   },
 };
 
@@ -657,14 +659,16 @@ export class UI {
       <label class="row">${si('text', 'green')}<span class="lb">${esc(S.meaning)}</span><input type="checkbox" name="meaning"></label>
       <label class="row">${si('auto', 'sky')}<span class="lb">${esc(S.auto)}</span><input type="checkbox" name="auto"></label>
       <label class="row">${si('route', 'gold')}<span class="lb">${esc(S.showPath)}</span><input type="checkbox" name="path"></label>
+      ${isTouchDevice() ? `<label>${si('steps', 'teal')}<span class="lb">${esc(S.stickRow)}</span><select name="stick"><option value="left">${esc(S.stickLeft)}</option><option value="right">${esc(S.stickRight)}</option></select></label>` : ''}
       <label>${si('volume', 'coral')}<span class="lb">${esc(S.volume)}</span><input type="range" name="volume" min="0" max="1" step="0.05"></label>
       <label class="row">${si('music', 'violet')}<span class="lb">${esc(S.music)}</span><input type="checkbox" name="music"></label>
       ${isStandalone() ? `<div class="inst">${si('check', 'green')}<span class="lb">${esc(S.installed)}</span></div>` : canInstall() ? `<div class="inst">${si('download', 'teal')}<span class="lb">${esc(S.installRow)}</span><button type="button" class="inst-go">${esc(S.installNow)}</button></div>` : ''}
       ${canDownload(pwa.supported) ? `<div class="offline-dl"><button type="button" class="dl">${icon('download')}${esc(S.dlAll)}</button><small>${esc(verseOnly(st) ? S.dlHintApp : S.dlHint)}</small><div class="dl-bar" hidden><i></i></div><small class="dl-status" aria-live="polite"></small></div>` : ''}
       <div class="sup-row" hidden>${si('heart', 'coral')}<span class="lb">${esc(S.supRow)}</span><button type="button" class="sup-go">${esc(S.supOpen)}</button></div>
+      ${reviewAvailable() ? `<div class="sup-row">${si('star', 'gold')}<span class="lb">${esc(S.rateRow)}</span><button type="button" class="rate-go">${esc(S.rateGo)}</button></div>` : ''}
       <button type="button" class="danger">${icon('refresh')}${esc(S.reset)}</button>`;
     f.difficulty.value = this.save.difficulty ?? 'easy';
-    f.lang.value = st.lang; f.hero.value = st.hero === 'girl' ? 'girl' : 'boy'; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; f.volume.value = st.volume; f.music.checked = st.music;
+    f.lang.value = st.lang; f.hero.value = st.hero === 'girl' ? 'girl' : 'boy'; f.quality.value = st.quality ?? 'lite'; f.voice.checked = st.voice; f.meaning.checked = st.meaning; f.auto.checked = st.auto !== false; f.path.checked = st.path !== false; if (f.stick) f.stick.value = st.stick === 'right' ? 'right' : 'left'; f.volume.value = st.volume; f.music.checked = st.music;
     QuranService.getReciters().then(rs => {
       f.reciter.innerHTML = rs.map(r => `<option value="${r.id}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
       f.reciter.value = st.reciter;
@@ -677,7 +681,7 @@ export class UI {
       const langChanged = e?.target?.name === 'lang' && f.lang.value !== st.lang;   // restarts too: only this language's voices are loaded
       const willReload = (qualityChanged && nextQuality !== prevQuality) || langChanged;
       if (st.hero || e?.target?.name === 'hero') st.hero = f.hero.value;   // not chosen yet: the first-start picker still asks
-      Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value || st.reciter, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, volume: +f.volume.value, music: f.music.checked, quality: nextQuality });
+      Object.assign(st, { lang: f.lang.value, reciter: +f.reciter.value || st.reciter, voice: f.voice.checked, meaning: f.meaning.checked, auto: f.auto.checked, path: f.path.checked, stick: f.stick?.value ?? st.stick, volume: +f.volume.value, music: f.music.checked, quality: nextQuality });
       if (qualityChanged) st.qualityPicked = true;
       if (['reciter', 'hero'].includes(e?.target?.name)) { const d = f.querySelector('.dl-status'); if (d) d.textContent = ''; }   // another reciter or hero: not downloaded yet
       this.save.difficulty = f.difficulty.value;
@@ -718,10 +722,12 @@ export class UI {
         sup.querySelector('.sup-go').onclick = () => this.supportCard(prod);
       });
     }
+    const rate = f.querySelector('.rate-go');
+    if (rate) rate.onclick = openReviewPage;
     return this.openPanel(S.settings, f);
   }
 
-  // Separate overlay card for «Support the game» (Android parents only). Lives outside the settings
+  // Separate overlay card for «Support the game» (for parents, in the phone apps only). Lives outside the settings
   // <form> and preserves Settings' closePanel so Escape / Android back closes this card first and Settings second.
   supportCard(prod) {
     const prev = $('support');

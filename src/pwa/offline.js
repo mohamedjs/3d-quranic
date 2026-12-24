@@ -2,7 +2,7 @@
 // and reciter in use, and only says so when every piece is really stored:
 //   · the voices of that language (the chosen hero's own lines), the hero's model and the illustrations (our own files, from Cloudflare)
 //   · the Quran text, word timings, translation / tafsir and the recitation mp3s of every verse used
-// `store` is where they are kept: the service worker's caches on the web, the phone's storage in the app.
+// `store` is where they are kept: the service worker's caches on the web, the phone's storage in the apps.
 import { heroOf } from './voiceFiles.js';
 import { quranPath, fetchQuran, verseAudio, quranUrls, verseKeys } from '../game/systems/quran.js';
 
@@ -43,8 +43,8 @@ const webStore = {
   // before a language change restarts the game: the other languages' voices leave the device
   keepVoices: want => askWorker({ type: 'KEEP_VOICES', ...want }, 3000),
 };
-// The Android app: pictures and the boy's Arabic voices are inside it, other voices are kept by voiceStore.js,
-// verses and recitations by quranCache.js (7 days).
+// The apps: pictures are inside. Android carries the boy's Arabic voices and voiceStore.js keeps the others; the iPhone
+// app carries every voice (voiceStore.js has nothing to do there). Verses and recitations: quranCache.js (7 days).
 const native = typeof window !== 'undefined' && !!window.Capacitor?.isNativePlatform?.();
 const nativeStore = {
   open: async () => { navigator.storage?.persist?.().catch(() => {}); },
@@ -58,7 +58,7 @@ const nativeStore = {
 const store = native ? nativeStore : webStore;
 export const canDownload = webSupported => webSupported || native;
 // the voices are already inside the app: the button only brings the verses and recitations
-export const verseOnly = ({ lang, hero }) => native && lang === 'ar' && heroOf(hero) === 'boy';
+export const verseOnly = ({ lang, hero }) => native && (window.Capacitor.getPlatform() === 'ios' || (lang === 'ar' && heroOf(hero) === 'boy'));
 
 export const offlineKey = ({ lang, reciter, hero }) => `${lang}|${reciter}|${heroOf(hero)}`;
 export const keepVoices = want => Promise.resolve().then(() => store.keepVoices({ ...want, hero: heroOf(want.hero) })).catch(e => console.warn('offline:', e.message || e));

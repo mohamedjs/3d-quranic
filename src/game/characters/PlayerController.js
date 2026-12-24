@@ -49,7 +49,7 @@ export class PlayerController {
     addEventListener('keyup', e => this.keys.delete(e.code));
     addEventListener('blur', () => { this.keys.clear(); this.zoomHold = 0; endStick(); });
     // Pointers (each finger tracked by pointerId, so they combine):
-    //  · a touch that STARTS on the fixed joystick (bottom-left) moves the child; the knob follows
+    //  · a touch that STARTS on the fixed joystick (a bottom corner) moves the child; the knob follows
     //    the finger even off the base, until it lifts
     //  · any other finger / mouse → drag to orbit (touch keeps some inertia), a short tap walks there
     //  · two orbit fingers → pinch to zoom; fingers that pinched never orbit afterwards

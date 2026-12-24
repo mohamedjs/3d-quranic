@@ -25,7 +25,9 @@ const preview = /\.3d-quranic\.pages\.dev$/.test(location.hostname);   // Cloudf
 const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { return null; } return v; };
 // The Android app sends too: Google Play's Data safety answers list these anonymous numbers (app interactions, crash
 // logs, diagnostics, approximate location, a random id; for analytics; checked in Play Console 2026-12-22).
-const enabled = (!local && !preview) || store('quran-journey-telemetry') === '1';
+// the iPhone app sends nothing: the App Store privacy answer stays "Data Not Collected" (Kids category, docs/018)
+const iosApp = typeof window !== 'undefined' && window.Capacitor?.getPlatform?.() === 'ios';
+const enabled = !iosApp && ((!local && !preview) || store('quran-journey-telemetry') === '1');
 function uuid() {   // random per page load, kept in memory only (links a story start to its finish)
   if (crypto.randomUUID) try { return crypto.randomUUID(); } catch { /* insecure context */ }
   const b = new Uint8Array(16); crypto.getRandomValues(b); b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;

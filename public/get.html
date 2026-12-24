@@ -407,22 +407,6 @@ img { max-width: 100%; height: auto; }
   align-items: stretch;
 }
 .stores.centered { justify-content: center; }
-.browser-wrap { margin-top: 10px; }
-.browser-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 6px 10px;
-  font-size: .94rem;
-  font-weight: 700;
-  color: var(--mute);
-  text-decoration: underline;
-  text-decoration-color: var(--marker);
-  text-underline-offset: 4px;
-}
-.browser-link:hover { color: var(--ink); }
 
 /* ---------- hero ---------- */
 .hero {
@@ -770,9 +754,6 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
       <a class="btn primary" href="https://apps.apple.com/app/id6847266682">حمّلها من App Store</a>
       <span class="btn store-disabled" aria-disabled="true">قريبًا على Google Play</span>
     </div>
-    <div class="browser-wrap" data-browser-wrap hidden>
-      <a class="browser-link" href="https://3d-quranic.pages.dev/" data-i18n="store.browser">أو العبها دلوقتي في المتصفح</a>
-    </div>
   </div>
   <div class="hero-art">
     <figure class="paper-frame tilt-r hero-frame">
@@ -853,7 +834,7 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
     <div class="parents-grid">
       <div class="sticky">
         <i class="tape top"></i>
-        <span data-i18n="parents.sticky">مجانية بالكامل. من غير إعلانات ولا حساب.</span>
+        <span data-i18n="parents.sticky">مجانية. من غير إعلانات ولا حساب.</span>
       </div>
       <div class="card">
         <div class="parents-list">
@@ -861,7 +842,7 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
             <span class="p-tick" aria-hidden="true">✓</span>
             <div>
               <h3 data-i18n="parents.1.t">مجانية ومن غير إعلانات</h3>
-              <p data-i18n="parents.1.d">اللعبة مجانية للأطفال، ومفيش فيها إعلانات ولا بتطلب حساب أو تسجيل دخول.</p>
+              <p data-i18n="parents.1.d">اللعبة مجانية للأطفال، ومفيش فيها إعلانات ولا بتطلب حساب أو تسجيل دخول. في دفعة اختيارية للأهل لدعم اللعبة، ومفيش حاجة بتتقفل من غيرها.</p>
             </div>
           </div>
           <div class="p-item">
@@ -894,9 +875,6 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
         <a class="btn primary" href="https://apps.apple.com/app/id6847266682">حمّلها من App Store</a>
         <span class="btn store-disabled" aria-disabled="true">قريبًا على Google Play</span>
       </div>
-      <div class="browser-wrap" data-browser-wrap hidden>
-        <a class="browser-link" href="https://3d-quranic.pages.dev/" data-i18n="store.browser">أو العبها دلوقتي في المتصفح</a>
-      </div>
     </div>
   </section>
 </main>
@@ -923,7 +901,6 @@ const ANDROID_LIVE = false;
 const LINKS = {
   ios: "https://apps.apple.com/app/id6847266682",
   android: "https://play.google.com/store/apps/details?id=com.atharstudio.rehla",
-  browser: "https://3d-quranic.pages.dev/",
 };
 
 const ICONS = {
@@ -943,7 +920,6 @@ const T = {
     "store.ios": "حمّلها من App Store",
     "store.android": "حمّلها من Google Play",
     "store.androidSoon": "قريبًا على Google Play",
-    "store.browser": "أو العبها دلوقتي في المتصفح",
     "shots.kick": "من جوه اللعبة",
     "shots.title": "شوف اللعبة <em class=\"hl\">على حقيقتها</em>",
     "shots.sub": "لقطات حقيقية من جوه القرية والقصص، من غير أي تعديل.",
@@ -963,9 +939,9 @@ const T = {
     "how.4.d": "يسمع آيات القصة بصوت الشيخ محمد صديق المنشاوي مع شرح مبسّط.",
     "parents.kick": "للأهل",
     "parents.title": "كلمتين بسرعة للأهل",
-    "parents.sticky": "مجانية بالكامل. من غير إعلانات ولا حساب.",
+    "parents.sticky": "مجانية. من غير إعلانات ولا حساب.",
     "parents.1.t": "مجانية ومن غير إعلانات",
-    "parents.1.d": "اللعبة مجانية للأطفال، ومفيش فيها إعلانات ولا بتطلب حساب أو تسجيل دخول.",
+    "parents.1.d": "اللعبة مجانية للأطفال، ومفيش فيها إعلانات ولا بتطلب حساب أو تسجيل دخول. في دفعة اختيارية للأهل لدعم اللعبة، ومفيش حاجة بتتقفل من غيرها.",
     "parents.2.t": "عن الأصوات",
     "parents.2.d": "أصوات الشخصيات في الحوار معمولة بالذكاء الاصطناعي. أما تلاوة القرآن فبصوت الشيخ محمد صديق المنشاوي.",
     "parents.3.t": "بخمس لغات",
@@ -987,7 +963,6 @@ const T = {
     "store.ios": "Download on the App Store",
     "store.android": "Get it on Google Play",
     "store.androidSoon": "Coming soon on Google Play",
-    "store.browser": "Or play in the browser",
     "shots.kick": "Inside the game",
     "shots.title": "Real <em class=\"hl\">gameplay</em> screens",
     "shots.sub": "Unedited captures from the village, stories, quiz, and Quran recitation.",
@@ -1009,7 +984,7 @@ const T = {
     "parents.title": "A quick note for parents",
     "parents.sticky": "Free to play. No ads and no account needed.",
     "parents.1.t": "Free and ad-free",
-    "parents.1.d": "The game is free for children, with no ads and no sign-in or account required.",
+    "parents.1.d": "The game is free for children, with no ads and no sign-in or account required. Parents can support it with an optional payment; nothing in the game depends on it.",
     "parents.2.t": "About the voices",
     "parents.2.d": "Character voices are made with AI. Quran verses are recited by Sheikh Mohamed Siddiq al-Minshawi.",
     "parents.3.t": "Five languages",
@@ -1031,7 +1006,6 @@ const T = {
     "store.ios": "Im App Store laden",
     "store.android": "Bei Google Play laden",
     "store.androidSoon": "Bald bei Google Play",
-    "store.browser": "Oder direkt im Browser spielen",
     "shots.kick": "Aus dem Spiel",
     "shots.title": "Echte <em class=\"hl\">Einblicke</em> ins Spiel",
     "shots.sub": "Originalbilder aus dem Dorf, den Geschichten, dem Quiz und der Rezitation.",
@@ -1053,7 +1027,7 @@ const T = {
     "parents.title": "Kurzer Hinweis für Eltern",
     "parents.sticky": "Kostenlos spielbar. Ohne Werbung und ohne Konto.",
     "parents.1.t": "Kostenlos und ohne Werbung",
-    "parents.1.d": "Das Spiel ist kostenlos für Kinder, ohne Werbung und ohne Anmeldung oder Benutzerkonto.",
+    "parents.1.d": "Das Spiel ist kostenlos für Kinder, ohne Werbung und ohne Anmeldung oder Benutzerkonto. Eltern können es freiwillig mit einer Zahlung unterstützen; im Spiel hängt nichts davon ab.",
     "parents.2.t": "Zu den Stimmen",
     "parents.2.d": "Die Stimmen der Figuren werden mit KI erstellt. Die Koranverse rezitiert Scheich Mohamed Siddiq al-Minshawi.",
     "parents.3.t": "Fünf Sprachen",
@@ -1075,7 +1049,6 @@ const T = {
     "store.ios": "Télécharger sur l’App Store",
     "store.android": "Télécharger sur Google Play",
     "store.androidSoon": "Bientôt sur Google Play",
-    "store.browser": "Ou jouer dans le navigateur",
     "shots.kick": "Dans le jeu",
     "shots.title": "De vraies <em class=\"hl\">images</em> du jeu",
     "shots.sub": "Des captures prises directement dans le village, les histoires, le quiz et la récitation.",
@@ -1097,7 +1070,7 @@ const T = {
     "parents.title": "Un petit mot pour les parents",
     "parents.sticky": "Jeu gratuit. Sans pub, sans compte à créer.",
     "parents.1.t": "Gratuit, sans publicité",
-    "parents.1.d": "Le jeu est gratuit pour les enfants. Il n’y a ni publicité ni inscription.",
+    "parents.1.d": "Le jeu est gratuit pour les enfants. Il n’y a ni publicité ni inscription. Les parents peuvent le soutenir par un paiement facultatif ; rien dans le jeu n’en dépend.",
     "parents.2.t": "À propos des voix",
     "parents.2.d": "Les voix des personnages sont faites avec l’IA. Les versets du Coran sont récités par Cheikh Mohamed Siddiq al-Minshawi.",
     "parents.3.t": "Cinq langues",
@@ -1119,7 +1092,6 @@ const T = {
     "store.ios": "Скачать в App Store",
     "store.android": "Скачать в Google Play",
     "store.androidSoon": "Скоро в Google Play",
-    "store.browser": "Или играть в браузере",
     "shots.kick": "Внутри игры",
     "shots.title": "Настоящие <em class=\"hl\">кадры</em> из игры",
     "shots.sub": "Снимки прямо из деревни, историй, вопросов и чтения Корана.",
@@ -1141,7 +1113,7 @@ const T = {
     "parents.title": "Короткая заметка для родителей",
     "parents.sticky": "Бесплатно. Без рекламы и без регистрации.",
     "parents.1.t": "Бесплатно и без рекламы",
-    "parents.1.d": "Игра бесплатна для детей, без рекламы и без создания аккаунта.",
+    "parents.1.d": "Игра бесплатна для детей, без рекламы и без создания аккаунта. Родители могут поддержать игру по желанию; на саму игру это не влияет.",
     "parents.2.t": "О голосах в игре",
     "parents.2.d": "Голоса персонажей сделаны с помощью ИИ. Аяты Корана читает шейх Мухаммад Сиддик аль-Миншави.",
     "parents.3.t": "Пять языков",
@@ -1325,9 +1297,6 @@ const T = {
         box.appendChild(makeIOSButton(true));
         box.appendChild(makeAndroidButton(false));
       }
-    });
-    $$("[data-browser-wrap]").forEach((el) => {
-      el.hidden = os !== "desktop";
     });
   }
 

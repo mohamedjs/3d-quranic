@@ -64,3 +64,7 @@ tools/voice_studio_girl_*/node_modules/
 tools/voice_studio_girl_*/takes_rejected/
 tools/voice_studio_girl_*/record.log
 tools/voice_studio_girl_*/report.json
+tools/voice_studio_new_*/takes
+tools/voice_studio_new_*/lines
+tools/voice_studio_new_*/node_modules/
+tools/voice_studio_new_*/record.log

@@ -1,9 +1,9 @@
-// Story-spot set dressing for all 22 encounters (positions read from encounters.json at runtime).
+// Story-spot set dressing for the encounters (positions read from encounters.json at runtime).
 // Places Poly Haven props (`ph_*`) plus occasional boulders, small rocks and shrubs so every
 // storyteller inhabits a warm, fitting scene (e.g. stone fire pit for `ibrahim-and-the-fire` and
 // `umar-and-the-widow`, water pots by Uthman's well, carved benches in village courtyards).
 // Hard placement guards enforced at build time:
-//   - >= 2.15 m clear of EVERY storyteller & camel across all 22 encounters
+//   - >= 2.15 m clear of EVERY storyteller & camel across all encounters
 //   - off the roads (`pathDist > 1.75`) and out of the road->storyteller approach lane
 //   - off water (`waterDist > 0.70`, `height > WATER_Y + 0.28`)
 //   - clear of existing buildings, walls, stalls, well & other props
@@ -225,6 +225,59 @@ export const STORY_SETS = {
     ['ph_brass_pot_01', 2.9, -2.1, 0.8, 1.25],
     ['bush_a', 4.6, -1.4, 2.1, 0.95],
   ],
+  // Village south-west ([-18,-34.5]) — a trader's corner
+  'abdur-rahman-and-the-market': [
+    ['ph_wicker_basket_01', 1.2, 2.9, 0.5, 1.85],
+    ['ph_wicker_basket_01', -2.8, 2.4, 1.6, 1.70],
+    ['ph_ceramic_pot', -3.4, 1.4, 1.1, 1.05],
+    ['ph_brass_pot_01', -2.9, -1.2, 0.3, 1.25],
+    ['bush_a', -4.8, -2.8, 0.9, 0.95],
+  ],
+  // North of the river, west of the road ([-12,88])
+  'abu-ubayda-the-trustworthy': [
+    ['ph_wicker_basket_01', 0.8, -2.8, 1.2, 1.85],
+    ['ph_wooden_stool_02', -2.9, -1.6, 0.4, 2.1],
+    ['ph_ceramic_pot', -3.5, 1.2, 1.8, 1.05],
+    ['rock_small', -3.2, 4.6, 0.6, 1.0],
+    ['bush_b', -5.0, -2.8, 2.0, 0.95],
+  ],
+  // Western edge of the village ([-35,1.5]) — a night guard's lantern
+  'saad-the-night-guard': [
+    ['ph_brass_diya_lantern', 2.8, 1.4, 0.4, 1.45],
+    ['ph_wooden_stool_02', 2.6, 3.0, 1.2, 2.1],
+    ['ph_ceramic_pot', -0.8, 3.6, 2.0, 1.05],
+    ['boulder', -4.0, 3.4, 0.7, 0.95],
+  ],
+  // East of the oasis ([-84,12])
+  'adam-and-the-repentance': [
+    ['bush_a', -3.6, -2.4, 0.8, 1.0],
+    ['bush_b', -4.4, 1.2, 1.9, 0.95],
+    ['ph_wicker_basket_01', -2.6, -1.0, 0.5, 1.85],
+    ['ph_ceramic_pot', 0.4, -3.0, 1.2, 1.05],
+    ['rock_small', -3.4, 4.8, 0.3, 1.05],
+  ],
+  // Desert road, north side ([90,-18]) — a market stop
+  'shuayb-and-the-fair-scale': [
+    ['ph_brass_pot_01', -2.6, 0.8, 1.1, 1.35],
+    ['ph_wicker_basket_01', -2.8, 2.2, 0.4, 1.85],
+    ['ph_wicker_basket_01', 1.2, 2.9, 1.5, 1.70],
+    ['ph_ceramic_pot', -1.2, 3.2, 2.0, 1.1],
+    ['boulder', 5.6, 2.4, 0.9, 1.05],
+  ],
+  // Foot of the hills, end of the north road ([0,150])
+  'dawud-and-the-mountains': [
+    ['boulder', -4.0, 2.8, 0.6, 1.10],
+    ['rock_small', -3.0, 1.2, 1.4, 1.05],
+    ['ph_wooden_stool_02', -2.6, -1.6, 0.4, 2.1],
+    ['bush_b', 5.4, 2.6, 1.9, 0.95],
+  ],
+  // Northern fields, east of the road ([15,107])
+  'zakariyya-and-the-quiet-dua': [
+    ['ph_brass_diya_lantern', 0.6, -2.8, 0.4, 1.45],
+    ['ph_wooden_stool_02', 2.8, -1.6, 1.2, 2.1],
+    ['ph_ceramic_pot', 3.4, 1.0, 1.7, 1.05],
+    ['bush_a', 4.8, -2.6, 0.9, 0.95],
+  ],
 };
 
 const SEGS = PATHS.flatMap(p => p.slice(1).map((b, i) => [p[i], b]));
@@ -251,7 +304,7 @@ export function buildStorySets(encounters, existingColliders = []) {
   const colliders = [];
   const clearings = [];
 
-  // Collect ALL storyteller and camel positions across all 22 encounters for strict >= 2.0 m clearance
+  // Collect ALL storyteller and camel positions across all encounters for strict >= 2.0 m clearance
   const tellers = [];
   for (const e of encounters) {
     for (const c of e.characters ?? []) {

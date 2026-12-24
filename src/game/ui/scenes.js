@@ -204,6 +204,51 @@ const SCENES = {
       <rect x="360" y="520" width="760" height="150" fill="#b08848"/><ellipse cx="700" cy="590" rx="150" ry="40" fill="#c07a44"/><ellipse cx="700" cy="584" rx="120" ry="28" fill="#8a4a22"/>
       ${g(940, 610, 1.4, jugS())}<rect x="220" y="520" width="140" height="90" rx="30" fill="#9a3a2a"/>`;
   },
+  // ---- light generated scenes (no painted file): places, objects and animals only
+  souk(r, id) {                                             // market stalls at morning, no people
+    const stall = (x, w, a, b) => `<rect x="${x + 10}" y="330" width="10" height="250" fill="#5a3b26"/><rect x="${x + w - 20}" y="330" width="10" height="250" fill="#5a3b26"/>
+      ${Array.from({ length: 8 }, (_, i) => `<path d="M${x + i * w / 8} 300 h${w / 8} v60 a${w / 16} 18 0 0 1 -${w / 8} 0 Z" fill="${i % 2 ? a : b}"/>`).join('')}
+      <rect x="${x}" y="480" width="${w}" height="26" rx="6" fill="#8a5a34"/><rect x="${x + 14}" y="506" width="${w - 28}" height="80" fill="#6b4428"/>`;
+    return `<defs>${sky(id + 's', [[0, '#8fc3d8'], [0.6, '#f6dcae'], [1, '#f8e6c4']])}</defs>
+      <rect width="${W}" height="${H}" fill="url(#${id}s)"/>${houseS(40, 560, 300, 330, '#d8a878')}${houseS(1240, 560, 320, 360, '#cf9c6c')}${houseS(620, 560, 360, 290, '#e0b488')}
+      <rect y="560" width="${W}" height="${H}" fill="#c39a68"/>${stall(150, 400, '#c4553a', '#f2e2c0')}${stall(620, 400, '#3d7f86', '#f2e2c0')}${stall(1090, 400, '#c98f2e', '#f2e2c0')}
+      ${basketS(260, 440, 60)}${datesS(r, 26, 260, 436, 52, 12, ['#8a4a22', '#6a3418', '#b0702e'], 8)}${basketS(430, 440, 60, '#977040')}${datesS(r, 22, 430, 436, 52, 12, ['#d8962a', '#e0b04a'], 8)}
+      ${g(740, 480, 0.9, jugS())}${g(850, 480, 0.7, jugS('#8f4c2c'))}${g(930, 480, 0.9, jugS('#c07a4a'))}
+      ${basketS(1200, 440, 60)}${datesS(r, 22, 1200, 436, 52, 12, ['#7a9a3a', '#5f8030'], 9)}<ellipse cx="1370" cy="452" rx="62" ry="28" fill="#efe6d0"/><ellipse cx="1370" cy="440" rx="44" ry="18" fill="#fbf5e6"/>`;
+  },
+  scale(r, id) {                                            // a level balance, full on both sides
+    const pan = x => `<path d="M${x} 210 L${x - 110} 420 M${x} 210 L${x + 110} 420" stroke="#8a6a2a" stroke-width="4"/><path d="M${x - 130} 420 H${x + 130} Q${x + 100} 490 ${x} 490 Q${x - 100} 490 ${x - 130} 420 Z" fill="#c9a24a"/>`;
+    return `<defs>${sky(id + 's', [[0, '#f3dcae'], [1, '#dba868']])}</defs><rect width="${W}" height="${H}" fill="url(#${id}s)"/>
+      <circle cx="800" cy="330" r="330" fill="#fff0c8" opacity=".45"/><rect y="590" width="${W}" height="${H}" fill="#8a5a34"/><rect y="590" width="${W}" height="14" fill="#a87246"/>
+      <ellipse cx="460" cy="424" rx="96" ry="34" fill="#e2c27a"/><ellipse cx="1140" cy="424" rx="96" ry="34" fill="#e2c27a"/>
+      ${datesS(r, 60, 460, 412, 90, 26, ['#f0d898', '#d9b45e', '#e8c87c'], 6)}${datesS(r, 60, 1140, 412, 90, 26, ['#f0d898', '#d9b45e', '#e8c87c'], 6)}
+      <g fill="none" stroke-linecap="round">${pan(460)}${pan(1140)}</g>
+      <rect x="788" y="150" width="24" height="410" rx="10" fill="#a8822f"/><path d="M660 594 Q800 520 940 594 Z" fill="#a8822f"/>
+      <rect x="440" y="198" width="720" height="18" rx="9" fill="#b88f38"/><circle cx="800" cy="160" r="26" fill="#d8b04e"/><circle cx="460" cy="208" r="13" fill="#d8b04e"/><circle cx="1140" cy="208" r="13" fill="#d8b04e"/>`;
+  },
+  mountain_birds(r, id) {                                   // sunrise over the mountains, birds in the sky
+    return `<defs>${sky(id + 's', [[0, '#6f9cc4'], [0.5, '#f4c79a'], [1, '#fbe6bd']])}${sunGlow(id + 'g')}</defs>
+      <rect width="${W}" height="${H}" fill="url(#${id}s)"/><circle cx="820" cy="380" r="300" fill="url(#${id}g)"/>
+      ${ridge(r, 430, 230, '#a48aa4', 120, 0.75)}${ridge(r, 520, 220, '#7d6a80', 105, 0.95)}${ridge(r, 610, 150, '#5c5a52', 85)}
+      <path d="M0 ${H} L0 640 Q400 580 800 630 T${W} 610 L${W} ${H} Z" fill="#6f7f45"/>
+      <g class="drift">${Array.from({ length: 16 }, (_, i) => g(330 + (i % 8) * 120 + r() * 60, 90 + ((i / 8) | 0) * 100 + r() * 60, 1.1 + r() * 1.1, bird('#3a2c30'))).join('')}</g>`;
+  },
+  garden(r, id) {                                           // a green garden with one fruit tree standing apart
+    const tree = (x, y, s, leaf, fruit) => g(x, y, s, `<path d="M-14 0 Q-6 -80 -12 -150 L12 -150 Q8 -80 16 0 Z" fill="#6b4a2c"/>${[[-60, -180, 62], [60, -180, 62], [0, -230, 78], [0, -170, 70]].map(([a, b, c]) => `<circle cx="${a}" cy="${b}" r="${c}" fill="${leaf}"/>`).join('')}${datesS(r, 16, 0, -195, 100, 70, fruit, 9)}`);
+    return `<defs>${sky(id + 's', [[0, '#8ecbe0'], [1, '#e8f4d8']])}</defs><rect width="${W}" height="${H}" fill="url(#${id}s)"/>
+      <path d="M0 ${H} L0 430 Q400 370 800 420 T${W} 400 L${W} ${H} Z" fill="#8fbf5e"/>
+      ${[80, 260, 430, 1330, 1500].map((x, i) => tree(x, 470 + (i % 2) * 30, 0.75, i % 2 ? '#4f8f3f' : '#5fa04a', ['#e88a3a', '#f0b84a'])).join('')}
+      <path d="M560 ${H} Q640 560 470 510 T560 430 L620 430 Q560 500 660 540 T760 ${H} Z" fill="#6fc0d8"/><path d="M0 ${H} L0 600 Q300 560 560 640 L580 ${H} Z M740 ${H} Q900 590 1200 610 T${W} 580 L${W} ${H} Z" fill="#6da646"/>
+      ${tree(1010, 610, 1.35, '#3f7f3a', ['#c8443a', '#d8604a'])}
+      ${Array.from({ length: 46 }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(640 + r() * 50).toFixed(0)}" r="${(4 + r() * 4).toFixed(1)}" fill="${['#f6e27a', '#f2a0b4', '#fdf6e6', '#c89ae0'][(r() * 4) | 0]}"/>`).join('')}`;
+  },
+  whale_ribs(r, id) {                                       // the sea shore, two huge ribs, a camel passing below
+    return `<defs>${sky(id + 's', [[0, '#7fb8d4'], [0.55, '#f2dcb4'], [1, '#f6e6c6']])}</defs><rect width="${W}" height="${H}" fill="url(#${id}s)"/>
+      <rect y="360" width="${W}" height="150" fill="#3f8ea6"/>${[385, 420, 460].map(y => `<path d="M0 ${y} ${Array.from({ length: 16 }, (_, i) => `q50 ${i % 2 ? 8 : -8} 100 0`).join(' ')}" stroke="#bfe2ea" stroke-width="4" fill="none" opacity=".7"/>`).join('')}
+      ${dunes(500, '#e2c08a', 18)}${dunes(590, '#d4ab70', 14)}
+      <path d="M560 640 Q470 220 800 110 Q560 270 610 640 Z" fill="#f4ecd8"/><path d="M1040 640 Q1130 220 800 110 Q1040 270 990 640 Z" fill="#e6dac0"/>
+      ${g(790, 540, 1.7, camel())}<g class="drift">${[0, 1, 2, 3].map(i => g(1200 + i * 70, 150 + (i % 2) * 34, 1.2, bird())).join('')}</g>`;
+  },
   story_book(r, id) {
     const lines = side => Array.from({ length: 9 }, (_, i) => `<line x1="${side ? 820 : 620}" y1="${470 + i * 16}" x2="${(side ? 820 : 620) + 120 + r() * 50}" y2="${470 + i * 16}" stroke="#5a3a24" stroke-width="4" opacity=".7"/>`).join('');
     return `<defs>${sky(id + 's', [[0, '#6c7fae'], [0.55, '#e39a72'], [1, '#fbd592']])}${sunGlow(id + 'g')}</defs>

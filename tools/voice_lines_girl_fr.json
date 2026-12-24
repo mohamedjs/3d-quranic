@@ -807,6 +807,7 @@
 "text": "Non, c'était qui ?",
 "encs": [
 "abu-bakr-the-cave",
+"dawud-and-the-mountains",
 "umar-and-the-widow"
 ]
 },
@@ -1944,6 +1945,492 @@
 "text": "J'accueillerai tous nos invités avec le sourire et de bonnes manières, et je partagerai ce que j'ai !",
 "encs": [
 "abu-ayyub-the-host"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/hamdan-3d032286d6",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "Bonjour, ma grande ! Je suis marchand, et j'adore les histoires de marchands honnêtes. Aujourd'hui, on va te parler d'un des dix à qui le Paradis a été promis : Abdur-Rahman ibn Awf, qu'Allah l'agrée.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-86b2fd458d",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Oui, il a émigré de La Mecque à Médine !",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-ef384c2d90",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Non, racontez-moi son histoire !",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-80cd72afff",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Comment a-t-il vécu à Médine, si loin de chez lui ?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-f5667b1923",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "La moitié de tout ! Et Abdur-Rahman l'a prise ?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-697d67810d",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Et qu'a-t-il fait au marché ?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-a819ca0824",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Et qu'a-t-il fait quand il a eu beaucoup d'argent ?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abdur-rahman-and-the-market/player-girl-ad4e5ec6f7",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Je ferai bien mon travail, et je demanderai à Allah de bénir tous ceux qui m'aident !",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/amina-e92dbb31f2",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "Bonjour, ma chérie ! Aujourd'hui, on va te parler d'Abu Ubayda ibn al-Jarrah, qu'Allah l'agrée. C'est un des dix à qui le Paradis a été promis, et il a un très beau surnom.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-79a325d6db",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "C'est quelqu'un qui garde bien ce qu'on lui confie et qui ne ment pas !",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-7ac33f03aa",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Non, ça veut dire quoi ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-38e33ec57b",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Qui lui a donné ce surnom ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-b62f9d42bf",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Et qui le Prophète ﷺ a-t-il choisi ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-8257b85a02",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Vous avez une autre histoire sur lui ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-bd3b7e9bd7",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Une seule datte ! Et après, qu'est-ce qu'ils ont mangé ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/abu-ubayda-the-trustworthy/player-girl-68d12bc30e",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Je prendrai soin de tout ce qu'on me confie, et je le rendrai en bon état !",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "fr/saad-the-night-guard/sheikh-ada39ef964",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "Assalamou alaykoum, ma grande ! Imagine Médine par une nuit calme. Tout le monde dort, et un seul homme marche dans le noir vers la maison du Prophète ﷺ… pour le protéger !",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-d2d98d5c87",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Sa'd ibn Abi Waqqas !",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-4a7fe803c9",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Non, c'était qui, cet homme ?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-e26516a94e",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Pourquoi est-il venu la nuit ?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-d9dfd9341b",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Que s'est-il passé quand il est arrivé ?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-611225fcb7",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Le Prophète ﷺ a-t-il encore prié pour Sa'd ?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-746e8687dc",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Ses compagnons ont-ils continué à veiller sur lui ?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/saad-the-night-guard/player-girl-4b5053b581",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "J'aiderai papa et maman avant même qu'ils me le demandent !",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/aunt-7dc3f0c63b",
+"enc": "adam-and-the-repentance",
+"speaker": "aunt",
+"text": "Bonjour, ma chérie ! Regarde cette argile sous les palmiers… C'est avec de l'argile qu'Allah a créé le premier homme : Adam, que la paix soit sur lui, le père de tous les humains.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-c9cbda1fc7",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Il lui a appris les noms !",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-17d5be8fbd",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Non, qu'est-ce qu'Il lui a appris ?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-fb37d3026b",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Et les anges, ils connaissaient ces noms ?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-481d4ea898",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Et où vivait Adam ?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-d8ebeb181c",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Est-ce qu'il a mangé de l'arbre ?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-92ef9e187e",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Et qu'ont-ils dit à Allah ?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/adam-and-the-repentance/player-girl-95b478d4ea",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Si je fais une erreur, je dirai « Astaghfirullah » et je la réparerai !",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/hamdan-90543d8e44",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "Bonjour, ma grande ! Voici ma balance, c'est ce qu'un marchand a de plus important. Aujourd'hui, on va te parler du prophète Shu'ayb, que la paix soit sur lui, qui apprenait aux gens à peser honnêtement.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-b23e668222",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Ils donnent aux gens moins que leur dû !",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-b70aa1bc8a",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Non, comment ils font ?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-03fad12809",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Et le peuple de Shu'ayb trichait ?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-ab900fb51b",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Et que leur a-t-il dit ?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-1438ca10de",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Est-ce qu'ils l'ont écouté ?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-2f2572250e",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Et comment l'histoire s'est terminée ?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/shuayb-and-the-fair-scale/player-girl-2efe59f976",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Je ne tricherai jamais, ni au jeu, ni à l'école !",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/sheikh-2dacbeade0",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "Assalamou alaykoum, ma grande ! Que le matin est beau près des montagnes ! Ici, je pense au prophète Dawud, que la paix soit sur lui. Allah lui a donné le Zabur, la sagesse et un royaume.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/player-girl-53e8444a6b",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Les montagnes et les oiseaux !",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/player-girl-ffb471105d",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Des montagnes qui glorifient Allah ! Comment ça ?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/player-girl-d7d26cabd3",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Qu'est-ce qu'Allah lui a donné d'autre ?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/player-girl-5ba012d550",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Il était roi, alors pourquoi travaillait-il de ses mains ?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/dawud-and-the-mountains/player-girl-367ae4d889",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Subhanallah ! Je glorifierai Allah chaque matin avec les oiseaux !",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/farmer-6d4d217869",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "Bonjour, ma petite ! Aujourd'hui, on va te parler du prophète Zakariyya, que la paix soit sur lui. Il était charpentier, il travaillait de ses mains, et il invoquait souvent Allah.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-d5312e042c",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Oui, c'est lui qui s'occupait de Maryam !",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-27a896fa66",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Non, c'est qui ?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-61ee3eec53",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Et comment ça se passait, avec Maryam ?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-f51fe8a188",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Est-ce qu'il a invoqué à voix haute ?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-187be3dde9",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Est-ce qu'Allah l'a exaucé ?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-890faebfe1",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Et comment était Yahya ?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "fr/zakariyya-and-the-quiet-dua/player-girl-d319d1c264",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Ce soir, je ferai une invocation à voix basse, et je sais qu'Allah m'entend !",
+"encs": [
+"zakariyya-and-the-quiet-dua"
 ]
 }
 ]

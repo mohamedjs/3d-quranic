@@ -7,6 +7,8 @@
     python3 tools/studio_batches.py --girl --lang=en   # girl hero lines for en/fr/de/ru → tools/voice_studio_girl_<l>
     python3 tools/studio_batches.py --girl --only=ID,ID   # only these lines, one take per speaker (ar__fix__<speaker>__01),
                                                           # added to batches.json next to the takes already there
+    python3 tools/studio_batches.py --stories=ID,ID --studio=tools/voice_studio_new_seven   # new stories only: every spoken line
+                                                          # that has no take yet, all five languages, for the boy and the girl
 
 One take = one story + one speaker, at most MAX_LINES lines / MAX_CHARS characters, read in ONE voice.
 → tools/voice_studio/batches.json   [{id, lang, enc, speaker, voice, style, lines:[{id, text}], text}]
@@ -20,7 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 import sys
 ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
 GIRL = '--girl' in sys.argv
-LANGS = (ARG('lang').split(',') if ARG('lang') else ['ar']) if GIRL else (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru'])
+STORIES = ARG('stories').split(',') if ARG('stories') else None
+LANGS = (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru', 'fr', 'de']) if STORIES else (ARG('lang').split(',') if ARG('lang') else ['ar']) if GIRL else (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru'])
 DEFAULT_OUT = ('tools/voice_studio_girl' if LANGS == ['ar'] else f'tools/voice_studio_girl_{LANGS[0]}') if GIRL else 'tools/voice_studio'
 OUT = ROOT / (ARG('studio') or DEFAULT_OUT)
 ONLY = set(ARG('only').split(',')) if ARG('only') else None   # line ids to record again
@@ -59,8 +62,44 @@ def girl_keys(L):
     return [L['text']] if L['speaker'] == 'narrator' else [f"{enc}/{L['speaker']}|{L['text']}" for enc in L.get('encs', [L['enc']])]
 
 
+def spoken_lines(lang):
+    """[(hero, line)] of STORIES still without a take. Greetings and 'after' are bubbles: never spoken."""
+    sfx = '' if lang == 'ar' else f'_{lang}'
+    data = json.loads((ROOT / 'public/data/encounters.json').read_text())['encounters']
+    enc = {e['id']: e for e in data if e['id'] in STORIES}
+    if len(enc) != len(STORIES): sys.exit('no such story: ' + ', '.join(set(STORIES) - set(enc)))
+    silent = {e[f][lang] for e in enc.values() for f in ('greeting', 'after')}
+    narration = {e['narration'][lang] for e in enc.values()}
+    out = []
+    for L in json.loads((ROOT / f'tools/voice_lines{sfx}.json').read_text()):
+        mine = L['text'] in narration if L['speaker'] == 'narrator' else L['enc'] in enc and L['text'] not in silent
+        if mine and L['text'] not in manifest: out.append(('boy', L))
+    for L in json.loads((ROOT / f'tools/voice_lines_girl{sfx}.json').read_text()):
+        if L['speaker'] != 'narrator' and not set(L['encs']) & set(enc): continue
+        if any(k in manifest for k in girl_keys(L)): continue
+        out.append(('girl', L))
+    return out
+
+
+def story_batches(lang):
+    """One voice per take, the lines of several stories together: fewer takes of the daily quota."""
+    groups = {}
+    for hero, L in spoken_lines(lang): groups.setdefault((hero, L['speaker']), []).append(L)
+    for (hero, sp), ls in groups.items():
+        chunk, size, part = [], 0, 1
+        for L in ls + [None]:
+            t = spoken(L['text'], lang) if L else ''
+            if chunk and (L is None or len(chunk) >= MAX_LINES or size + len(t) > MAX_CHARS):
+                v = voices[sp]
+                yield {'id': f'{lang}__new-{hero}__{sp}__{part:02d}', 'lang': lang, 'enc': f'new-{hero}', 'speaker': sp, 'voice': v['voice'],
+                       'style': STYLE[lang].format(profile=v['profile']), 'lines': chunk, 'text': '\n\n'.join(c['text'] for c in chunk)}
+                chunk, size, part = [], 0, part + 1
+            if L: chunk.append({'id': L['id'], 'text': t}); size += len(t)
+
+
 batches = []
 for lang in LANGS:
+    if STORIES: batches += story_batches(lang); continue
     f = ('voice_lines_girl.json' if lang == 'ar' else f'voice_lines_girl_{lang}.json') if GIRL else ('voice_lines.json' if lang == 'ar' else f'voice_lines_{lang}.json')
     lines = json.loads((ROOT / 'tools' / f).read_text())
     if ONLY:
@@ -92,7 +131,7 @@ for lang in LANGS:
 
 (OUT / 'batches').mkdir(parents=True, exist_ok=True)
 (OUT / 'takes').mkdir(exist_ok=True)
-if GIRL and OUT != ROOT / 'tools/voice_studio_girl':
+if (GIRL or STORIES) and OUT != ROOT / 'tools/voice_studio_girl':
     src_studio = ROOT / 'tools/voice_studio_girl'
     for name in ('record.mjs', 'package.json'):
         dst = OUT / name

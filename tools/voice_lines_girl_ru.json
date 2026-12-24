@@ -978,7 +978,8 @@
 "speaker": "player-girl",
 "text": "Нет, а кто?",
 "encs": [
-"abu-bakr-the-cave"
+"abu-bakr-the-cave",
+"dawud-and-the-mountains"
 ]
 },
 {
@@ -1077,7 +1078,8 @@
 "speaker": "player-girl",
 "text": "Нет, а кто он?",
 "encs": [
-"umar-and-the-widow"
+"umar-and-the-widow",
+"zakariyya-and-the-quiet-dua"
 ]
 },
 {
@@ -2502,6 +2504,627 @@
 "text": "Я буду встречать каждого гостя с улыбкой и уважением и делиться тем, что у меня есть!",
 "encs": [
 "abu-ayyub-the-host"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/hamdan-daeaa87ae9",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "Здравствуй, доченька! Я торговец и люблю истории о честных торговцах. Сегодня мы расскажем об одном из десяти, кого обрадовали вестью о Рае: об Абдуррахмане ибн Ауфе, да будет доволен им Аллах.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-11196efdcb",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Да, он переселился из Мекки в Медину!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-a1cf6a0f2b",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Нет, расскажите мне о нём!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-ee066720d8",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "А как он жил в Медине, вдали от дома?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-bc92bdd984",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Половину всего! И Абдуррахман взял?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/hamdan-2f521796bf",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "hamdan",
+"text": "Молодец, доченька! Он хотел трудиться и сам зарабатывать на жизнь.",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-4789debdc5",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "И что он делал на рынке?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-e9ec707148",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "А что он делал, когда у него стало много денег?",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abdur-rahman-and-the-market/player-girl-bfd5388503",
+"enc": "abdur-rahman-and-the-market",
+"speaker": "player-girl",
+"text": "Я буду стараться в делах и просить Аллаха благословить каждого, кто мне помогает!",
+"encs": [
+"abdur-rahman-and-the-market"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/amina-42529c94e9",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "Здравствуй, моя хорошая! Сегодня мы расскажем об Абу Убайде ибн аль-Джаррахе, да будет доволен им Аллах. Он один из десяти, кого обрадовали вестью о Рае, и у него очень красивое прозвище.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/farmer-52ee07663b",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "Его называют «надёжный человек этой общины». Ты знаешь, что значит «надёжный», доченька?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-b657539a03",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Тот, кто бережёт доверенное и не лжёт!",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/farmer-9e5501cde0",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "Молодец, доченька! Ты даёшь ему вещь на хранение, и он возвращает её такой же, какой она была.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-507f5babf7",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Нет, а что это значит?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-8e9583487f",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "А кто дал ему это прозвище?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-1d7b509641",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "И кого выбрал Пророк ﷺ?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/farmer-e66ce5e451",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "farmer",
+"text": "Молодец, доченька! Надёжность дороже денег.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-350cc56002",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "А есть ещё история о нём?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-b108fdab04",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Всего один финик! А что они ели потом?",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/amina-3972d721bc",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "amina",
+"text": "Отлично, моя хорошая! Как прекрасно, когда о тебе говорят: на неё можно положиться.",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/abu-ubayda-the-trustworthy/player-girl-cd33671094",
+"enc": "abu-ubayda-the-trustworthy",
+"speaker": "player-girl",
+"text": "Я буду беречь всё, что мне доверят, и возвращать в целости!",
+"encs": [
+"abu-ubayda-the-trustworthy"
+]
+},
+{
+"id": "ru/saad-the-night-guard/sheikh-04810cf493",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "Ассаляму алейкум, доченька! Представь себе Медину тихой ночью. Все спят, и только один человек идёт в темноте к дому Пророка ﷺ… чтобы охранять его!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/hamdan-02104ca386",
+"enc": "saad-the-night-guard",
+"speaker": "hamdan",
+"text": "Ты знаешь, кто этот страж, доченька?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-e3becc2d1e",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Саад ибн Абу Ваккас!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-335d06b7ad",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Нет, кто был этот человек?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-2f94a7e9bb",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "А почему он пришёл ночью?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-d01291df93",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Что было, когда он пришёл?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/sheikh-7c756c62bd",
+"enc": "saad-the-night-guard",
+"speaker": "sheikh",
+"text": "Молодец, доченька! Кто любит, тот заботится.",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-85a1a56335",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "А Пророк ﷺ ещё молился за Саада?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-be853172b9",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "И сподвижники охраняли его каждую ночь?",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/hamdan-4763827049",
+"enc": "saad-the-night-guard",
+"speaker": "hamdan",
+"text": "Отлично, доченька! А хранит нас Аллах, и ночью, и днём.",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/saad-the-night-guard/player-girl-e5aa7ad295",
+"enc": "saad-the-night-guard",
+"speaker": "player-girl",
+"text": "Я буду помогать папе и маме раньше, чем они попросят!",
+"encs": [
+"saad-the-night-guard"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/aunt-367d489a3e",
+"enc": "adam-and-the-repentance",
+"speaker": "aunt",
+"text": "Здравствуй, моя милая! Посмотри на эту глину под пальмами… Из глины Аллах создал первого человека — Адама, мир ему, отца всех людей.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-550ac51b09",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Он научил его именам!",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/sheikh-3e34b5b40d",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "Молодец, доченька! Он научил его именам всех вещей.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-cb4c14a128",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Нет, а чему?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-66c908400c",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "А ангелы знали эти имена?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-ea62819cfb",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "А где жил Адам?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-004cbdd354",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "А он съел плод с дерева?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-f7a088aa7b",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "И что они сказали Аллаху?",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/sheikh-356cd86074",
+"enc": "adam-and-the-repentance",
+"speaker": "sheikh",
+"text": "Отлично, доченька! Дверь покаяния открыта, Аллах — Прощающий, Милосердный.",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/adam-and-the-repentance/player-girl-065ea91e87",
+"enc": "adam-and-the-repentance",
+"speaker": "player-girl",
+"text": "Если я ошибусь, скажу: «Астагфируллах» — и всё исправлю!",
+"encs": [
+"adam-and-the-repentance"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/hamdan-027c0938a3",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "Здравствуй, доченька! Это мои весы — самая важная вещь для торговца. Сегодня мы расскажем о пророке Аллаха Шуайбе, мир ему, который учил людей взвешивать честно.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/farmer-48e9b1ef61",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "Ты знаешь, доченька, как некоторые обманывают на весах?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-32cf7bb504",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Дают людям меньше, чем положено!",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/farmer-1e8cbb8173",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "Молодец, доченька! Покупатель платит за полную меру, а получает меньше. Это несправедливо.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-cbc4ed035c",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Нет, а как?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-ea3f218207",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "И народ Шуайба обманывал?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-05a47d839d",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "И что он им говорил?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/hamdan-714e2c3a3d",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "hamdan",
+"text": "Молодец, доченька! Честный торговец отдаёт всё сполна.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-2228925a50",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "И они послушались?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-9e611c349e",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "А чем всё закончилось?",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/farmer-717b06deaf",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "farmer",
+"text": "Отлично, доченька! Аллах видит нас всегда, даже в игре и в школе.",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/shuayb-and-the-fair-scale/player-girl-3567d01686",
+"enc": "shuayb-and-the-fair-scale",
+"speaker": "player-girl",
+"text": "Я никогда не буду обманывать, ни в игре, ни в учёбе!",
+"encs": [
+"shuayb-and-the-fair-scale"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/sheikh-9d455e6543",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "Ассаляму алейкум, доченька! Как прекрасно утро у гор! Здесь я вспоминаю пророка Аллаха Дауда, мир ему. Аллах дал ему Забур, мудрость и царство.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/player-girl-e682167730",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Горы и птицы!",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/player-girl-f6be292ec2",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Горы славят Аллаха! Как это?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/player-girl-c294f7ece3",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "А что ещё Аллах дал ему?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/sheikh-006162e583",
+"enc": "dawud-and-the-mountains",
+"speaker": "sheikh",
+"text": "Молодец, доченька! Аллах сделал для него железо мягким, и он работал очень старательно.",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/player-girl-15ca5f42e6",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Он был царём, зачем же он работал руками?",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/dawud-and-the-mountains/player-girl-b52e943ee5",
+"enc": "dawud-and-the-mountains",
+"speaker": "player-girl",
+"text": "Субханаллах! Я буду славить Аллаха каждое утро вместе с птицами!",
+"encs": [
+"dawud-and-the-mountains"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/farmer-6b76f6e752",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "Здравствуй, доченька! Сегодня мы расскажем о пророке Аллаха Закарии, мир ему. Он был плотником, трудился своими руками и часто взывал к Аллаху.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-50d56dddb7",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Да, он заботился о Марьям!",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-cc10ef47a3",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "А как жила Марьям под его опекой?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-5e7e8019c2",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Он взывал громко?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-85fe5abea2",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "И Аллах ответил ему?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-c2035466dc",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "А каким был Яхья?",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/farmer-9507abf53c",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "farmer",
+"text": "Отлично, доченька! Аллах даёт нам то, что для нас лучше, и в нужное время.",
+"encs": [
+"zakariyya-and-the-quiet-dua"
+]
+},
+{
+"id": "ru/zakariyya-and-the-quiet-dua/player-girl-7a14feac1e",
+"enc": "zakariyya-and-the-quiet-dua",
+"speaker": "player-girl",
+"text": "Сегодня вечером я тихо обращусь к Аллаху и знаю, что Он меня слышит!",
+"encs": [
+"zakariyya-and-the-quiet-dua"
 ]
 }
 ]

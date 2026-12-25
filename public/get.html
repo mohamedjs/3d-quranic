@@ -357,40 +357,21 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Notebook buttons & store controls ---------- */
 .stores {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  display: flex;
+  gap: 10px;
   width: 100%;
-  max-width: 380px;
+  max-width: 420px;
   margin: 0 0 26px;
 }
 .cta-box .stores { margin: 0 auto; }
-.store {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  overflow: hidden;
-  color: var(--ink);
-  background: var(--card);
-  border: 1.5px solid var(--ink);
-  border-radius: 20px;
-  box-shadow: 3px 3px 0 var(--ink);
-  font-weight: 800;
-  font-size: 1.15rem;
-  text-decoration: none;
-  transition: transform .12s, box-shadow .12s;
-}
-.store:hover { color: var(--ink); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
-.store:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
-.store svg { width: 76px; height: 76px; margin: 16px 0 12px; display: block; }
-.store span {
-  width: 100%;
-  padding: 11px 6px;
-  text-align: center;
-  color: var(--on-marker);
-  background: var(--marker);
-  border-top: 1.5px solid var(--ink);
-}
+/* official store badges: the flex weights are their width/height ratios, so both get the same height */
+.store { display: block; min-width: 0; border-radius: 8px; transition: transform .12s; }
+.store.ios { flex: 3 1 0; }
+.store.android { flex: 3.36 1 0; }
+[lang="fr"] .store.ios { flex-grow: 3.16; }
+.store img { display: block; width: 100%; height: auto; }
+.store:hover { transform: translateY(-2px); }
+.store:active { transform: none; }
 
 /* ---------- hero ---------- */
 .hero {
@@ -725,14 +706,8 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
 <header class="wrap hero" id="top">
   <div class="hero-copy">
     <div class="stores">
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.atharstudio.rehla" aria-label="Android, Google Play">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><g id="ico-android"><path d="M19.7,19.2L4.3,35.3c0.5,1.7,2.1,3,4,3c0.8,0,1.5-0.2,2.1-0.6l0,0l17.4-9.9L19.7,19.2z" fill="#EA4335"/><path d="M35.3,16.4L35.3,16.4l-7.5-4.3l-8.4,7.4l8.5,8.3l7.5-4.2c1.3-0.7,2.2-2.1,2.2-3.6C37.5,18.5,36.6,17.1,35.3,16.4z" fill="#FBBC04"/><path d="M4.3,4.7C4.2,5,4.2,5.4,4.2,5.8v28.5c0,0.4,0,0.7,0.1,1.1l16-15.7L4.3,4.7z" fill="#4285F4"/><path d="M19.8,20l8-7.9L10.5,2.3C9.9,1.9,9.1,1.7,8.3,1.7c-1.9,0-3.6,1.3-4,3c0,0,0,0,0,0L19.8,20z" fill="#34A853"/></g></svg>
-        <span data-i18n="store.dl">تحميل</span>
-      </a>
-      <a class="store" href="https://apps.apple.com/app/id6847266682" aria-label="iPhone, iPad, App Store">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><g id="ico-ios"><defs><linearGradient id="as-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1ac7fb"/><stop offset="1" stop-color="#1d70f2"/></linearGradient></defs><rect width="40" height="40" rx="9" fill="url(#as-bg)"/><path fill="#fff" transform="translate(6.4 7.6) scale(1.19)" d="M11.417 12.204H8.094l5.8-10.067q.285-.492.178-1.065a1.21 1.21 0 0 0-.637-.87Q12.9-.112 12.353.082a1.43 1.43 0 0 0-.811.684l-.575.942-.572-.942a1.46 1.46 0 0 0-.81-.69q-.541-.198-1.084.128-.53.306-.628.874t.188 1.06L9.412 4.45l-4.49 7.755H1.434q-.554 0-.994.378-.44.379-.44.992 0 .605.44.983t.994.378h11.979a2.45 2.45 0 0 0-.017-1.242 2.1 2.1 0 0 0-.66-1.06q-.49-.429-1.32-.429m9.086 0h-3.477l-3.798-6.559q-.57.42-.811 1.244a4.7 4.7 0 0 0-.154 1.755q.087.93.506 1.656l4.798 8.288q.276.49.818.685.54.195 1.084-.112.533-.299.64-.87.109-.573-.179-1.073L18.6 14.935h1.904q.561 0 .998-.378.435-.378.436-.983 0-.614-.436-.992a1.48 1.48 0 0 0-.998-.378m-17.72 3.713-.758 1.3q-.285.5-.184 1.069.102.567.625.875.551.315 1.094.116a1.5 1.5 0 0 0 .818-.689l1.106-1.881q-.132-.238-.506-.498a2.5 2.5 0 0 0-.937-.374q-.564-.113-1.257.082"/></g></svg>
-        <span data-i18n="store.dl">تحميل</span>
-      </a>
+      <a class="store ios" href="https://apps.apple.com/app/id6847266682"><img data-badge="a" data-ext="svg" src="/landing/badges/a-ar.svg" alt="App Store" width="120" height="40"></a>
+      <a class="store android" href="https://play.google.com/store/apps/details?id=com.atharstudio.rehla"><img data-badge="g" data-ext="webp" src="/landing/badges/g-ar.webp" alt="Google Play" width="135" height="40"></a>
     </div>
     <div class="hero-head">
       <img src="/landing/logo.webp" alt="رحلة مع القرآن" width="82" height="82" class="hero-logo">
@@ -860,14 +835,8 @@ dialog.lb::backdrop { background: rgba(26, 23, 20, .75); backdrop-filter: blur(4
       <h2><span data-mark="underline"><span data-i18n="cta.title">ابدأ الرحلة مع ابنك النهارده</span></span></h2>
       <p class="lead" data-i18n="cta.sub">اختار جهازك وحمّل «رحلة مع القرآن» مجانًا.</p>
       <div class="stores">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.atharstudio.rehla" aria-label="Android, Google Play">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ico-android"/></svg>
-          <span data-i18n="store.dl">تحميل</span>
-        </a>
-        <a class="store" href="https://apps.apple.com/app/id6847266682" aria-label="iPhone, iPad, App Store">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ico-ios"/></svg>
-          <span data-i18n="store.dl">تحميل</span>
-        </a>
+        <a class="store ios" href="https://apps.apple.com/app/id6847266682"><img data-badge="a" data-ext="svg" src="/landing/badges/a-ar.svg" alt="App Store" width="120" height="40"></a>
+        <a class="store android" href="https://play.google.com/store/apps/details?id=com.atharstudio.rehla"><img data-badge="g" data-ext="webp" src="/landing/badges/g-ar.webp" alt="Google Play" width="135" height="40"></a>
       </div>
     </div>
   </section>
@@ -899,7 +868,6 @@ const T = {
     "hero.lead": "لعبة 3D مجانية لقصص القرآن للأطفال، يمشي في القرية ويعيش القصة ويسمع الآيات.",
     "hero.imgAlt": "الطفل يمشي في القرية داخل لعبة رحلة مع القرآن",
     "hero.caption": "من جوه القرية، لقطة حقيقية من اللعبة",
-    "store.dl": "تحميل",
     "shots.kick": "من جوه اللعبة",
     "shots.title": "شوف اللعبة <em class=\"hl\">على حقيقتها</em>",
     "shots.sub": "لقطات حقيقية من جوه القرية والقصص، من غير أي تعديل.",
@@ -940,7 +908,6 @@ const T = {
     "hero.lead": "A free 3D Quran stories game for children. Walk the village, hear the story, and listen to the verses.",
     "hero.imgAlt": "A boy walking through the 3D village in Quran Journey",
     "hero.caption": "Inside the village, a real frame from the game",
-    "store.dl": "Download",
     "shots.kick": "Inside the game",
     "shots.title": "Real <em class=\"hl\">gameplay</em> screens",
     "shots.sub": "Unedited captures from the village, stories, quiz, and Quran recitation.",
@@ -981,7 +948,6 @@ const T = {
     "hero.lead": "Ein kostenloses 3D-Spiel mit Korangeschichten für Kinder. Durch das Dorf gehen, Geschichten erleben und Verse hören.",
     "hero.imgAlt": "Ein Junge geht durch das 3D-Dorf in Reise mit dem Koran",
     "hero.caption": "Mitten im Dorf, ein echtes Bild aus dem Spiel",
-    "store.dl": "Download",
     "shots.kick": "Aus dem Spiel",
     "shots.title": "Echte <em class=\"hl\">Einblicke</em> ins Spiel",
     "shots.sub": "Originalbilder aus dem Dorf, den Geschichten, dem Quiz und der Rezitation.",
@@ -1022,7 +988,6 @@ const T = {
     "hero.lead": "Un jeu 3D gratuit sur les histoires du Coran pour les enfants. Se promener au village, écouter l’histoire, puis les versets.",
     "hero.imgAlt": "Un garçon se promène dans le village en 3D de Voyage avec le Coran",
     "hero.caption": "Dans le village, une vraie image du jeu",
-    "store.dl": "Télécharger",
     "shots.kick": "Dans le jeu",
     "shots.title": "De vraies <em class=\"hl\">images</em> du jeu",
     "shots.sub": "Des captures prises directement dans le village, les histoires, le quiz et la récitation.",
@@ -1063,7 +1028,6 @@ const T = {
     "hero.lead": "Бесплатная 3D-игра с историями из Корана для детей. Гуляй по деревне, слушай историю и аяты.",
     "hero.imgAlt": "Мальчик идёт по 3D-деревне в игре Путешествие с Кораном",
     "hero.caption": "Внутри деревни, настоящий кадр из игры",
-    "store.dl": "Скачать",
     "shots.kick": "Внутри игры",
     "shots.title": "Настоящие <em class=\"hl\">кадры</em> из игры",
     "shots.sub": "Снимки прямо из деревни, историй, вопросов и чтения Корана.",
@@ -1235,6 +1199,9 @@ const T = {
     });
     $$("[data-i18n-html]").forEach((el) => {
       el.innerHTML = t(el.dataset.i18nHtml);
+    });
+    $$("[data-badge]").forEach((el) => {
+      el.src = `/landing/badges/${el.dataset.badge}-${lang}.${el.dataset.ext}`;
     });
     $$("[data-i18n-alt]").forEach((el) => {
       el.alt = t(el.dataset.i18nAlt);

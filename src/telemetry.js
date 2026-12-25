@@ -10,7 +10,7 @@
 //   start : a story was started (story_id, detail = difficulty)
 //   story : a story was finished (story_id, num = stories done, detail = difficulty)
 //   time  : active (visible) play time so far in this launch (num = seconds, detail = average fps), sent when hidden
-//   appstore : the App Store card on iPhone/iPad (detail = shown / tap / close)
+//   appstore : the App Store card on iPhone/iPad (detail = shown / tap / close) and Google Play card on Android (detail = play-shown / play-tap / play-close)
 //   crash : uncaught error / rejected promise / React error — short message only, at most 5 per launch, no repeats
 // Fire-and-forget fetches with keepalive, never awaited, errors swallowed. Off on localhost and branch previews unless
 // localStorage['quran-journey-telemetry'] = '1'. The public key can only INSERT; reading is done in the Supabase

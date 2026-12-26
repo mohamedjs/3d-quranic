@@ -29,6 +29,9 @@ import { backupSave, clearBackup } from './saveBackup.js';
 import { createProgress, gateMarker, needFor, DIFFICULTY } from './progress.js';
 
 const SAVE_KEY = 'quran-journey-v1';
+// Reviewer build (`VITE_ALL_STORIES=1 npm run build`, TestFlight internal testing only, never a store): every story is
+// open without coins or order, and picking one in the list or on the map puts the child beside its storyteller.
+const ALL_STORIES = import.meta.env.VITE_ALL_STORIES === '1';
 const fresh = () => ({ done: [], points: 0, discovered: [], pos: null, seenHint: false, seenStickHint: false, coins: [], chosen: null, unlocked: [],
   difficulty: 'easy', opened: [], category: null,
   settings: { lang: 'ar', reciter: DEFAULT_RECITER, voice: true, meaning: true, auto: true, volume: 0.7, music: false, quality: 'lite', zoom: ZOOM_DEFAULT, path: true, hero: null, stick: 'left' } });
@@ -75,6 +78,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
       const id = n.enc.id, done = save.done.includes(id);
       let st;
       if (done) st = id === save.chosen ? 'open' : 'done';
+      else if (ALL_STORIES) st = 'open';
       else if (id !== save.chosen && !save.opened.includes(id) && !prog.prereq(id).every(r => save.done.includes(r))) st = 'locked';
       else {
         const g = coins.progress(id);
@@ -402,8 +406,21 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     save.chosen = id; save.category = prog.catOf(id) ?? save.category; persist();
     coins.want([id], true);
     refreshNpcs(); target = null; updateObjective({ sync: false });
+    if (ALL_STORIES) landBeside(npc);
     ui.toast(`${S().headingTo}: ${t(npc.enc.title)}`, 3000);
     narrate([npc.enc.narration]);
+  }
+  // reviewer build: stand beside a storyteller, in front of them when that spot is free
+  function landBeside(npc) {
+    auto.stop();
+    const n = npc.rig.root.position, d = Math.min(2.4, (npc.enc.stage?.talkRadius ?? 3.4) * 0.8);
+    for (const k of [0, 1, -1, 2, -2, 3, -3, 4]) {
+      const a = npc.host.def.facing + k * Math.PI / 4, x = n.x + Math.sin(a) * d, z = n.z + Math.cos(a) * d;
+      if (player.blocked(x, z) && k !== 4) continue;
+      player.place(x, z, Math.atan2(n.x - x, n.z - z));
+      player.yaw = player.facing + Math.PI; rig.snap();
+      return;
+    }
   }
   // a category tab left open in the story sheet: carry on with that category's next story
   function switchCategory(cid) {

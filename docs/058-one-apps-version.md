@@ -78,3 +78,9 @@ Say plainly what you could not check. Rating and payment windows cannot really a
 ## 7. Out of scope
 Website deploy, store texts, any upload, the main worktree, merging anywhere.
 ## 8. Decisions
+
+## 9. Reviewer build (TestFlight internal testing only)
+`VITE_ALL_STORIES=1 npm run build && npx cap sync ios`: every story is open without coins or order, and picking one puts the
+child beside its storyteller. Archive with `MARKETING_VERSION=<next> CURRENT_PROJECT_VERSION=<n>` on the command line and export
+with `testFlightInternalTestingOnly` = true, so Apple refuses it for the App Store. First one: 1.0.5 (5), 2026-12-26. The real
+1.0.5 needs build 6 or higher. Before any store build, run `npm run build` again WITHOUT the variable.

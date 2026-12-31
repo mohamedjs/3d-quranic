@@ -26,6 +26,19 @@ function devFake() {
 // The plugin is used inside `then`, never returned: Capacitor plugin proxies look like promises and hang.
 const billing = fn => import('@capgo/native-purchases').then(({ NativePurchases }) => fn(NativePurchases));
 
+// On Android every plugin call opens its own billing connection and ends the previous one, even in the middle of a
+// query, whose answer may then never come. So the calls here (not the purchase itself) take turns, with a time limit.
+const STORE_TIMEOUT_MS = 12000;
+let storeQueue = Promise.resolve();
+function inTurn(fn) {
+  const run = storeQueue.then(() => new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('store timeout')), STORE_TIMEOUT_MS);
+    billing(fn).then(resolve, reject).finally(() => clearTimeout(timer));
+  }));
+  storeQueue = run.catch(() => {});
+  return run;
+}
+
 let productsReq = null;
 
 export function supportAvailable() {
@@ -41,7 +54,7 @@ export function loadProducts() {
   }
   if (!hasStore()) return Promise.resolve([]);
   if (productsReq) return productsReq;
-  productsReq = billing(NP => NP.getProducts({ productIdentifiers: ALL_IDS, productType: 'inapp' }))
+  productsReq = inTurn(NP => NP.getProducts({ productIdentifiers: ALL_IDS, productType: 'inapp' }))
     .then(res => {
       const found = new Map();
       for (const p of Array.isArray(res?.products) ? res.products : []) {
@@ -60,14 +73,14 @@ export function loadProducts() {
 export async function finishLeftovers() {
   if (!isAndroid()) return;
   try {
-    const res = await billing(NP => NP.getPurchases({ productType: 'inapp' }));
+    const res = await inTurn(NP => NP.getPurchases({ productType: 'inapp' }));
     const purchases = Array.isArray(res?.purchases) ? res.purchases : [];
     for (const p of purchases) {
       if (!ALL_IDS.includes(p?.productIdentifier)) continue;
       if (p.purchaseState !== '1') continue;   // leave PENDING and other states alone
       if (!p.purchaseToken) continue;
       try {
-        await billing(NP => NP.consumePurchase({ purchaseToken: p.purchaseToken }));
+        await inTurn(NP => NP.consumePurchase({ purchaseToken: p.purchaseToken }));
       } catch { /* ignore */ }
     }
   } catch { /* ignore */ }

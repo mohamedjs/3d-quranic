@@ -5,12 +5,15 @@ Branch `feat/support-tiers`. Tested 2026-12-31. Nothing was uploaded or publishe
 ## Fixed during the check
 
 - Title screen: Escape and the Android back button did not close the support card (back sent the app to the background).
+- At launch the price query and the unfinished-purchase check could run together; the plugin ends the first one's
+  billing connection, and its answer might never arrive (heart missing all session). Store queries now take turns,
+  with a 12 s limit. Tested against a fake plugin only.
 - 360×640 title screen: the labelled heart overlapped the crest. Narrow or short phones now show the heart alone.
 
 ## Tested in a browser (dev server, fake store `?support=`)
 
-- 360×640, 390×844, 844×390, 1024×768 in Arabic, English and German, joystick on the right: the heart overlaps nothing
-  (measured on the title screen and on the game screen with the first-start hint showing). Title screen also checked in
+- 360×640, 390×844, 844×390, 1024×768 in Arabic, English and German, joystick on the right: the heart overlaps
+  nothing visible (measured on the title screen, and on the game screen with the first-start hint showing). Title screen also checked in
   French and Russian at 320×568, 360×640, 390×740, 390×844 and 640×360.
 - A wrong answer gives a new question. X, Escape and a tap outside close the card, from the title heart, the game heart
   and Settings (opened from the title; Settings stays open behind).
@@ -41,7 +44,9 @@ Branch `feat/support-tiers`. Tested 2026-12-31. Nothing was uploaded or publishe
    `support_20`, then activate all four. Keep `support_game` active: installed older versions use it, and 1.0.9 shows it
    only while none of the four comes back.
 4. Upload the bundle (versionCode 14; raise it if 14 was already used).
-5. Settings → License testing: add the tester's Google account. Install **from Play**, then:
+5. With the Play-installed app and a saved game, close it fully and open it at least 5 times: the heart must appear
+   every time. This is the only real test of the launch path.
+6. Settings → License testing: add the tester's Google account. Install **from Play**, then:
    - the heart appears on the title and game screens with four prices in the local currency;
    - buy each amount with the test card, and buy one of them a second time (checks it was consumed);
    - cancel one; try the "slow card, approves after a few minutes" option for the pending message.

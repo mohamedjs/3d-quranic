@@ -9834,6 +9834,7 @@
         "en": "Isa (Jesus): Speaking from the Cradle",
         "ru": "Иса, мир ему: речь в колыбели",
         "de": "Isa (Jesus): Er sprach aus der Wiege",
+        "uz": "Iso alayhissalom: beshikdagi so‘z",
         "fr": "Isa (Jésus) : il parla dans le berceau"
       },
       "host": "grandma",
@@ -9926,6 +9927,7 @@
         "en": "Come, my darling, sit in front of me in the shade of the palms. I have a story for you about a blessed palm tree.",
         "ru": "Иди сюда, мой хороший, садись передо мной в тени под пальмами. У меня есть для тебя история о благословенной пальме.",
         "de": "Komm, mein Schatz, setz dich vor mich in den Schatten der Palmen. Ich habe eine Geschichte für dich über eine gesegnete Palme.",
+        "uz": "Kel, jonim, xurmolar soyasiga, ro‘paramga o‘tir. Senga muborak bir xurmo daraxti haqida qissam bor.",
         "fr": "Viens, mon chéri, assieds-toi près de moi, à l'ombre des palmiers. J'ai une histoire pour toi, celle d'un palmier béni."
       },
       "locked": {
@@ -9933,6 +9935,7 @@
         "en": "Hello, my darling! First hear “Baby Musa on the River” by the western canal, then come back to me.",
         "ru": "Здравствуй, мой хороший! Сначала послушай историю «Младенец Муса на реке» у западного канала, а потом приходи ко мне.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Das Baby Musa auf dem Fluss“ am westlichen Kanal an, dann komm wieder zu mir.",
+        "uz": "Salom, jonim! Avval g‘arbiy ariq bo‘yida «Daryodagi chaqaloq Muso» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Le bébé Musa sur le fleuve », c'est près du canal ouest ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -9940,6 +9943,7 @@
         "en": "Isa, peace be upon him, is the servant and messenger of Allah — love all of Allah’s prophets.",
         "ru": "Иса, мир ему, — раб Аллаха и Его посланник. Люби всех пророков.",
         "de": "Isa, Friede sei mit ihm, ist der Diener und Gesandte Allahs — liebe alle Propheten Allahs.",
+        "uz": "Iso alayhissalom Allohning bandasi va rasuli, sen hamma payg‘ambarlarni yaxshi ko‘r.",
         "fr": "Isa, que la paix soit sur lui, est le serviteur et le messager d'Allah. Aime tous les prophètes d'Allah !"
       },
       "sources": [
@@ -9958,6 +9962,7 @@
           "en": "Hello, my darling! Sit here in the shade. Can you see the palm trees and the fresh dates? In the Quran there is a surah called “Maryam”, with a story about a blessed palm tree.",
           "ru": "Здравствуй, мой хороший! Садись здесь, в тени. Видишь пальмы и свежие финики? В Коране есть сура «Марьям», и в ней история о благословенной пальме.",
           "de": "Hallo, mein Schatz! Setz dich hier in den Schatten. Siehst du die Palmen und die frischen Datteln? Im Koran gibt es eine Sure mit dem Namen „Maryam“, mit einer Geschichte über eine gesegnete Palme.",
+          "uz": "Salom, jonim! Mana bu yerga, soyaga o‘tir. Xurmo daraxtlarini va yangi pishgan xurmolarni ko‘ryapsanmi? Qur’onda «Maryam» degan sura bor, unda muborak bir xurmo daraxti haqida qissa bor.",
           "fr": "Bonjour, mon chéri ! Assieds-toi ici, à l'ombre. Tu vois les palmiers et les dattes fraîches ? Dans le Coran, il y a une sourate qui s'appelle « Maryam », avec l'histoire d'un palmier béni."
         },
         {
@@ -9976,11 +9981,13 @@
                   "en": "Well done, my darling! Maryam, the daughter of Imran — a good, pure woman who worshipped Allah a great deal. Allah chose her and purified her.",
                   "ru": "Молодец, мой хороший! Марьям, дочь Имрана, — праведная, чистая женщина, которая много поклонялась Аллаху. Аллах избрал её и очистил.",
                   "de": "Gut gemacht, mein Schatz! Maryam, die Tochter von Imran — eine gute, reine Frau, die Allah sehr viel diente. Allah hat sie auserwählt und gereinigt.",
+                  "uz": "Barakalla, jonim! Maryam — Imronning qizi, Allohga ko‘p ibodat qiladigan solih, pok ayol. Alloh uni tanlab oldi va pokladi.",
                   "fr": "Bravo ! Maryam, la fille d'Imran : une femme bonne et pure, qui adorait beaucoup Allah. Allah l'a choisie et purifiée."
                 }
               ],
               "ru": "Мама Исы, мир ему?",
               "de": "Die Mutter von Isa, Friede sei mit ihm?",
+              "uz": "Iso alayhissalomning onasimi?",
               "fr": "La mère d'Isa, que la paix soit sur lui ?"
             },
             {
@@ -9993,16 +10000,19 @@
                   "en": "She was Maryam, the daughter of Imran, mother of Allah's prophet Isa, peace be upon him — a good, pure woman whom Allah chose and purified.",
                   "ru": "Это Марьям, дочь Имрана, мама пророка Аллаха Исы, мир ему. Праведная, чистая женщина, которую Аллах избрал и очистил.",
                   "de": "Sie war Maryam, die Tochter von Imran, die Mutter von Allahs Propheten Isa, Friede sei mit ihm — eine gute, reine Frau, die Allah auserwählt und gereinigt hat.",
+                  "uz": "U Imronning qizi Maryam, Allohning payg‘ambari Iso alayhissalomning onasi. U solih, pok ayol edi, Alloh uni tanlab oldi va pokladi.",
                   "fr": "C'était Maryam, la fille d'Imran, la maman du prophète Isa, que la paix soit sur lui : une femme bonne et pure qu'Allah a choisie et purifiée."
                 }
               ],
               "ru": "Нет, а кто она?",
               "de": "Nein — wer war sie?",
+              "uz": "Yo‘q, u kim?",
               "fr": "Non — qui était-ce ?"
             }
           ],
           "ru": "Ты знаешь, кто такая Марьям?",
           "de": "Weißt du, wer Maryam war?",
+          "uz": "Maryam kim ekanini bilasanmi?",
           "fr": "Tu sais qui était Maryam ?"
         },
         {
@@ -10021,11 +10031,13 @@
                   "en": "While Maryam was alone, in a place away from her family, Allah sent the angel Jibril, peace be upon him, with good news: Allah would give her a pure son.",
                   "ru": "Когда Марьям была одна, в месте вдали от своей семьи, Аллах послал к ней ангела Джибриля, мир ему, и он обрадовал её вестью, что Аллах подарит ей чистого сына.",
                   "de": "Als Maryam allein an einem Ort weit weg von ihrer Familie war, schickte Allah den Engel Dschibril, Friede sei mit ihm, mit einer frohen Botschaft: Allah würde ihr einen reinen Sohn schenken.",
+                  "uz": "Maryam oilasidan uzoq bir joyda yolg‘iz turganida, Alloh unga farishta Jabroil alayhissalomni yubordi. U Alloh unga pok bir o‘g‘il berishining xushxabarini yetkazdi.",
                   "fr": "Alors que Maryam était seule, dans un endroit loin de sa famille, Allah envoya l'ange Jibril, que la paix soit sur lui, avec une bonne nouvelle : Allah allait lui donner un fils pur."
                 }
               ],
               "ru": "А что случилось с Марьям?",
               "de": "Was ist mit Maryam passiert?",
+              "uz": "Maryamga nima bo‘ldi?",
               "fr": "Que s'est-il passé pour Maryam ?"
             }
           ],
@@ -10050,6 +10062,7 @@
                   "en": "That is exactly what Maryam asked: “How can I have a son when I have no husband?” He said: “So it will be — your Lord says: it is easy for Me.”",
                   "ru": "Так и сказала сама Марьям: «Как у меня будет сын, если у меня нет мужа?» Он ответил ей: «Так сказал твой Господь: это Мне легко».",
                   "de": "Genau das hat Maryam gefragt: „Wie soll ich einen Sohn bekommen, wo ich doch keinen Mann habe?“ Er sagte: „So wird es sein — dein Herr sagt: Das ist Mir ein Leichtes.“",
+                  "uz": "Maryamning o‘zi ham shunday degan: erim bo‘lmasa, qanday qilib farzandim bo‘ladi? Farishta unga: «Shunday bo‘ladi, Robbing: bu Menga oson, dedi», deb javob berdi.",
                   "fr": "C'est exactement ce que Maryam a demandé : « Comment aurais-je un fils alors que je n'ai pas de mari ? » Il dit : « C'est ainsi — ton Seigneur dit : cela M'est facile. »"
                 },
                 {
@@ -10058,11 +10071,13 @@
                   "en": "Allah can do anything: He created Adam with no father and no mother, and created Isa from a mother with no father. When He wants something, He says to it “Be!” — and it is.",
                   "ru": "Аллах может всё: Он сотворил Адама без отца и матери, а Ису — от матери без отца. Когда Он чего-то желает, Он говорит: «Будь!» — и это сбывается.",
                   "de": "Allah kann alles: Er erschuf Adam ohne Vater und ohne Mutter, und Er erschuf Isa von einer Mutter ohne Vater. Wenn Er etwas will, sagt Er dazu nur „Sei!“ — und es ist.",
+                  "uz": "Alloh hamma narsaga qodir: U Odamni otasiz ham, onasiz ham yaratdi, Isoni esa otasiz, onadan yaratdi. U biror narsani xohlasa, unga «Bo‘l!» deydi, u bo‘ladi.",
                   "fr": "Allah peut tout faire : Il a créé Adam sans papa ni maman, et Isa avec une maman mais sans papa. Quand Il veut quelque chose, Il lui dit « Sois ! », et elle est."
                 }
               ],
               "ru": "Сына? Но ведь у неё не было мужа?",
               "de": "Einen Sohn? Aber sie hatte doch keinen Mann?",
+              "uz": "O‘g‘ilmi? Axir uning eri yo‘q-ku?",
               "fr": "Un fils ? Mais elle n'avait pas de mari ?"
             }
           ],
@@ -10088,6 +10103,7 @@
                   "en": "Maryam went to a far-away place, and the birth came to her by the trunk of a palm tree. She was tired and sad.",
                   "ru": "Марьям ушла в далёкое место, и роды начались у ствола пальмы. Она была уставшей и грустной.",
                   "de": "Maryam ging an einen weit entfernten Ort, und die Wehen kamen zu ihr am Stamm einer Palme. Sie war müde und traurig.",
+                  "uz": "Maryam uzoq bir joyga ketdi, xurmo daraxtining tanasi yonida uni to‘lg‘oq tutdi. U charchagan va g‘amgin edi.",
                   "fr": "Maryam partit dans un endroit éloigné, et l'accouchement la surprit près du tronc d'un palmier. Elle était fatiguée et triste."
                 },
                 {
@@ -10097,11 +10113,13 @@
                   "en": "Then a voice called to her from below: “Do not be sad! Your Lord has put a little stream beneath you. And shake the trunk of the palm towards you — fresh ripe dates will fall down for you.”",
                   "ru": "И тогда её позвал голос снизу: «Не грусти! Твой Господь сделал под тобой ручей. Потряси ствол пальмы — и на тебя упадут свежие спелые финики».",
                   "de": "Da rief eine Stimme von unten zu ihr: „Sei nicht traurig! Dein Herr hat unter dir ein Bächlein fließen lassen. Und schüttle den Stamm der Palme zu dir — dann fallen frische, reife Datteln für dich herunter.“",
+                  "uz": "Shunda ostidan bir ovoz nido qildi: «G‘amgin bo‘lma! Robbing oyog‘ing ostida bir ariqcha paydo qildi. Xurmo tanasini o‘zingga tortib silkit, ustingga yangi pishgan xurmolar to‘kiladi».",
                   "fr": "Alors une voix l'appela d'en bas : « Ne sois pas triste ! Ton Seigneur a fait couler un petit ruisseau à tes pieds. Et secoue vers toi le tronc du palmier — des dattes fraîches et mûres tomberont pour toi. »"
                 }
               ],
               "ru": "А где родился Иса, мир ему?",
               "de": "Wo wurde Isa, Friede sei mit ihm, geboren?",
+              "uz": "Iso alayhissalom qayerda tug‘ilgan?",
               "fr": "Où Isa, que la paix soit sur lui, est-il né ?"
             }
           ],
@@ -10127,11 +10145,13 @@
                   "en": "Yes, my darling! Maryam ate the dates and drank the water, and she was comforted and at peace.",
                   "ru": "Да, мой хороший! Марьям поела фиников, попила воды, и глаза её порадовались — то есть она обрадовалась и успокоилась.",
                   "de": "Ja, mein Schatz! Maryam aß die Datteln und trank das Wasser, und sie war getröstet und ruhig.",
+                  "uz": "Ha, jonim! Maryam xurmodan yedi, suvdan ichdi va ko‘zi quvondi, ya’ni xursand bo‘ldi, ko‘ngli tinchidi.",
                   "fr": "Oui ! Maryam a mangé les dattes et bu l'eau, et elle s'est sentie consolée et apaisée."
                 }
               ],
               "ru": "Финики? Как финики в оазисе?",
               "de": "Datteln? So wie die Datteln hier in der Oase?",
+              "uz": "Yangi xurmo? Vohadagi xurmolarga o‘xshaganmi?",
               "fr": "Des dattes ? Comme les dattes ici, à l'oasis ?"
             }
           ],
@@ -10156,6 +10176,7 @@
                   "en": "Maryam came back to her people carrying the baby. They were amazed and said words blaming her, because they didn't know about the miracle.",
                   "ru": "Марьям вернулась к своему народу с малышом на руках. Люди удивились и стали упрекать её, потому что не знали о чуде.",
                   "de": "Maryam kam mit dem Baby im Arm zu ihrem Volk zurück. Sie waren erstaunt und sagten Worte, mit denen sie ihr Vorwürfe machten, weil sie nichts von dem Wunder wussten.",
+                  "uz": "Maryam chaqaloqni ko‘tarib, qavmiga qaytdi. Ular hayron bo‘lishdi va uni ayblab gapirishdi, chunki mo‘jizadan xabarlari yo‘q edi.",
                   "fr": "Maryam revint vers son peuple en portant le bébé. Ils furent stupéfaits et lui dirent des paroles de reproche, parce qu'ils ne savaient rien du miracle."
                 },
                 {
@@ -10164,11 +10185,13 @@
                   "en": "Maryam had promised Allah to fast from speaking that day, so she didn't speak — she pointed to the baby.",
                   "ru": "А Марьям дала Аллаху обет в тот день молчать, поэтому она ничего не сказала и показала на малыша.",
                   "de": "Maryam hatte Allah versprochen, an diesem Tag ein Schweigefasten zu halten, darum sprach sie nicht — sie zeigte auf das Baby.",
+                  "uz": "Maryam o‘sha kuni gapirmaslikni, ya’ni sukut ro‘zasini tutishni Allohga nazr qilgandi. Shuning uchun gapirmadi, chaqaloqqa ishora qildi.",
                   "fr": "Maryam avait promis à Allah de jeûner de la parole ce jour-là, alors elle ne parla pas — elle montra le bébé."
                 }
               ],
               "ru": "А что сказали люди, когда увидели её с малышом?",
               "de": "Was haben die Leute gesagt, als sie sie mit dem Baby sahen?",
+              "uz": "Uni chaqaloq bilan ko‘rgan odamlar nima deyishdi?",
               "fr": "Qu'ont dit les gens en la voyant avec le bébé ?"
             }
           ],
@@ -10193,6 +10216,7 @@
                   "en": "They said: “How can we talk to a baby in the cradle?” Then Allah made baby Isa speak, and he said: “I am the servant of Allah. He has given me the Book and made me a prophet.”",
                   "ru": "Они сказали: «Как мы будем говорить с младенцем в колыбели?» И Аллах заставил младенца Ису заговорить, и он сказал: «Я — раб Аллаха. Он даровал мне Писание и сделал меня пророком».",
                   "de": "Sie sagten: „Wie sollen wir mit einem Baby in der Wiege sprechen?“ Da ließ Allah das Baby Isa sprechen, und er sagte: „Ich bin der Diener Allahs. Er hat mir die Schrift gegeben und mich zu einem Propheten gemacht.“",
+                  "uz": "Ular: «Beshikdagi go‘dak bilan qanday gaplashamiz?» deyishdi. Shunda Alloh go‘dak Isoni gapirtirdi va u: «Albatta, men Allohning bandasiman. U menga kitob berdi va meni payg‘ambar qildi», dedi.",
                   "fr": "Ils dirent : « Comment parlerions-nous à un bébé au berceau ? » Alors Allah fit parler le bébé Isa, et il dit : « Je suis le serviteur d'Allah. Il m'a donné le Livre et a fait de moi un prophète. »"
                 },
                 {
@@ -10201,11 +10225,13 @@
                   "en": "And he said: “He has made me blessed wherever I am… and kind to my mother” — meaning he was good to his mother and obeyed her.",
                   "ru": "И сказал: «Он сделал меня благословенным, где бы я ни был… и добрым к моей матери». То есть он был добр к маме и слушался её.",
                   "de": "Und er sagte: „Er hat mich gesegnet gemacht, wo immer ich bin… und gütig zu meiner Mutter“ — das heißt, er war gut zu seiner Mutter und gehorchte ihr.",
+                  "uz": "Yana u: «Meni qayerda bo‘lsam ham muborak qildi… va onamga mehribon qildi», dedi. Ya’ni, u onasiga yaxshilik qiladi va unga quloq soladi.",
                   "fr": "Et il dit : « Il m'a rendu béni où que je sois… et bon envers ma mère » — c'est-à-dire qu'il était bon envers sa mère et lui obéissait."
                 }
               ],
               "ru": "На малыша?! Разве младенец умеет говорить?",
               "de": "Auf das Baby?! Kann ein Baby sprechen?",
+              "uz": "Chaqaloqqami?! Chaqaloq gapira oladimi?",
               "fr": "Le bébé ?! Un bébé peut parler ?"
             }
           ],
@@ -10226,6 +10252,7 @@
               "correct": true,
               "ru": "Я — раб Аллаха",
               "de": "Ich bin der Diener Allahs",
+              "uz": "Men Allohning bandasiman",
               "fr": "Je suis le serviteur d'Allah"
             },
             {
@@ -10233,6 +10260,7 @@
               "en": "I am a king",
               "ru": "Я — царь",
               "de": "Ich bin ein König",
+              "uz": "Men podshohman",
               "fr": "Je suis un roi"
             },
             {
@@ -10240,6 +10268,7 @@
               "en": "I am hungry",
               "ru": "Я голоден",
               "de": "Ich habe Hunger",
+              "uz": "Qornim och",
               "fr": "J'ai faim"
             }
           ],
@@ -10248,6 +10277,7 @@
             "en": "Remember: the first thing he said was that he is the servant of…",
             "ru": "Вспомни: первое, что он сказал, — что он раб…",
             "de": "Denk daran: Das Erste, was er sagte, war, dass er der Diener von … ist",
+            "uz": "Esla: u eng avval o‘zini kimning bandasi ekanini aytdi…",
             "fr": "Souviens-toi : la première chose qu'il a dite, c'est qu'il est le serviteur de…"
           },
           "praise": {
@@ -10255,10 +10285,12 @@
             "en": "Well done! Isa, peace be upon him, is the servant and messenger of Allah — and Allah is One, with no partner.",
             "ru": "Молодец! Иса, мир ему, — раб Аллаха и Его посланник, а Аллах Один, и нет у Него сотоварища.",
             "de": "Gut gemacht! Isa, Friede sei mit ihm, ist der Diener und Gesandte Allahs — und Allah ist Einer, ohne Partner.",
+            "uz": "Barakalla! Iso alayhissalom Allohning bandasi va rasuli, Alloh esa yagona, Uning sherigi yo‘q.",
             "fr": "Bravo ! Isa, que la paix soit sur lui, est le serviteur et le messager d'Allah. Et Allah est Unique, Il n'a pas d'associé."
           },
           "ru": "Что Иса, мир ему, сказал в колыбели первым?",
           "de": "Was waren die ersten Worte, die Isa, Friede sei mit ihm, in der Wiege sagte?",
+          "uz": "Iso alayhissalom beshikda birinchi bo‘lib nima dedi?",
           "fr": "Quels ont été les premiers mots d'Isa, que la paix soit sur lui, dans le berceau ?"
         },
         {
@@ -10268,6 +10300,7 @@
           "en": "Come, let's hear Isa's words, peace be upon him, from the Quran, in the sheikh's voice.",
           "ru": "Давай послушаем слова Исы, мир ему, из Корана голосом шейха.",
           "de": "Komm, lass uns Isas Worte, Friede sei mit ihm, aus dem Koran mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Iso alayhissalomning Qur’ondagi so‘zlarini qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les paroles d'Isa, que la paix soit sur lui, dans le Coran."
         },
         {
@@ -10287,6 +10320,7 @@
               "correct": true,
               "ru": "Аллах может всё, и нужно быть добрыми к маме, как Иса был добр к своей маме",
               "de": "Allah kann alles — und wir sollen gut zu unseren Müttern sein, so wie Isa zu seiner",
+              "uz": "Alloh hamma narsaga qodir, biz ham Iso onasiga mehribon bo‘lganidek, onamizga yaxshilik qilamiz",
               "fr": "Allah peut tout — et nous devons être bons envers nos mères, comme Isa envers la sienne"
             },
             {
@@ -10294,6 +10328,7 @@
               "en": "That children don't love their mothers",
               "ru": "Что дети не любят своих мам",
               "de": "Dass Kinder ihre Mütter nicht lieben",
+              "uz": "Bolalar onalarini yaxshi ko‘rmaydi",
               "fr": "Que les enfants n'aiment pas leur mère"
             },
             {
@@ -10301,6 +10336,7 @@
               "en": "That miracles never happen",
               "ru": "Что чудес не бывает",
               "de": "Dass Wunder nie passieren",
+              "uz": "Mo‘jizalar bo‘lmaydi",
               "fr": "Que les miracles n'arrivent jamais"
             }
           ],
@@ -10309,6 +10345,7 @@
             "en": "Remember: Isa said “and kind to my mother”…",
             "ru": "Вспомни: Иса сказал «и добрым к моей матери»…",
             "de": "Denk daran: Isa sagte „und gütig zu meiner Mutter“…",
+            "uz": "Esla: Iso «va onamga mehribon qildi» degan edi…",
             "fr": "Souviens-toi : Isa a dit « et bon envers ma mère »…"
           },
           "praise": {
@@ -10316,10 +10353,12 @@
             "en": "Excellent! Being good to your parents is one of the deeds Allah loves most.",
             "ru": "Отлично! Доброта к родителям — одно из самых любимых Аллахом дел.",
             "de": "Ausgezeichnet! Gut zu den Eltern zu sein ist eine der Taten, die Allah am meisten liebt.",
+            "uz": "Juda soz! Ota-onaga yaxshilik qilish Alloh eng yaxshi ko‘radigan amallardan.",
             "fr": "Excellent ! Être gentil avec ses parents, c'est l'une des choses qu'Allah aime le plus."
           },
           "ru": "Так чему нас учит история Марьям и Исы, мир им?",
           "de": "Was lernen wir also aus der Geschichte von Maryam und Isa, Friede sei mit ihnen?",
+          "uz": "Xo‘sh, Maryam bilan Iso alayhimassalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Maryam et d'Isa, que la paix soit sur eux, nous apprend ?"
         },
         {
@@ -10329,6 +10368,7 @@
           "en": "I'll be good to my mother, and love all of Allah's prophets!",
           "ru": "Я буду добрым к маме и буду любить всех пророков Аллаха!",
           "de": "Ich werde gut zu meiner Mutter sein und alle Propheten Allahs lieben!",
+          "uz": "Men onamga yaxshilik qilaman va Allohning hamma payg‘ambarlarini yaxshi ko‘raman!",
           "fr": "Je serai gentil avec ma maman, et j'aimerai tous les prophètes d'Allah !"
         },
         {
@@ -10341,6 +10381,7 @@
         "en": "You learned the story of Isa, peace be upon him, speaking from the cradle.",
         "ru": "Ты узнал историю Исы, мир ему, и его речи в колыбели.",
         "de": "Du hast die Geschichte von Isa, Friede sei mit ihm, gelernt, der aus der Wiege sprach.",
+        "uz": "Sen Iso alayhissalom va beshikdagi so‘z qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Isa, que la paix soit sur lui, qui parla dans le berceau."
       },
       "narration": {
@@ -10348,6 +10389,7 @@
         "en": "Go to the palm shelter at the oasis — Grandma Zainab is sitting in the shade, waiting for you.",
         "ru": "Иди к пальмовому навесу в оазисе, бабушка Зейнаб сидит в тени и ждёт тебя.",
         "de": "Geh zum Palmendach in der Oase — Oma Zainab sitzt im Schatten und wartet auf dich.",
+        "uz": "Vohadagi xurmo shoxlari bilan yopilgan chaylaga bor, Zaynab buving soyada seni kutib o‘tiribdi.",
         "fr": "Va sous l'abri de palmes de l'oasis : Mamie Zainab t'attend, assise à l'ombre."
       }
     },
@@ -10364,6 +10406,7 @@
         "en": "Muhammad ﷺ: The Truthful, the Trustworthy",
         "ru": "Мухаммад ﷺ: правдивый и надёжный",
         "de": "Muhammad ﷺ: Der Wahrhaftige, der Vertrauenswürdige",
+        "uz": "Muhammad ﷺ: rostgo‘y va ishonchli",
         "fr": "Muhammad ﷺ : le Véridique, le Digne de confiance"
       },
       "host": "farmer",
@@ -10491,6 +10534,7 @@
         "en": "Hello, my son! How peaceful it is by the hills… come, we will tell you about the person we love most.",
         "ru": "Здравствуй, сынок! Как тихо и хорошо у холмов… Иди сюда, мы расскажем тебе о самом любимом для нас человеке.",
         "de": "Hallo, mein Junge! Wie friedlich es bei den Hügeln ist… komm, wir erzählen dir von dem Menschen, den wir am meisten lieben.",
+        "uz": "Salom, bolajonim! Tepaliklar oldi qanday tinch va yaxshi… Kel, senga o‘zimiz eng yaxshi ko‘radigan zot haqida aytib beramiz.",
         "fr": "Bonjour, mon grand ! Comme c'est calme près des collines… Viens, on va te parler de la personne qu'on aime le plus au monde."
       },
       "locked": {
@@ -10498,6 +10542,7 @@
         "en": "Hello, my son! First hear “Isa: Speaking from the Cradle” at the oasis, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Иса и речь в колыбели» в оазисе, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Isa: Er sprach aus der Wiege“ in der Oase an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval vohada «Iso va beshikdagi so‘z» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Isa : il parla dans le berceau », c'est à l'oasis ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -10505,6 +10550,7 @@
         "en": "Send blessings on the Prophet ﷺ, always tell the truth, and be kind to those around you.",
         "ru": "Призывай благословение на Пророка ﷺ, всегда говори правду и будь добр к тем, кто рядом.",
         "de": "Sprich Segenswünsche für den Propheten ﷺ, sag immer die Wahrheit und sei gut zu den Menschen um dich herum.",
+        "uz": "Payg‘ambarimizga ﷺ salavot ayt, doim rost gapir va atrofingdagilarga rahmdil bo‘l.",
         "fr": "Prie sur le Prophète ﷺ, dis toujours la vérité, et sois gentil avec ceux qui t'entourent."
       },
       "sources": [
@@ -10528,6 +10574,7 @@
           "en": "Hello, my son! Do you remember the story of the People of the Elephant? In that very year a blessed child was born in Makkah: Muhammad ﷺ, the last of the prophets and messengers.",
           "ru": "Здравствуй, сынок! Помнишь историю о людях слона? В тот самый год в Мекке родился благословенный ребёнок — Мухаммад ﷺ, последний из пророков и посланников.",
           "de": "Hallo, mein Junge! Erinnerst du dich an die Geschichte der Leute des Elefanten? Genau in diesem Jahr wurde in Mekka ein gesegnetes Kind geboren: Muhammad ﷺ, der letzte der Propheten und Gesandten.",
+          "uz": "Salom, bolajonim! Fil egalari qissasi esingdami? Xuddi o‘sha yili Makkada muborak bir chaqaloq tug‘ildi: Muhammad ﷺ, payg‘ambarlar va rasullarning oxirgisi.",
           "fr": "Bonjour, mon petit ! Tu te souviens de l'histoire des gens de l'Éléphant ? Cette même année, un enfant béni est né à La Mecque : Muhammad ﷺ, le dernier des prophètes et des messagers."
         },
         {
@@ -10546,11 +10593,13 @@
                   "en": "Well done, my darling! They called him “al-Amin”, the Trustworthy, because he never lied and never broke a trust.",
                   "ru": "Молодец, мой хороший! Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия.",
                   "de": "Gut gemacht, mein Schatz! Sie nannten ihn „al-Amin“, den Vertrauenswürdigen, weil er nie log und nie ein Vertrauen brach.",
+                  "uz": "Barakalla, jonim! Ular u zotni «Al-Amin», ya’ni «ishonchli» deb atashardi, chunki u zot hech qachon yolg‘on gapirmasdilar va omonatga xiyonat qilmasdilar.",
                   "fr": "Bravo ! Ils l'appelaient « al-Amin », le Digne de confiance, parce qu'il ne mentait jamais et ne trahissait jamais personne."
                 }
               ],
               "ru": "Правдивый и надёжный!",
               "de": "Der Wahrhaftige, der Vertrauenswürdige!",
+              "uz": "Rostgo‘y va ishonchli!",
               "fr": "Le Véridique, le Digne de confiance !"
             },
             {
@@ -10563,16 +10612,19 @@
                   "en": "They called him “al-Amin”, the Trustworthy, because he never lied and never broke a trust.",
                   "ru": "Его называли «аль-Амин» — «надёжный», потому что он никогда не лгал и не предавал доверия.",
                   "de": "Sie nannten ihn „al-Amin“, den Vertrauenswürdigen, weil er nie log und nie ein Vertrauen brach.",
+                  "uz": "Ular u zotni «Al-Amin», ya’ni «ishonchli» deb atashardi, chunki u zot hech qachon yolg‘on gapirmasdilar va omonatga xiyonat qilmasdilar.",
                   "fr": "Ils l'appelaient « al-Amin », le Digne de confiance, parce qu'il ne mentait jamais et ne trahissait jamais personne."
                 }
               ],
               "ru": "Нет, как?",
               "de": "Nein — wie denn?",
+              "uz": "Yo‘q, nima deb?",
               "fr": "Non — comment ?"
             }
           ],
           "ru": "А ты знаешь, как жители Мекки называли его, ещё до того, как он стал пророком?",
           "de": "Weißt du, wie die Leute von Mekka ihn nannten, bevor er Prophet wurde?",
+          "uz": "U zot payg‘ambar bo‘lishidan oldin makkaliklar u zotni nima deb atashganini bilasanmi?",
           "fr": "Tu sais comment les gens de La Mecque l'appelaient avant qu'il devienne prophète ?"
         },
         {
@@ -10592,6 +10644,7 @@
                   "en": "Yes! Once he gathered them at the hill of Safa and said: “If I told you there were horsemen in the valley about to attack you, would you believe me?”",
                   "ru": "Да! Однажды он собрал их у холма Сафа и сказал: «Если я скажу вам, что в долине всадники хотят напасть на вас, вы поверите мне?»",
                   "de": "Ja! Einmal versammelte er sie am Hügel Safa und sagte: „Wenn ich euch sagen würde, dass im Tal Reiter sind, die euch gleich angreifen, würdet ihr mir glauben?“",
+                  "uz": "Ha! Bir kuni u zot odamlarni Safo tepaligi yoniga yig‘ib: «Agar vodiyda sizlarga hujum qilmoqchi bo‘lgan otliqlar bor desam, menga ishonarmidingiz?» dedilar.",
                   "fr": "Oui ! Un jour, il les réunit sur la colline de Safa et dit : « Si je vous disais qu'il y a des cavaliers dans la vallée prêts à vous attaquer, me croiriez-vous ? »"
                 },
                 {
@@ -10601,11 +10654,13 @@
                   "en": "They said: “Yes — we have never known you to say anything but the truth.” He had never lied to them, not even once.",
                   "ru": "Они сказали: «Да, мы никогда не слышали от тебя ничего, кроме правды». То есть он ни разу им не солгал.",
                   "de": "Sie sagten: „Ja — wir haben von dir nie etwas anderes als die Wahrheit gehört.“ Er hatte sie nie angelogen, kein einziges Mal.",
+                  "uz": "Ular: «Ha, sizdan rostdan boshqa narsa eshitmaganmiz», deyishdi. Ya’ni: u zot bizga biror marta ham yolg‘on gapirmaganlar.",
                   "fr": "Ils ont répondu : « Oui ! Tu ne nous as jamais dit autre chose que la vérité. » Il ne leur avait jamais menti, pas une seule fois."
                 }
               ],
               "ru": "А они правда ему верили?",
               "de": "Haben sie ihm wirklich geglaubt?",
+              "uz": "Ular rostdan ham u zotga ishonishadimi?",
               "fr": "Ils le croyaient vraiment ?"
             }
           ],
@@ -10631,6 +10686,7 @@
                   "en": "He ﷺ loved to be alone in a cave on a mountain called Hira, worshipping Allah there for many nights.",
                   "ru": "Он ﷺ любил уединяться в пещере на горе Хира и много ночей поклонялся там Аллаху.",
                   "de": "Er ﷺ war gern allein in einer Höhle auf einem Berg namens Hira und diente dort Allah viele Nächte lang.",
+                  "uz": "Payg‘ambarimiz ﷺ «Hiro» degan tog‘dagi g‘orda yolg‘iz qolishni yaxshi ko‘rardilar va u yerda ko‘p kechalar ibodat qilardilar.",
                   "fr": "Il ﷺ aimait s'isoler dans une grotte sur une montagne appelée Hira, et y adorait Allah pendant de nombreuses nuits."
                 },
                 {
@@ -10640,11 +10696,13 @@
                   "en": "Then in Ramadan, the angel Jibril, peace be upon him, came to him in the cave and said: “Read!”",
                   "ru": "И в месяц Рамадан к нему в пещеру пришёл ангел Джибриль, мир ему, и сказал: «Читай!»",
                   "de": "Dann, im Ramadan, kam der Engel Dschibril, Friede sei mit ihm, zu ihm in die Höhle und sagte: „Lies!“",
+                  "uz": "Ramazon oyida g‘orda u zotning oldiga farishta Jabroil alayhissalom keldi va: «O‘qi!» dedi.",
                   "fr": "Puis, pendant le Ramadan, l'ange Jibril, que la paix soit sur lui, vint le voir dans la grotte et dit : « Lis ! »"
                 }
               ],
               "ru": "А как к нему пришло откровение?",
               "de": "Wie kam die Offenbarung zum ersten Mal zu ihm?",
+              "uz": "U zotga vahiy qanday nozil bo‘ldi?",
               "fr": "Comment la révélation lui est-elle venue la première fois ?"
             }
           ],
@@ -10670,6 +10728,7 @@
                   "en": "No! He ﷺ could not read or write, so he said: “I cannot read.” Then Jibril taught him the first words of the Quran ever revealed: “Read in the name of your Lord who created.”",
                   "ru": "Нет! Он ﷺ не умел ни читать, ни писать и сказал: «Я не умею читать». Тогда Джибриль научил его первым словам Корана: «Читай с именем твоего Господа, Который сотворил».",
                   "de": "Nein! Er ﷺ konnte weder lesen noch schreiben, darum sagte er: „Ich kann nicht lesen.“ Dann lehrte ihn Dschibril die allerersten Worte des Korans, die je offenbart wurden: „Lies im Namen deines Herrn, Der erschaffen hat.“",
+                  "uz": "Yo‘q! U zot ﷺ ummiy edilar, o‘qish va yozishni bilmasdilar, shuning uchun: «Men o‘qishni bilmayman», dedilar. Shunda Jabroil u zotga Qur’onning eng birinchi nozil bo‘lgan so‘zlarini o‘rgatdi: «Yaratgan Robbing nomi bilan o‘qi».",
                   "fr": "Non ! Il ﷺ ne savait ni lire ni écrire, alors il dit : « Je ne sais pas lire. » Alors Jibril lui apprit les tout premiers mots du Coran jamais révélés : « Lis, au nom de ton Seigneur qui a créé. »"
                 },
                 {
@@ -10678,11 +10737,13 @@
                   "en": "He ﷺ went home, his heart trembling at the greatness of what he had seen, and said to his wife Khadijah, may Allah be pleased with her: “Cover me, cover me!”",
                   "ru": "Он ﷺ вернулся домой, и сердце его дрожало от величия того, что он увидел. Он сказал своей жене Хадидже, да будет доволен ею Аллах: «Укройте меня, укройте меня!»",
                   "de": "Er ﷺ ging nach Hause, sein Herz zitterte vor der Größe dessen, was er gesehen hatte, und er sagte zu seiner Frau Khadidscha, möge Allah Wohlgefallen an ihr haben: „Deck mich zu, deck mich zu!“",
+                  "uz": "U zot ﷺ ko‘rgan narsalarining ulug‘ligidan yuraklari titrab, uylariga qaytdilar va zavjalari Xadicha roziyallohu anhoga: «Meni o‘rab qo‘yinglar, meni o‘rab qo‘yinglar!» dedilar.",
                   "fr": "Il ﷺ rentra chez lui, le cœur tremblant devant la grandeur de ce qu'il avait vu, et dit à sa femme Khadija, qu'Allah l'agrée : « Couvrez-moi, couvrez-moi ! »"
                 }
               ],
               "ru": "А он умел читать?",
               "de": "Konnte er lesen?",
+              "uz": "U zot o‘qishni bilarmidilar?",
               "fr": "Il savait lire ?"
             }
           ],
@@ -10707,6 +10768,7 @@
                   "en": "She comforted him and said: “No, by Allah, Allah will never let you down. You keep ties with your relatives, you carry the burdens of the weak, you give to those who have nothing, you honour your guests, and you help people through hard times.”",
                   "ru": "Она успокоила его и сказала: «Нет, клянусь Аллахом, Аллах никогда не опозорит тебя! Ты поддерживаешь родственные связи, несёшь бремя слабого, даёшь неимущему, принимаешь гостя и помогаешь людям в беде».",
                   "de": "Sie tröstete ihn und sagte: „Nein, bei Allah, Allah wird dich niemals im Stich lassen. Du pflegst die Verbindung zu deinen Verwandten, du trägst die Lasten der Schwachen, du gibst denen, die nichts haben, du ehrst deine Gäste, und du hilfst den Menschen in schweren Zeiten.“",
+                  "uz": "U u zotni tinchlantirib: «Yo‘q, Allohga qasamki, Alloh sizni hech qachon xor qilmaydi. Siz qarindoshlar bilan aloqani uzmaysiz, ojizning yukini ko‘tarasiz, yo‘qsilga berasiz, mehmonni siylaysiz va haq yo‘lidagi qiyinchiliklarda yordam qilasiz», dedi.",
                   "fr": "Elle le réconforta et dit : « Non, par Allah, Allah ne t'abandonnera jamais. Tu entretiens les liens de parenté, tu portes les fardeaux des faibles, tu donnes à ceux qui n'ont rien, tu honores tes invités, et tu aides les gens dans les moments difficiles. »"
                 },
                 {
@@ -10715,11 +10777,13 @@
                   "en": "In other words: someone who does all this good — Allah will never abandon him.",
                   "ru": "То есть: ты заботишься о родных, помогаешь слабому, даёшь бедному, щедро принимаешь гостей и поддерживаешь людей в беде — Аллах тебя не оставит.",
                   "de": "Mit anderen Worten: Jemanden, der so viel Gutes tut, wird Allah niemals verlassen.",
+                  "uz": "Ya’ni: qarindoshlaringizdan xabar olasiz, ojizga yordam berasiz, kambag‘alga ulashasiz, mehmonni hurmat qilasiz va musibatda odamlar bilan birga bo‘lasiz, shunday kishini Alloh tashlab qo‘ymaydi.",
                   "fr": "Autrement dit : quelqu'un qui fait autant de bien, Allah ne l'abandonnera jamais."
                 }
               ],
               "ru": "А что сказала ему Хадиджа?",
               "de": "Was hat Khadidscha zu ihm gesagt?",
+              "uz": "Xadicha u zotga nima dedi?",
               "fr": "Que lui a dit Khadija ?"
             }
           ],
@@ -10740,6 +10804,7 @@
               "correct": true,
               "ru": "Читай",
               "de": "Lies",
+              "uz": "O‘qi",
               "fr": "Lis"
             },
             {
@@ -10747,6 +10812,7 @@
               "en": "Write",
               "ru": "Пиши",
               "de": "Schreib",
+              "uz": "Yoz",
               "fr": "Écris"
             },
             {
@@ -10754,6 +10820,7 @@
               "en": "Sleep",
               "ru": "Спи",
               "de": "Schlaf",
+              "uz": "Uxla",
               "fr": "Dors"
             }
           ],
@@ -10762,6 +10829,7 @@
             "en": "Jibril said to him: “… in the name of your Lord who created”",
             "ru": "Джибриль сказал ему: «… с именем твоего Господа, Который сотворил»",
             "de": "Dschibril sagte zu ihm: „… im Namen deines Herrn, Der erschaffen hat“",
+            "uz": "Jabroil u zotga: «… yaratgan Robbing nomi bilan», degan edi…",
             "fr": "Jibril lui a dit : « … au nom de ton Seigneur qui a créé »"
           },
           "praise": {
@@ -10769,10 +10837,12 @@
             "en": "Well done! “Read” — that is why Muslims love knowledge and reading.",
             "ru": "Молодец! «Читай» — вот почему мусульмане любят знания и чтение.",
             "de": "Gut gemacht! „Lies“ — darum lieben Muslime das Wissen und das Lesen.",
+            "uz": "Barakalla! «O‘qi», shuning uchun musulmonlar ilm olishni va o‘qishni yaxshi ko‘rishadi.",
             "fr": "Bravo ! « Lis » : c'est pour ça que les musulmans aiment tant apprendre et lire."
           },
           "ru": "Какое первое слово Корана было ниспослано?",
           "de": "Was war das erste Wort des Korans, das offenbart wurde?",
+          "uz": "Qur’ondan birinchi bo‘lib nozil bo‘lgan so‘z qaysi edi?",
           "fr": "Quel est le tout premier mot du Coran qui a été révélé ?"
         },
         {
@@ -10791,6 +10861,7 @@
                   "en": "He was very gentle with children. Once he kissed his grandson al-Hasan, and a man said: “I have ten children and I have never kissed any of them!” The Prophet ﷺ said: “Whoever does not show mercy will not be shown mercy.”",
                   "ru": "Он был очень добр к детям. Однажды он поцеловал своего внука аль-Хасана, и один человек сказал: «У меня десять детей, и я никого из них не целовал!» Пророк ﷺ сказал: «Кто не милосерден, к тому не будет милосердия».",
                   "de": "Er war sehr sanft zu Kindern. Einmal küsste er seinen Enkel al-Hasan, und ein Mann sagte: „Ich habe zehn Kinder und habe noch keines von ihnen geküsst!“ Der Prophet ﷺ sagte: „Wer nicht barmherzig ist, dem wird keine Barmherzigkeit erwiesen.“",
+                  "uz": "U zot bolalarga juda mehribon edilar. Bir kuni nabiralari Hasanni o‘pdilar. Shunda bir kishi: «Mening o‘nta farzandim bor, birortasini ham o‘pmaganman!» dedi. Payg‘ambarimiz ﷺ: «Kim rahm qilmasa, unga rahm qilinmaydi», dedilar.",
                   "fr": "Il était très doux avec les enfants. Un jour, il embrassa son petit-fils al-Hasan, et un homme dit : « J'ai dix enfants et je n'en ai jamais embrassé un seul ! » Le Prophète ﷺ dit : « Celui qui ne fait pas miséricorde, on ne lui fera pas miséricorde. »"
                 },
                 {
@@ -10799,11 +10870,13 @@
                   "en": "And he ﷺ would pray carrying his granddaughter Umamah: when he bowed down to the ground he put her down, and when he stood up he picked her up again.",
                   "ru": "А ещё он ﷺ молился, держа на руках свою внучку Умаму: когда он делал земной поклон, опускал её, а когда вставал — снова брал на руки.",
                   "de": "Und er ﷺ betete und trug dabei seine Enkelin Umama: Wenn er sich zur Niederwerfung beugte, setzte er sie ab, und wenn er aufstand, nahm er sie wieder hoch.",
+                  "uz": "U zot ﷺ nabiralari Umomani ko‘tarib namoz o‘qirdilar: sajda qilsalar, qo‘yib qo‘yardilar, turganlarida yana ko‘tarib olardilar.",
                   "fr": "Et il ﷺ priait parfois en portant sa petite-fille Umama : quand il se prosternait, il la posait, et quand il se relevait, il la reprenait dans ses bras."
                 }
               ],
               "ru": "А как он обращался с детьми?",
               "de": "Wie ist er mit Kindern umgegangen?",
+              "uz": "U zot bolalar bilan qanday muomala qilardilar?",
               "fr": "Comment se comportait-il avec les enfants ?"
             }
           ],
@@ -10828,6 +10901,7 @@
                   "en": "Allah sent him as a mercy to all the worlds — to all people and all creation. And Allah describes him as having a truly great character.",
                   "ru": "Аллах послал его милостью для миров — то есть для всех людей и всех творений. И Аллах сказал, что у него великий нрав.",
                   "de": "Allah sandte ihn als Barmherzigkeit für alle Welten — für alle Menschen und die ganze Schöpfung. Und Allah beschreibt ihn so, dass er einen wahrhaft großartigen Charakter hat.",
+                  "uz": "Alloh u zotni olamlarga rahmat qilib, ya’ni hamma odamlarga va butun maxluqotga rahmat qilib yuborgan. Alloh u zotni ulkan xulq sohibi deb ta’riflagan.",
                   "fr": "Allah l'a envoyé comme une miséricorde pour les mondes, pour tous les gens et toute la création. Et Allah dit qu'il a un caractère immense."
                 },
                 {
@@ -10836,11 +10910,13 @@
                   "en": "That is why every time we say his name, we say: “sallallahu alayhi wa sallam” — may Allah send blessings and peace upon him.",
                   "ru": "Поэтому каждый раз, когда мы называем его имя, мы говорим: «саллаллаху алейхи ва саллям» — да благословит его Аллах и приветствует.",
                   "de": "Darum sagen wir jedes Mal, wenn wir seinen Namen nennen: „sallallahu alaihi wa sallam“ — Allah segne ihn und schenke ihm Frieden.",
+                  "uz": "Shuning uchun u zotning ismlarini har safar aytganimizda «sollallohu alayhi vasallam», ya’ni «Alloh u zotga salavot va salom yo‘llasin», deymiz.",
                   "fr": "C'est pour ça que chaque fois qu'on dit son nom, on dit : « sallallahu 'alayhi wa sallam », qu'Allah prie sur lui et le salue."
                 }
               ],
               "ru": "А зачем Аллах его послал?",
               "de": "Warum hat Allah ihn geschickt?",
+              "uz": "Alloh u zotni nega yuborgan?",
               "fr": "Pourquoi Allah l'a-t-il envoyé ?"
             }
           ],
@@ -10856,6 +10932,7 @@
           "en": "Come, let's hear the very first verses of the Quran, in the sheikh's voice.",
           "ru": "Давай послушаем голосом шейха самые первые аяты Корана.",
           "de": "Komm, lass uns die allerersten Verse des Korans mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Qur’ondan eng birinchi nozil bo‘lgan oyatlarni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les tout premiers versets du Coran."
         },
         {
@@ -10875,6 +10952,7 @@
               "correct": true,
               "ru": "Быть правдивыми и надёжными, любить знания и быть милосердными к людям",
               "de": "Wahrhaftig und vertrauenswürdig zu sein, das Lernen zu lieben und barmherzig zu den Menschen zu sein",
+              "uz": "Rostgo‘y va ishonchli bo‘lamiz, ilmni yaxshi ko‘ramiz, odamlarga rahm qilamiz",
               "fr": "Être sincères et dignes de confiance, aimer apprendre, et être miséricordieux avec les gens"
             },
             {
@@ -10882,6 +10960,7 @@
               "en": "To lie when we're scared",
               "ru": "Лгать, когда страшно",
               "de": "Zu lügen, wenn wir Angst haben",
+              "uz": "Qo‘rqsak, yolg‘on gapiramiz",
               "fr": "Mentir quand on a peur"
             },
             {
@@ -10889,6 +10968,7 @@
               "en": "To give up reading",
               "ru": "Бросить чтение",
               "de": "Mit dem Lesen aufzuhören",
+              "uz": "O‘qishni tashlaymiz",
               "fr": "Arrêter de lire"
             }
           ],
@@ -10897,6 +10977,7 @@
             "en": "Remember what the people of Makkah called him — and the first word revealed.",
             "ru": "Вспомни: как его называли жители Мекки? И какое слово было ниспослано первым?",
             "de": "Denk daran, wie die Leute von Mekka ihn nannten — und an das erste offenbarte Wort.",
+            "uz": "Esla: makkaliklar u zotni nima deb atashardi? Birinchi nozil bo‘lgan so‘z qaysi edi?",
             "fr": "Souviens-toi comment les gens de La Mecque l'appelaient — et du premier mot révélé."
           },
           "praise": {
@@ -10904,10 +10985,12 @@
             "en": "Excellent! Allah says: “In the Messenger of Allah you have an excellent example.”",
             "ru": "Отлично! Аллах сказал: «В Посланнике Аллаха был для вас прекрасный пример».",
             "de": "Ausgezeichnet! Allah sagt: „Ihr habt ja im Gesandten Allahs ein schönes Vorbild.“",
+            "uz": "Juda soz! Alloh: «Sizlar uchun Rasulullohda go‘zal o‘rnak bor», degan.",
             "fr": "Excellent ! Allah dit : « Vous avez dans le Messager d'Allah un excellent modèle. »"
           },
           "ru": "Так чему нас учит жизнь нашего Пророка Мухаммада ﷺ?",
           "de": "Was lernen wir also aus dem Leben unseres Propheten Muhammad ﷺ?",
+          "uz": "Xo‘sh, Payg‘ambarimiz Muhammad ﷺ hayotlaridan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que la vie de notre Prophète Muhammad ﷺ nous apprend ?"
         },
         {
@@ -10917,6 +11000,7 @@
           "en": "O Allah, send blessings and peace upon our Prophet Muhammad! I will be truthful and trustworthy.",
           "ru": "О Аллах, благослови и приветствуй нашего Пророка Мухаммада! Я буду правдивым и надёжным.",
           "de": "O Allah, segne unseren Propheten Muhammad und schenke ihm Frieden! Ich will wahrhaftig und vertrauenswürdig sein.",
+          "uz": "Allohim, Payg‘ambarimiz Muhammadga salavot va salom yo‘llagin! Men rostgo‘y va ishonchli bo‘laman.",
           "fr": "Ô Allah, prie sur notre Prophète Muhammad et salue-le ! Je serai sincère et digne de confiance."
         },
         {
@@ -10929,6 +11013,7 @@
         "en": "You learned about our Prophet Muhammad ﷺ, the Truthful, the Trustworthy.",
         "ru": "Ты узнал о нашем Пророке Мухаммаде ﷺ, правдивом и надёжном.",
         "de": "Du hast von unserem Propheten Muhammad ﷺ gelernt, dem Wahrhaftigen, dem Vertrauenswürdigen.",
+        "uz": "Sen Payg‘ambarimiz Muhammad ﷺ, rostgo‘y va ishonchli zot haqida o‘rganding.",
         "fr": "Tu as appris l'histoire de notre Prophète Muhammad ﷺ, le Véridique, le Digne de confiance."
       },
       "narration": {
@@ -10936,6 +11021,7 @@
         "en": "Go to the foot of the hills north of the river — Grandpa Salim and Grandma Amina are waiting for you.",
         "ru": "Иди к подножию холмов к северу от реки, дедушка Салим и бабушка Амина ждут тебя.",
         "de": "Geh zum Fuß der Hügel nördlich vom Fluss — Opa Salim und Oma Amina warten auf dich.",
+        "uz": "Daryoning shimolidagi tepaliklar etagiga bor, Salim bobo bilan Amina buvi seni kutishyapti.",
         "fr": "Va au pied des collines, au nord de la rivière : Papi Salim et Mamie Amina t'attendent."
       }
     },

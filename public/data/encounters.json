@@ -14736,6 +14736,7 @@
         "en": "Abu Ubayda ibn al-Jarrah: The Trustworthy One",
         "ru": "Абу Убайда ибн аль-Джаррах: самый надёжный",
         "de": "Abu Ubayda ibn al-Dscharrah: Der Vertrauenswürdige",
+        "uz": "Abu Ubayda ibn Jarroh: ummatning amini",
         "fr": "Abu Ubayda ibn al-Jarrah : l'homme de confiance"
       },
       "host": "amina",
@@ -14863,6 +14864,7 @@
         "en": "Hello, my darling! Come and hear about a man everyone could trust.",
         "ru": "Здравствуй, мой хороший! Подойди, мы расскажем о человеке, которому все доверяли.",
         "de": "Hallo, mein Schatz! Komm und hör von einem Mann, dem jeder vertrauen konnte.",
+        "uz": "Salom, jonim! Kel, senga hamma ishonadigan bir kishi haqida aytib beramiz.",
         "fr": "Bonjour, mon chéri ! Viens, on va te parler d'un homme à qui tout le monde pouvait faire confiance."
       },
       "locked": {
@@ -14870,6 +14872,7 @@
         "en": "Hello, my darling! First hear “Abdur-Rahman ibn Awf: Where Is the Market?” in the south-west of the village, then come to us.",
         "ru": "Здравствуй, мой хороший! Сначала послушай историю «Абдуррахман ибн Ауф: где здесь рынок?» на юго-западе деревни, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Abdur-Rahman ibn Auf: Wo ist der Markt?“ im Südwesten des Dorfes an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval qishloqning janubi-g‘arbida «Abdurahmon ibn Avf: bozor qayerda?» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon chéri ! Si tu veux écouter « Abdur-Rahman ibn Awf : où est le marché ? », c'est au sud-ouest du village ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -14877,6 +14880,7 @@
         "en": "Keep what you are trusted with, and people will trust you.",
         "ru": "Береги доверенное, и люди будут тебе доверять.",
         "de": "Pass gut auf das auf, was man dir anvertraut, dann vertrauen dir die Menschen.",
+        "uz": "Omonatni asra, shunda odamlar senga ishonadi.",
         "fr": "Prends soin de ce qu'on te confie, et les gens te feront confiance."
       },
       "sources": [
@@ -14896,6 +14900,7 @@
           "en": "Hello, my darling! Today's story is about Abu Ubayda ibn al-Jarrah, may Allah be pleased with him. He is one of the ten who were promised Paradise, and he has a very beautiful title.",
           "ru": "Здравствуй, мой хороший! Сегодня мы расскажем об Абу Убайде ибн аль-Джаррахе, да будет доволен им Аллах. Он один из десяти, кого обрадовали вестью о Рае, и у него очень красивое прозвище.",
           "de": "Hallo, mein Schatz! Heute erzählen wir von Abu Ubayda ibn al-Dscharrah, möge Allah Wohlgefallen an ihm haben. Er ist einer der zehn, denen das Paradies versprochen wurde, und er hat einen sehr schönen Beinamen.",
+          "uz": "Salom, jonim! Bugungi qissamiz Abu Ubayda ibn Jarroh roziyallohu anhu haqida. U jannat bashorati berilgan o‘n kishidan biri, uning juda chiroyli laqabi bor.",
           "fr": "Bonjour, mon chéri ! Aujourd'hui, on va te parler d'Abu Ubayda ibn al-Jarrah, qu'Allah l'agrée. C'est un des dix à qui le Paradis a été promis, et il a un très beau surnom."
         },
         {
@@ -14905,6 +14910,7 @@
           "en": "He is called “the trustworthy one of this ummah”. Do you know what trustworthy means, my boy?",
           "ru": "Его называют «надёжный человек этой общины». Ты знаешь, что значит «надёжный», сынок?",
           "de": "Er heißt „der Vertrauenswürdige dieser Gemeinschaft“. Weißt du, was vertrauenswürdig bedeutet, mein Junge?",
+          "uz": "Uning laqabi «bu ummatning amini». Amin, ya’ni ishonchli degani nimani bildirishini bilasanmi, bolajonim?",
           "fr": "On l'appelle « l'homme de confiance de cette communauté ». Tu sais ce que ça veut dire, être digne de confiance ?",
           "options": [
             {
@@ -14912,6 +14918,7 @@
               "en": "Someone who keeps a trust and never lies!",
               "ru": "Тот, кто бережёт доверенное и не лжёт!",
               "de": "Jemand, der auf Anvertrautes aufpasst und nicht lügt!",
+              "uz": "Omonatni asraydigan va yolg‘on gapirmaydigan odam!",
               "fr": "C'est quelqu'un qui garde bien ce qu'on lui confie et qui ne ment pas !",
               "reply": [
                 {
@@ -14920,6 +14927,7 @@
                   "en": "Well done, my boy! You give him something to look after, and he gives it back just as it was.",
                   "ru": "Молодец, сынок! Ты даёшь ему вещь на хранение, и он возвращает её такой же, какой она была.",
                   "de": "Gut gemacht, mein Junge! Du gibst ihm etwas zum Aufbewahren, und er gibt es dir genauso zurück.",
+                  "uz": "Barakalla, bolajonim! Unga biror narsani saqlashga bersang, qanday bo‘lsa, shunday qaytarib beradi.",
                   "fr": "Bravo ! Tu lui donnes quelque chose à garder, et il te le rend comme il l'a reçu."
                 }
               ]
@@ -14929,6 +14937,7 @@
               "en": "No, what does it mean?",
               "ru": "Нет, а что это значит?",
               "de": "Nein, was bedeutet das?",
+              "uz": "Yo‘q, amin degani nima?",
               "fr": "Non, ça veut dire quoi ?",
               "reply": [
                 {
@@ -14937,6 +14946,7 @@
                   "en": "He always tells the truth, and if you give him something to look after, he gives it back just as it was.",
                   "ru": "Он всегда говорит правду, а если дать ему вещь на хранение, вернёт её такой же, какой она была.",
                   "de": "Er sagt immer die Wahrheit, und wenn du ihm etwas zum Aufbewahren gibst, gibt er es dir genauso zurück.",
+                  "uz": "Amin doim rost gapiradi va unga biror narsani saqlashga bersang, qanday bo‘lsa, shunday qaytarib beradi.",
                   "fr": "Il dit toujours la vérité, et si tu lui donnes quelque chose à garder, il te le rend comme il l'a reçu."
                 }
               ]
@@ -14958,6 +14968,7 @@
               "en": "Who gave him that title?",
               "ru": "А кто дал ему это прозвище?",
               "de": "Wer hat ihm diesen Beinamen gegeben?",
+              "uz": "Unga bu laqabni kim bergan?",
               "fr": "Qui lui a donné ce surnom ?",
               "reply": [
                 {
@@ -14966,6 +14977,7 @@
                   "en": "The Prophet ﷺ himself! Men came to him from Najran and asked him to send a trustworthy man back with them.",
                   "ru": "Сам Пророк ﷺ! К нему пришли люди из Наджрана и попросили отправить с ними надёжного человека.",
                   "de": "Der Prophet ﷺ selbst! Männer aus Nadschran kamen zu ihm und baten ihn, einen vertrauenswürdigen Mann mit ihnen zu schicken.",
+                  "uz": "Payg‘ambarimizning ﷺ o‘zlari! Najrondan kishilar kelib, ular bilan birga bir ishonchli odamni yuborishlarini so‘rashdi.",
                   "fr": "Le Prophète ﷺ lui-même ! Des hommes de Najran sont venus le voir et lui ont demandé d'envoyer avec eux un homme de confiance."
                 },
                 {
@@ -14974,6 +14986,7 @@
                   "en": "He promised them a man who was truly trustworthy. All the companions looked up, each one hoping to be chosen!",
                   "ru": "Он пообещал им по-настоящему надёжного человека. И каждый из сподвижников надеялся, что выберут его!",
                   "de": "Er versprach ihnen einen wirklich vertrauenswürdigen Mann. Alle Gefährten schauten auf, und jeder hoffte, dass er es sein würde!",
+                  "uz": "U zot ularga chindan ham ishonchli bir kishini va’da qildilar. Sahobalar bo‘yinlarini cho‘zishdi, har biri o‘sha kishi o‘zi bo‘lishini umid qilardi!",
                   "fr": "Il leur a promis un homme vraiment digne de confiance. Tous les compagnons ont levé la tête : chacun espérait être choisi !"
                 }
               ]
@@ -14995,6 +15008,7 @@
               "en": "And who did the Prophet ﷺ choose?",
               "ru": "И кого выбрал Пророк ﷺ?",
               "de": "Und wen hat der Prophet ﷺ ausgewählt?",
+              "uz": "Payg‘ambarimiz ﷺ kimni tanladilar?",
               "fr": "Et qui le Prophète ﷺ a-t-il choisi ?",
               "reply": [
                 {
@@ -15003,6 +15017,7 @@
                   "en": "He chose Abu Ubayda, may Allah be pleased with him. When he stood up, the Prophet ﷺ told them that this was the trustworthy one of this ummah.",
                   "ru": "Он выбрал Абу Убайду, да будет доволен им Аллах. Когда тот встал, Пророк ﷺ сказал, что это надёжный человек этой общины.",
                   "de": "Er wählte Abu Ubayda, möge Allah Wohlgefallen an ihm haben. Als er aufstand, sagte der Prophet ﷺ ihnen, dass er der Vertrauenswürdige dieser Gemeinschaft ist.",
+                  "uz": "U zot Abu Ubayda roziyallohu anhuni tanladilar. U o‘rnidan turganda, Payg‘ambarimiz ﷺ uning shu ummatning amini ekanini aytdilar.",
                   "fr": "Il a choisi Abu Ubayda, qu'Allah l'agrée. Quand il s'est levé, le Prophète ﷺ leur a dit que c'était l'homme de confiance de cette communauté."
                 }
               ]
@@ -15016,6 +15031,7 @@
           "en": "What did the people of Najran ask the Prophet ﷺ for?",
           "ru": "О чём жители Наджрана попросили Пророка ﷺ?",
           "de": "Worum baten die Leute aus Nadschran den Propheten ﷺ?",
+          "uz": "Najron ahli Payg‘ambarimizdan ﷺ nima so‘rashdi?",
           "fr": "Qu'est-ce que les gens de Najran ont demandé au Prophète ﷺ ?",
           "options": [
             {
@@ -15023,6 +15039,7 @@
               "en": "A trustworthy man to go with them",
               "ru": "Надёжного человека, который пойдёт с ними",
               "de": "Einen vertrauenswürdigen Mann, der mit ihnen geht",
+              "uz": "Ular bilan boradigan ishonchli kishini",
               "fr": "Un homme de confiance pour partir avec eux",
               "correct": true
             },
@@ -15031,6 +15048,7 @@
               "en": "A caravan of camels",
               "ru": "Караван верблюдов",
               "de": "Eine Karawane mit Kamelen",
+              "uz": "Tuyalar karvonini",
               "fr": "Une caravane de chameaux"
             },
             {
@@ -15038,6 +15056,7 @@
               "en": "A basket of dates",
               "ru": "Корзину фиников",
               "de": "Einen Korb Datteln",
+              "uz": "Bir savat xurmo",
               "fr": "Un panier de dattes"
             }
           ],
@@ -15046,6 +15065,7 @@
             "en": "Remember the title of Abu Ubayda, may Allah be pleased with him…",
             "ru": "Вспомни прозвище Абу Убайды, да будет доволен им Аллах…",
             "de": "Denk an den Beinamen von Abu Ubayda, möge Allah Wohlgefallen an ihm haben…",
+            "uz": "Abu Ubayda roziyallohu anhuning laqabini esla…",
             "fr": "Souviens-toi du surnom d'Abu Ubayda, qu'Allah l'agrée…"
           },
           "praise": {
@@ -15053,6 +15073,7 @@
             "en": "Well done, my boy! Being trustworthy is worth more than money.",
             "ru": "Молодец, сынок! Надёжность дороже денег.",
             "de": "Gut gemacht, mein Junge! Vertrauen ist mehr wert als Geld.",
+            "uz": "Barakalla, bolajonim! Ishonchlilik puldan ham qimmat.",
             "fr": "Bravo ! La confiance vaut plus que l'argent."
           }
         },
@@ -15071,6 +15092,7 @@
               "en": "Do you have another story about him?",
               "ru": "А есть ещё история о нём?",
               "de": "Habt ihr noch eine Geschichte über ihn?",
+              "uz": "U haqda yana qissangiz bormi?",
               "fr": "Vous avez une autre histoire sur lui ?",
               "reply": [
                 {
@@ -15079,6 +15101,7 @@
                   "en": "Yes! The Prophet ﷺ sent him to the sea coast, leading three hundred men, and on the way their food began to run out.",
                   "ru": "Да! Пророк ﷺ отправил его к морскому берегу во главе трёхсот человек, и в пути еда стала кончаться.",
                   "de": "Ja! Der Prophet ﷺ schickte ihn als Anführer von dreihundert Männern zur Küste, und unterwegs wurde das Essen knapp.",
+                  "uz": "Ha! Payg‘ambarimiz ﷺ uni uch yuz kishiga boshliq qilib, dengiz sohiliga yubordilar. Yo‘lda oziq-ovqat kamayib qoldi.",
                   "fr": "Oui ! Le Prophète ﷺ l'a envoyé vers la mer, à la tête de trois cents hommes. En route, la nourriture a commencé à manquer."
                 },
                 {
@@ -15088,6 +15111,7 @@
                   "en": "So Abu Ubayda gathered all the dates they had and shared them out little by little, until each man got a single date a day!",
                   "ru": "Абу Убайда собрал все финики и каждый день раздавал понемногу, пока на каждого не осталось по одному финику!",
                   "de": "Da sammelte Abu Ubayda alle Datteln ein und verteilte jeden Tag ein wenig, bis jeder nur noch eine einzige Dattel bekam!",
+                  "uz": "Abu Ubayda hammadagi xurmolarni yig‘ib, har kuni ularga oz-ozdan ulashdi. Oxiri har bir kishiga kuniga bittadan xurmo tegadigan bo‘ldi!",
                   "fr": "Alors Abu Ubayda a rassemblé toutes leurs dattes et en a distribué un peu chaque jour, jusqu'à ce que chacun n'ait plus qu'une seule datte !"
                 }
               ]
@@ -15109,6 +15133,7 @@
               "en": "Only one date! What did they eat after that?",
               "ru": "Всего один финик! А что они ели потом?",
               "de": "Nur eine Dattel! Und was haben sie danach gegessen?",
+              "uz": "Atigi bitta xurmo! Keyin nima yeyishdi?",
               "fr": "Une seule datte ! Et après, qu'est-ce qu'ils ont mangé ?",
               "reply": [
                 {
@@ -15118,6 +15143,7 @@
                   "en": "They reached the sea and found a fish as big as a small mountain! They ate from it for eighteen nights.",
                   "ru": "Они дошли до моря и нашли огромную рыбу, похожую на небольшую гору! Они ели её восемнадцать ночей.",
                   "de": "Sie kamen ans Meer und fanden einen Fisch, so groß wie ein kleiner Berg! Achtzehn Nächte lang aßen sie davon.",
+                  "uz": "Ular dengizga yetib borishdi va kichkina tog‘dek bahaybat bir kit topishdi! Undan o‘n sakkiz kecha yeyishdi.",
                   "fr": "Ils sont arrivés à la mer et ont trouvé un poisson gros comme une petite montagne ! Ils en ont mangé pendant dix-huit nuits."
                 },
                 {
@@ -15127,6 +15153,7 @@
                   "en": "Then they stood two of its ribs upright, and a camel walked under them without touching them! That is how Allah provided for them.",
                   "ru": "Потом они поставили два его ребра, и под ними прошла верблюдица, даже не задев их! Так Аллах наделил их пищей.",
                   "de": "Dann stellten sie zwei seiner Rippen auf, und eine Kamelstute ging darunter hindurch, ohne sie zu berühren! So hat Allah sie versorgt.",
+                  "uz": "Keyin uning ikkita qovurg‘asini tik qilib o‘rnatishdi, tuya ularning ostidan tegmay o‘tib ketdi! Alloh ularga mana shunday rizq berdi.",
                   "fr": "Puis ils ont dressé deux de ses côtes, et une chamelle est passée dessous sans les toucher ! C'est comme ça qu'Allah les a nourris."
                 }
               ]
@@ -15140,6 +15167,7 @@
           "en": "Allah has promised al-Firdaws, the highest garden of Paradise, to those who keep their trusts. Come, let's hear the verses from Surat al-Mu'minun in the sheikh's voice.",
           "ru": "Аллах обещал Фирдаус тем, кто бережёт доверенное. Давай послушаем аяты из суры «Аль-Му'минун» в чтении шейха.",
           "de": "Allah hat denen, die Anvertrautes bewahren, al-Firdaus versprochen, den höchsten Garten im Paradies. Komm, lass uns die Verse aus der Sure al-Muminun mit der Stimme des Scheichs anhören.",
+          "uz": "Alloh omonatni asraganlarga Firdavsni, ya’ni jannatning eng yuqori bog‘ini va’da qilgan. Kel, «Mo‘minun» surasi oyatlarini qorining ovozida eshitamiz.",
           "fr": "Allah a promis al-Firdaws, le plus haut jardin du Paradis, à ceux qui gardent bien ce qu'on leur confie. Viens, écoutons les versets de la sourate al-Mu'minun avec la voix du cheikh."
         },
         {
@@ -15154,6 +15182,7 @@
           "en": "So what do we learn from the story of Abu Ubayda, may Allah be pleased with him?",
           "ru": "Так чему нас учит история Абу Убайды, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Abu Ubayda, möge Allah Wohlgefallen an ihm haben?",
+          "uz": "Xo‘sh, Abu Ubayda roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Abu Ubayda, qu'Allah l'agrée, nous apprend ?",
           "options": [
             {
@@ -15161,6 +15190,7 @@
               "en": "To keep our trusts, and share what we have with others",
               "ru": "Беречь доверенное и делиться с другими",
               "de": "Anvertrautes zu bewahren und mit anderen zu teilen",
+              "uz": "Omonatni asraymiz va bor narsamizni boshqalar bilan bo‘lishamiz",
               "fr": "Garder ce qu'on nous confie, et partager avec les autres",
               "correct": true
             },
@@ -15169,6 +15199,7 @@
               "en": "To eat other people's share",
               "ru": "Съедать чужую долю",
               "de": "Den Anteil der anderen aufzuessen",
+              "uz": "Boshqalarning ulushini yeb qo‘yamiz",
               "fr": "Manger la part des autres"
             },
             {
@@ -15176,6 +15207,7 @@
               "en": "To forget what we promised",
               "ru": "Забывать свои обещания",
               "de": "Zu vergessen, was wir versprochen haben",
+              "uz": "Bergan va’damizni unutamiz",
               "fr": "Oublier ce qu'on a promis"
             }
           ],
@@ -15184,6 +15216,7 @@
             "en": "Remember his title, and how he shared out the dates…",
             "ru": "Вспомни его прозвище и то, как он делил финики…",
             "de": "Denk an seinen Beinamen und daran, wie er die Datteln verteilte…",
+            "uz": "Uning laqabini va xurmoni qanday taqsimlaganini esla…",
             "fr": "Souviens-toi de son surnom, et de la façon dont il a partagé les dattes…"
           },
           "praise": {
@@ -15191,6 +15224,7 @@
             "en": "Excellent, my darling! How lovely when people say of you: this one can be trusted.",
             "ru": "Отлично, мой хороший! Как прекрасно, когда о тебе говорят: на него можно положиться.",
             "de": "Ausgezeichnet, mein Schatz! Wie schön, wenn die Leute über dich sagen: Auf dieses Kind ist Verlass.",
+            "uz": "Juda soz, jonim! Odamlar sen haqingda «bunga ishonsa bo‘ladi», desa, qanday yaxshi!",
             "fr": "Excellent ! C'est si beau quand les gens disent de toi : on peut lui faire confiance."
           }
         },
@@ -15201,6 +15235,7 @@
           "en": "I will look after everything I am trusted with, and give it back just as it was!",
           "ru": "Я буду беречь всё, что мне доверят, и возвращать в целости!",
           "de": "Ich passe auf alles auf, was man mir anvertraut, und gebe es genauso zurück!",
+          "uz": "Men har bir omonatni asrayman va egasiga qanday bo‘lsa, shunday qaytaraman!",
           "fr": "Je prendrai soin de tout ce qu'on me confie, et je le rendrai en bon état !"
         },
         {
@@ -15213,6 +15248,7 @@
         "en": "You learned the story of Abu Ubayda ibn al-Jarrah, the trustworthy one of the ummah.",
         "ru": "Теперь ты знаешь историю Абу Убайды ибн аль-Джарраха, надёжного человека общины.",
         "de": "Du hast die Geschichte von Abu Ubayda ibn al-Dscharrah gelernt, dem Vertrauenswürdigen der Gemeinschaft.",
+        "uz": "Sen ummatning amini Abu Ubayda ibn Jarroh qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Abu Ubayda ibn al-Jarrah, l'homme de confiance de la communauté."
       },
       "narration": {
@@ -15220,6 +15256,7 @@
         "en": "Go to Grandma Amina and Grandpa Salim north of the river, past the bridge and west of the road.",
         "ru": "Иди к бабушке Амине и дедушке Салиму к северу от реки, за мостом, к западу от дороги.",
         "de": "Geh zu Oma Amina und Opa Salim nördlich vom Fluss, hinter der Brücke und westlich vom Weg.",
+        "uz": "Daryoning shimoliga, ko‘prikdan o‘tib, yo‘lning g‘arbiga bor, u yerda Amina buvi bilan Salim bobo bor.",
         "fr": "Va voir Mamie Amina et Papi Salim au nord de la rivière, après le pont, à l'ouest du chemin."
       }
     },

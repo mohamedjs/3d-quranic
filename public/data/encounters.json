@@ -5255,6 +5255,7 @@
         "en": "Luqman's Advice to His Son",
         "ru": "Наставления Лукмана сыну",
         "de": "Luqmans Rat an seinen Sohn",
+        "uz": "Luqmonning o‘g‘liga nasihatlari",
         "fr": "Les conseils de Luqman à son fils"
       },
       "host": "aunt",
@@ -5383,6 +5384,7 @@
         "en": "Hello, my darling! Come let's talk about some of the loveliest advice in the Quran: Luqman the Wise's advice to his son.",
         "ru": "Здравствуй, мой милый! Подойди, поговорим об одних из самых прекрасных наставлений в Коране — наставлениях мудрого Лукмана своему сыну.",
         "de": "Hallo, mein Schatz! Komm, lass uns über einige der schönsten Ratschläge im Koran sprechen: den Rat des weisen Luqman an seinen Sohn.",
+        "uz": "Salom, jonim! Kel, Qur’ondagi eng chiroyli nasihatlar, ya’ni Luqmoni Hakimning o‘g‘liga aytgan nasihatlari haqida gaplashamiz.",
         "fr": "Bonjour, mon chéri ! Viens, on va parler de quelques-uns des plus beaux conseils du Coran : ceux que Luqman le Sage a donnés à son fils."
       },
       "locked": {
@@ -5390,6 +5392,7 @@
         "en": "Hello, my darling! First hear “The Companions of the Cave” by the northern hills, then come to us.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Обитатели пещеры» на северных холмах, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Die Leute der Höhle“ bei den nördlichen Hügeln an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval shimoliy tepaliklarda «Ashobi Kahf» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Les gens de la Caverne », c'est près des collines du nord ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -5397,6 +5400,7 @@
         "en": "Good manners are a believer's ornament: pray, be good to your parents, and be humble with people.",
         "ru": "Добрые манеры украшают верующего: совершай намаз, уважай родителей и будь скромным с людьми.",
         "de": "Gutes Benehmen ist der Schmuck des Gläubigen: Bete, sei gut zu deinen Eltern und sei bescheiden mit den Menschen.",
+        "uz": "Odob va chiroyli xulq — mo‘minning ziynati: namoz o‘qi, ota-onangga yaxshilik qil, odamlarga kamtar bo‘l.",
         "fr": "Les bonnes manières, c'est ce qui rend le croyant beau : prie, sois gentil avec tes parents et reste humble avec les gens."
       },
       "sources": [
@@ -5413,6 +5417,7 @@
           "en": "Hello, my darling! Grandma Amina and I were talking about how beautiful good manners are. In the Quran there is a whole surah called “Luqman”, filled with a wise, righteous father's advice to his son.",
           "ru": "Здравствуй, мой милый! Мы с бабушкой Аминой говорили о том, как прекрасны добрые манеры. В Коране есть целая сура «Лукман», в которой собраны наставления мудрого и праведного отца своему сыну.",
           "de": "Hallo, mein Schatz! Oma Amina und ich haben gerade darüber gesprochen, wie schön gutes Benehmen ist. Im Koran gibt es eine ganze Sure mit dem Namen „Luqman“, voller Ratschläge eines weisen, rechtschaffenen Vaters an seinen Sohn.",
+          "uz": "Salom, jonim! Amina buvi ikkalamiz odob va chiroyli xulqning go‘zalligi haqida gaplashayotgan edik. Qur’onda «Luqmon» degan butun boshli sura bor, unda solih va dono otaning o‘g‘liga qilgan nasihatlari aytilgan.",
           "fr": "Bonjour, mon chéri ! Mamie Amina et moi, on parlait justement des bonnes manières. Dans le Coran, il y a toute une sourate qui s'appelle « Luqman », pleine des conseils d'un père sage à son fils."
         },
         {
@@ -5431,11 +5436,13 @@
                   "en": "Well done, my darling! Wisdom is right understanding, kind words, and good actions — and Luqman advised his son with love and gentleness.",
                   "ru": "Молодец, мой милый! Мудрость — это верное понимание, добрые слова и хорошие поступки. И Лукман наставлял сына с любовью и мягкостью.",
                   "de": "Gut gemacht, mein Schatz! Weisheit ist richtiges Verstehen, freundliche Worte und gute Taten — und Luqman hat seinem Sohn mit Liebe und Sanftheit Rat gegeben.",
+                  "uz": "Barakalla, jonim! Hikmat — to‘g‘ri tushunish, shirin so‘z va solih amal. Luqmon o‘g‘liga mehr va muloyimlik bilan nasihat qilgan.",
                   "fr": "Bravo ! La sagesse, c'est bien comprendre, dire des mots gentils et faire de bonnes actions. Et Luqman conseillait son fils avec amour et douceur."
                 }
               ],
               "ru": "Говорить и делать правильное мягко и вовремя?",
               "de": "Das Richtige sagen und tun, sanft und zur richtigen Zeit?",
+              "uz": "To‘g‘ri gapni va to‘g‘ri ishni muloyimlik bilan, o‘z vaqtida aytish va qilishmi?",
               "fr": "Dire et faire ce qui est juste, avec douceur et au bon moment ?"
             },
             {
@@ -5448,16 +5455,19 @@
                   "en": "Wisdom, little one, is understanding what is true, putting everything in its right place, and speaking gently and rightly. Let's hear Luqman's advice to his son!",
                   "ru": "Мудрость, малыш, — это понимать истину, поступать правильно и говорить мягко и разумно. Давай послушаем наставления Лукмана сыну!",
                   "de": "Weisheit, Kleiner, heißt verstehen, was wahr ist, alles an seinen richtigen Platz stellen und sanft und richtig sprechen. Lass uns Luqmans Rat an seinen Sohn hören!",
+                  "uz": "Hikmat, jajjim, haqni tushunish, har narsani o‘z joyiga qo‘yish, muloyim va to‘g‘ri gapirishdir. Kel, Luqmonning o‘g‘liga nasihatlarini eshitamiz!",
                   "fr": "La sagesse, c'est comprendre ce qui est vrai, faire chaque chose comme il faut, et parler avec douceur. Écoutons les conseils de Luqman à son fils !"
                 }
               ],
               "ru": "Нет, научите меня!",
               "de": "Nein — bring es mir bei!",
+              "uz": "Yo‘q, menga o‘rgating!",
               "fr": "Non — apprends-moi !"
             }
           ],
           "ru": "Аллах даровал Лукману «мудрость». Знаешь ли ты, мой милый, что значит мудрость?",
           "de": "Allah gab Luqman „Hikma“ — Weisheit. Weißt du, was Weisheit bedeutet, mein Schatz?",
+          "uz": "Alloh Luqmonga «hikmat» bergan. Hikmat nima ekanini bilasanmi, jonim?",
           "fr": "Allah a donné à Luqman la « hikma », la sagesse. Tu sais ce que ça veut dire, la sagesse ?"
         },
         {
@@ -5476,6 +5486,7 @@
                   "en": "He called him tenderly and said: “O my dear son, do not associate anything with Allah — indeed, associating partners with Him is a great wrong.” That means: worship Allah alone, always.",
                   "ru": "Он нежно обратился к нему: «О сынок мой! Не приобщай к Аллаху сотоварищей, ведь многобожие — великая несправедливость». То есть поклоняйся одному Аллаху.",
                   "de": "Er rief ihn liebevoll und sagte: „O mein lieber Sohn, geselle Allah nichts bei — Ihm etwas beizugesellen ist wahrlich ein gewaltiges Unrecht.“ Das heißt: Diene immer Allah allein.",
+                  "uz": "U o‘g‘lini mehr bilan chaqirib: «Ey o‘g‘ilcham, Allohga shirk keltirma. Albatta, shirk katta zulmdir», degan. Ya’ni: yolg‘iz Allohga ibodat qil, Unga hech qachon sherik qo‘shma.",
                   "fr": "Il l'a appelé tendrement et lui a dit : « Ô mon cher fils, ne donne pas d'associé à Allah, car l'association est vraiment une injustice énorme. » Autrement dit : adore toujours Allah seul."
                 },
                 {
@@ -5484,11 +5495,13 @@
                   "en": "And right after thanking Allah, the Quran reminds us to thank our parents: “Be grateful to Me and to your parents.” A mother works so hard carrying and caring for her child, and we must always honour our mother and father and treat them kindly.",
                   "ru": "А сразу после благодарности Аллаху Коран напоминает о благодарности родителям: «Благодари Меня и своих родителей». Мама столько трудится, вынашивая и заботясь о ребёнке, и мы всегда должны уважать маму и папу и относиться к ним с добротой.",
                   "de": "Und gleich nach dem Dank an Allah erinnert uns der Koran daran, unseren Eltern zu danken: „Sei Mir und deinen Eltern dankbar.“ Eine Mutter gibt sich so viel Mühe, wenn sie ihr Kind trägt und versorgt, und wir müssen unsere Mutter und unseren Vater immer ehren und gut zu ihnen sein.",
+                  "uz": "Qur’on Allohga shukr qilishdan keyin ota-onaga ham shukr qilishni eslatadi: «Menga va ota-onangga shukr qil». Ona farzandini qornida ko‘tarib, parvarish qilib juda qiynaladi. Biz onamiz bilan otamizga doim yaxshilik qilishimiz, chiroyli muomalada bo‘lishimiz kerak.",
                   "fr": "Et juste après avoir parlé de remercier Allah, le Coran nous rappelle de remercier nos parents : « Sois reconnaissant envers Moi ainsi qu'envers tes parents. » Une maman se donne tant de mal pour porter son enfant et s'occuper de lui ! Alors on doit toujours respecter sa maman et son papa, et être gentil avec eux."
                 }
               ],
               "ru": "С чего Лукман начал своё наставление сыну?",
               "de": "Womit hat Luqman seinen Rat begonnen?",
+              "uz": "Luqmon o‘g‘liga nasihatini nimadan boshlagan?",
               "fr": "Par quoi Luqman a-t-il commencé ?"
             }
           ],
@@ -5513,6 +5526,7 @@
                   "en": "First he reminded him that Allah knows everything — even a deed as tiny as a mustard seed! Then he gave him four precious rules: “O my son, establish prayer, encourage what is good, forbid what is wrong, and be patient over whatever befalls you.”",
                   "ru": "Сначала он напомнил, что Аллах знает обо всём — даже о деле размером с горчичное зёрнышко! А затем дал четыре драгоценных совета: «О сынок мой! Совершай намаз, побуждай к одобряемому, удерживай от порицаемого и терпеливо переноси всё, что постигает тебя».",
                   "de": "Zuerst erinnerte er ihn daran, dass Allah alles weiß — sogar eine Tat, so klein wie ein Senfkorn! Dann gab er ihm vier kostbare Regeln: „O mein Sohn, verrichte das Gebet, gebiete das Gute, verbiete das Schlechte und sei geduldig mit dem, was dich trifft.“",
+                  "uz": "Avval u Alloh hamma narsani, hatto xantal urug‘idek kichkina ishni ham bilishini eslatgan! Keyin to‘rtta qimmatli nasihat qilgan: «Ey o‘g‘ilcham, namozni to‘kis ado qil, yaxshilikka buyurib, yomonlikdan qaytar va o‘zingga yetgan musibatga sabr qil».",
                   "fr": "D'abord, il lui a rappelé qu'Allah sait tout, même une action aussi petite qu'un grain de moutarde ! Puis il lui a donné quatre conseils précieux : « Ô mon fils, accomplis la prière, ordonne le bien, interdis le mal, et sois patient face à ce qui t'arrive. »"
                 },
                 {
@@ -5521,11 +5535,13 @@
                   "en": "That means: keep our prayers on time, encourage others gently to do good, stay away from wrong, and be patient whenever something hard happens.",
                   "ru": "То есть вовремя совершать намаз, мягко побуждать людей к добру, избегать плохого и проявлять терпение, когда случается трудность.",
                   "de": "Das heißt: unsere Gebete pünktlich verrichten, andere sanft zum Guten ermutigen, uns vom Schlechten fernhalten und geduldig sein, wenn etwas Schweres passiert.",
+                  "uz": "Ya’ni: namozimizni vaqtida o‘qiymiz, odamlarni muloyimlik bilan yaxshilikka undaymiz, xatodan uzoq bo‘lamiz, charchoq yoki qiyinchilik kelsa, sabr qilamiz.",
                   "fr": "Ça veut dire : faire nos prières à l'heure, encourager les autres à faire le bien avec douceur, rester loin du mal, et être patient quand quelque chose de difficile arrive."
                 }
               ],
               "ru": "А что он посоветовал ему о намазе и терпении?",
               "de": "Was hat er ihm über das Gebet und die Geduld geraten?",
+              "uz": "U namoz va sabr haqida nima nasihat qilgan?",
               "fr": "Qu'est-ce qu'il lui a conseillé sur la prière et la patience ?"
             }
           ],
@@ -5546,6 +5562,7 @@
               "correct": true,
               "ru": "Не приобщать к Аллаху сотоварищей и поклоняться одному Аллаху",
               "de": "Allah nichts beizugesellen und Allah allein zu dienen",
+              "uz": "Allohga shirk keltirmaslik va yolg‘iz Unga ibodat qilishdan",
               "fr": "Ne pas donner d'associé à Allah, et adorer Allah seul"
             },
             {
@@ -5553,6 +5570,7 @@
               "en": "To collect lots of money",
               "ru": "Собрать побольше денег",
               "de": "Viel Geld zu sammeln",
+              "uz": "Ko‘p pul yig‘ishdan",
               "fr": "Amasser beaucoup d'argent"
             },
             {
@@ -5560,6 +5578,7 @@
               "en": "To travel to a faraway land",
               "ru": "Уехать в далёкую страну",
               "de": "In ein fernes Land zu reisen",
+              "uz": "Uzoq yurtga safar qilishdan",
               "fr": "Voyager dans un pays lointain"
             }
           ],
@@ -5568,6 +5587,7 @@
             "en": "Remember his very first sentence: “O my dear son, do not associate…”",
             "ru": "Вспомни его первую фразу: «О сынок мой, не приобщай…»",
             "de": "Denk an seinen allerersten Satz: „O mein lieber Sohn, geselle nicht…“",
+            "uz": "U aytgan birinchi gapni esla: «Ey o‘g‘ilcham, shirk keltirma…»",
             "fr": "Souviens-toi de sa toute première phrase : « Ô mon cher fils, ne donne pas d'associé… »"
           },
           "praise": {
@@ -5575,10 +5595,12 @@
             "en": "Well done, my darling! Worshipping Allah alone is the greatest foundation in life.",
             "ru": "Молодец, мой милый! Поклонение одному Аллаху — самая главная основа в жизни.",
             "de": "Gut gemacht, mein Schatz! Allah allein zu dienen ist das wichtigste Fundament im Leben.",
+            "uz": "Barakalla, jonim! Alloh yagona ekaniga ishonish va faqat Unga ibodat qilish — hayotdagi eng katta poydevor.",
             "fr": "Bravo ! Adorer Allah seul, c'est la base de tout."
           },
           "ru": "С чего мудрый Лукман начал своё наставление сыну?",
           "de": "Womit hat der weise Luqman seinen Rat an seinen Sohn begonnen?",
+          "uz": "Luqmoni Hakim o‘g‘liga nasihatini nimadan boshlagan?",
           "fr": "Par quoi Luqman le Sage a-t-il commencé ses conseils à son fils ?"
         },
         {
@@ -5597,6 +5619,7 @@
                   "en": "He told him: “And do not turn your cheek away from people in pride, and do not walk upon the earth boastfully. Indeed, Allah does not love anyone arrogant and boastful.”",
                   "ru": "Он сказал ему: «Не отворачивай своего лица от людей из высокомерия и не ступай по земле кичливо. Воистину, Аллах не любит всяких гордецов и бахвалов».",
                   "de": "Er sagte ihm: „Und wende den Menschen nicht hochmütig deine Wange zu, und geh nicht übermütig auf der Erde umher. Allah liebt keinen, der eingebildet und prahlerisch ist.“",
+                  "uz": "Unga shunday degan: «Odamlardan takabburlik bilan yuz o‘girma va yer yuzida kibr-havo bilan yurma. Albatta, Alloh hech bir mutakabbir va maqtanchoqni sevmas».",
                   "fr": "Il lui a dit : « Et ne détourne pas ta joue des gens par orgueil, et ne marche pas sur terre avec arrogance. Allah n'aime pas le présomptueux plein de gloriole. »"
                 },
                 {
@@ -5605,11 +5628,13 @@
                   "en": "Meaning: never turn your face away from people proudly when they talk to you, and never show off — be humble and warm with everyone.",
                   "ru": "То есть не отворачивайся от людей свысока, когда с ними разговариваешь, и не хвастайся — будь скромным и приветливым со всеми.",
                   "de": "Das heißt: Wende dein Gesicht nie stolz von den Menschen ab, wenn sie mit dir sprechen, und gib nie an — sei bescheiden und herzlich mit allen.",
+                  "uz": "Ya’ni: odamlar senga gapirganda kibrlanib yuzingni burma, o‘zingni ko‘z-ko‘z qilib maqtanma, hammaga kamtar va ochiq yuzli bo‘l.",
                   "fr": "Ça veut dire : ne tourne jamais la tête quand les gens te parlent, par fierté, et ne te vante jamais. Sois humble et gentil avec tout le monde."
                 }
               ],
               "ru": "А что он сказал о скромности и отношении к людям?",
               "de": "Was hat er ihm über Bescheidenheit und den Umgang mit Menschen gesagt?",
+              "uz": "Kamtarlik va odamlarga muomala haqida unga nima degan?",
               "fr": "Et qu'est-ce qu'il lui a dit sur la façon de traiter les gens ?"
             }
           ],
@@ -5634,11 +5659,13 @@
                   "en": "He said: “And be moderate in your pace and lower your voice” — walk calmly and modestly without showing off, and speak in a gentle, quiet voice instead of shouting at people.",
                   "ru": "Он сказал: «Будь умерен в своей походке и понижай свой голос» — ходи спокойно и скромно, без важности, и говори тихо и вежливо, не крича на людей.",
                   "de": "Er sagte: „Und halte das rechte Maß in deinem Gang und dämpfe deine Stimme“ — geh ruhig und bescheiden, ohne anzugeben, und sprich mit sanfter, leiser Stimme, statt die Leute anzuschreien.",
+                  "uz": "Unga: «Yurishingda mo‘tadil bo‘l va ovozingni pasaytir», degan. Ya’ni: shoshmasdan, kibrlanmasdan, o‘rtacha va kamtar yur, ovozingni pasaytirib, odob bilan, sekin gapir, odamlarga baqirma.",
                   "fr": "Il lui a dit : « Sois modeste dans ta démarche, et baisse ta voix. » Autrement dit, marche calmement, sans te montrer, et parle doucement au lieu de crier."
                 }
               ],
               "ru": "А как он посоветовал ему ходить и говорить?",
               "de": "Und wie hat er ihm geraten zu gehen und zu sprechen?",
+              "uz": "Qanday yurish va gapirish haqida nasihat qilgan?",
               "fr": "Et comment lui a-t-il conseillé de marcher et de parler ?"
             }
           ],
@@ -5654,6 +5681,7 @@
           "en": "Come, let's hear the two verses with Luqman's advice on prayer, patience, and humility, in the sheikh's voice.",
           "ru": "Давай послушаем в чтении шейха два аята с наставлениями Лукмана о намазе, терпении и скромности.",
           "de": "Komm, lass uns die beiden Verse mit Luqmans Rat über das Gebet, die Geduld und die Bescheidenheit mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Luqmonning namoz, sabr va kamtarlik haqidagi nasihatlari bor ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les deux versets où Luqman parle de la prière, de la patience et de l'humilité."
         },
         {
@@ -5673,6 +5701,7 @@
               "correct": true,
               "ru": "Поклоняться одному Аллаху, уважать родителей, совершать намаз, быть скромными и воспитанными",
               "de": "Allah allein zu dienen, unsere Eltern zu ehren, zu beten und bescheiden und höflich zu sein",
+              "uz": "Yolg‘iz Allohga ibodat qilamiz, ota-onamizga yaxshilik qilamiz, namoz o‘qiymiz, kamtar va chiroyli xulqli bo‘lamiz",
               "fr": "Adorer Allah seul, respecter nos parents, prier, être humble et poli"
             },
             {
@@ -5680,6 +5709,7 @@
               "en": "To raise our voices and show off in front of people",
               "ru": "Кричать и хвастаться перед людьми",
               "de": "Laut zu werden und vor den Leuten anzugeben",
+              "uz": "Baland ovozda gapirib, odamlar oldida maqtanamiz",
               "fr": "Crier et nous vanter devant les gens"
             },
             {
@@ -5687,6 +5717,7 @@
               "en": "Not to be patient when we face a problem",
               "ru": "Не проявлять терпения, когда возникает проблема",
               "de": "Nicht geduldig zu sein, wenn wir ein Problem haben",
+              "uz": "Qiyinchilik kelsa, sabr qilmaymiz",
               "fr": "Ne pas être patient face à un problème"
             }
           ],
@@ -5695,6 +5726,7 @@
             "en": "Remember Luqman's advice: worshipping Allah alone, thanking parents, prayer, humility, and a gentle voice…",
             "ru": "Вспомни наставления Лукмана: единобожие, уважение к родителям, намаз, скромность и тихий голос…",
             "de": "Denk an Luqmans Rat: Allah allein dienen, den Eltern danken, das Gebet, Bescheidenheit und eine sanfte Stimme…",
+            "uz": "Luqmonning nasihatlarini esla: yolg‘iz Allohga ibodat, ota-onaga yaxshilik, namoz, kamtarlik, past ovoz…",
             "fr": "Souviens-toi des conseils de Luqman : adorer Allah seul, remercier les parents, la prière, l'humilité et une voix douce…"
           },
           "praise": {
@@ -5702,10 +5734,12 @@
             "en": "Excellent, my darling! Good manners and kindness make us beloved to Allah and to people.",
             "ru": "Отлично, мой милый! Добрый нрав и воспитанность делают нас любимыми перед Аллахом и людьми.",
             "de": "Ausgezeichnet, mein Schatz! Gutes Benehmen und Freundlichkeit machen uns bei Allah und bei den Menschen beliebt.",
+            "uz": "Juda soz, jonim! Chiroyli xulq va odob tufayli Alloh ham bizni yaxshi ko‘radi, odamlar ham.",
             "fr": "Excellent ! Les bonnes manières et la gentillesse nous font aimer d'Allah et des gens."
           },
           "ru": "Так чему нас учат наставления Лукмана сыну?",
           "de": "Was lernen wir also aus Luqmans Rat an seinen Sohn?",
+          "uz": "Xo‘sh, Luqmonning o‘g‘liga nasihatlaridan nimani o‘rganamiz?",
           "fr": "Alors, qu'est-ce que les conseils de Luqman nous apprennent ?"
         },
         {
@@ -5715,6 +5749,7 @@
           "en": "I will pray, honour my parents, walk modestly, and speak in a calm, gentle voice!",
           "ru": "Я буду совершать намаз, уважать родителей, ходить скромно и говорить тихим и добрым голосом!",
           "de": "Ich werde beten, meine Eltern ehren, bescheiden gehen und mit ruhiger, sanfter Stimme sprechen!",
+          "uz": "Men namoz o‘qiyman, ota-onamga yaxshilik qilaman, kamtarlik bilan yuraman, sekin va shirin gapiraman!",
           "fr": "Je vais prier, respecter mes parents, marcher calmement et parler doucement !"
         },
         {
@@ -5727,6 +5762,7 @@
         "en": "You learned the advice of Luqman the Wise to his son.",
         "ru": "Ты узнал наставления мудрого Лукмана сыну.",
         "de": "Du hast den Rat des weisen Luqman an seinen Sohn gelernt.",
+        "uz": "Sen Luqmoni Hakimning o‘g‘liga nasihatlarini o‘rganding.",
         "fr": "Tu as appris les conseils de Luqman le Sage à son fils."
       },
       "narration": {
@@ -5734,6 +5770,7 @@
         "en": "Visit Aunt Salma and Grandma Amina in the east of the village, beside the eastern road.",
         "ru": "Навести тётю Сальму и бабушку Амину на востоке деревни, у восточной дороги.",
         "de": "Besuche Tante Salma und Oma Amina im Osten des Dorfes, neben der östlichen Straße.",
+        "uz": "Qishloqning sharqida, sharqiy yo‘l yonidagi Salma xola bilan Amina buvining oldiga bor.",
         "fr": "Rends visite à Tante Salma et Mamie Amina à l'est du village, près de la route de l'est."
       }
     },
@@ -5748,6 +5785,7 @@
         "en": "Abu Bakr al-Siddiq: The Companion in the Cave",
         "ru": "Абу Бакр ас-Сиддик: спутник в пещере",
         "de": "Abu Bakr as-Siddiq: Der Gefährte in der Höhle",
+        "uz": "Abu Bakr Siddiq: g‘ordagi hamroh",
         "fr": "Abu Bakr as-Siddiq : le compagnon de la grotte"
       },
       "host": "hamdan",
@@ -5767,6 +5805,7 @@
             "en": "The Traveller",
             "ru": "Путешественник",
             "de": "Der Reisende",
+            "uz": "Sayyoh",
             "fr": "Le voyageur"
           },
           "look": {
@@ -5839,6 +5878,7 @@
         "en": "Hello, little one! Come — let me tell you about the greatest journey, and a loyal friend.",
         "ru": "Здравствуй, малыш! Иди сюда, я расскажу тебе о самом великом путешествии и о верном друге.",
         "de": "Hallo, Kleiner! Komm — ich erzähle dir von der größten Reise und von einem treuen Freund.",
+        "uz": "Salom, jajji mehmon! Kel, senga eng ulug‘ safar va bir vafodor do‘st haqida aytib beraman.",
         "fr": "Bonjour, mon petit ! Viens, je vais te parler du plus grand des voyages, et d'un ami fidèle."
       },
       "after": {
@@ -5846,6 +5886,7 @@
         "en": "Allah is always with us — so do not be sad, and do not be afraid.",
         "ru": "Аллах всегда с нами, поэтому не грусти и не бойся.",
         "de": "Allah ist immer bei uns — darum sei nicht traurig und hab keine Angst.",
+        "uz": "Alloh doim biz bilan, shuning uchun xafa bo‘lma va qo‘rqma.",
         "fr": "Allah est toujours avec nous : alors ne sois pas triste, et n'aie pas peur."
       },
       "sources": [
@@ -5864,6 +5905,7 @@
           "en": "Hello, little one! I love travelling. But today I will tell you about a great journey: the Hijra, when our Prophet Muhammad ﷺ left Makkah for Madinah.",
           "ru": "Здравствуй, малыш! Я очень люблю путешествовать. Но сегодня я расскажу тебе о великом путешествии — хиджре, когда наш Пророк Мухаммад ﷺ ушёл из Мекки в Медину.",
           "de": "Hallo, Kleiner! Ich reise sehr gern. Aber heute erzähle ich dir von einer großen Reise: der Hidschra, als unser Prophet Muhammad ﷺ Mekka verließ und nach Medina ging.",
+          "uz": "Salom, jajji mehmon! Men safar qilishni juda yaxshi ko‘raman. Lekin bugun senga bir ulug‘ safar haqida, ya’ni hijrat safari haqida aytib beraman. O‘shanda Payg‘ambarimiz Muhammad ﷺ Makkadan Madinaga yo‘l olganlar.",
           "fr": "Bonjour, mon petit ! Moi, j'adore voyager. Mais aujourd'hui, je vais te parler d'un voyage très spécial : l'Hégire, quand notre Prophète Muhammad ﷺ a quitté La Mecque pour Médine."
         },
         {
@@ -5882,11 +5924,13 @@
                   "en": "Well done! Abu Bakr al-Siddiq, may Allah be pleased with him — his closest companion, and the first grown man to believe in him.",
                   "ru": "Молодец! Абу Бакр ас-Сиддик, да будет доволен им Аллах, — самый близкий его сподвижник и первый из мужчин, кто уверовал в него.",
                   "de": "Gut gemacht! Abu Bakr as-Siddiq, möge Allah Wohlgefallen an ihm haben — sein engster Gefährte und der erste erwachsene Mann, der an ihn glaubte.",
+                  "uz": "Barakalla! Abu Bakr Siddiq roziyallohu anhu u zotning eng yaqin sahobalari va erkaklardan birinchi bo‘lib u zotga iymon keltirgan kishi.",
                   "fr": "Bravo ! Abu Bakr as-Siddiq, qu'Allah l'agrée : son meilleur ami, et le premier homme à avoir cru en lui."
                 }
               ],
               "ru": "Абу Бакр ас-Сиддик?",
               "de": "Abu Bakr as-Siddiq?",
+              "uz": "Abu Bakr Siddiqmi?",
               "fr": "Abu Bakr as-Siddiq ?"
             },
             {
@@ -5899,16 +5943,19 @@
                   "en": "It was Abu Bakr al-Siddiq, may Allah be pleased with him — his closest companion, and the first grown man to believe in him.",
                   "ru": "Это Абу Бакр ас-Сиддик, да будет доволен им Аллах, — самый близкий его сподвижник и первый из мужчин, кто уверовал в него.",
                   "de": "Es war Abu Bakr as-Siddiq, möge Allah Wohlgefallen an ihm haben — sein engster Gefährte und der erste erwachsene Mann, der an ihn glaubte.",
+                  "uz": "U — Abu Bakr Siddiq roziyallohu anhu, Payg‘ambarimizning eng yaqin sahobalari va erkaklardan birinchi bo‘lib u zotga iymon keltirgan kishi.",
                   "fr": "C'était Abu Bakr as-Siddiq, qu'Allah l'agrée : son meilleur ami, et le premier homme à avoir cru en lui."
                 }
               ],
               "ru": "Нет, а кто?",
               "de": "Nein — wer war es?",
+              "uz": "Yo‘q, kim u?",
               "fr": "Non, c'était qui ?"
             }
           ],
           "ru": "А ты знаешь, кто был его спутником в этом путешествии?",
           "de": "Weißt du, wer mit ihm auf diese Reise gegangen ist?",
+          "uz": "Bu safarda ularga kim hamroh bo‘lganini bilasanmi?",
           "fr": "Tu sais qui a fait le voyage avec lui ?"
         },
         {
@@ -5927,11 +5974,13 @@
                   "en": "Because he believed the Prophet ﷺ in everything he told from Allah, without hesitating. “Siddiq” means someone who is always truthful and always believes the truth.",
                   "ru": "Потому что он без колебаний верил Пророку ﷺ во всём, что тот сообщал от Аллаха. «Сиддик» — это тот, кто всегда говорит правду и верит истине.",
                   "de": "Weil er dem Propheten ﷺ alles glaubte, was er von Allah berichtete, ohne zu zögern. „Siddiq“ bedeutet jemand, der immer wahrhaftig ist und die Wahrheit immer glaubt.",
+                  "uz": "Chunki u Payg‘ambarimiz ﷺ Alloh haqida nima xabar bersalar, hammasiga ikkilanmasdan ishonardi. Siddiq — doim rost gapiradigan va haqni tasdiqlaydigan odam.",
                   "fr": "Parce qu'il croyait tout ce que le Prophète ﷺ disait de la part d'Allah, sans jamais hésiter. « Siddiq », c'est quelqu'un de toujours sincère, qui croit toujours la vérité."
                 }
               ],
               "ru": "А почему его прозвали «ас-Сиддик»?",
               "de": "Warum wurde er „as-Siddiq“ genannt?",
+              "uz": "Nega u «Siddiq» deb atalgan?",
               "fr": "Pourquoi l'appelait-on « as-Siddiq » ?"
             }
           ],
@@ -5957,11 +6006,13 @@
                   "en": "Because many people in Makkah hurt him and the Muslims, and tried to stop him calling people to Allah. So Allah allowed him to emigrate to Madinah, where the believers there were waiting for him.",
                   "ru": "Потому что многие жители Мекки обижали его и мусульман и хотели помешать ему призывать к Аллаху. И Аллах разрешил ему переселиться в Медину, где его ждали уверовавшие в него жители.",
                   "de": "Weil viele Leute in Mekka ihm und den Muslimen wehtaten und versuchten, ihn davon abzuhalten, die Menschen zu Allah einzuladen. Darum erlaubte Allah ihm, nach Medina auszuwandern, wo die Gläubigen auf ihn warteten.",
+                  "uz": "Chunki makkaliklarning ko‘pi u zotga va musulmonlarga ozor berdi, u zotni Allohga da’vat qilishdan to‘smoqchi bo‘ldi. Shunda Alloh u zotga Madinaga hijrat qilishga izn berdi. U yerda iymon keltirgan madinaliklar u zotni kutishayotgandi.",
                   "fr": "Parce qu'à La Mecque, beaucoup de gens lui faisaient du mal, à lui et aux musulmans, et voulaient l'empêcher d'appeler les gens à Allah. Alors Allah lui a permis de partir à Médine, où les croyants l'attendaient."
                 }
               ],
               "ru": "А почему Пророк ﷺ ушёл из Мекки?",
               "de": "Warum hat der Prophet ﷺ Mekka verlassen?",
+              "uz": "Payg‘ambarimiz ﷺ nega Makkadan chiqib ketdilar?",
               "fr": "Pourquoi le Prophète ﷺ a-t-il quitté La Mecque ?"
             }
           ],
@@ -5987,6 +6038,7 @@
                   "en": "Aisha, may Allah be pleased with her, told that Abu Bakr had two camels ready for the road, and they hired a man who knew the way well to guide them.",
                   "ru": "Аиша, да будет доволен ею Аллах, рассказывала, что Абу Бакр приготовил в дорогу двух верблюдиц, и они наняли человека, который хорошо знал дорогу, чтобы он их вёл.",
                   "de": "Aischa, möge Allah Wohlgefallen an ihr haben, erzählte, dass Abu Bakr zwei Kamele für den Weg bereithielt, und sie stellten einen Mann ein, der den Weg gut kannte, damit er sie führt.",
+                  "uz": "Oisha roziyallohu anho aytib bergan: Abu Bakr safar uchun ikkita tuya tayyorladi va ular yo‘lni yaxshi biladigan bir kishini yo‘l boshlovchi qilib yollashdi.",
                   "fr": "Aïcha, qu'Allah l'agrée, raconte qu'Abu Bakr avait préparé deux chameaux pour la route, et ils ont pris avec eux un guide qui connaissait bien le chemin."
                 },
                 {
@@ -5996,11 +6048,13 @@
                   "en": "And her sister Asma', Abu Bakr's daughter, cut a piece from her belt to tie the mouth of the food bag — so she was called “the one with the two belts”.",
                   "ru": "А её сестра Асма, дочь Абу Бакра, отрезала кусок от своего пояса и завязала им мешок с едой. За это её прозвали «обладательница двух поясов».",
                   "de": "Und ihre Schwester Asma', Abu Bakrs Tochter, schnitt ein Stück von ihrem Gürtel ab, um den Essenssack zuzubinden — darum nannte man sie „die mit den zwei Gürteln“.",
+                  "uz": "Uning singlisi, Abu Bakrning qizi Asmo belbog‘ining bir bo‘lagini kesib, oziq-ovqat xaltasining og‘zini bog‘ladi. Shuning uchun u «ikki belbog‘ sohibasi» deb ataldi.",
                   "fr": "Et Asma', la fille d'Abu Bakr, a coupé un morceau de sa ceinture pour fermer le sac de provisions. C'est pour ça qu'on l'a appelée « celle aux deux ceintures » !"
                 }
               ],
               "ru": "А как Абу Бакр готовился к путешествию?",
               "de": "Wie hat sich Abu Bakr auf die Reise vorbereitet?",
+              "uz": "Abu Bakr safarga qanday hozirlik ko‘rdi?",
               "fr": "Comment Abu Bakr s'est-il préparé au voyage ?"
             }
           ],
@@ -6026,6 +6080,7 @@
                   "en": "In a cave in a mountain called Thawr, near Makkah. They stayed there three nights.",
                   "ru": "В пещере на горе Саур, недалеко от Мекки. Они пробыли там три ночи.",
                   "de": "In einer Höhle in einem Berg namens Thaur, in der Nähe von Mekka. Dort blieben sie drei Nächte.",
+                  "uz": "Makka yaqinidagi Savr degan tog‘ning g‘origa. U yerda uch kecha qolishdi.",
                   "fr": "Dans une grotte, sur une montagne appelée Thawr, près de La Mecque. Ils y sont restés trois nuits."
                 },
                 {
@@ -6035,11 +6090,13 @@
                   "en": "Abdullah, Abu Bakr's clever young son, spent the nights with them and brought them the news, then went back to Makkah before dawn. And 'Amir ibn Fuhayra grazed sheep nearby, so they could drink their milk.",
                   "ru": "Абдуллах, сын Абу Бакра, умный юноша, ночевал у них и приносил новости, а до рассвета возвращался в Мекку. А Амир ибн Фухайра пас овец неподалёку, и они пили их молоко.",
                   "de": "Abdullah, Abu Bakrs kluger junger Sohn, verbrachte die Nächte bei ihnen und brachte ihnen die Neuigkeiten, dann ging er vor der Morgendämmerung zurück nach Mekka. Und 'Amir ibn Fuhaira ließ in der Nähe Schafe weiden, damit sie ihre Milch trinken konnten.",
+                  "uz": "Abu Bakrning aqlli, yosh o‘g‘li Abdulloh kechasi ularning yonida bo‘lib, xabarlarni yetkazib turardi va tong otmasdan Makkaga qaytardi. Omir ibn Fuhayra esa yaqin joyda qo‘y boqardi, ular qo‘ylarning sutidan ichishardi.",
                   "fr": "Abdullah, le fils d'Abu Bakr, un garçon très malin, passait la nuit avec eux pour leur donner des nouvelles, puis rentrait à La Mecque avant l'aube. Et 'Amir ibn Fuhayra faisait paître des moutons tout près, pour qu'ils puissent boire leur lait."
                 }
               ],
               "ru": "А где они спрятались?",
               "de": "Wo haben sie sich versteckt?",
+              "uz": "Ular qayerga yashirinishdi?",
               "fr": "Où se sont-ils cachés ?"
             }
           ],
@@ -6065,6 +6122,7 @@
                   "en": "Yes — people from Makkah went out searching, until they were standing right above the cave! Abu Bakr said: “O Messenger of Allah, if one of them looked down at his feet, he would see us.”",
                   "ru": "Да, люди из Мекки вышли их искать и даже встали прямо над пещерой! Абу Бакр, да будет доволен им Аллах, сказал: «О Посланник Аллаха, если кто-то из них посмотрит себе под ноги, он увидит нас».",
                   "de": "Ja — Leute aus Mekka zogen los und suchten, bis sie direkt über der Höhle standen! Abu Bakr sagte: „O Gesandter Allahs, wenn einer von ihnen auf seine Füße schauen würde, würde er uns sehen.“",
+                  "uz": "Ha, makkaliklar ularni izlab chiqishdi va g‘orning ustigacha kelib qolishdi! Shunda Abu Bakr roziyallohu anhu: «Yo Rasululloh, ulardan birortasi oyog‘ining ostiga qarasa, bizni ko‘rib qoladi», dedi.",
                   "fr": "Oui ! Des gens de La Mecque sont partis à leur recherche, et ils sont arrivés juste au-dessus de la grotte ! Abu Bakr a dit : « Ô Messager d'Allah, si l'un d'eux regardait à ses pieds, il nous verrait. »"
                 },
                 {
@@ -6074,11 +6132,13 @@
                   "en": "The Prophet ﷺ said: “What do you think, Abu Bakr, of two when Allah is the third of them?” Meaning: don’t be afraid — Allah is with us, protecting us.",
                   "ru": "Пророк ﷺ ответил: «Что ты думаешь, Абу Бакр, о двоих, третий из которых — Аллах?» То есть: не бойся, Аллах с нами и оберегает нас.",
                   "de": "Der Prophet ﷺ sagte: „Was meinst du, Abu Bakr, von zweien, deren Dritter Allah ist?“ Das heißt: Hab keine Angst — Allah ist bei uns und beschützt uns.",
+                  "uz": "Payg‘ambarimiz ﷺ esa: «Ey Abu Bakr, uchinchisi Alloh bo‘lgan ikki kishi haqida nima deb o‘ylaysan?» dedilar. Ya’ni: qo‘rqma, Alloh biz bilan, U bizni asraydi.",
                   "fr": "Le Prophète ﷺ lui a répondu : « Que penses-tu, Abu Bakr, de deux dont Allah est le troisième ? » Ça veut dire : n'aie pas peur, Allah est avec nous et Il nous protège."
                 }
               ],
               "ru": "А кто-нибудь приходил их искать?",
               "de": "Hat jemand nach ihnen gesucht?",
+              "uz": "Ularni qidirib kelgan odam bo‘ldimi?",
               "fr": "Quelqu'un est venu les chercher ?"
             }
           ],
@@ -6099,6 +6159,7 @@
               "correct": true,
               "ru": "Не грусти, Аллах с нами",
               "de": "Sei nicht traurig — Allah ist mit uns",
+              "uz": "Xafa bo‘lma, Alloh biz bilan",
               "fr": "Ne sois pas triste, Allah est avec nous"
             },
             {
@@ -6106,6 +6167,7 @@
               "en": "Run away quickly",
               "ru": "Беги скорее",
               "de": "Lauf schnell weg",
+              "uz": "Tezroq qoch",
               "fr": "Sauve-toi vite"
             },
             {
@@ -6113,6 +6175,7 @@
               "en": "Go to sleep and say nothing",
               "ru": "Спи и молчи",
               "de": "Schlaf und sag nichts",
+              "uz": "Uxla, gapirma",
               "fr": "Dors et ne dis rien"
             }
           ],
@@ -6121,6 +6184,7 @@
             "en": "Remember: who was “the third” with them in the cave?",
             "ru": "Вспомни: кто был «третьим» с ними в пещере?",
             "de": "Denk daran: Wer war „der Dritte“ bei ihnen in der Höhle?",
+            "uz": "Esla: g‘orda ularning «uchinchisi» kim edi?",
             "fr": "Souviens-toi : qui était « le troisième » avec eux dans la grotte ?"
           },
           "praise": {
@@ -6128,10 +6192,12 @@
             "en": "Well done! Allah was with them, protecting them — and no one saw them.",
             "ru": "Молодец! Аллах был с ними и оберегал их, и никто их не увидел.",
             "de": "Gut gemacht! Allah war bei ihnen und beschützte sie — und niemand hat sie gesehen.",
+            "uz": "Barakalla! Alloh ular bilan edi, ularni asradi va hech kim ularni ko‘rmadi.",
             "fr": "Bravo ! Allah était avec eux et les protégeait, et personne ne les a vus."
           },
           "ru": "Что Пророк ﷺ сказал Абу Бакру в пещере?",
           "de": "Was hat der Prophet ﷺ Abu Bakr in der Höhle gesagt?",
+          "uz": "Payg‘ambarimiz ﷺ g‘orda Abu Bakrga nima dedilar?",
           "fr": "Qu'a dit le Prophète ﷺ à Abu Bakr dans la grotte ?"
         },
         {
@@ -6151,11 +6217,13 @@
                   "en": "Yes. Allah kept them safe until they reached Madinah, and its people welcomed them with great joy. All along the way, Abu Bakr looked after the Prophet's ﷺ comfort and served him himself.",
                   "ru": "Да, Аллах хранил их, и они благополучно добрались до Медины, а её жители встретили их с огромной радостью. А в пути Абу Бакр, да будет доволен им Аллах, заботился об отдыхе Пророка ﷺ и сам служил ему.",
                   "de": "Ja. Allah beschützte sie, bis sie in Medina ankamen, und die Leute dort empfingen sie mit großer Freude. Auf dem ganzen Weg sorgte Abu Bakr dafür, dass es dem Propheten ﷺ gut ging, und diente ihm selbst.",
+                  "uz": "Ha, Alloh ularni to Madinaga sog‘-salomat yetib borguncha asradi, madinaliklar ularni katta quvonch bilan kutib oldi. Abu Bakr roziyallohu anhu yo‘lda Payg‘ambarimizning ﷺ xotirjamligini o‘ylar va u zotga o‘zi xizmat qilardi.",
                   "fr": "Oui. Allah les a protégés jusqu'à Médine, et les habitants les ont accueillis avec une immense joie. Pendant tout le voyage, Abu Bakr a pris soin du Prophète ﷺ et l'a servi lui-même."
                 }
               ],
               "ru": "А они добрались до Медины?",
               "de": "Sind sie in Medina angekommen?",
+              "uz": "Ular Madinaga yetib borishdimi?",
               "fr": "Sont-ils arrivés à Médine ?"
             }
           ],
@@ -6171,6 +6239,7 @@
           "en": "Allah mentions this moment in the Quran: “the second of two, when they were in the cave, when he said to his companion: Do not be sad, Allah is with us.” Come, let’s hear the verse in the sheikh’s voice.",
           "ru": "Аллах упомянул этот момент в Коране: «…второй из двух, когда они были в пещере и он сказал своему спутнику: „Не грусти, Аллах с нами“». Давай послушаем этот аят голосом шейха.",
           "de": "Allah erwähnt diesen Moment im Koran: „als er der Zweite von zweien war, als sie beide in der Höhle waren, als er zu seinem Gefährten sagte: Sei nicht traurig, Allah ist mit uns.“ Komm, lass uns den Vers mit der Stimme des Scheichs anhören.",
+          "uz": "Alloh bu lahzani Qur’onda eslagan: «U ikki kishining biri edi. Ular ikkovlon g‘orda turganlarida, u sherigiga: \"Xafa bo‘lma, Alloh albatta biz bilan\", dedi». Kel, oyatni qorining ovozida eshitamiz.",
           "fr": "Allah mentionne ce moment dans le Coran : « le second de deux, quand ils étaient dans la grotte, quand il dit à son compagnon : Ne t'afflige pas, Allah est avec nous. » Viens, écoutons le verset avec la voix du cheikh."
         },
         {
@@ -6190,6 +6259,7 @@
               "correct": true,
               "ru": "Аллах всегда с нами, и мы уповаем на Него, а ещё нужно быть верными друзьями",
               "de": "Allah ist immer bei uns, darum vertrauen wir Ihm — und wir sollen treue Freunde sein",
+              "uz": "Alloh doim biz bilan, shuning uchun Unga tavakkal qilamiz, do‘stlarimizga vafodor bo‘lamiz",
               "fr": "Allah est toujours avec nous, alors on Lui fait confiance, et on reste des amis fidèles"
             },
             {
@@ -6197,6 +6267,7 @@
               "en": "To be afraid when we are alone",
               "ru": "Бояться, когда мы одни",
               "de": "Angst zu haben, wenn wir allein sind",
+              "uz": "Yolg‘iz qolsak, qo‘rqamiz",
               "fr": "Avoir peur quand on est seul"
             },
             {
@@ -6204,6 +6275,7 @@
               "en": "To leave our friends when things get hard",
               "ru": "Бросать друзей в трудную минуту",
               "de": "Unsere Freunde zu verlassen, wenn es schwer wird",
+              "uz": "Qiyin paytda do‘stlarimizni tashlab ketamiz",
               "fr": "Laisser tomber nos amis quand ça devient difficile"
             }
           ],
@@ -6212,6 +6284,7 @@
             "en": "Remember what the Prophet ﷺ told his companion — and did Abu Bakr ever leave him?",
             "ru": "Вспомни: что Пророк ﷺ сказал своему спутнику? И разве Абу Бакр оставил его?",
             "de": "Denk daran, was der Prophet ﷺ seinem Gefährten gesagt hat — und hat Abu Bakr ihn jemals verlassen?",
+            "uz": "Esla: Payg‘ambarimiz ﷺ hamrohlariga nima dedilar? Abu Bakr hamrohini tashlab ketdimi?",
             "fr": "Souviens-toi de ce que le Prophète ﷺ a dit à son ami… Et est-ce qu'Abu Bakr l'a laissé tomber ?"
           },
           "praise": {
@@ -6219,10 +6292,12 @@
             "en": "Excellent! And Abu Bakr was a loyal friend who stayed with his companion in the hardest time.",
             "ru": "Отлично! Абу Бакр был верным другом и остался со своим спутником в трудную минуту.",
             "de": "Ausgezeichnet! Und Abu Bakr war ein treuer Freund, der in der schwersten Zeit bei seinem Gefährten blieb.",
+            "uz": "Juda soz! Abu Bakr vafodor do‘st edi, qiyin paytda hamrohi bilan birga qoldi.",
             "fr": "Excellent ! Et Abu Bakr a été un ami fidèle, resté avec le Prophète ﷺ dans le moment le plus difficile."
           },
           "ru": "Так чему нас учит история о пещере?",
           "de": "Was lernen wir also aus der Geschichte der Höhle?",
+          "uz": "Xo‘sh, g‘or qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de la grotte nous apprend ?"
         },
         {
@@ -6232,6 +6307,7 @@
           "en": "When I'm afraid I'll remember: Allah is with us!",
           "ru": "Когда мне будет страшно, я вспомню: Аллах с нами!",
           "de": "Wenn ich Angst habe, denke ich daran: Allah ist mit uns!",
+          "uz": "Qo‘rqsam, «Alloh biz bilan!» degan so‘zni eslayman!",
           "fr": "Quand j'ai peur, je me souviendrai : Allah est avec nous !"
         },
         {
@@ -6244,6 +6320,7 @@
         "en": "You learned the story of Abu Bakr al-Siddiq in the cave.",
         "ru": "Ты узнал историю Абу Бакра ас-Сиддика в пещере.",
         "de": "Du hast die Geschichte von Abu Bakr as-Siddiq in der Höhle gelernt.",
+        "uz": "Sen Abu Bakr Siddiqning g‘ordagi qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Abu Bakr as-Siddiq dans la grotte."
       },
       "narration": {
@@ -6251,6 +6328,7 @@
         "en": "Go to Uncle Hamdan on the road to the Old Homestead — he is waiting just before the ruins.",
         "ru": "Иди к дяде Хамдану на дорогу к старому дому, он ждёт тебя перед развалинами.",
         "de": "Geh zu Onkel Hamdan auf dem Weg zum alten Gehöft — er wartet kurz vor den Ruinen.",
+        "uz": "Eski hovliga boradigan yo‘ldagi Hamdon amakining oldiga bor, u seni xarobalardan oldinroqda kutyapti.",
         "fr": "Va voir Oncle Hamdan sur la route de la vieille ferme : il t'attend juste avant les ruines."
       }
     },

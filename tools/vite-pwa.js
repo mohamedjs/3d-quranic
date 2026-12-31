@@ -44,15 +44,31 @@ function versionVoices(root, files) {
 }
 
 // On the public website (Cloudflare Pages sets CF_PAGES=1) the front page is the landing page with the
-// store links, and the browser game moves to /play. Every other build (the Android and iOS apps, GitHub
-// Pages, local) keeps the game at index.html.
-const LANDING_HOME = process.env.CF_PAGES === '1';
+// store links, and the browser game moves to /play. The old GitHub Pages address (WEB_HOME=redirect in
+// build.yml) does the same, but its front page sends visitors on to the website's landing page. Every
+// other build (the Android and iOS apps, local) keeps the game at index.html.
+const REDIRECT_HOME = process.env.WEB_HOME === 'redirect';
+const LANDING_HOME = process.env.CF_PAGES === '1' || REDIRECT_HOME;
 const SHELL_FILE = LANDING_HOME ? 'play.html' : 'index.html';
 const SITE = 'https://3d-quranic.pages.dev';
+// the game added to the home screen before the move still starts at the front page: send it on to the game
+const IS_APP = `navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches`;
+const redirectHome = () => `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلة مع القرآن</title>
+<link rel="canonical" href="${SITE}/">
+<script>location.replace((${IS_APP} ? './play' : '${SITE}/') + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=${SITE}/"></noscript>
+</head>
+<body><a href="${SITE}/">رحلة مع القرآن</a></body>
+</html>
+`;
 function landingHome(html) {
   const out = html.replaceAll(`${SITE}/get"`, `${SITE}/"`)
-    // the game added to the home screen before the move still starts at "/": send it on to the game
-    .replace('<meta charset="utf-8">', `$&\n<script>if (navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) location.replace('/play' + location.search + location.hash);</script>`);
+    .replace('<meta charset="utf-8">', `$&\n<script>if (${IS_APP}) location.replace('/play' + location.search + location.hash);</script>`);
   if (!out.includes("location.replace('/play'")) throw new Error('landing page: <meta charset> not found');
   return out;
 }
@@ -115,7 +131,7 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
       if (webManifestOut) {
         fs.writeFileSync(dist('manifest.webmanifest'), webManifestOut);
         fs.renameSync(dist('index.html'), dist(SHELL_FILE));
-        fs.writeFileSync(dist('index.html'), landingHome(fs.readFileSync(dist('get.html'), 'utf8')));
+        fs.writeFileSync(dist('index.html'), REDIRECT_HOME ? redirectHome() : landingHome(fs.readFileSync(dist('get.html'), 'utf8')));
       }
     },
   };

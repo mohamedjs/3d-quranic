@@ -12,7 +12,8 @@ npm run build        # → dist/ (+ sw.js, offline PWA), served by Apache at htt
 ```
 
 On the website (Cloudflare Pages, `CF_PAGES=1`) the build puts the landing page (`public/get.html`) at `/` and the
-browser game at `/play`; every other build, the Android and iOS apps included, keeps the game at `index.html`.
+browser game at `/play`. GitHub Pages (`WEB_HOME=redirect`) also has the game at `/play`, and its front page sends
+visitors to that landing page. Every other build, the Android and iOS apps included, keeps the game at `index.html`.
 
 Opening `index.html` straight from disk (`file://`) will not work; it must be served.
 The original single-file version still runs at `classic/`.

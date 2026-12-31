@@ -127,11 +127,16 @@ def split_by_pauses(b, take, x):
 def split(b, take):
     r = split_by_words(b, take)
     if not r['ok'] and b['lang'] == 'uz':
+        # --per-line: the second cut deletes the files of the lines it fails, so keep the first cut's good ones
+        files = [LINES / (L['id'].replace('/', '__') + '.wav') for L in b['lines']]
+        good = {f: f.read_bytes() for f in files if f.exists()} if PER_LINE else {}
         p = split_by_pauses(b, take, load(take))
         if p and (p['ok'] or sum(not l['why'] for l in p['lines']) > sum(not l['why'] for l in r.get('lines', []))):
             if PER_LINE and not p['ok']:      # the lines of this cut are the ones on disk
                 return p
             r = p
+        for f, data in good.items():
+            f.write_bytes(data)
     return r
 
 

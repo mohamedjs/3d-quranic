@@ -7452,6 +7452,7 @@
         "en": "Ali ibn Abi Talib: The Night of the Hijra and the Trusts",
         "ru": "Али ибн Абу Талиб: ночь хиджры и вверенное",
         "de": "Ali ibn Abi Talib: Die Nacht der Hidschra und die anvertrauten Dinge",
+        "uz": "Ali ibn Abu Tolib: hijrat kechasi va omonatlar",
         "fr": "Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts"
       },
       "host": "amina",
@@ -7554,6 +7555,7 @@
         "en": "Hello, my darling! Do you know what “amanah”, keeping a trust, means? Come — I have a story for you.",
         "ru": "Здравствуй, мой хороший! Ты знаешь, что такое «амана» — верность доверенному? Иди сюда, у меня есть для тебя история.",
         "de": "Hallo, mein Schatz! Weißt du, was „Amana“ bedeutet — etwas Anvertrautes zu bewahren? Komm — ich habe eine Geschichte für dich.",
+        "uz": "Salom, jonim! «Omonat» nima ekanini bilasanmi? Kel, senga bir qissam bor.",
         "fr": "Bonjour, mon chéri ! Tu sais ce que veut dire « amana » ? C'est garder ce qu'on nous confie. Viens, j'ai une histoire pour toi."
       },
       "locked": {
@@ -7561,6 +7563,7 @@
         "en": "Hello, my darling! First hear “Uthman and the Well of Rumah” at the village well, then come back to me.",
         "ru": "Здравствуй, мой хороший! Сначала послушай историю «Усман и колодец Рума» у деревенского колодца, а потом приходи ко мне.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Uthman und der Brunnen von Ruma“ am Dorfbrunnen an, dann komm wieder zu mir.",
+        "uz": "Salom, jonim! Avval qishloq qudug‘i yonida «Usmon va Ruma qudug‘i» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Uthman et le puits de Rumah », c'est au puits du village ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -7568,6 +7571,7 @@
         "en": "Always give back what you were trusted with — even something small.",
         "ru": "Возвращай доверенное хозяину, даже если это маленькая вещь.",
         "de": "Gib immer zurück, was man dir anvertraut hat — auch wenn es etwas Kleines ist.",
+        "uz": "Omonatni, kichkina narsa bo‘lsa ham, egasiga qaytar.",
         "fr": "Rends toujours ce qu'on t'a confié, même si c'est tout petit."
       },
       "sources": [
@@ -7585,6 +7589,7 @@
           "en": "Hello, my darling! If your friend gave you his toy and said, “Keep it safe for me until I come back”… what would you do?",
           "ru": "Здравствуй, мой хороший! Если бы друг дал тебе свою игрушку и сказал: «Сохрани её, пока я не вернусь»… что бы ты сделал?",
           "de": "Hallo, mein Schatz! Wenn dein Freund dir sein Spielzeug geben und sagen würde: „Pass gut darauf auf, bis ich zurückkomme“… was würdest du tun?",
+          "uz": "Salom, jonim! Do‘sting o‘yinchog‘ini berib: «Qaytib kelgunimcha saqlab tur», desa… nima qilasan?",
           "fr": "Bonjour, mon chéri ! Si ton copain te prêtait son jouet en te disant : « Garde-le bien jusqu'à ce que je revienne »… tu ferais quoi ?"
         },
         {
@@ -7603,11 +7608,13 @@
                   "en": "Well done! That is “amanah” — keeping a trust. Our story today is about the Prophet ﷺ and his cousin, Ali ibn Abi Talib, may Allah be pleased with him.",
                   "ru": "Молодец! Это и есть «амана» — верность доверенному. А наша сегодняшняя история о Пророке ﷺ и его двоюродном брате Али ибн Абу Талибе, да будет доволен им Аллах.",
                   "de": "Gut gemacht! Das ist „Amana“ — etwas Anvertrautes bewahren. Unsere Geschichte heute handelt vom Propheten ﷺ und seinem Cousin Ali ibn Abi Talib, möge Allah Wohlgefallen an ihm haben.",
+                  "uz": "Barakalla! Mana shu «omonat» deyiladi. Bugungi qissamiz Payg‘ambarimiz ﷺ va u zotning amakivachchalari Ali ibn Abu Tolib roziyallohu anhu haqida.",
                   "fr": "Bravo ! C'est ça, « l'amana » : bien garder ce qu'on nous confie. Notre histoire d'aujourd'hui parle du Prophète ﷺ et de son cousin, Ali ibn Abi Talib, qu'Allah l'agrée."
                 }
               ],
               "ru": "Да, я сохраню её и верну такой же, как была!",
               "de": "Ja — ich würde darauf aufpassen und es genau so zurückgeben, wie es war!",
+              "uz": "Ha, asrab, qanday bo‘lsa, shunday qaytaraman!",
               "fr": "Je le garderais bien et je le lui rendrais comme il était !"
             },
             {
@@ -7620,16 +7627,19 @@
                   "en": "No, my darling! We give it back to its owner — that is “amanah”. Listen to the story.",
                   "ru": "Нет, мой хороший! Мы возвращаем её хозяину — это и есть «амана». Послушай историю.",
                   "de": "Nein, mein Schatz! Wir geben es seinem Besitzer zurück — das ist „Amana“. Hör dir die Geschichte an.",
+                  "uz": "Yo‘q, jonim! Egasiga qaytaramiz, mana shu «omonat» bo‘ladi. Qissani eshit.",
                   "fr": "Non ! On le rend à son propriétaire : c'est ça, « l'amana ». Écoute l'histoire."
                 }
               ],
               "ru": "Оставлю её себе?",
               "de": "Es für mich behalten?",
+              "uz": "O‘zimga olib qolamanmi?",
               "fr": "Le garder pour moi ?"
             }
           ],
           "ru": "Ты бы сохранил её и вернул ему?",
           "de": "Würdest du gut darauf aufpassen und es zurückgeben?",
+          "uz": "Uni asrab, o‘ziga qaytarasanmi?",
           "fr": "Tu le garderais bien et tu le lui rendrais ?"
         },
         {
@@ -7648,11 +7658,13 @@
                   "en": "He was the Prophet's ﷺ cousin. He grew up in the Prophet's home as a boy, was the first boy to believe in him, and later became the fourth of the rightly guided caliphs.",
                   "ru": "Он двоюродный брат Пророка ﷺ. Он жил в его доме, когда был маленьким, первым из мальчиков уверовал в него, а потом стал четвёртым из праведных халифов.",
                   "de": "Er war der Cousin des Propheten ﷺ. Er wuchs als Junge im Haus des Propheten auf, war der erste Junge, der an ihn glaubte, und wurde später der vierte der rechtgeleiteten Kalifen.",
+                  "uz": "U Payg‘ambarimizning ﷺ amakivachchalari. Kichikligida u zotning uyida yashagan, bolalardan birinchi bo‘lib u zotga iymon keltirgan va keyinchalik to‘rtinchi xulafoi roshidin bo‘lgan.",
                   "fr": "C'était le cousin du Prophète ﷺ. Il a grandi chez lui depuis tout petit, il a été le premier enfant à croire en lui, et plus tard, il est devenu le quatrième calife."
                 }
               ],
               "ru": "А кто такой Али ибн Абу Талиб?",
               "de": "Wer war Ali ibn Abi Talib?",
+              "uz": "Ali ibn Abu Tolib kim?",
               "fr": "Qui était Ali ibn Abi Talib ?"
             }
           ],
@@ -7677,11 +7689,13 @@
                   "en": "They called him “al-Amin” — the Trustworthy — because he never broke a trust. People even left their precious things with him to keep safe; these were called “wada’i’”, deposits.",
                   "ru": "Они называли его «аль-Амин» — «надёжный», потому что он никогда не предавал. Люди даже оставляли у него свои ценные вещи на хранение — это называлось «вадаи», вещи на хранении.",
                   "de": "Sie nannten ihn „al-Amin“ — den Vertrauenswürdigen —, weil er nie ein Vertrauen brach. Die Leute ließen sogar ihre wertvollen Sachen bei ihm, damit er sie aufbewahrt; man nannte sie „Wada'i'“, anvertrautes Gut.",
+                  "uz": "U zotni «Al-Amin», ya’ni «ishonchli» deb atashardi, chunki u zot hech qachon xiyonat qilmasdilar. Hatto odamlar qimmatbaho narsalarini u zotga saqlash uchun berib qo‘yishardi. Ular «omonatlar» deyilardi.",
                   "fr": "Ils l'appelaient « al-Amin », le Digne de confiance, parce qu'il ne trahissait jamais personne. Les gens lui confiaient même leurs objets précieux. On appelait ça des « wada'i' », des dépôts."
                 }
               ],
               "ru": "А как жители Мекки называли Пророка ﷺ?",
               "de": "Wie nannten die Leute von Mekka den Propheten ﷺ?",
+              "uz": "Makkaliklar Payg‘ambarimizni ﷺ qanday atashardi?",
               "fr": "Comment les gens de La Mecque appelaient le Prophète ﷺ ?"
             }
           ],
@@ -7707,6 +7721,7 @@
                   "en": "Some of the disbelievers of Makkah wanted to harm the Prophet ﷺ, so Allah allowed him to emigrate to Madinah. That night the Prophet ﷺ said to Ali: “Sleep in my bed, and cover yourself with this cloak of mine.”",
                   "ru": "Некоторые неверующие Мекки хотели навредить Пророку ﷺ, и Аллах разрешил ему переселиться в Медину. В ту ночь Пророк ﷺ сказал Али: «Ложись на мою постель и укройся этим моим плащом».",
                   "de": "Einige der Ungläubigen von Mekka wollten dem Propheten ﷺ schaden, darum erlaubte Allah ihm, nach Medina auszuwandern. In dieser Nacht sagte der Prophet ﷺ zu Ali: „Schlaf in meinem Bett und deck dich mit diesem Umhang von mir zu.“",
+                  "uz": "Makkadagi ba’zi kofirlar Payg‘ambarimizga ﷺ yomonlik qilmoqchi bo‘lishdi. Shunda Alloh u zotga Madinaga hijrat qilishga izn berdi. O‘sha kechasi Payg‘ambarimiz ﷺ Aliga: «Mening to‘shagimda uxla va mana bu choponimni yopinib ol», dedilar.",
                   "fr": "Des mécréants de La Mecque voulaient faire du mal au Prophète ﷺ, alors Allah lui a permis de partir à Médine. Cette nuit-là, le Prophète ﷺ a dit à Ali : « Dors dans mon lit, et couvre-toi de mon manteau. »"
                 },
                 {
@@ -7716,11 +7731,13 @@
                   "en": "Meaning: sleep in my place and wrap yourself in my green cloak. And he reassured him that nothing bad would reach him from them.",
                   "ru": "То есть: спи на моём месте и укройся моим зелёным плащом. И он успокоил его, что они не сделают ему ничего плохого.",
                   "de": "Das heißt: Schlaf an meiner Stelle und wickle dich in meinen grünen Umhang. Und er beruhigte ihn, dass ihm von ihnen nichts Schlimmes passieren würde.",
+                  "uz": "Ya’ni: mening o‘rnimda uxla va yashil yopinchig‘imga o‘ran. Unga ulardan o‘zi yoqtirmaydigan hech narsa yetmasligini aytib, ko‘nglini tinchlantirdilar.",
                   "fr": "Autrement dit : dors à ma place, enroulé dans mon manteau vert. Et il lui a promis qu'ils ne lui feraient aucun mal."
                 }
               ],
               "ru": "А что случилось в ночь хиджры?",
               "de": "Was ist in der Nacht der Hidschra passiert?",
+              "uz": "Hijrat kechasida nima bo‘ldi?",
               "fr": "Qu'est-ce qui s'est passé la nuit de l'Hégire ?"
             }
           ],
@@ -7746,6 +7763,7 @@
                   "en": "Ali was brave. He loved the Prophet ﷺ and trusted his word, so he slept in his bed as he was told — and the Prophet ﷺ left safely, protected by Allah.",
                   "ru": "Али, да будет доволен им Аллах, был храбрым. Он любил Пророка ﷺ и верил его словам. Он лёг на его постель, как тот велел, а Пророк ﷺ вышел целым и невредимым — Аллах уберёг его.",
                   "de": "Ali war mutig. Er liebte den Propheten ﷺ und vertraute seinem Wort, darum schlief er in seinem Bett, wie man es ihm gesagt hatte — und der Prophet ﷺ ging sicher fort, beschützt von Allah.",
+                  "uz": "Ali roziyallohu anhu jasur edi, Payg‘ambarimizni ﷺ yaxshi ko‘rardi va so‘zlariga ishonardi. U aytilganidek u zotning to‘shagida uxladi, Payg‘ambarimiz ﷺ esa omon-eson chiqib ketdilar, Alloh u zotni asradi.",
                   "fr": "Ali était courageux. Il aimait le Prophète ﷺ et le croyait, alors il a dormi dans son lit comme il le lui avait demandé. Et le Prophète ﷺ est parti en sécurité, protégé par Allah."
                 },
                 {
@@ -7755,11 +7773,13 @@
                   "en": "In the morning they found Ali in the bed, and knew the Prophet ﷺ had already gone — Allah had spoiled their plan.",
                   "ru": "Утром они нашли в постели Али и поняли, что Пророк ﷺ уже ушёл. Аллах разрушил их замысел.",
                   "de": "Am Morgen fanden sie Ali im Bett und wussten, dass der Prophet ﷺ schon fort war — Allah hatte ihren Plan zunichtegemacht.",
+                  "uz": "Ertalab to‘shakda Alini ko‘rib, Payg‘ambarimiz ﷺ chiqib ketganlarini bilib qolishdi. Alloh ularning hiylasini barbod qildi.",
                   "fr": "Le matin, ils ont trouvé Ali dans le lit, et ils ont compris que le Prophète ﷺ était déjà parti. Allah avait fait échouer leur plan !"
                 }
               ],
               "ru": "А Али не боялся?",
               "de": "Hatte Ali keine Angst?",
+              "uz": "Ali qo‘rqmadimi?",
               "fr": "Ali n'avait pas peur ?"
             }
           ],
@@ -7780,6 +7800,7 @@
               "correct": true,
               "ru": "Потому что Пророк ﷺ попросил его, чтобы уйти в безопасности",
               "de": "Weil der Prophet ﷺ ihn darum gebeten hat, damit er sicher fortgehen konnte",
+              "uz": "Chunki Payg‘ambarimiz ﷺ xavfsiz chiqib ketishlari uchun undan shuni so‘ragan edilar",
               "fr": "Parce que le Prophète ﷺ le lui a demandé, pour pouvoir partir en sécurité"
             },
             {
@@ -7787,6 +7808,7 @@
               "en": "Because the bed was softer",
               "ru": "Потому что постель была мягче",
               "de": "Weil das Bett weicher war",
+              "uz": "Chunki u to‘shak yumshoqroq edi",
               "fr": "Parce que le lit était plus doux"
             },
             {
@@ -7794,6 +7816,7 @@
               "en": "Because he was tired",
               "ru": "Потому что он устал",
               "de": "Weil er müde war",
+              "uz": "Chunki u charchagan edi",
               "fr": "Parce qu'il était fatigué"
             }
           ],
@@ -7802,6 +7825,7 @@
             "en": "Remember what the Prophet ﷺ told Ali that night…",
             "ru": "Вспомни: что Пророк ﷺ сказал Али в ту ночь?",
             "de": "Denk daran, was der Prophet ﷺ Ali in dieser Nacht gesagt hat…",
+            "uz": "Esla: o‘sha kecha Payg‘ambarimiz ﷺ Aliga nima dedilar?",
             "fr": "Souviens-toi de ce que le Prophète ﷺ a dit à Ali cette nuit-là…"
           },
           "praise": {
@@ -7809,10 +7833,12 @@
             "en": "Well done! Ali obeyed the Prophet ﷺ with courage and love.",
             "ru": "Молодец! Али послушался Пророка ﷺ с храбростью и любовью.",
             "de": "Gut gemacht! Ali gehorchte dem Propheten ﷺ mit Mut und Liebe.",
+            "uz": "Barakalla! Ali Payg‘ambarimizga ﷺ jasorat va muhabbat bilan itoat qildi.",
             "fr": "Bravo ! Ali a obéi au Prophète ﷺ, avec courage et avec amour."
           },
           "ru": "Почему Али лёг на постель Пророка ﷺ?",
           "de": "Warum hat Ali im Bett des Propheten ﷺ geschlafen?",
+          "uz": "Ali nega Payg‘ambarimizning ﷺ to‘shagida uxladi?",
           "fr": "Pourquoi Ali a-t-il dormi dans le lit du Prophète ﷺ ?"
         },
         {
@@ -7832,6 +7858,7 @@
                   "en": "Here's the beautiful part! Ali stayed in Makkah for three nights and days after the Prophet ﷺ left, giving the deposits back to their owners.",
                   "ru": "Вот самое прекрасное! Али остался в Мекке после Пророка ﷺ на три дня и три ночи и возвращал вещи их хозяевам.",
                   "de": "Jetzt kommt das Schöne! Ali blieb nach dem Fortgehen des Propheten ﷺ noch drei Tage und Nächte in Mekka und gab die anvertrauten Sachen ihren Besitzern zurück.",
+                  "uz": "Eng chiroyli joyi shu yerda! Ali Payg‘ambarimizdan ﷺ keyin Makkada uch kecha-kunduz qolib, omonatlarni egalariga qaytardi.",
                   "fr": "C'est le plus beau moment de l'histoire ! Ali est resté à La Mecque trois jours et trois nuits après le départ du Prophète ﷺ, pour rendre les dépôts à leurs propriétaires."
                 },
                 {
@@ -7841,11 +7868,13 @@
                   "en": "When every trust had been returned to its owner, he emigrated too and joined the Prophet ﷺ in Madinah.",
                   "ru": "А когда он вернул всё доверенное хозяевам, он тоже переселился и присоединился к Пророку ﷺ в Медине.",
                   "de": "Als jedes anvertraute Ding seinem Besitzer zurückgegeben war, wanderte auch er aus und kam zum Propheten ﷺ nach Medina.",
+                  "uz": "Hamma omonatni egasiga topshirib bo‘lgach, u ham hijrat qildi va Madinada Payg‘ambarimizga ﷺ yetib oldi.",
                   "fr": "Et quand tout le monde a récupéré ses affaires, il est parti à son tour rejoindre le Prophète ﷺ à Médine."
                 }
               ],
               "ru": "А что стало с вещами, которые хранились у Пророка ﷺ?",
               "de": "Was ist mit den Sachen passiert, die der Prophet ﷺ aufbewahrt hat?",
+              "uz": "Payg‘ambarimizdagi ﷺ omonatlar nima bo‘ldi?",
               "fr": "Et les objets que le Prophète ﷺ gardait, qu'est-ce qu'ils sont devenus ?"
             }
           ],
@@ -7870,11 +7899,13 @@
                   "en": "Yes, my darling! The deposits belonged to the people of Makkah, and a trust is always returned to its owner. That is what the Prophet ﷺ taught us — even in the hardest times.",
                   "ru": "Да, мой хороший! Эти вещи принадлежали жителям Мекки, а доверенное всегда возвращают хозяину. Так учил нас Пророк ﷺ — даже в самые трудные времена.",
                   "de": "Ja, mein Schatz! Die Sachen gehörten den Leuten von Mekka, und etwas Anvertrautes gibt man immer seinem Besitzer zurück. Das hat uns der Prophet ﷺ gelehrt — sogar in den schwersten Zeiten.",
+                  "uz": "Ha, jonim! Omonatlar makkaliklarniki edi, omonat esa doim egasiga qaytariladi. Payg‘ambarimiz ﷺ bizga eng qiyin paytda ham shunday qilishni o‘rgatganlar.",
                   "fr": "Oui ! Ces objets appartenaient aux gens de La Mecque, et ce qu'on nous confie, on le rend toujours à son propriétaire. C'est ce que le Prophète ﷺ nous a appris, même dans les moments les plus durs."
                 }
               ],
               "ru": "Даже тем, кто его обижал? Он вернул им их вещи?",
               "de": "Sogar den Leuten, die ihm wehgetan haben? Er hat ihnen ihre Sachen zurückgegeben?",
+              "uz": "Ularga ozor berganlarga hammi? Narsalarini qaytarib berdimi?",
               "fr": "Même aux gens qui lui faisaient du mal ? Il leur a rendu leurs affaires ?"
             }
           ],
@@ -7890,6 +7921,7 @@
           "en": "Allah commands us to do this in the Quran. Come, let's hear the beginning of the verse in the sheikh's voice.",
           "ru": "Аллах повелел нам это в Коране. Давай послушаем начало аята голосом шейха.",
           "de": "Allah befiehlt uns das im Koran. Komm, lass uns den Anfang des Verses mit der Stimme des Scheichs anhören.",
+          "uz": "Alloh buni bizga Qur’onda buyurgan. Kel, oyatning boshini qorining ovozida eshitamiz.",
           "fr": "Allah nous l'ordonne dans le Coran. Viens, écoutons le début du verset avec la voix du cheikh."
         },
         {
@@ -7905,6 +7937,7 @@
             "en": "Allah commands you to give back everything you were trusted with to its owners, in full.",
             "ru": "Аллах велит вам возвращать всё доверенное вам его хозяевам полностью.",
             "de": "Allah befiehlt euch, alles, was euch anvertraut wurde, vollständig seinen Besitzern zurückzugeben.",
+            "uz": "Alloh sizlarga omonat qilib berilgan har bir narsani egalariga to‘liq qaytarishni buyuradi.",
             "fr": "Allah vous ordonne de rendre entièrement à leurs propriétaires tout ce qui vous a été confié."
           }
         },
@@ -7920,6 +7953,7 @@
               "correct": true,
               "ru": "Беречь доверенное и возвращать хозяину, и быть храбрым в добрых делах",
               "de": "Anvertrautes zu bewahren und seinem Besitzer zurückzugeben — und mutig zu sein, wenn wir Gutes tun",
+              "uz": "Omonatni asrab, egasiga qaytaraman va yaxshilikda jasur bo‘laman",
               "fr": "Bien garder ce qu'on me confie et le rendre, et avoir le courage de faire le bien"
             },
             {
@@ -7927,6 +7961,7 @@
               "en": "To take what isn't mine",
               "ru": "Брать то, что мне не принадлежит",
               "de": "Zu nehmen, was nicht mir gehört",
+              "uz": "O‘zimniki bo‘lmagan narsani olaman",
               "fr": "Prendre ce qui n'est pas à moi"
             },
             {
@@ -7934,6 +7969,7 @@
               "en": "To forget what people gave me to keep",
               "ru": "Забывать то, что люди дали мне на хранение",
               "de": "Zu vergessen, was die Leute mir zum Aufbewahren gegeben haben",
+              "uz": "Odamlar saqlashga bergan narsani unutaman",
               "fr": "Oublier ce que les gens m'ont confié"
             }
           ],
@@ -7942,6 +7978,7 @@
             "en": "Remember what Ali did with the deposits before he emigrated…",
             "ru": "Вспомни: что Али сделал с вещами на хранении перед тем, как переселиться?",
             "de": "Denk daran, was Ali mit den anvertrauten Sachen gemacht hat, bevor er auswanderte…",
+            "uz": "Esla: Ali hijrat qilishdan oldin omonatlarni nima qildi?",
             "fr": "Souviens-toi de ce qu'Ali a fait des dépôts avant d'émigrer…"
           },
           "praise": {
@@ -7949,10 +7986,12 @@
             "en": "Excellent! And be “amin”, trustworthy, like our Prophet ﷺ.",
             "ru": "Отлично! Будь «амином» — надёжным, как наш Пророк ﷺ.",
             "de": "Ausgezeichnet! Und sei „amin“, vertrauenswürdig, wie unser Prophet ﷺ.",
+            "uz": "Juda soz! Sen ham Payg‘ambarimizga ﷺ o‘xshab «amin», ya’ni ishonchli bo‘l.",
             "fr": "Excellent ! Sois « amin », digne de confiance, comme notre Prophète ﷺ."
           },
           "ru": "Так чему нас учит история Али, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Ali?",
+          "uz": "Xo‘sh, Ali roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Ali nous apprend ?"
         },
         {
@@ -7962,6 +8001,7 @@
           "en": "I'll always keep a trust and give it back!",
           "ru": "Я всегда буду беречь доверенное и возвращать его!",
           "de": "Ich werde Anvertrautes immer bewahren und zurückgeben!",
+          "uz": "Men omonatni asrayman va doim qaytaraman!",
           "fr": "Je garderai toujours bien ce qu'on me confie, et je le rendrai !"
         },
         {
@@ -7974,6 +8014,7 @@
         "en": "You learned the story of Ali ibn Abi Talib, the night of the Hijra and the trusts.",
         "ru": "Ты узнал историю Али ибн Абу Талиба, ночи хиджры и вверенных вещей.",
         "de": "Du hast die Geschichte von Ali ibn Abi Talib, der Nacht der Hidschra und den anvertrauten Dingen gelernt.",
+        "uz": "Sen Ali ibn Abu Tolib, hijrat kechasi va omonatlar qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Ali ibn Abi Talib, la nuit de l'Hégire et les dépôts."
       },
       "narration": {
@@ -7981,6 +8022,7 @@
         "en": "Visit Grandma Amina at the door with the lantern, west of the village square.",
         "ru": "Навести бабушку Амину у двери дома с фонарём, к западу от деревенской площади.",
         "de": "Besuche Oma Amina an der Tür mit der Laterne, westlich vom Dorfplatz.",
+        "uz": "Qishloq maydonining g‘arbidagi fonusli eshik oldiga, Amina buviga bor.",
         "fr": "Rends visite à Mamie Amina à la porte avec la lanterne, à l'ouest de la place du village."
       }
     },
@@ -7995,6 +8037,7 @@
         "en": "Nuh (Noah) and the Ark",
         "ru": "Нух, мир ему, и ковчег",
         "de": "Nuh (Noah) und die Arche",
+        "uz": "Nuh alayhissalom va kema",
         "fr": "Nuh (Noé) et l'arche"
       },
       "host": "farmer",
@@ -8123,6 +8166,7 @@
         "en": "Hello, my son! Look how wide the river is! Come — we will tell you about a great ship.",
         "ru": "Здравствуй, сынок! Посмотри, какая широкая река! Иди сюда, мы расскажем тебе о великом корабле.",
         "de": "Hallo, mein Junge! Schau, wie breit der Fluss ist! Komm — wir erzählen dir von einem großen Schiff.",
+        "uz": "Salom, bolajonim! Daryoga qara, qanday keng! Kel, senga bir ulkan kema haqida aytib beramiz.",
         "fr": "Bonjour, mon grand ! Regarde comme la rivière est large ! Viens, on va te parler d'un très grand bateau."
       },
       "after": {
@@ -8130,6 +8174,7 @@
         "en": "Keep doing good patiently, and don't mind anyone who laughs at you.",
         "ru": "Терпеливо делай добро и не обращай внимания на тех, кто над тобой смеётся.",
         "de": "Tu weiter geduldig Gutes und kümmere dich nicht um die, die dich auslachen.",
+        "uz": "Yaxshilik qilishda sabrli bo‘l, ustingdan kulganlarga parvo qilma.",
         "fr": "Continue à faire le bien avec patience, même si certains se moquent de toi."
       },
       "sources": [
@@ -8150,6 +8195,7 @@
           "en": "Hello, my son! We farmers know how precious water is — it brings the land to life. And water is part of a great story in the Quran: the story of Nuh, peace be upon him.",
           "ru": "Здравствуй, сынок! Мы, фермеры, знаем цену воде — она оживляет землю. А ещё вода — часть великой истории из Корана: истории Нуха, мир ему.",
           "de": "Hallo, mein Junge! Wir Bauern wissen, wie kostbar Wasser ist — es macht das Land lebendig. Und Wasser ist Teil einer großen Geschichte im Koran: der Geschichte von Nuh, Friede sei mit ihm.",
+          "uz": "Salom, bolajonim! Biz dehqonlar suvning qadrini bilamiz, u bilan yer jonlanadi. Suv Qur’ondagi ulug‘ bir qissada, Nuh alayhissalom qissasida ham bor.",
           "fr": "Bonjour, mon petit ! Nous, les fermiers, on sait bien que l'eau est précieuse : elle donne la vie à la terre. Et l'eau est au cœur d'une grande histoire du Coran : celle de Nuh, que la paix soit sur lui."
         },
         {
@@ -8168,11 +8214,13 @@
                   "en": "Well done! He was the first messenger Allah sent to the people of the earth, one of the five greatest messengers — and he built a ship by Allah’s command.",
                   "ru": "Молодец! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. И он построил корабль по велению Аллаха.",
                   "de": "Gut gemacht! Er war der erste Gesandte, den Allah zu den Menschen auf der Erde schickte, einer der fünf größten Gesandten — und er baute auf Allahs Befehl ein Schiff.",
+                  "uz": "Barakalla! U Alloh yer ahliga yuborgan birinchi rasul, ulul azm payg‘ambarlardan biri. U Allohning amri bilan kema yasagan.",
                   "fr": "Bravo ! C'est le premier messager qu'Allah a envoyé aux gens de la terre, l'un des cinq plus grands messagers. Et il a construit un bateau sur l'ordre d'Allah."
                 }
               ],
               "ru": "Пророк, который построил корабль?",
               "de": "Ein Prophet, der ein Schiff gebaut hat?",
+              "uz": "Kema yasagan payg‘ambarmi?",
               "fr": "Un prophète qui a construit un bateau ?"
             },
             {
@@ -8185,16 +8233,19 @@
                   "en": "With all my heart! He was the first messenger Allah sent to the people of the earth, one of the five greatest messengers. Listen, my son.",
                   "ru": "С радостью! Он первый посланник, которого Аллах отправил к жителям земли, один из самых стойких посланников. Слушай, сынок.",
                   "de": "Von ganzem Herzen gern! Er war der erste Gesandte, den Allah zu den Menschen auf der Erde schickte, einer der fünf größten Gesandten. Hör zu, mein Junge.",
+                  "uz": "Jonim bilan! U Alloh yer ahliga yuborgan birinchi rasul, ulul azm payg‘ambarlardan biri. Eshit, bolajonim.",
                   "fr": "Avec plaisir ! C'est le premier messager qu'Allah a envoyé aux gens de la terre, l'un des cinq plus grands messagers. Écoute bien."
                 }
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl es mir!",
+              "uz": "Yo‘q, menga aytib bering!",
               "fr": "Non, raconte-moi !"
             }
           ],
           "ru": "Ты знаешь, кто такой Нух, мир ему?",
           "de": "Weißt du, wer Nuh, Friede sei mit ihm, war?",
+          "uz": "Nuh alayhissalom kim ekanini bilasanmi?",
           "fr": "Tu sais qui était Nuh, que la paix soit sur lui ?"
         },
         {
@@ -8213,6 +8264,7 @@
                   "en": "His people worshipped idols that could neither help nor harm. So Allah sent Nuh to tell them: worship Allah alone.",
                   "ru": "Его народ поклонялся идолам, которые не приносят ни пользы, ни вреда. И Аллах послал к ним Нуха, чтобы он сказал им: поклоняйтесь одному Аллаху.",
                   "de": "Sein Volk betete Götzen an, die weder helfen noch schaden konnten. Darum schickte Allah Nuh, um ihnen zu sagen: Dient Allah allein.",
+                  "uz": "Qavmi foyda ham, zarar ham yetkazolmaydigan butlarga sig‘inardi. Alloh ularga «Yolg‘iz Allohga ibodat qilinglar», deyish uchun Nuhni yubordi.",
                   "fr": "Son peuple adorait des idoles qui ne pouvaient ni les aider ni leur faire du mal. Alors Allah a envoyé Nuh leur dire : adorez Allah seul."
                 },
                 {
@@ -8221,11 +8273,13 @@
                   "en": "Nuh called them night and day, quietly and openly, and was patient with them for a very long time — a thousand years less fifty!",
                   "ru": "Нух призывал их ночью и днём, тихо и открыто, и терпел их очень долго — тысячу лет без пятидесяти!",
                   "de": "Nuh rief sie Tag und Nacht, leise und offen, und war sehr, sehr lange geduldig mit ihnen — tausend Jahre weniger fünfzig!",
+                  "uz": "Nuh ularni kechayu kunduz, yashirin va oshkora da’vat qildi, juda-juda uzoq vaqt sabr qildi: ming yildan ellik yil kam!",
                   "fr": "Nuh les a appelés nuit et jour, en secret et devant tout le monde, et il a été patient avec eux très, très longtemps : neuf cent cinquante ans !"
                 }
               ],
               "ru": "А зачем Аллах послал его?",
               "de": "Warum hat Allah ihn geschickt?",
+              "uz": "Alloh uni nega yuborgan?",
               "fr": "Pourquoi Allah l'a-t-il envoyé ?"
             }
           ],
@@ -8250,11 +8304,13 @@
                   "en": "Only a few people believed with him; most refused and made fun of him. Still, he kept calling them gently and patiently.",
                   "ru": "С ним уверовали лишь немногие, а большинство отказались и смеялись над ним. Но он всё равно продолжал мягко и терпеливо их призывать.",
                   "de": "Nur wenige Menschen glaubten mit ihm; die meisten weigerten sich und machten sich über ihn lustig. Trotzdem rief er sie weiter sanft und geduldig.",
+                  "uz": "U bilan juda oz odam iymon keltirdi, ko‘pchilik esa rad etib, ustidan kuldi. Shunda ham u ularni muloyimlik va sabr bilan da’vat qilaverdi.",
                   "fr": "Seules quelques personnes ont cru avec lui. La plupart ont refusé et se sont moqués de lui. Mais il a continué à les appeler, avec douceur et patience."
                 }
               ],
               "ru": "Столько лет?! И они уверовали?",
               "de": "So viele Jahre?! Haben sie ihm geglaubt?",
+              "uz": "Shuncha yil-a?! Ular unga iymon keltirishdimi?",
               "fr": "Toutes ces années ?! Ils l'ont cru ?"
             }
           ],
@@ -8280,6 +8336,7 @@
                   "en": "Allah revealed to Nuh that no more of his people would believe except those who already had, and told him to build a ship — under Allah’s care and by His teaching.",
                   "ru": "Аллах открыл Нуху, что из его народа больше никто не уверует, кроме тех, кто уже уверовал, и велел ему строить корабль под присмотром Аллаха и по Его наставлению.",
                   "de": "Allah offenbarte Nuh, dass niemand mehr aus seinem Volk glauben würde außer denen, die schon glaubten, und befahl ihm, ein Schiff zu bauen — unter Allahs Obhut und nach Seiner Anleitung.",
+                  "uz": "Alloh Nuhga qavmidan allaqachon iymon keltirganlardan boshqa hech kim iymon keltirmasligini vahiy qildi va unga Allohning nazorati ostida, U o‘rgatganidek kema yasashni buyurdi.",
                   "fr": "Allah a révélé à Nuh que plus personne de son peuple ne croirait, à part ceux qui croyaient déjà. Et Il lui a demandé de construire un bateau, sous Ses yeux et comme Il le lui apprendrait."
                 },
                 {
@@ -8289,11 +8346,13 @@
                   "en": "So Nuh began building the ship from planks and nails. Every time a group of his people passed by they laughed at him — and he kept on working.",
                   "ru": "И Нух начал строить корабль из досок и гвоздей. Каждый раз, когда мимо проходили люди из его народа, они смеялись над ним, а он продолжал работать.",
                   "de": "Also begann Nuh, das Schiff aus Planken und Nägeln zu bauen. Jedes Mal, wenn eine Gruppe aus seinem Volk vorbeikam, lachten sie über ihn — und er arbeitete weiter.",
+                  "uz": "Nuh taxtalar va mixlardan kema yasay boshladi. Qavmidan bir to‘da odam oldidan o‘tsa, ustidan kulishardi, u esa ishini davom ettirardi.",
                   "fr": "Alors Nuh s'est mis à construire le bateau, avec des planches et des clous. Chaque fois que des gens de son peuple passaient, ils se moquaient de lui… et lui continuait à travailler."
                 }
               ],
               "ru": "А что Аллах велел ему сделать?",
               "de": "Was hat Allah ihm befohlen?",
+              "uz": "Alloh unga nima qilishni buyurdi?",
               "fr": "Qu'est-ce qu'Allah lui a dit de faire ?"
             }
           ],
@@ -8314,6 +8373,7 @@
               "correct": true,
               "ru": "Терпел и продолжал работу, как велел Аллах",
               "de": "Er war geduldig und beendete die Arbeit, die Allah ihm aufgetragen hatte",
+              "uz": "Sabr qildi va Alloh buyurgan ishini oxiriga yetkazdi",
               "fr": "Il a été patient et a fini le travail qu'Allah lui avait demandé"
             },
             {
@@ -8321,6 +8381,7 @@
               "en": "He left the ship and got angry",
               "ru": "Бросил корабль и рассердился",
               "de": "Er verließ das Schiff und wurde wütend",
+              "uz": "Kemani tashlab, jahli chiqdi",
               "fr": "Il a laissé le bateau et s'est mis en colère"
             },
             {
@@ -8328,6 +8389,7 @@
               "en": "He went to sleep and stopped working",
               "ru": "Лёг спать и не работал",
               "de": "Er legte sich schlafen und hörte auf zu arbeiten",
+              "uz": "Uxlab qoldi va ishlamadi",
               "fr": "Il est allé dormir et a arrêté de travailler"
             }
           ],
@@ -8336,6 +8398,7 @@
             "en": "Remember: Nuh was very patient…",
             "ru": "Вспомни: Нух был очень терпеливым…",
             "de": "Denk daran: Nuh war sehr geduldig…",
+            "uz": "Esla: Nuh juda sabrli edi…",
             "fr": "Souviens-toi : Nuh était très patient…"
           },
           "praise": {
@@ -8343,10 +8406,12 @@
             "en": "Well done! He finished the ship and trusted in Allah.",
             "ru": "Молодец! Он достроил корабль и уповал на Аллаха.",
             "de": "Gut gemacht! Er baute das Schiff fertig und vertraute auf Allah.",
+            "uz": "Barakalla! U kemani bitirdi va Allohga tavakkal qildi.",
             "fr": "Bravo ! Il a fini le bateau et il a fait confiance à Allah."
           },
           "ru": "Что делал Нух, когда народ смеялся над ним, пока он строил корабль?",
           "de": "Was hat Nuh gemacht, als sein Volk über ihn lachte, während er das Schiff baute?",
+          "uz": "Kema yasayotganda qavmi ustidan kulganida, Nuh nima qildi?",
           "fr": "Qu'a fait Nuh quand les gens se moquaient de lui pendant qu'il construisait le bateau ?"
         },
         {
@@ -8366,6 +8431,7 @@
                   "en": "When Allah’s command came, He told him to take on board a pair of every kind of animal — a male and a female — and his family, and those who believed with him.",
                   "ru": "Когда пришло веление Аллаха, Он велел ему взять на корабль по паре от каждого вида животных — самца и самку, — свою семью и тех, кто уверовал с ним.",
                   "de": "Als Allahs Befehl kam, sagte Er ihm, er solle von jeder Tierart ein Paar an Bord nehmen — ein Männchen und ein Weibchen — und seine Familie und die, die mit ihm glaubten.",
+                  "uz": "Allohning amri kelganida, U Nuhga har bir jonivordan juft-juft — erkak va urg‘ochisini, o‘z oilasini va iymon keltirganlarni kemaga olishni buyurdi.",
                   "fr": "Quand l'ordre d'Allah est arrivé, Il lui a dit de faire monter un couple de chaque animal, un mâle et une femelle, avec sa famille et ceux qui croyaient avec lui."
                 },
                 {
@@ -8375,11 +8441,13 @@
                   "en": "And Nuh said: “Board it — in the name of Allah it sails and in the name of Allah it anchors.” Meaning: with Allah’s name the ship moves, and with Allah’s name it stops.",
                   "ru": "И Нух сказал им: «Садитесь в него! С именем Аллаха он поплывёт и остановится». То есть: с именем Аллаха корабль плывёт, и с именем Аллаха останавливается.",
                   "de": "Und Nuh sagte: „Steigt ein — im Namen Allahs fährt es und im Namen Allahs legt es an.“ Das heißt: Mit Allahs Namen bewegt sich das Schiff, und mit Allahs Namen hält es an.",
+                  "uz": "Nuh ularga: «Unga mininglar, uning yurishi ham, turishi ham Alloh nomi bilan», dedi. Ya’ni: kema Allohning nomi bilan yuradi va Allohning nomi bilan to‘xtaydi.",
                   "fr": "Et Nuh a dit : « Montez-y ; qu'il vogue et qu'il jette l'ancre au nom d'Allah. » Ça veut dire : c'est au nom d'Allah que le bateau avance, et au nom d'Allah qu'il s'arrête."
                 }
               ],
               "ru": "А кто поплыл с ним на корабле?",
               "de": "Wer ist mit ihm auf das Schiff gegangen?",
+              "uz": "Kemaga u bilan kimlar chiqdi?",
               "fr": "Qui est monté avec lui sur le bateau ?"
             }
           ],
@@ -8405,6 +8473,7 @@
                   "en": "Rain poured down from the sky and springs burst out of the earth, and the ship sailed with them through waves like mountains — with Allah protecting everyone on board.",
                   "ru": "С неба полил сильный дождь, из земли забили источники, и корабль поплыл с ними по волнам высотой с горы, а Аллах хранил всех, кто был на нём.",
                   "de": "Regen strömte vom Himmel, und Quellen brachen aus der Erde hervor, und das Schiff fuhr mit ihnen durch Wellen wie Berge — und Allah beschützte alle an Bord.",
+                  "uz": "Osmondan sharros yomg‘ir yog‘di, yerdan buloqlar otilib chiqdi. Kema ularni tog‘dek to‘lqinlar orasidan olib ketdi, Alloh esa ichidagilarni asradi.",
                   "fr": "Une pluie très forte est tombée du ciel, des sources ont jailli de la terre, et le bateau a vogué sur des vagues hautes comme des montagnes. Allah protégeait tous ceux qui étaient à bord."
                 },
                 {
@@ -8414,11 +8483,13 @@
                   "en": "So Allah saved Nuh and the believers with him; those who stubbornly refused were not saved.",
                   "ru": "Аллах спас Нуха и верующих вместе с ним, а те, кто упрямо отказывался, не спаслись.",
                   "de": "So rettete Allah Nuh und die Gläubigen, die bei ihm waren; die, die sich hartnäckig weigerten, wurden nicht gerettet.",
+                  "uz": "Alloh Nuhni va u bilan birga bo‘lgan mo‘minlarni qutqardi, o‘jarlik qilib turib olganlar esa qutulmadi.",
                   "fr": "Ainsi, Allah a sauvé Nuh et les croyants avec lui. Ceux qui avaient refusé jusqu'au bout n'ont pas été sauvés."
                 }
               ],
               "ru": "А что было дальше?",
               "de": "Was ist dann passiert?",
+              "uz": "Keyin nima bo‘ldi?",
               "fr": "Et ensuite ?"
             }
           ],
@@ -8444,6 +8515,7 @@
                   "en": "Allah commanded the earth to swallow its water and the sky to hold back its rain. The water went down, and the ship came to rest on a mountain called al-Judi.",
                   "ru": "Аллах велел земле поглотить свою воду, а небу — удержать дождь. Вода спала, и корабль остановился на горе под названием аль-Джуди.",
                   "de": "Allah befahl der Erde, ihr Wasser zu verschlucken, und dem Himmel, seinen Regen zurückzuhalten. Das Wasser sank, und das Schiff kam auf einem Berg namens al-Dschudi zur Ruhe.",
+                  "uz": "Alloh yerga suvini yutishni, osmonga yomg‘irini to‘xtatishni buyurdi. Suv pasaydi va kema «Judiy» degan tog‘ga kelib to‘xtadi.",
                   "fr": "Allah a ordonné à la terre d'avaler son eau et au ciel d'arrêter sa pluie. L'eau a baissé, et le bateau s'est posé sur une montagne qui s'appelle al-Judi."
                 },
                 {
@@ -8453,11 +8525,13 @@
                   "en": "Nuh and those with him came down with peace and blessings from Allah, and life began again.",
                   "ru": "Нух и те, кто был с ним, сошли на землю с миром и благословением от Аллаха, и жизнь началась заново.",
                   "de": "Nuh und die, die bei ihm waren, stiegen mit Frieden und Segen von Allah herab, und das Leben begann von Neuem.",
+                  "uz": "Nuh va uning yonidagilar Allohning salomi va barakalari bilan kemadan tushishdi, hayot yangidan boshlandi.",
                   "fr": "Nuh et ceux qui étaient avec lui sont descendus avec la paix et les bénédictions d'Allah, et la vie a recommencé."
                 }
               ],
               "ru": "А где остановился корабль?",
               "de": "Wo hat das Schiff angehalten?",
+              "uz": "Kema qayerda to‘xtadi?",
               "fr": "Où le bateau s'est-il arrêté ?"
             }
           ],
@@ -8473,6 +8547,7 @@
           "en": "Come, let's hear the two verses about boarding the ship, in the sheikh's voice.",
           "ru": "Давай послушаем голосом шейха два аята о том, как садились на корабль.",
           "de": "Komm, lass uns die beiden Verse über das Einsteigen ins Schiff mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, kemaga chiqish haqidagi ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les deux versets où ils montent dans le bateau."
         },
         {
@@ -8492,6 +8567,7 @@
               "correct": true,
               "ru": "Терпеливо делать добро и слушаться Аллаха, а Аллах спасает верующих",
               "de": "Geduldig weiter Gutes zu tun und Allah zu gehorchen — Allah rettet die Gläubigen",
+              "uz": "Yaxshilik qilishda sabrli bo‘lib, Allohga itoat qilamiz, Alloh mo‘minlarni qutqaradi",
               "fr": "Continuer à faire le bien avec patience et obéir à Allah : Il sauve les croyants"
             },
             {
@@ -8499,6 +8575,7 @@
               "en": "To stop doing good if someone laughs at us",
               "ru": "Бросать добро, если кто-то над нами смеётся",
               "de": "Mit dem Guten aufzuhören, wenn jemand über uns lacht",
+              "uz": "Birov ustimizdan kulsa, yaxshilikni tashlaymiz",
               "fr": "Arrêter de faire le bien si quelqu'un se moque de nous"
             },
             {
@@ -8506,6 +8583,7 @@
               "en": "That ships never sink",
               "ru": "Что корабли никогда не тонут",
               "de": "Dass Schiffe nie untergehen",
+              "uz": "Kemalar hech qachon cho‘kmaydi",
               "fr": "Que les bateaux ne coulent jamais"
             }
           ],
@@ -8514,6 +8592,7 @@
             "en": "Remember: did Nuh stop building when they laughed at him?",
             "ru": "Вспомни: бросил ли Нух корабль, когда над ним смеялись?",
             "de": "Denk daran: Hat Nuh aufgehört zu bauen, als sie über ihn lachten?",
+            "uz": "Esla: ustidan kulishganda, Nuh kema yasashni to‘xtatdimi?",
             "fr": "Souviens-toi : est-ce que Nuh a arrêté de construire quand on se moquait de lui ?"
           },
           "praise": {
@@ -8521,10 +8600,12 @@
             "en": "Excellent! And remember to say “Bismillah” whenever you begin something.",
             "ru": "Отлично! И не забывай говорить «Бисмиллях», когда начинаешь любое дело.",
             "de": "Ausgezeichnet! Und denk daran, „Bismillah“ zu sagen, wann immer du mit etwas anfängst.",
+            "uz": "Juda soz! Har qanday ishni boshlaganda «Bismillah» deyishni unutma.",
             "fr": "Excellent ! Et n'oublie pas de dire « Bismillah » chaque fois que tu commences quelque chose."
           },
           "ru": "Так чему нас учит история Нуха, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Nuh?",
+          "uz": "Xo‘sh, Nuh alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Nuh nous apprend ?"
         },
         {
@@ -8534,6 +8615,7 @@
           "en": "I'll say “Bismillah” and keep doing good patiently, like Nuh, peace be upon him!",
           "ru": "Я буду говорить «Бисмиллях» и терпеливо делать добро, как Нух, мир ему!",
           "de": "Ich sage „Bismillah“ und tue geduldig weiter Gutes, wie Nuh, Friede sei mit ihm!",
+          "uz": "Men «Bismillah» deyman va Nuh alayhissalomga o‘xshab yaxshilikda sabr qilaman!",
           "fr": "Je dirai « Bismillah » et je continuerai à faire le bien avec patience, comme Nuh, que la paix soit sur lui !"
         },
         {
@@ -8546,6 +8628,7 @@
         "en": "You learned the story of Nuh, peace be upon him, and the ark.",
         "ru": "Ты узнал историю Нуха, мир ему, и ковчега.",
         "de": "Du hast die Geschichte von Nuh, Friede sei mit ihm, und der Arche gelernt.",
+        "uz": "Sen Nuh alayhissalom va kema qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Nuh, que la paix soit sur lui, et de l'arche."
       },
       "narration": {
@@ -8553,6 +8636,7 @@
         "en": "Go to Grandpa Salim and Uncle Hamdan on the riverbank, north of the fields near the bridge.",
         "ru": "Иди к дедушке Салиму и дяде Хамдану на берег реки, к северу от полей, у моста.",
         "de": "Geh zu Opa Salim und Onkel Hamdan am Flussufer, nördlich der Felder in der Nähe der Brücke.",
+        "uz": "Daryo bo‘yiga, dalalarning shimolidagi ko‘prik yoniga bor, u yerda Salim bobo bilan Hamdon amaki bor.",
         "fr": "Va voir Papi Salim et Oncle Hamdan au bord de la rivière, au nord des champs, près du pont."
       }
     },
@@ -10987,6 +11071,7 @@
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl sie mir!",
+              "uz": "Yo‘q, menga aytib bering!",
               "fr": "Non — raconte-moi !"
             }
           ],

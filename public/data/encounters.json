@@ -8,6 +8,7 @@
         "en": "Stories from the Qur'an",
         "ru": "Истории из Корана",
         "de": "Geschichten aus dem Koran",
+        "uz": "Qur’on qissalari",
         "fr": "Histoires du Coran"
       },
       "icon": "quran"
@@ -19,6 +20,7 @@
         "en": "Stories of the Prophets",
         "ru": "Истории пророков",
         "de": "Geschichten der Propheten",
+        "uz": "Payg‘ambarlar qissalari",
         "fr": "Histoires des prophètes"
       },
       "icon": "prophets"
@@ -30,6 +32,7 @@
         "en": "Stories of the Companions",
         "ru": "Истории сподвижников",
         "de": "Geschichten der Gefährten",
+        "uz": "Sahobalar qissalari",
         "fr": "Histoires des Compagnons"
       },
       "icon": "companions"
@@ -47,6 +50,7 @@
         "en": "The People of the Elephant",
         "ru": "Люди слона",
         "de": "Die Leute des Elefanten",
+        "uz": "Fil egalari",
         "fr": "Les gens de l'Éléphant"
       },
       "host": "grandma",
@@ -58,6 +62,7 @@
             "en": "Grandma Zainab",
             "ru": "Бабушка Зейнаб",
             "de": "Oma Zainab",
+            "uz": "Zaynab buvi",
             "fr": "Mamie Zainab"
           },
           "role": {
@@ -65,6 +70,7 @@
             "en": "Your Grandmother",
             "ru": "Твоя бабушка",
             "de": "Deine Oma",
+            "uz": "Sening buving",
             "fr": "Ta grand-mère"
           },
           "look": {
@@ -94,6 +100,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -101,6 +108,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -132,6 +140,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -139,6 +148,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -169,6 +179,7 @@
         "en": "Come here, my darling! Sit with us — we have a story for you.",
         "ru": "Иди сюда, мой милый! Садись с нами — у нас есть для тебя история.",
         "de": "Komm her, mein Schatz! Setz dich zu uns — wir haben eine Geschichte für dich.",
+        "uz": "Kel, jonim! Yonimizga o‘tir, senga aytib beradigan qissamiz bor.",
         "fr": "Viens, mon chéri ! Assieds-toi avec nous, on a une histoire à te raconter."
       },
       "after": {
@@ -176,6 +187,7 @@
         "en": "May Allah bless you, my darling. Remember: Allah is stronger than everything — so trust in Him.",
         "ru": "Да благословит тебя Аллах, мой милый. Запомни: Аллах сильнее всего, поэтому уповай на Него.",
         "de": "Möge Allah dich segnen, mein Schatz. Denk daran: Allah ist stärker als alles — darum vertrau auf Ihn.",
+        "uz": "Alloh senga baraka bersin, jonim. Yodingda tut: Alloh hamma narsadan kuchli, shuning uchun Unga tavakkal qil.",
         "fr": "Qu'Allah te bénisse, mon chéri ! N'oublie jamais : Allah est plus fort que tout, alors fais-Lui confiance."
       },
       "sources": [
@@ -191,6 +203,7 @@
           "en": "Welcome, my darling! Come and sit here in front of the mastaba. Grandpa Salim and I were just remembering a great story that Allah tells us in the Quran.",
           "ru": "Здравствуй, мой милый! Иди сюда, садись перед нами у мастабы. Мы с дедушкой Салимом как раз вспоминали великую историю, которую Аллах рассказал нам в Коране.",
           "de": "Willkommen, mein Schatz! Komm und setz dich hier vor die Mastaba. Opa Salim und ich haben uns gerade an eine großartige Geschichte erinnert, die Allah uns im Koran erzählt.",
+          "uz": "Xush kelding, jonim! Kel, mana bu yerga, supa oldiga o‘tir. Salim bobong ikkalamiz Alloh Qur’onda aytib bergan ulug‘ bir qissani eslab o‘tirgan edik.",
           "fr": "Bienvenue, mon chéri ! Viens t'asseoir ici, devant notre maison. Papi Salim et moi, on parlait justement d'une belle histoire qu'Allah nous raconte dans le Coran."
         },
         {
@@ -208,10 +221,12 @@
                 "en": "With all my heart! Listen well — and whenever you want to ask something, just ask.",
                 "ru": "С радостью! Слушай внимательно, а если захочешь что-то спросить — спрашивай.",
                 "de": "Von ganzem Herzen gern! Hör gut zu — und wenn du etwas fragen möchtest, frag einfach.",
+                "uz": "Jonim bilan! Diqqat bilan eshit, nimani so‘ragging kelsa, bemalol so‘ra.",
                 "fr": "Avec plaisir ! Je vais te raconter l'histoire, puis tu pourras poser toutes tes questions si tu en as !"
               },
               "ru": "Нет, расскажите мне, пожалуйста!",
               "de": "Nein — bitte erzähl sie mir!",
+              "uz": "Yo‘q, menga aytib bering, iltimos!",
               "fr": "Non — raconte-la-moi, s'il te plaît !"
             },
             {
@@ -223,15 +238,18 @@
                 "en": "That's right, there was a big elephant! Listen from the beginning, and ask us whatever you like.",
                 "ru": "Верно, там был большой слон! Послушай историю с самого начала и спрашивай нас обо всём, что хочешь.",
                 "de": "Richtig, da war ein großer Elefant! Hör von Anfang an zu, und frag uns, was du möchtest.",
+                "uz": "To‘g‘ri, katta bir fil bo‘lgan! Qissani boshidan eshit, nimani xohlasang, bizdan so‘ra.",
                 "fr": "Oui, il y avait un énorme éléphant ! Je te raconte tout depuis le début, et tu pourras nous poser toutes tes questions."
               },
               "ru": "Я слышал о большом слоне… Но что это за история?",
               "de": "Ich habe von einem großen Elefanten gehört… aber was ist die Geschichte?",
+              "uz": "Katta bir fil haqida eshitgandim… lekin qissasi qanaqa?",
               "fr": "J'ai entendu parler d'un grand éléphant… mais quelle est l'histoire ?"
             }
           ],
           "ru": "История о людях слона! Ты слышал её, сынок?",
           "de": "Die Geschichte von den Leuten des Elefanten! Hast du sie schon gehört, mein Junge?",
+          "uz": "Fil egalari qissasi! Eshitganmisan, bolajonim?",
           "fr": "C'est l'histoire des gens de l'Éléphant ! Tu la connais ?"
         },
         {
@@ -242,6 +260,7 @@
           "en": "Long ago, before our Prophet Muhammad ﷺ was sent, the Kaaba stood in Makkah — the House of Allah that Ibrahim and Isma'il, peace be upon them, built. People came to it from everywhere.",
           "ru": "Давным-давно, ещё до того, как Аллах послал нашего Пророка Мухаммада ﷺ, в Мекке стояла Кааба — Дом Аллаха, который построили Ибрахим и Исмаил (мир им). Люди приходили к ней отовсюду.",
           "de": "Vor langer Zeit, bevor unser Prophet Muhammad ﷺ gesandt wurde, stand die Kaaba in Mekka — das Haus Allahs, das Ibrahim und Isma'il, Friede sei mit ihnen, gebaut hatten. Die Menschen kamen von überall dorthin.",
+          "uz": "Ancha zamon oldin, Payg‘ambarimiz Muhammad ﷺ hali yuborilmasidan avval, Makkada Ka’ba turardi. Bu Alloh taoloning uyi edi, uni Ibrohim va Ismoil alayhimassalom qurishgan. Odamlar unga har tomondan kelishardi.",
           "fr": "Il y a très longtemps, avant que notre Prophète Muhammad ﷺ soit envoyé, la Kaaba se trouvait à La Mecque — la Maison d'Allah qu'Ibrahim et Isma'il, que la paix soit sur eux, avaient construite. Les gens venaient de partout pour la visiter."
         },
         {
@@ -261,16 +280,19 @@
                   "en": "Abraha ruled Yemen for the king of Abyssinia. He built a huge, decorated church in Sana'a, and he wanted the Arabs to leave the Kaaba and make their pilgrimage to his church instead.",
                   "ru": "Абраха правил Йеменом от имени царя Абиссинии. Он построил в Сане большую украшенную церковь и хотел, чтобы арабы оставили Каабу и совершали паломничество к его церкви.",
                   "de": "Abraha regierte den Jemen für den König von Abessinien. Er baute in Sanaa eine riesige, prächtig geschmückte Kirche und wollte, dass die Araber die Kaaba verlassen und stattdessen zu seiner Kirche pilgern.",
+                  "uz": "Abraha Habashiston podshohi nomidan Yamanni boshqarardi. U San’oda katta, naqshli bir cherkov qurdi va arablar Ka’bani qo‘yib, haj qilgani shu cherkovga kelishini xohladi.",
                   "fr": "Abraha gouvernait le Yémen pour le roi d'Abyssinie. Il construisit à Sanaa une immense église très décorée, et il voulait que les Arabes quittent la Kaaba pour faire leur pèlerinage à son église."
                 }
               ],
               "ru": "Дедушка, я слышал имя «Абраха». Кто такой Абраха?",
               "de": "Opa, ich habe den Namen „Abraha“ gehört. Wer war Abraha?",
+              "uz": "Bobojon, «Abraha» degan ismni eshitdim. Abraha kim edi?",
               "fr": "Papi, j'ai entendu le nom « Abraha ». Qui était Abraha ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -289,6 +311,7 @@
                   "en": "Because the Arabs kept loving the Kaaba and travelling to it — they would not leave it for his church. Abraha became very angry and decided to march to Makkah and tear it down.",
                   "ru": "Потому что арабы по-прежнему любили Каабу и приходили к ней, а ради его церкви её не оставили. Абраха очень разгневался и решил пойти на Мекку и разрушить Каабу.",
                   "de": "Weil die Araber die Kaaba weiter liebten und zu ihr reisten — sie verließen sie nicht für seine Kirche. Abraha wurde sehr wütend und beschloss, nach Mekka zu ziehen und sie niederzureißen.",
+                  "uz": "Chunki arablar Ka’bani yaxshi ko‘rishda va unga borishda davom etishdi, cherkov deb undan voz kechishmadi. Abrahaning qattiq jahli chiqdi va Makkaga borib, Ka’bani buzishga ahd qildi.",
                   "fr": "Parce que les Arabes continuaient d'aimer la Kaaba et d'y voyager — ils ne la quittaient pas pour son église. Abraha se mit très en colère et décida de marcher sur La Mecque pour la démolir."
                 },
                 {
@@ -298,16 +321,19 @@
                   "en": "So he set out with a mighty army, and with them a giant elephant. Near Makkah his soldiers took the people's camels — among them camels belonging to Abdul-Muttalib, the Prophet's ﷺ grandfather and the chief of Quraysh.",
                   "ru": "Он вышел с огромным войском, и с ними был громадный слон. Когда они подошли к Мекке, его воины забрали верблюдов у жителей, среди них — верблюдов Абд аль-Мутталиба, деда Пророка ﷺ и главы курайшитов.",
                   "de": "Also zog er mit einem gewaltigen Heer los, und bei ihnen war ein riesiger Elefant. In der Nähe von Mekka nahmen seine Soldaten den Leuten die Kamele weg — darunter auch Kamele von Abdul-Muttalib, dem Großvater des Propheten ﷺ und Oberhaupt der Quraisch.",
+                  "uz": "U katta qo‘shin bilan yo‘lga chiqdi, yonida bahaybat fil ham bor edi. Makkaga yaqinlashganda, askarlari makkaliklarning tuyalarini olib ketishdi. Ular orasida Payg‘ambarimizning ﷺ bobosi, Quraysh sardori Abdulmuttalibning tuyalari ham bor edi.",
                   "fr": "Il partit donc avec une armée puissante, et avec eux un éléphant géant. Près de La Mecque, ses soldats prirent les chameaux des gens — dont des chameaux d'Abdul-Muttalib, le grand-père du Prophète ﷺ et le chef de Quraych."
                 }
               ],
               "ru": "А почему он хотел разрушить Каабу?",
               "de": "Und warum wollte er die Kaaba zerstören?",
+              "uz": "U nega Ka’bani buzmoqchi bo‘ldi?",
               "fr": "Et pourquoi voulait-il détruire la Kaaba ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -327,6 +353,7 @@
                   "en": "He went to Abraha and asked for his camels back. Abraha was surprised and said: “You talk to me about your camels, and say nothing about the House that is your religion and your fathers' religion?”",
                   "ru": "Он пришёл к Абрахе и попросил вернуть ему верблюдов. Абраха удивился и сказал: «Ты говоришь со мной о своих верблюдах, а про Дом — веру твою и твоих отцов — молчишь?»",
                   "de": "Er ging zu Abraha und bat um seine Kamele. Abraha war überrascht und sagte: „Du sprichst mit mir über deine Kamele und sagst nichts über das Haus, das deine Religion und die Religion deiner Väter ist?“",
+                  "uz": "U Abrahaning oldiga borib, tuyalarini qaytarib berishni so‘radi. Abraha hayron bo‘lib: «Sen menga tuyalaring haqida gapiryapsan-u, o‘zingning ham, ota-bobolaringning ham dini bo‘lgan uy haqida indamaysanmi?» dedi.",
                   "fr": "Il alla voir Abraha et lui demanda de lui rendre ses chameaux. Abraha fut surpris et dit : « Tu me parles de tes chameaux, et tu ne dis rien de la Maison qui est ta religion et la religion de tes pères ? »"
                 },
                 {
@@ -336,16 +363,19 @@
                   "en": "Abdul-Muttalib answered: “I am the owner of the camels, and the House has a Lord who will protect it.” He meant: the camels are mine, but the Kaaba has a Lord who guards it — Allah. Then he told the people of Makkah to shelter in the mountains, and he stood at the door of the Kaaba praying to Allah.",
                   "ru": "Абд аль-Мутталиб ответил: «Я хозяин верблюдов, а у Дома есть Господь, Который его защитит». То есть: верблюды мои, а Каабу бережёт её Господь — Аллах. Потом он велел жителям Мекки укрыться в горах, а сам встал у двери Каабы и молился Аллаху.",
                   "de": "Abdul-Muttalib antwortete: „Ich bin der Besitzer der Kamele, und das Haus hat einen Herrn, der es beschützen wird.“ Er meinte: Die Kamele gehören mir, aber die Kaaba hat einen Herrn, der sie bewacht — Allah. Dann sagte er den Leuten von Mekka, sie sollen in den Bergen Schutz suchen, und er stand an der Tür der Kaaba und betete zu Allah.",
+                  "uz": "Shunda Abdulmuttalib: «Men tuyalarning egasiman, Uyning esa uni asraydigan Robbi bor», dedi. Ya’ni, tuyalar meniki, Ka’baning esa uni qo‘riqlaydigan Egasi bor, U — Alloh. Keyin u makkaliklarga tog‘larga chiqib jon saqlashni buyurdi, o‘zi esa Ka’ba eshigi oldida turib, Allohga duo qildi.",
                   "fr": "Abdul-Muttalib répondit : « Je suis le propriétaire des chameaux, et la Maison a un Seigneur qui la protégera. » Il voulait dire : les chameaux sont à moi, mais la Kaaba a un Seigneur qui la garde — Allah. Puis il dit aux gens de La Mecque de s'abriter dans les montagnes, et il se tint à la porte de la Kaaba en priant Allah."
                 }
               ],
               "ru": "А что сказал Абд аль-Мутталиб Абрахе?",
               "de": "Was hat Abdul-Muttalib zu Abraha gesagt?",
+              "uz": "Abdulmuttalib Abrahaga nima dedi?",
               "fr": "Qu'a dit Abdul-Muttalib à Abraha ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -365,16 +395,19 @@
                   "en": "In the morning they turned him toward Makkah — and he knelt down on the ground and would not go forward! Allah held him back from Makkah, as the Prophet ﷺ told us.",
                   "ru": "Утром его повернули к Мекке, а он опустился на землю и не пошёл вперёд! Аллах удержал его от Мекки, как рассказал нам Пророк ﷺ.",
                   "de": "Am Morgen drehten sie ihn in Richtung Mekka — und er kniete sich auf den Boden und ging nicht weiter! Allah hielt ihn von Mekka zurück, so wie der Prophet ﷺ es uns erzählt hat.",
+                  "uz": "Ertalab uni Makka tomonga burishdi, u bo‘lsa yerga cho‘kib oldi va bir qadam ham yurmadi! Payg‘ambarimiz ﷺ bizga xabar berganlaridek, Alloh uni Makkaga qo‘ymadi.",
                   "fr": "Le matin, ils le tournèrent vers La Mecque — et il s'agenouilla par terre et refusa d'avancer ! Allah le retint loin de La Mecque, comme le Prophète ﷺ nous l'a raconté."
                 }
               ],
               "ru": "А что сделал слон, когда его повернули к Мекке?",
               "de": "Und was hat der Elefant gemacht, als sie ihn in Richtung Mekka drehten?",
+              "uz": "Filni Makka tomonga burishganda, u nima qildi?",
               "fr": "Et qu'a fait l'éléphant quand ils l'ont tourné vers La Mecque ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -389,6 +422,7 @@
               "correct": true,
               "ru": "Аллах, Всевышний",
               "de": "Allah, der Allerhöchste",
+              "uz": "Alloh subhanahu va taolo",
               "fr": "Allah, le Très-Haut"
             },
             {
@@ -396,6 +430,7 @@
               "en": "The elephant",
               "ru": "Слон",
               "de": "Der Elefant",
+              "uz": "Fil",
               "fr": "L'éléphant"
             },
             {
@@ -403,6 +438,7 @@
               "en": "Abraha's army",
               "ru": "Войско Абрахи",
               "de": "Abrahas Heer",
+              "uz": "Abrahaning qo‘shini",
               "fr": "L'armée d'Abraha"
             }
           ],
@@ -411,6 +447,7 @@
             "en": "Remember Abdul-Muttalib's words: “the House has a Lord who will protect it”…",
             "ru": "Вспомни слова Абд аль-Мутталиба: «у Дома есть Господь, Который его защитит»…",
             "de": "Denk an Abdul-Muttalibs Worte: „Das Haus hat einen Herrn, der es beschützen wird“…",
+            "uz": "Abdulmuttalibning gapini esla: «Uyning uni asraydigan Robbi bor»…",
             "fr": "Souviens-toi des mots d'Abdul-Muttalib : « la Maison a un Seigneur qui la protégera »…"
           },
           "praise": {
@@ -418,10 +455,12 @@
             "en": "Well done, my darling! Allah protected His House.",
             "ru": "Молодец, мой милый! Аллах защитил Свой Дом.",
             "de": "Gut gemacht, mein Schatz! Allah hat Sein Haus beschützt.",
+            "uz": "Barakalla, jonim! Uyini Allohning O‘zi asradi.",
             "fr": "Bravo ! C'est Allah qui a protégé Sa Maison."
           },
           "ru": "Как ты думаешь, кто остановил войско и защитил Каабу?",
           "de": "Was meinst du: Wer hat das Heer aufgehalten und die Kaaba beschützt?",
+          "uz": "Sening-cha, qo‘shinni kim to‘xtatib, Ka’bani asradi?",
           "fr": "À ton avis, qui a arrêté l'armée et protégé la Kaaba ?"
         },
         {
@@ -441,6 +480,7 @@
                   "en": "Allah sent many birds against them, flock after flock — that is what “Ababil” means. And they carried small stones.",
                   "ru": "Аллах послал на них множество птиц — стаю за стаей. Это и значит «абабиль». Птицы несли маленькие камешки.",
                   "de": "Allah schickte viele Vögel gegen sie, Schwarm um Schwarm — das bedeutet „Ababil“. Und sie trugen kleine Steine.",
+                  "uz": "Alloh ularning ustiga juda ko‘p qush yubordi, to‘da-to‘da bo‘lib ketma-ket kelishdi. «Abobil»ning ma’nosi shu. Qushlar kichkina toshlar olib kelishardi.",
                   "fr": "Allah envoya contre eux beaucoup d'oiseaux, nuée après nuée — c'est ce que veut dire « Ababil ». Et ils portaient de petites pierres."
                 },
                 {
@@ -450,16 +490,19 @@
                   "en": "The stones were “of sijjil” — clay baked hard as stone. The birds pelted them with the stones, and Allah destroyed them. They never reached the Kaaba.",
                   "ru": "Камни были «из сиджиля» — из затвердевшей глины. Птицы забросали ими войско, и Аллах погубил их. До Каабы они так и не дошли.",
                   "de": "Die Steine waren „aus Siddschil“ — Ton, der hart wie Stein gebrannt war. Die Vögel bewarfen sie mit den Steinen, und Allah vernichtete sie. Sie kamen nie bis zur Kaaba.",
+                  "uz": "Toshlar «sijjil»dan, ya’ni toshdek qotib qolgan loydan edi. Qushlar ularga shu toshlarni yog‘dirdi, Alloh ularni halok qildi va ular Ka’baga hech qachon yetib bora olmadi.",
                   "fr": "Les pierres étaient « de sijjil » — de l'argile cuite, dure comme la pierre. Les oiseaux les lancèrent sur eux, et Allah les anéantit. Ils n'atteignirent jamais la Kaaba."
                 }
               ],
               "ru": "Бабушка, а что за птицы абабиль?",
               "de": "Oma, was sind die Ababil-Vögel?",
+              "uz": "Buvijon, abobil qushlari nima?",
               "fr": "Mamie, c'est quoi les oiseaux Ababil ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -479,16 +522,19 @@
                   "en": "“Asf” is the dry leaves and straw of the crops — like the chaff our animals eat in the field. The army became like straw that animals have chewed and dropped in pieces. That is how Allah ruined their plan.",
                   "ru": "«Асф» — это сухие листья и солома от посевов, как сено, которое едят животные в поле. Войско стало похоже на солому, которую пожевал скот и бросил клочками. Так Аллах разрушил их коварный замысел.",
                   "de": "„Asf“ sind die trockenen Blätter und Halme vom Getreide — wie das Stroh, das unsere Tiere auf dem Feld fressen. Das Heer wurde wie Halme, die Tiere gekaut und in Stücken fallen gelassen haben. So hat Allah ihren Plan zunichtegemacht.",
+                  "uz": "«Asf» — bu ekinning bargi va quruq poyasi, dalada mollar yeydigan somonga o‘xshaydi. Qo‘shin ham mollar chaynab, maydalab tashlagan somondek bo‘lib qoldi. Alloh ularning rejasini mana shunday barbod qildi.",
                   "fr": "Le « 'asf », ce sont les feuilles sèches et la paille des récoltes — comme le fourrage que nos bêtes mangent dans le champ. L'armée devint comme de la paille que les bêtes ont mâchée et laissée tomber en morceaux. C'est ainsi qu'Allah a ruiné leur plan."
                 }
               ],
               "ru": "А что значит «словно изъеденная солома»?",
               "de": "Was bedeutet „wie abgefressene Halme“?",
+              "uz": "«Yeyilgan somondek» degani nima?",
               "fr": "Que veut dire « comme de la paille mâchée » ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -508,16 +554,19 @@
                   "en": "In that very same year our Prophet Muhammad ﷺ was born — so the Arabs called it “the Year of the Elephant”. It was around the year 570 CE.",
                   "ru": "В тот же самый год родился наш Пророк Мухаммад ﷺ. Поэтому арабы назвали его «Годом слона». Это было примерно в 570 году.",
                   "de": "Genau in diesem Jahr wurde unser Prophet Muhammad ﷺ geboren — darum nannten die Araber es „das Jahr des Elefanten“. Das war ungefähr im Jahr 570 n. Chr.",
+                  "uz": "Xuddi o‘sha yili Payg‘ambarimiz Muhammad ﷺ tug‘ildilar. Shuning uchun arablar u yilni «Fil yili» deb atashdi. Bu taxminan milodiy 570-yil edi.",
                   "fr": "Cette même année naquit notre Prophète Muhammad ﷺ — c'est pourquoi les Arabes l'appelèrent « l'année de l'Éléphant ». C'était vers l'an 570."
                 }
               ],
               "ru": "А когда родился Пророк ﷺ?",
               "de": "Und wann wurde der Prophet ﷺ geboren?",
+              "uz": "Payg‘ambarimiz ﷺ qachon tug‘ilganlar?",
               "fr": "Et quand le Prophète ﷺ est-il né ?"
             }
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -527,6 +576,7 @@
           "en": "Allah tells us this story in a short surah called Surat Al-Fil. Come, let's listen to the verses in the sheikh's voice.",
           "ru": "Аллах рассказал нам эту историю в короткой суре, которая называется «Слон». Давай послушаем аяты в чтении шейха.",
           "de": "Allah erzählt uns diese Geschichte in einer kurzen Sure, die Sure Al-Fil heißt. Komm, lass uns die Verse mit der Stimme des Scheichs anhören.",
+          "uz": "Alloh bizga bu qissani Fil surasi degan qisqa surada aytib bergan. Kel, oyatlarni qorining ovozida eshitamiz.",
           "fr": "Allah nous raconte cette histoire dans une courte sourate qui s'appelle la sourate Al-Fil. Viens, écoutons les versets avec la voix du cheikh."
         },
         {
@@ -541,6 +591,7 @@
           "en": "You see, my son? Allah protects His House, and no one is stronger than Allah — however big the army, however huge the elephant.",
           "ru": "Видишь, сынок? Аллах защищает Свой Дом, и нет никого сильнее Аллаха, каким бы большим ни было войско и каким бы огромным ни был слон.",
           "de": "Siehst du, mein Junge? Allah beschützt Sein Haus, und niemand ist stärker als Allah — egal wie groß das Heer ist und wie riesig der Elefant.",
+          "uz": "Ko‘rdingmi, bolajonim? Alloh O‘z uyini asraydi. Qo‘shin qancha katta, fil qancha bahaybat bo‘lmasin, Allohdan kuchli hech kim yo‘q.",
           "fr": "Tu vois ? Allah protège Sa Maison. Personne n'est plus fort qu'Allah, même avec une immense armée et un éléphant géant !"
         },
         {
@@ -555,6 +606,7 @@
               "correct": true,
               "ru": "Аллах сильнее всех, Он защищает Свой Дом, и мы уповаем на Него",
               "de": "Allah ist der Stärkste und beschützt Sein Haus — darum vertrauen wir auf Ihn",
+              "uz": "Alloh eng kuchli, U O‘z uyini asraydi, shuning uchun Unga tavakkal qilamiz",
               "fr": "Allah est le plus fort et protège Sa Maison, alors on Lui fait confiance"
             },
             {
@@ -562,6 +614,7 @@
               "en": "The biggest army always wins",
               "ru": "Большое войско всегда побеждает",
               "de": "Das größte Heer gewinnt immer",
+              "uz": "Katta qo‘shin doim g‘olib bo‘ladi",
               "fr": "La plus grande armée gagne toujours"
             },
             {
@@ -569,6 +622,7 @@
               "en": "Elephants are scary",
               "ru": "Слоны страшные",
               "de": "Elefanten sind gruselig",
+              "uz": "Fillar qo‘rqinchli",
               "fr": "Les éléphants font peur"
             }
           ],
@@ -577,6 +631,7 @@
             "en": "Think: was the huge army able to destroy the Kaaba?",
             "ru": "Подумай: смогло ли большое войско разрушить Каабу?",
             "de": "Überleg mal: Konnte das riesige Heer die Kaaba zerstören?",
+            "uz": "O‘ylab ko‘r: o‘sha katta qo‘shin Ka’bani buza oldimi?",
             "fr": "Réfléchis : l'immense armée a-t-elle pu détruire la Kaaba ?"
           },
           "praise": {
@@ -584,10 +639,12 @@
             "en": "Excellent! And whenever you are afraid of something, trust in Allah — He takes care of those who rely on Him.",
             "ru": "Отлично! А если тебе страшно, уповай на Аллаха: Он бережёт того, кто уповает на Него.",
             "de": "Ausgezeichnet! Und wenn du vor etwas Angst hast, vertrau auf Allah — Er kümmert Sich um die, die sich auf Ihn verlassen.",
+            "uz": "Juda soz! Biror narsadan qo‘rqsang, Allohga tavakkal qil. U O‘ziga tavakkal qilganlarni asraydi.",
             "fr": "Excellent ! Et chaque fois que tu as peur, fais confiance à Allah : Il prend soin de ceux qui comptent sur Lui."
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -597,6 +654,7 @@
           "en": "I'll always remember: Allah is stronger than everything!",
           "ru": "Я всегда буду помнить: Аллах сильнее всего!",
           "de": "Ich werde es mir immer merken: Allah ist stärker als alles!",
+          "uz": "Men doim yodimda tutaman: Alloh hamma narsadan kuchli!",
           "fr": "Je m'en souviendrai toujours : Allah est plus fort que tout !"
         },
         {
@@ -609,6 +667,7 @@
         "en": "You learned the story of the People of the Elephant.",
         "ru": "Ты узнал историю о людях слона.",
         "de": "Du hast die Geschichte von den Leuten des Elefanten gelernt.",
+        "uz": "Sen Fil egalari qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire des gens de l'Éléphant."
       },
       "narration": {
@@ -616,6 +675,7 @@
         "en": "Go to Grandma Zainab's house by the canal — she and Grandpa Salim are waiting on the mastaba.",
         "ru": "Иди к дому бабушки Зейнаб у канала: она и дедушка Салим сидят на мастабе и ждут тебя.",
         "de": "Geh zum Haus von Oma Zainab am Kanal — sie und Opa Salim warten auf der Mastaba.",
+        "uz": "Ariq bo‘yidagi Zaynab buvining uyiga bor. U bilan Salim bobo supada seni kutib o‘tirishibdi.",
         "fr": "Va à la maison de Mamie Zainab près du canal — elle est assise avec Papi Salim sur le banc devant leur maison."
       }
     },
@@ -790,6 +850,7 @@
               "correct": true,
               "ru": "Аллах, Всевышний",
               "de": "Allah, der Allerhöchste",
+              "uz": "Alloh subhanahu va taolo",
               "fr": "Allah, le Très-Haut"
             },
             {
@@ -1248,6 +1309,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -1255,6 +1317,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -1410,6 +1473,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1439,6 +1503,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1477,6 +1542,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1553,6 +1619,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1634,6 +1701,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -1689,6 +1757,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -1696,6 +1765,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -1746,6 +1816,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -1753,6 +1824,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -1906,6 +1978,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1935,6 +2008,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -1973,6 +2047,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2002,6 +2077,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2230,6 +2306,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -2237,6 +2314,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -2295,6 +2373,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -2302,6 +2381,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -2458,6 +2538,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2494,6 +2575,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2532,6 +2614,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2569,6 +2652,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2687,6 +2771,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -2782,6 +2867,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -2789,6 +2875,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -2936,6 +3023,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -2973,6 +3061,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3049,6 +3138,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3077,6 +3167,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3147,6 +3238,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -3278,6 +3370,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -3285,6 +3378,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -3431,6 +3525,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3469,6 +3564,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3507,6 +3603,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3536,6 +3633,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3611,6 +3709,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -3682,6 +3781,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -3772,6 +3872,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -3779,6 +3880,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -3829,6 +3931,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -3836,6 +3939,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -3988,6 +4092,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4016,6 +4121,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4053,6 +4159,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4091,6 +4198,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4119,6 +4227,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4203,6 +4312,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4264,6 +4374,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -4358,6 +4469,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -4365,6 +4477,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -4506,6 +4619,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4542,6 +4656,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4570,6 +4685,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4606,6 +4722,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4689,6 +4806,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -4879,6 +4997,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -4886,6 +5005,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -5027,6 +5147,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5063,6 +5184,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5146,6 +5268,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5174,6 +5297,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5328,6 +5452,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -5335,6 +5460,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -5463,6 +5589,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5492,6 +5619,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5530,6 +5658,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5568,6 +5697,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5606,6 +5736,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5682,6 +5813,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -5873,6 +6005,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -5880,6 +6013,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -6013,6 +6147,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6049,6 +6184,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6087,6 +6223,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6170,6 +6307,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6206,6 +6344,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6322,6 +6461,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -6329,6 +6469,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -6360,6 +6501,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -6367,6 +6509,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -6502,6 +6645,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6540,6 +6684,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6569,6 +6714,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6605,6 +6751,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6643,6 +6790,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -6856,6 +7004,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -6863,6 +7012,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -6997,6 +7147,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7025,6 +7176,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7063,6 +7215,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7101,6 +7254,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7186,6 +7340,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7214,6 +7369,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7339,6 +7495,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -7346,6 +7503,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -7413,6 +7571,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -7420,6 +7579,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -7558,6 +7718,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7586,6 +7747,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7624,6 +7786,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7709,6 +7872,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7747,6 +7911,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7785,6 +7950,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -7937,6 +8103,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -7944,6 +8111,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -7975,6 +8143,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -7982,6 +8151,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -8125,6 +8295,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8162,6 +8333,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8200,6 +8372,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8236,6 +8409,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8274,6 +8448,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8486,6 +8661,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -8493,6 +8669,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -8628,6 +8805,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8666,6 +8844,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8704,6 +8883,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8742,6 +8922,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8778,6 +8959,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8814,6 +8996,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -8828,6 +9011,7 @@
               "correct": true,
               "ru": "Аллах, Пречист Он и Возвышен",
               "de": "Allah, der Allerhöchste",
+              "uz": "Alloh subhanahu va taolo",
               "fr": "Allah, le Très-Haut"
             },
             {
@@ -8922,6 +9106,7 @@
           },
           "ru": "Так чему нас учит эта история?",
           "de": "Was lernen wir also aus dieser Geschichte?",
+          "uz": "Xo‘sh, bu qissadan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que cette histoire nous apprend ?"
         },
         {
@@ -8977,6 +9162,7 @@
             "en": "Grandma Zainab",
             "ru": "Бабушка Зейнаб",
             "de": "Oma Zainab",
+            "uz": "Zaynab buvi",
             "fr": "Mamie Zainab"
           },
           "role": {
@@ -8984,6 +9170,7 @@
             "en": "Your Grandmother",
             "ru": "Твоя бабушка",
             "de": "Deine Oma",
+            "uz": "Sening buving",
             "fr": "Ta grand-mère"
           },
           "look": {
@@ -9017,6 +9204,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -9024,6 +9212,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -9159,6 +9348,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9195,6 +9385,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9233,6 +9424,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9262,6 +9454,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9298,6 +9491,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9334,6 +9528,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9497,6 +9692,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -9504,6 +9700,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -9570,6 +9767,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -9577,6 +9775,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -9727,6 +9926,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9765,6 +9965,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9802,6 +10003,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9838,6 +10040,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9921,6 +10124,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -9957,6 +10161,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10108,6 +10313,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -10115,6 +10321,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -10146,6 +10353,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -10153,6 +10361,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -10297,6 +10506,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10333,6 +10543,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10369,6 +10580,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10452,6 +10664,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10480,6 +10693,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10670,6 +10884,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -10677,6 +10892,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -10818,6 +11034,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10854,6 +11071,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10882,6 +11100,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -10965,6 +11184,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11081,6 +11301,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -11088,6 +11309,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -11155,6 +11377,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -11162,6 +11385,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -11307,6 +11531,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11343,6 +11568,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11426,6 +11652,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11625,6 +11852,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -11632,6 +11860,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -11774,6 +12003,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11810,6 +12040,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -11893,6 +12124,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12053,6 +12285,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -12060,6 +12293,7 @@
             "en": "The Farmer",
             "ru": "Фермер",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -12091,6 +12325,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -12098,6 +12333,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -12239,6 +12475,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12275,6 +12512,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12358,6 +12596,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12558,6 +12797,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -12565,6 +12805,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -12708,6 +12949,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12744,6 +12986,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -12827,6 +13070,7 @@
           ],
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :"
         },
         {
@@ -13027,6 +13271,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -13034,6 +13279,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -13152,6 +13398,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13190,6 +13437,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13273,6 +13521,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13311,6 +13560,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13481,6 +13731,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -13488,6 +13739,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -13519,6 +13771,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -13526,6 +13779,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -13643,6 +13897,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13679,6 +13934,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13754,6 +14010,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -13791,6 +14048,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14012,6 +14270,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -14019,6 +14278,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -14138,6 +14398,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14176,6 +14437,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14261,6 +14523,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14297,6 +14560,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14517,6 +14781,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -14524,6 +14789,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -14640,6 +14906,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14676,6 +14943,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14752,6 +15020,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14789,6 +15058,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -14968,6 +15238,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -14975,6 +15246,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -15006,6 +15278,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -15013,6 +15286,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -15131,6 +15405,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15168,6 +15443,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15252,6 +15528,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15288,6 +15565,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15497,6 +15775,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -15504,6 +15783,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -15624,6 +15904,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15653,6 +15934,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15736,6 +16018,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -15879,6 +16162,7 @@
             "en": "Grandpa Salim",
             "ru": "Дедушка Салим",
             "de": "Opa Salim",
+            "uz": "Salim bobo",
             "fr": "Papi Salim"
           },
           "role": {
@@ -15886,6 +16170,7 @@
             "en": "The Farmer",
             "ru": "Земледелец",
             "de": "Der Bauer",
+            "uz": "Dehqon",
             "fr": "Le fermier"
           },
           "look": {
@@ -15952,6 +16237,7 @@
           "en": "Me",
           "ru": "Я",
           "de": "Ich",
+          "uz": "Men",
           "fr": "Moi"
         },
         "role": {
@@ -15959,6 +16245,7 @@
           "en": "",
           "ru": "",
           "de": "",
+          "uz": "",
           "fr": ""
         }
       },
@@ -16075,6 +16362,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -16111,6 +16399,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -16195,6 +16484,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -16231,6 +16521,7 @@
           "en": "Ask:",
           "ru": "Спроси:",
           "de": "Frag:",
+          "uz": "So‘ra:",
           "fr": "Pose ta question :",
           "options": [
             {
@@ -16353,6 +16644,7 @@
       "en": "The Village",
       "ru": "Деревня",
       "de": "Das Dorf",
+      "uz": "Qishloq",
       "fr": "Le village"
     },
     {
@@ -16364,6 +16656,7 @@
       "en": "River & Farms",
       "ru": "Река и поля",
       "de": "Fluss & Felder",
+      "uz": "Daryo va dalalar",
       "fr": "Rivière et champs"
     },
     {
@@ -16375,6 +16668,7 @@
       "en": "Palm Oasis",
       "ru": "Пальмовый оазис",
       "de": "Palmenoase",
+      "uz": "Xurmozor vohasi",
       "fr": "L'oasis des palmiers"
     },
     {
@@ -16386,6 +16680,7 @@
       "en": "Eastern Fields",
       "ru": "Восточные поля",
       "de": "Östliche Felder",
+      "uz": "Sharqiy dalalar",
       "fr": "Les champs de l'Est"
     },
     {
@@ -16397,6 +16692,7 @@
       "en": "The Old Homestead",
       "ru": "Старый дом",
       "de": "Das alte Gehöft",
+      "uz": "Eski hovli",
       "fr": "La vieille ferme"
     },
     {
@@ -16408,6 +16704,7 @@
       "en": "The Hills",
       "ru": "Холмы",
       "de": "Die Hügel",
+      "uz": "Tepaliklar",
       "fr": "Les collines"
     }
   ],
@@ -16417,6 +16714,7 @@
       "en": "Let's start a new adventure!",
       "ru": "Давай начнём новое приключение!",
       "de": "Lass uns ein neues Abenteuer beginnen!",
+      "uz": "Qani, yangi sarguzashtni boshlaymiz!",
       "fr": "Commençons une nouvelle aventure !"
     },
     "next": {
@@ -16424,6 +16722,7 @@
       "en": "A new story is waiting for you!",
       "ru": "Тебя ждёт новая история!",
       "de": "Eine neue Geschichte wartet auf dich!",
+      "uz": "Seni yangi qissa kutyapti!",
       "fr": "Une nouvelle histoire t'attend !"
     }
   }

@@ -3786,7 +3786,7 @@
                   "en": "So Allah revealed: “We have seen the turning of your face toward the heaven” — Allah saw His Prophet ﷺ lifting his face to the sky, waiting for his Lord's command — and He told him to face the Sacred Mosque in prayer. So he turned toward the Kaaba.",
                   "ru": "И Аллах ниспослал: «Мы видим, как ты обращаешь лицо к небу» — то есть Аллах видел, как Его Пророк ﷺ поднимал лицо к небу, ожидая повеления Господа. И Аллах велел ему обращаться в намазе к Заповедной мечети, и он повернулся к Каабе.",
                   "de": "Da offenbarte Allah: „Wir sehen ja, wie du dein Gesicht dem Himmel zuwendest“ — Allah sah, wie Sein Prophet ﷺ sein Gesicht zum Himmel hob und auf den Befehl seines Herrn wartete — und Er sagte ihm, er solle sich beim Gebet zur Heiligen Moschee wenden. Da wandte er sich zur Kaaba.",
-                  "uz": "Shunda Alloh: «Gohida yuzing osmonda kezayotganini ko‘ramiz» degan oyatni nozil qildi. Ya’ni, Alloh Payg‘ambarining ﷺ Robbidan buyruq kutib, osmonga qarayotganini ko‘rib turardi. So‘ng unga namozda Masjidul Haromga yuzlanishni buyurdi va u zot Ka’baga yuzlandilar.",
+                  "uz": "Shunda Alloh: «Goho yuzingning osmonga tez-tez burilganini ko‘ramiz» degan oyatni nozil qildi. Ya’ni, Alloh Payg‘ambarining ﷺ Robbidan buyruq kutib, osmonga qarayotganini ko‘rib turardi. So‘ng unga namozda Masjidul Haromga yuzlanishni buyurdi va u zot Ka’baga yuzlandilar.",
                   "fr": "Alors Allah révéla : « Nous te voyons tourner ton visage vers le ciel » — Allah voyait Son Prophète ﷺ lever le visage vers le ciel, en attendant l'ordre de son Seigneur — et Il lui dit de se tourner vers la Mosquée sacrée pour prier. Il se tourna alors vers la Kaaba."
                 }
               ],
@@ -4083,6 +4083,7 @@
         "en": "The Guest and the Lamp",
         "ru": "Гость и светильник",
         "de": "Der Gast und die Lampe",
+        "uz": "Mehmon va chiroq",
         "fr": "L'invité et la lampe"
       },
       "host": "amina",
@@ -4229,6 +4230,7 @@
         "en": "Hello, my darling! Look at the lamp by the door… it reminds me of a story about a guest.",
         "ru": "Здравствуй, мой милый! Посмотри на светильник у двери… Он напоминает мне историю о дорогом госте.",
         "de": "Hallo, mein Schatz! Schau dir die Lampe an der Tür an… sie erinnert mich an eine Geschichte über einen Gast.",
+        "uz": "Salom, jonim! Eshik yonidagi chiroqqa qara… u menga bir saxiy mehmondorlik haqidagi qissani eslatadi.",
         "fr": "Bonjour, mon chéri ! Regarde la lampe près de la porte… elle me rappelle une histoire d'invité."
       },
       "locked": {
@@ -4236,6 +4238,7 @@
         "en": "Hello, my darling! First hear “The New Qibla” in the Old Homestead's courtyard, then come to us.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Новая кибла» во дворе старого дома, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Die neue Qibla“ im Hof des alten Gehöfts an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval eski hovli sahnida «Yangi qibla» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « La nouvelle qibla* », c'est dans la cour de la vieille ferme ! Et après, n'hésite pas à revenir nous voir ! (*la qibla : la direction vers laquelle on prie, la Kaaba à La Mecque)"
       },
       "after": {
@@ -4243,6 +4246,7 @@
         "en": "Honour your guests, my darling, and put others before yourself.",
         "ru": "Принимай гостя с почётом, мой милый, и ставь других выше себя.",
         "de": "Ehre deine Gäste, mein Schatz, und stell andere vor dich selbst.",
+        "uz": "Mehmoningni izzat qil, jonim, boshqalarni o‘zingdan ustun qo‘y.",
         "fr": "Prends bien soin de tes invités, mon chéri, et pense aux autres avant toi."
       },
       "sources": [
@@ -4260,6 +4264,7 @@
           "en": "Hello, my darling! Come closer. Look at this lamp glowing by the door. We have a story for you about a lamp that was put out on purpose!",
           "ru": "Здравствуй, мой милый! Иди сюда, подойди ближе. Посмотри на этот светильник у двери. У нас есть для тебя история о светильнике, который погасили нарочно!",
           "de": "Hallo, mein Schatz! Komm näher. Schau, wie diese Lampe an der Tür leuchtet. Wir haben eine Geschichte für dich über eine Lampe, die absichtlich ausgemacht wurde!",
+          "uz": "Salom, jonim! Kel, yaqinroq. Eshik yonida yonib turgan bu chiroqqa qara. Senga ataylab o‘chirilgan bir chiroq haqida qissamiz bor!",
           "fr": "Bonjour, mon chéri ! Approche. Tu vois cette lampe qui brille près de la porte ? On a pour toi l'histoire d'une lampe qu'on a éteinte exprès !"
         },
         {
@@ -4278,11 +4283,13 @@
                   "en": "Listen to the story and you'll find out the secret.",
                   "ru": "Послушай историю — и узнаешь секрет.",
                   "de": "Hör dir die Geschichte an, dann findest du das Geheimnis heraus.",
+                  "uz": "Qissani eshit, sirini bilib olasan.",
                   "fr": "Écoute l'histoire, et tu vas découvrir le secret !"
                 }
               ],
               "ru": "Нет! Зачем?",
               "de": "Nein! Warum?",
+              "uz": "Yo‘q! Nega?",
               "fr": "Non ! Pourquoi ?"
             },
             {
@@ -4295,16 +4302,19 @@
                   "en": "No, my son! There was a beautiful secret. Listen to the story.",
                   "ru": "Нет, сынок! Там был чудесный секрет. Послушай историю.",
                   "de": "Nein, mein Junge! Da steckte ein schönes Geheimnis dahinter. Hör dir die Geschichte an.",
+                  "uz": "Yo‘q, bolajonim! Bunda chiroyli bir sir bor edi. Qissani eshit.",
                   "fr": "Non ! Il y avait un très beau secret. Écoute l'histoire."
                 }
               ],
               "ru": "Чтобы лечь спать?",
               "de": "Damit sie schlafen konnten?",
+              "uz": "Uxlash uchunmi?",
               "fr": "Pour pouvoir dormir ?"
             }
           ],
           "ru": "Знаешь ли ты, зачем кто-то гасит свой светильник, когда у него гость?",
           "de": "Weißt du, warum jemand seine Lampe ausmachen würde, während er einen Gast hat?",
+          "uz": "Uyida mehmon bor odam nega chirog‘ini o‘chirishi mumkin, bilasanmi?",
           "fr": "Pourquoi quelqu'un éteindrait sa lampe alors qu'il a un invité, à ton avis ?"
         },
         {
@@ -4314,6 +4324,7 @@
           "en": "Abu Hurayrah, may Allah be pleased with him, told that a man came to the Prophet ﷺ in need of food. The Prophet ﷺ sent word to his wives' homes, and they said: “We have nothing but water.”",
           "ru": "Абу Хурайра (р.а.) рассказал, что к Пророку ﷺ пришёл человек, которому нужна была еда. Пророк ﷺ послал в дома своих жён, и они ответили: «У нас есть только вода».",
           "de": "Abu Huraira, möge Allah Wohlgefallen an ihm haben, erzählte, dass ein Mann zum Propheten ﷺ kam, der Hunger hatte. Der Prophet ﷺ schickte Nachricht zu den Häusern seiner Frauen, und sie sagten: „Wir haben nichts außer Wasser.“",
+          "uz": "Abu Hurayra roziyallohu anhu aytib bergan: bir kishi Payg‘ambarimizning ﷺ oldiga ovqatga muhtoj bo‘lib keldi. Payg‘ambarimiz ﷺ ayollarining uylariga odam yubordilar, ular: «Bizda suvdan boshqa hech narsa yo‘q», deyishdi.",
           "fr": "Abu Hurayra, qu'Allah l'agrée, raconte qu'un homme affamé est venu voir le Prophète ﷺ. Le Prophète ﷺ a fait demander dans les maisons de ses épouses, et elles ont répondu : « Nous n'avons que de l'eau. »"
         },
         {
@@ -4332,6 +4343,7 @@
                   "en": "The Messenger of Allah ﷺ said: “Who will take in — or host — this man?” A man of the Ansar said: “I will.”",
                   "ru": "Посланник Аллаха ﷺ сказал: «Кто примет его у себя гостем?» И один человек из ансаров сказал: «Я».",
                   "de": "Der Gesandte Allahs ﷺ sagte: „Wer nimmt diesen Mann auf — wer bewirtet ihn?“ Ein Mann von den Ansar sagte: „Ich.“",
+                  "uz": "Rasululloh ﷺ: «Buni kim o‘z yoniga oladi — yoki mehmon qiladi?» dedilar. Ansorlardan bir kishi: «Men», dedi.",
                   "fr": "Le Messager d'Allah ﷺ a demandé : « Qui veut accueillir cet homme ce soir ? » Un homme des Ansar a répondu : « Moi ! »"
                 },
                 {
@@ -4341,11 +4353,13 @@
                   "en": "He took him home to his wife and said: “Honour the guest of the Messenger of Allah ﷺ.”",
                   "ru": "Он привёл его к своей жене и сказал: «Окажи почёт гостю Посланника Аллаха ﷺ».",
                   "de": "Er nahm ihn mit nach Hause zu seiner Frau und sagte: „Ehre den Gast des Gesandten Allahs ﷺ.“",
+                  "uz": "U mehmonni xotinining oldiga olib borib: «Rasulullohning ﷺ mehmonini izzat qil», dedi.",
                   "fr": "Il l'a emmené chez lui et a dit à sa femme : « Prends bien soin de l'invité du Messager d'Allah ﷺ. »"
                 }
               ],
               "ru": "Только вода?! И что сделал Пророк ﷺ?",
               "de": "Nichts außer Wasser?! Und was hat der Prophet ﷺ gemacht?",
+              "uz": "Suvdan boshqa hech narsa yo‘qmi?! Unda Payg‘ambarimiz ﷺ nima qildilar?",
               "fr": "Que de l'eau ?! Et qu'est-ce que le Prophète ﷺ a fait ?"
             }
           ],
@@ -4370,11 +4384,13 @@
                   "en": "No, my darling. His wife said: “We have nothing but my children's food” — just a little, enough only for their young children.",
                   "ru": "Нет, мой милый. Жена сказала: «У нас есть только еда для моих детей» — то есть совсем немного, только чтобы накормить их малышей.",
                   "de": "Nein, mein Schatz. Seine Frau sagte: „Wir haben nur das Essen meiner Kinder“ — nur ein bisschen, gerade genug für ihre kleinen Kinder.",
+                  "uz": "Yo‘q, jonim. Xotini: «Bizda bolalarimning yeguligidan boshqa narsa yo‘q», dedi. Ya’ni, kichkina farzandlariga zo‘rg‘a yetadigan ozgina ovqat bor edi.",
                   "fr": "Non, mon chéri. Sa femme lui a dit : « On n'a que le repas des enfants. » Juste un tout petit peu, assez pour les petits."
                 }
               ],
               "ru": "А много ли у них было еды?",
               "de": "Hatten sie viel zu essen?",
+              "uz": "Ularda ovqat ko‘pmidi?",
               "fr": "Ils avaient beaucoup à manger ?"
             }
           ],
@@ -4399,6 +4415,7 @@
                   "en": "He said to her: “Get your food ready, light your lamp, and put the children to bed if they ask for supper.”",
                   "ru": "Он сказал ей: «Приготовь еду, зажги светильник и уложи детей спать, если они попросят ужин».",
                   "de": "Er sagte zu ihr: „Mach dein Essen fertig, zünde deine Lampe an und bring die Kinder ins Bett, wenn sie nach Abendessen fragen.“",
+                  "uz": "Eri unga: «Ovqatingni tayyorla, chirog‘ingni yoq, bolalar kechki ovqat so‘rasa, ularni uxlatib qo‘y», dedi.",
                   "fr": "Il lui a dit : « Prépare le repas, allume la lampe, et si les enfants demandent à dîner, couche-les. »"
                 },
                 {
@@ -4408,11 +4425,13 @@
                   "en": "So she got the food ready, lit the lamp, put the little ones to bed, and they set the food before the guest.",
                   "ru": "Она приготовила еду, зажгла светильник, уложила малышей спать, и они подали еду гостю.",
                   "de": "Also machte sie das Essen fertig, zündete die Lampe an, brachte die Kleinen ins Bett, und sie stellten dem Gast das Essen hin.",
+                  "uz": "Xotini ovqatini tayyorladi, chirog‘ini yoqdi, kichkintoylarini uxlatdi va ovqatni mehmonning oldiga qo‘yishdi.",
                   "fr": "Alors elle a préparé le repas, allumé la lampe, couché les petits, et ils ont servi le repas à l'invité."
                 }
               ],
               "ru": "О Аллах! И что же они сделали?",
               "de": "Oje! Und was haben sie gemacht?",
+              "uz": "Yo Alloh! Ular nima qilishdi?",
               "fr": "Oh là là ! Et qu'est-ce qu'ils ont fait ?"
             }
           ],
@@ -4438,6 +4457,7 @@
                   "en": "Then she stood up as if to fix the lamp — and put it out! And the two of them made the guest think they were eating with him.",
                   "ru": "Потом она встала, будто хочет поправить светильник, и погасила его! И они делали вид перед гостем, будто едят вместе с ним.",
                   "de": "Dann stand sie auf, als wollte sie die Lampe richten — und machte sie aus! Und die beiden taten so, als würden sie mit dem Gast essen.",
+                  "uz": "Keyin ayol go‘yo chiroqni to‘g‘rilayotgandek turdi-yu, uni o‘chirib qo‘ydi! Ikkalasi mehmonga o‘zlarini u bilan birga yeyayotgandek ko‘rsatishdi.",
                   "fr": "Ensuite, elle s'est levée comme pour arranger la lampe… et elle l'a éteinte ! Et tous les deux ont fait semblant de manger avec l'invité."
                 },
                 {
@@ -4447,11 +4467,13 @@
                   "en": "That was the secret! In the dark the guest couldn't see that they weren't eating — so he could eat without feeling shy.",
                   "ru": "Вот и секрет! В темноте гость не видит, что они не едят, и спокойно ест сам, не стесняясь.",
                   "de": "Das war das Geheimnis! Im Dunkeln konnte der Gast nicht sehen, dass sie nicht aßen — so konnte er essen, ohne sich zu schämen.",
+                  "uz": "Sir mana shunda! Qorong‘ida mehmon ularning yemayotganini ko‘rmaydi va uyalmasdan, xotirjam ovqatlanadi.",
                   "fr": "Voilà le secret ! Dans le noir, l'invité ne voyait pas qu'ils ne mangeaient pas. Comme ça, il a pu manger sans être gêné."
                 }
               ],
               "ru": "А зачем погасили светильник?",
               "de": "Und warum wurde die Lampe ausgemacht?",
+              "uz": "Chiroq nega o‘chirildi?",
               "fr": "Et pourquoi a-t-on éteint la lampe ?"
             }
           ],
@@ -4476,11 +4498,13 @@
                   "en": "Abu Hurayrah said: they spent the night hungry. They put their guest before themselves — and that is called “ithar”, preferring others.",
                   "ru": "Абу Хурайра (р.а.) сказал: они провели ночь голодными — то есть легли спать без ужина. Они поставили гостя выше себя, и это называется «исар» — самоотверженность.",
                   "de": "Abu Huraira sagte: Sie verbrachten die Nacht hungrig. Sie stellten ihren Gast vor sich selbst — und das nennt man „Ithar“: andere sich selbst vorziehen.",
+                  "uz": "Abu Hurayra roziyallohu anhu aytgan: ikkalasi o‘sha kechani och o‘tkazishdi. Ular mehmonni o‘zlaridan ustun qo‘yishdi. Bu «iysor» deyiladi.",
                   "fr": "Abu Hurayra raconte qu'ils ont passé la nuit le ventre vide. Ils ont pensé à leur invité avant eux-mêmes : c'est ce qu'on appelle « l'ithar », faire passer les autres avant soi."
                 }
               ],
               "ru": "А они… что же ели они?",
               "de": "Und sie… was haben sie gegessen?",
+              "uz": "Ularning o‘zlari-chi… nima yeyishdi?",
               "fr": "Et eux… qu'est-ce qu'ils ont mangé ?"
             }
           ],
@@ -4501,6 +4525,7 @@
               "correct": true,
               "ru": "Чтобы гость ел и не видел, что они не едят",
               "de": "Damit der Gast essen konnte, ohne zu sehen, dass sie nicht aßen",
+              "uz": "Mehmon ularning yemayotganini ko‘rmay, ovqatlana olishi uchun",
               "fr": "Pour que l'invité mange sans voir qu'eux ne mangeaient pas"
             },
             {
@@ -4508,6 +4533,7 @@
               "en": "Because the oil ran out",
               "ru": "Потому что кончилось масло",
               "de": "Weil das Öl alle war",
+              "uz": "Chunki yog‘ tugab qoldi",
               "fr": "Parce qu'il n'y avait plus d'huile"
             },
             {
@@ -4515,6 +4541,7 @@
               "en": "Because she wanted to sleep",
               "ru": "Потому что она хотела спать",
               "de": "Weil sie schlafen wollte",
+              "uz": "Chunki u uxlashni xohladi",
               "fr": "Parce qu'elle voulait dormir"
             }
           ],
@@ -4523,6 +4550,7 @@
             "en": "Remember: there was only a little food, and they wanted the guest to eat comfortably…",
             "ru": "Вспомни: еды было мало, а они хотели, чтобы гость поел спокойно…",
             "de": "Denk daran: Es gab nur wenig Essen, und sie wollten, dass der Gast in Ruhe essen kann…",
+            "uz": "Esla: ovqat oz edi, ular mehmon xotirjam yeyishini xohlashdi…",
             "fr": "Souviens-toi : il y avait peu à manger, et ils voulaient que l'invité mange tranquillement…"
           },
           "praise": {
@@ -4530,10 +4558,12 @@
             "en": "Well done! They wanted to honour their guest without embarrassing him.",
             "ru": "Молодец! Они хотели оказать гостю почёт и не смутить его.",
             "de": "Gut gemacht! Sie wollten ihren Gast ehren, ohne ihn in Verlegenheit zu bringen.",
+            "uz": "Barakalla! Ular mehmonni xijolat qilmasdan izzat qilishni xohlashdi.",
             "fr": "Bravo ! Ils voulaient bien recevoir leur invité, sans le mettre mal à l'aise."
           },
           "ru": "Почему женщина погасила светильник?",
           "de": "Warum hat die Frau die Lampe ausgemacht?",
+          "uz": "Ayol nega chiroqni o‘chirdi?",
           "fr": "Pourquoi la femme a-t-elle éteint la lampe ?"
         },
         {
@@ -4553,6 +4583,7 @@
                   "en": "In the morning the man went to the Messenger of Allah ﷺ, and the Prophet ﷺ said: “Allah laughed tonight — or marvelled — at what you two did.”",
                   "ru": "Утром этот человек пришёл к Посланнику Аллаха ﷺ, и Пророк ﷺ сказал: «Аллах этой ночью засмеялся — или удивился — вашему поступку».",
                   "de": "Am Morgen ging der Mann zum Gesandten Allahs ﷺ, und der Prophet ﷺ sagte: „Allah hat heute Nacht gelacht — oder sich gewundert — über das, was ihr beide getan habt.“",
+                  "uz": "Tong otgach, o‘sha kishi Rasulullohning ﷺ oldiga bordi va Payg‘ambarimiz ﷺ: «Bu kecha Alloh ikkalangizning qilgan ishingizdan kuldi — yoki ajablandi», dedilar.",
                   "fr": "Le matin, l'homme est allé voir le Messager d'Allah ﷺ, et le Prophète ﷺ lui a dit : « Allah a ri cette nuit, ou s'est émerveillé, de ce que vous avez fait tous les deux. »"
                 },
                 {
@@ -4561,11 +4592,13 @@
                   "en": "And Allah revealed a verse praising the Ansar: “they prefer others over themselves, even when they are in need.”",
                   "ru": "И Аллах ниспослал в Коране аят, в котором похвалил ансаров: «Они ставят других выше себя, даже если сами нуждаются».",
                   "de": "Und Allah offenbarte einen Vers, der die Ansar lobt: „Sie ziehen andere sich selbst vor, auch wenn sie selbst Mangel leiden.“",
+                  "uz": "Alloh esa Qur’onda ansorlarni maqtab oyat nozil qildi: «O‘zlari muhtoj bo‘lsalar ham, boshqalarni o‘zlaridan ustun qo‘yarlar».",
                   "fr": "Et Allah a révélé un verset qui fait l'éloge des Ansar : « ils les préfèrent à eux-mêmes, même s'il y a pénurie chez eux. »"
                 }
               ],
               "ru": "А что случилось утром?",
               "de": "Was ist am Morgen passiert?",
+              "uz": "Ertalab nima bo‘ldi?",
               "fr": "Que s'est-il passé le matin ?"
             }
           ],
@@ -4581,6 +4614,7 @@
           "en": "Come, let's hear the verse in the sheikh's voice.",
           "ru": "Давай послушаем аят в чтении шейха.",
           "de": "Komm, lass uns den Vers mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons le verset avec la voix du cheikh."
         },
         {
@@ -4600,6 +4634,7 @@
               "correct": true,
               "ru": "Оказывать гостю почёт и ставить других выше себя, даже если я сам нуждаюсь",
               "de": "Gäste zu ehren und andere vor mich zu stellen, auch wenn ich selbst etwas brauche",
+              "uz": "O‘zim muhtoj bo‘lsam ham, mehmonni izzat qilaman va boshqalarni o‘zimdan ustun qo‘yaman",
               "fr": "Bien recevoir mes invités et penser aux autres avant moi, même quand j'ai besoin aussi"
             },
             {
@@ -4607,6 +4642,7 @@
               "en": "To eat my food by myself",
               "ru": "Есть еду в одиночку",
               "de": "Mein Essen allein zu essen",
+              "uz": "Ovqatni yolg‘iz o‘zim yeyman",
               "fr": "Manger mon repas tout seul"
             },
             {
@@ -4614,6 +4650,7 @@
               "en": "To always put out the lamp",
               "ru": "Всегда гасить светильник",
               "de": "Immer die Lampe auszumachen",
+              "uz": "Chiroqni doim o‘chiraman",
               "fr": "Toujours éteindre la lampe"
             }
           ],
@@ -4622,6 +4659,7 @@
             "en": "Remember what the man and his wife did with their little food…",
             "ru": "Вспомни: что сделали муж и жена со своей скромной едой?",
             "de": "Denk daran, was der Mann und seine Frau mit ihrem wenigen Essen gemacht haben…",
+            "uz": "Esla: o‘sha kishi bilan xotini ozgina ovqatini nima qilishdi?",
             "fr": "Souviens-toi de ce qu'ont fait l'homme et sa femme avec leur petit repas…"
           },
           "praise": {
@@ -4629,6 +4667,7 @@
             "en": "Excellent! That is ithar — and Allah says of such people: “it is they who are successful.”",
             "ru": "Отлично! Это и есть самоотверженность, и Аллах сказал о таких людях: «Именно они — преуспевшие».",
             "de": "Ausgezeichnet! Das ist Ithar — und Allah sagt über solche Menschen: „Das sind diejenigen, denen es wohl ergeht.“",
+            "uz": "Juda soz! Bu — iysor. Alloh bunday odamlar haqida: «Aynan o‘shalar najot topguvchilardir», degan.",
             "fr": "Excellent ! C'est l'ithar. Et Allah dit de ces gens-là : « ce sont eux qui réussissent. »"
           },
           "ru": "Так чему нас учит эта история?",
@@ -4643,6 +4682,7 @@
           "en": "I'll share my food with our guests and my friends!",
           "ru": "Я буду делиться едой с нашими гостями и друзьями!",
           "de": "Ich teile mein Essen mit unseren Gästen und meinen Freunden!",
+          "uz": "Ovqatimni mehmonlarimiz va do‘stlarim bilan baham ko‘raman!",
           "fr": "Je vais partager mon repas avec nos invités et mes amis !"
         },
         {
@@ -4655,6 +4695,7 @@
         "en": "You learned the story of the guest and the lamp.",
         "ru": "Ты узнал историю о госте и светильнике.",
         "de": "Du hast die Geschichte vom Gast und der Lampe gelernt.",
+        "uz": "Sen mehmon va chiroq qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de l'invité et de la lampe."
       },
       "narration": {
@@ -4662,6 +4703,7 @@
         "en": "Visit Grandma Amina and Grandpa Salim at the house with the lamp, on the south street of the village.",
         "ru": "Навести бабушку Амину и дедушку Салима у дома со светильником, на южной улице деревни.",
         "de": "Besuche Oma Amina und Opa Salim am Haus mit der Lampe, in der südlichen Dorfstraße.",
+        "uz": "Qishloqning janubiy ko‘chasidagi chiroqli uyda Amina buvi bilan Salim boboning oldiga bor.",
         "fr": "Rends visite à Mamie Amina et Papi Salim à la maison à la lampe, dans la rue sud du village."
       }
     },
@@ -4678,6 +4720,7 @@
         "en": "The Companions of the Cave",
         "ru": "Обитатели пещеры",
         "de": "Die Leute der Höhle",
+        "uz": "Ashobi Kahf: g‘or egalari",
         "fr": "Les gens de la Caverne"
       },
       "host": "sheikh",
@@ -4769,6 +4812,7 @@
         "en": "Peace be upon you, my son! Look at these quiet hills — come, let me tell you the story of the Companions of the Cave.",
         "ru": "Ассаляму алейкум, сынок! Посмотри на эти тихие холмы — подойди, я расскажу тебе историю обитателей пещеры.",
         "de": "Friede sei mit dir, mein Junge! Schau dir diese ruhigen Hügel an — komm, ich erzähle dir die Geschichte der Leute der Höhle.",
+        "uz": "Assalomu alaykum, bolajonim! Bu sokin tepaliklarga qara, kel, senga g‘or egalari qissasini aytib beraman.",
         "fr": "Assalamou alaykoum, mon grand ! Regarde comme ces collines sont calmes… Viens, je vais te raconter l'histoire des gens de la Caverne."
       },
       "locked": {
@@ -4776,6 +4820,7 @@
         "en": "Hello, my son! First hear “The Guest and the Lamp” on the south village street, then come to me.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Гость и светильник» на южной улице деревни, а потом приходи ко мне.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Der Gast und die Lampe“ in der südlichen Dorfstraße an, dann komm zu mir.",
+        "uz": "Salom, bolajonim! Avval qishloqning janubiy ko‘chasida «Mehmon va chiroq» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « L'invité et la lampe », c'est dans la rue sud du village ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -4783,6 +4828,7 @@
         "en": "Hold firm to your faith and pray to Allah — He protects those who stand by the truth.",
         "ru": "Держись крепко за свою веру и моли Аллаха — Он оберегает тех, кто верен истине.",
         "de": "Halte fest an deinem Glauben und bete zu Allah — Er beschützt die, die zur Wahrheit stehen.",
+        "uz": "Iymoningni mahkam tut va Allohga duo qil. Alloh haqda sobit turganlarni asraydi.",
         "fr": "Reste fidèle à ta foi et prie Allah : Il protège ceux qui restent du côté de la vérité."
       },
       "sources": [
@@ -4799,6 +4845,7 @@
           "en": "Peace be upon you, my son! These quiet hills remind me of a great surah we read often — Surat al-Kahf — with an amazing story about faithful young men: the Companions of the Cave.",
           "ru": "Ассаляму алейкум, сынок! Эти тихие холмы напоминают мне великую суру «Аль-Кахф» («Пещера»), в которой есть удивительная история о верующих юношах — обитателях пещеры.",
           "de": "Friede sei mit dir, mein Junge! Diese ruhigen Hügel erinnern mich an eine großartige Sure, die wir oft lesen — die Sure Al-Kahf — mit einer erstaunlichen Geschichte über gläubige junge Männer: die Leute der Höhle.",
+          "uz": "Assalomu alaykum, bolajonim! Bu sokin tepaliklar menga ko‘p o‘qiydigan ulug‘ surani eslatadi. Bu «Kahf» surasi, unda iymonli yigitlar, ya’ni g‘or egalari haqida ajoyib qissa bor.",
           "fr": "Assalamou alaykoum, mon petit ! Ces collines tranquilles me font penser à une sourate qu'on lit souvent, la sourate Al-Kahf. Elle raconte l'histoire incroyable de jeunes croyants : les gens de la Caverne."
         },
         {
@@ -4817,11 +4864,13 @@
                   "en": "Well done, my son! Their story is one of Allah's great signs. Let's hear how it began.",
                   "ru": "Молодец, сынок! Их история — одно из великих знамений Аллаха. Давай узнаем, как всё началось.",
                   "de": "Gut gemacht, mein Junge! Ihre Geschichte ist eines von Allahs großen Zeichen. Lass uns hören, wie sie anfing.",
+                  "uz": "Barakalla, bolajonim! Ularning qissasi Allohning ulug‘ mo‘jizalaridan biri. Kel, hammasi qanday boshlanganini bilib olamiz.",
                   "fr": "Bravo ! Leur histoire est l'un des grands signes d'Allah. Voyons comment tout a commencé."
                 }
               ],
               "ru": "Юноши, которые проспали в пещере много лет!",
               "de": "Junge Männer, die viele Jahre in einer Höhle geschlafen haben!",
+              "uz": "G‘orda ko‘p yil uxlagan yigitlar!",
               "fr": "Des jeunes qui ont dormi dans une grotte pendant des années !"
             },
             {
@@ -4834,16 +4883,19 @@
                   "en": "With pleasure, my son! Listen to how Allah protected these faithful young men.",
                   "ru": "С радостью, сынок! Послушай, как Аллах защитил этих верующих юношей.",
                   "de": "Sehr gern, mein Junge! Hör zu, wie Allah diese gläubigen jungen Männer beschützt hat.",
+                  "uz": "Jonim bilan, bolajonim! Alloh bu iymonli yigitlarni qanday asraganini eshit.",
                   "fr": "Avec plaisir ! Écoute comment Allah a protégé ces jeunes croyants."
                 }
               ],
               "ru": "Нет, расскажи мне, шейх!",
               "de": "Nein — erzähl sie mir, Scheich!",
+              "uz": "Yo‘q, aytib bering, domla!",
               "fr": "Non — raconte-moi, Cheikh !"
             }
           ],
           "ru": "Слышал ли ты раньше историю об обитателях пещеры?",
           "de": "Hast du die Geschichte der Leute der Höhle schon einmal gehört?",
+          "uz": "G‘or egalari qissasini oldin eshitganmisan?",
           "fr": "Tu as déjà entendu l'histoire des gens de la Caverne ?"
         },
         {
@@ -4862,6 +4914,7 @@
                   "en": "Allah says of them: “Indeed, they were youths who believed in their Lord, and We increased them in guidance.” They worshipped Allah alone at a time when their people worshipped others.",
                   "ru": "Аллах сказал о них: «Воистину, это были юноши, которые уверовали в своего Господа, и Мы увеличили их верное руководство». Они поклонялись одному Аллаху, когда их народ поклонялся иным божествам.",
                   "de": "Allah sagt über sie: „Es waren junge Männer, die an ihren Herrn glaubten, und Wir ließen sie in der Rechtleitung zunehmen.“ Sie dienten Allah allein, zu einer Zeit, als ihr Volk andere anbetete.",
+                  "uz": "Alloh ular haqida: «Albatta, ular Robbilariga iymon keltirgan yigitlardir va Biz ularga yanada ziyoda hidoyat berdik», degan. Ular qavmi Allohdan boshqaga sig‘inadigan bir zamonda yolg‘iz Allohga ibodat qiladigan iymonli yigitlar edi.",
                   "fr": "Allah dit d'eux : « C'étaient des jeunes gens qui croyaient en leur Seigneur, et Nous leur avons accordé plus de guidée. » Ils adoraient Allah seul, à une époque où leur peuple adorait d'autres que Lui."
                 },
                 {
@@ -4870,11 +4923,13 @@
                   "en": "When they feared their people would harm them or force them to leave their faith, they left the town and took shelter in a mountain cave to keep their faith safe.",
                   "ru": "Когда они испугались, что народ причинит им вред или заставит отказаться от веры, они покинули город и укрылись в горной пещере, чтобы сохранить свою веру.",
                   "de": "Als sie fürchteten, ihr Volk würde ihnen schaden oder sie zwingen, ihren Glauben aufzugeben, verließen sie die Stadt und suchten in einer Berghöhle Zuflucht, um ihren Glauben zu bewahren.",
+                  "uz": "Qavmi ularga ozor berishidan yoki dinidan voz kechishga majburlashidan qo‘rqib, shaharni tashlab chiqishdi va iymonini saqlash uchun tog‘dagi bir g‘ordan panoh topishdi.",
                   "fr": "Ils avaient peur que leur peuple leur fasse du mal ou les force à abandonner leur foi. Alors ils ont quitté la ville et se sont cachés dans une caverne, dans la montagne, pour protéger leur foi."
                 }
               ],
               "ru": "Зачем они ушли в пещеру?",
               "de": "Warum sind sie in die Höhle gegangen?",
+              "uz": "Ular nega g‘orga borishdi?",
               "fr": "Pourquoi sont-ils allés dans la caverne ?"
             }
           ],
@@ -4899,6 +4954,7 @@
                   "en": "They turned their hearts to Allah with a beautiful prayer: “Our Lord, grant us mercy from Yourself and guide us rightly in our affair.”",
                   "ru": "Они обратились сердцами к Аллаху с прекрасной мольбой: «Господь наш! Даруй нам милость от Тебя и устрой наше дело наилучшим образом».",
                   "de": "Sie wandten ihre Herzen mit einem schönen Bittgebet zu Allah: „Unser Herr, gib uns Barmherzigkeit von Dir und leite uns in unserer Angelegenheit recht.“",
+                  "uz": "Ular qalblarini Allohga qaratib, chiroyli duo qilishdi: «Robbimiz, bizga O‘z huzuringdan rahmat bergin va ishimizni O‘zing to‘g‘rilagin». Ya’ni: «Ey Robbimiz, bizga rahm qil va bizni o‘zimizga yaxshi bo‘lgan yo‘lga boshla».",
                   "fr": "Ils se sont tournés vers Allah avec une belle invocation : « Notre Seigneur, donne-nous de Ta part une miséricorde, et assure-nous la droiture dans notre affaire. »"
                 },
                 {
@@ -4907,11 +4963,13 @@
                   "en": "And their loyal dog lay at the entrance of the cave, stretching out its forelegs as if keeping watch.",
                   "ru": "А рядом у входа в пещеру легла их верная собака, вытянув передние лапы, словно охраняя их.",
                   "de": "Und ihr treuer Hund lag am Eingang der Höhle und streckte seine Vorderpfoten aus, als würde er Wache halten.",
+                  "uz": "Ularning vafodor iti ham bor edi. U go‘yo ularni qo‘riqlayotgandek, old oyoqlarini cho‘zib, g‘or og‘zida yotardi.",
                   "fr": "Et leur chien fidèle était couché à l'entrée de la caverne, les pattes de devant allongées, comme s'il montait la garde."
                 }
               ],
               "ru": "А что они сказали, когда вошли в пещеру?",
               "de": "Was haben sie gesagt, als sie in die Höhle gingen?",
+              "uz": "G‘orga kirganlarida nima deyishdi?",
               "fr": "Qu'est-ce qu'ils ont dit en entrant dans la caverne ?"
             }
           ],
@@ -4936,11 +4994,13 @@
                   "en": "Allah cast a deep, peaceful sleep over them for many years, untroubled by noise or fear. The sunlight passed gently aside at sunrise and sunset so it never harmed them, and Allah turned them to the right and to the left so their bodies stayed healthy.",
                   "ru": "Аллах погрузил их в глубокий спокойный сон на долгие годы — ничто не тревожило их. Солнечные лучи мягко обходили их стороной на восходе и закате, а Аллах переворачивал их с одного бока на другой, сохраняя их тела здоровыми.",
                   "de": "Allah legte viele Jahre lang einen tiefen, friedlichen Schlaf über sie, ungestört von Lärm oder Angst. Das Sonnenlicht wich bei Sonnenaufgang und Sonnenuntergang sanft zur Seite, sodass es ihnen nie schadete, und Allah drehte sie nach rechts und nach links, damit ihre Körper gesund blieben.",
+                  "uz": "Alloh ularni ko‘p yil davom etgan chuqur, tinch uyquga ketkazdi. Ular hech qanday shovqin eshitmadi, hech narsadan qo‘rqmadi. Quyosh chiqayotganda ham, botayotganda ham nuri ulardan chetlab o‘tar, ozor bermasdi. Tanalari sog‘lom qolishi uchun Alloh ularni goh o‘ngga, goh chapga aylantirib turardi.",
                   "fr": "Allah les a plongés dans un sommeil profond et paisible pendant de longues années, sans bruit et sans peur. Le soleil passait doucement à côté d'eux, le matin et le soir, sans jamais leur faire de mal. Et Allah les tournait à droite et à gauche pour que leur corps reste en bonne santé."
                 }
               ],
               "ru": "А как Аллах хранил их внутри пещеры?",
               "de": "Wie hat Allah sie in der Höhle beschützt?",
+              "uz": "Alloh ularni g‘or ichida asrash uchun nima qildi?",
               "fr": "Comment Allah les a-t-il protégés dans la caverne ?"
             }
           ],
@@ -4965,6 +5025,7 @@
                   "en": "Allah tells us in the Quran how long they stayed: “And they remained in their cave for three hundred years and exceeded by nine” — three hundred and nine years!",
                   "ru": "Аллах сообщил нам в Коране, сколько они пробыли там: «Они пробыли в своей пещере триста лет и прибавили ещё девять» — триста девять лет!",
                   "de": "Allah sagt uns im Koran, wie lange sie blieben: „Und sie verweilten in ihrer Höhle dreihundert Jahre und noch neun dazu“ — dreihundertneun Jahre!",
+                  "uz": "Alloh ularning qancha turganini Qur’onda bizga aytgan: «Ular g‘orlarida uch yuz yil qoldilar va to‘qqiz yil ziyoda ham qildilar». Ya’ni uch yuz to‘qqiz yil!",
                   "fr": "Allah nous dit dans le Coran combien de temps ils sont restés : « Et ils demeurèrent dans leur caverne trois cents ans, et en ajoutèrent neuf » — trois cent neuf ans !"
                 },
                 {
@@ -4973,11 +5034,13 @@
                   "en": "As for their number, people disagreed about it, and the Quran teaches us not to guess what we do not know: “Say: My Lord knows best their number.” Allah alone knows best — what matters is the lesson of their faith.",
                   "ru": "А об их числе люди спорили, и Коран учит нас не гадать о том, чего мы не знаем: «Скажи: мой Господь лучше знает их число». Одному Аллаху ведомо лучше, а главное — урок их веры.",
                   "de": "Über ihre Anzahl waren sich die Leute uneinig, und der Koran lehrt uns, nicht zu raten, was wir nicht wissen: „Sag: Mein Herr weiß am besten über ihre Anzahl Bescheid.“ Allah allein weiß es am besten — wichtig ist die Lehre aus ihrem Glauben.",
+                  "uz": "Sanoqlari haqida esa odamlar har xil gapirishgan. Qur’on bizga bilmagan narsamizni taxmin qilmaslikni o‘rgatib: «Robbim ularning sanog‘ini yaxshi bilguvchidir», deyishni buyurgan. Ularning sanog‘ini Allohning O‘zi yaxshi biladi, muhimi esa ularning iymonidan ibrat olish.",
                   "fr": "Pour leur nombre, les gens n'étaient pas d'accord. Le Coran nous apprend à ne pas deviner ce qu'on ne sait pas : « Dis : mon Seigneur connaît mieux leur nombre. » Seul Allah le sait. Ce qui compte, c'est la leçon de leur foi."
                 }
               ],
               "ru": "Сколько лет они спали? И сколько их было?",
               "de": "Wie viele Jahre haben sie geschlafen? Und wie viele waren es?",
+              "uz": "Ular necha yil uxlashdi? O‘zlari nechta edi?",
               "fr": "Combien d'années ont-ils dormi ? Et combien étaient-ils ?"
             }
           ],
@@ -4998,6 +5061,7 @@
               "correct": true,
               "ru": "Триста девять лет (309)",
               "de": "Dreihundertneun Jahre (309)",
+              "uz": "Uch yuz to‘qqiz yil (309)",
               "fr": "Trois cent neuf ans (309)"
             },
             {
@@ -5005,6 +5069,7 @@
               "en": "Only three days",
               "ru": "Всего три дня",
               "de": "Nur drei Tage",
+              "uz": "Atigi uch kun",
               "fr": "Seulement trois jours"
             },
             {
@@ -5012,6 +5077,7 @@
               "en": "Ten years",
               "ru": "Десять лет",
               "de": "Zehn Jahre",
+              "uz": "O‘n yil",
               "fr": "Dix ans"
             }
           ],
@@ -5020,6 +5086,7 @@
             "en": "Remember the verse: three hundred years and nine more…",
             "ru": "Вспомни аят: триста лет и ещё девять…",
             "de": "Denk an den Vers: dreihundert Jahre und noch neun dazu…",
+            "uz": "Oyatni esla: uch yuz yil va yana to‘qqiz yil ziyoda…",
             "fr": "Souviens-toi du verset : trois cents ans, et neuf de plus…"
           },
           "praise": {
@@ -5027,10 +5094,12 @@
             "en": "Well done, my son! 309 years — and Allah kept them safe through it all.",
             "ru": "Молодец, сынок! 309 лет — и всё это время Аллах хранил их.",
             "de": "Gut gemacht, mein Junge! 309 Jahre — und Allah hat sie die ganze Zeit beschützt.",
+            "uz": "Barakalla, bolajonim! 309 yil, Alloh shu vaqt ichida hammasini asradi.",
             "fr": "Bravo ! 309 ans, et Allah les a protégés pendant tout ce temps."
           },
           "ru": "Сколько лет пробыли обитатели пещеры в пещере, как сказано в Коране?",
           "de": "Wie viele Jahre sind die Leute der Höhle in ihrer Höhle geblieben, so wie es der Koran uns sagt?",
+          "uz": "Qur’on aytishicha, g‘or egalari g‘orda necha yil qolishdi?",
           "fr": "D'après le Coran, combien d'années les gens de la Caverne sont-ils restés dans leur caverne ?"
         },
         {
@@ -5049,6 +5118,7 @@
                   "en": "Allah woke them after all those centuries, and they thought they had slept for a day or part of a day! They sent one of them quietly to town with their silver coin to buy good food.",
                   "ru": "Аллах разбудил их спустя столько веков, а им показалось, что они спали день или часть дня! Они тихо послали одного из них в город со старой серебряной монетой купить хорошей еды.",
                   "de": "Allah weckte sie nach all diesen Jahrhunderten, und sie dachten, sie hätten einen Tag oder einen Teil eines Tages geschlafen! Sie schickten einen von ihnen leise mit ihrer Silbermünze in die Stadt, um gutes Essen zu kaufen.",
+                  "uz": "Shuncha asrdan keyin Alloh ularni uyg‘otdi, ular esa bir kun yoki kunning bir qismi uxladik deb o‘ylashdi! Ular o‘zlaridan birini kumush tangasi bilan shaharga, yaxshi taom sotib olib kelish uchun sekingina jo‘natishdi.",
                   "fr": "Allah les a réveillés après tous ces siècles… et ils croyaient avoir dormi une journée, ou même moins ! Ils ont envoyé l'un d'eux en ville, discrètement, avec leur pièce d'argent, pour acheter de quoi manger."
                 },
                 {
@@ -5057,11 +5127,13 @@
                   "en": "Then Allah let the people find out about them, and they learned their story — and everyone understood that Allah’s promise is true and that Allah is able to do all things.",
                   "ru": "И Аллах дал людям узнать о них, и люди узнали их историю — и все поняли, что обещание Аллаха истинно и что Аллах властен над всякой вещью.",
                   "de": "Dann ließ Allah die Menschen von ihnen erfahren, und sie lernten ihre Geschichte kennen — und alle verstanden, dass Allahs Versprechen wahr ist und dass Allah zu allem fähig ist.",
+                  "uz": "Shunda Alloh odamlarni ulardan xabardor qildi va ular bu yigitlarning qissasini bilib olishdi. Hamma Allohning va’dasi haq ekanini, Alloh hamma narsaga qodir ekanini tushundi.",
                   "fr": "Puis Allah a fait découvrir leur histoire aux gens, et tout le monde a compris que la promesse d'Allah est vraie et qu'Allah peut tout faire."
                 }
               ],
               "ru": "А что случилось, когда они проснулись?",
               "de": "Und was ist passiert, als sie aufgewacht sind?",
+              "uz": "Ular uyg‘onganda nima bo‘ldi?",
               "fr": "Et que s'est-il passé quand ils se sont réveillés ?"
             }
           ],
@@ -5077,6 +5149,7 @@
           "en": "Come, let's hear the verse with the prayer of the Companions of the Cave when they entered it, in the sheikh's voice.",
           "ru": "Давай послушаем в чтении шейха аят с мольбой обитателей пещеры, когда они вошли в неё.",
           "de": "Komm, lass uns den Vers mit dem Bittgebet der Leute der Höhle, als sie hineingingen, mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, g‘or egalari g‘orga kirganda qilgan duo bor oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh le verset où les gens de la Caverne font leur invocation en y entrant."
         },
         {
@@ -5096,6 +5169,7 @@
               "correct": true,
               "ru": "Крепко держаться за веру и молить Аллаха, ведь Аллах хранит верующих",
               "de": "Fest an unserem Glauben zu halten und zu Allah zu beten, denn Allah beschützt die Gläubigen",
+              "uz": "Iymonimizda mahkam turib, Allohga duo qilamiz, Alloh mo‘minlarni asraydi",
               "fr": "Rester fidèles à notre foi et prier Allah, car Allah protège les croyants"
             },
             {
@@ -5103,6 +5177,7 @@
               "en": "To give up our faith if others disagree with us",
               "ru": "Отказаться от веры, если другие не согласны с нами",
               "de": "Unseren Glauben aufzugeben, wenn andere nicht einverstanden sind",
+              "uz": "Boshqalar biz bilan kelishmasa, dinimizni tashlaymiz",
               "fr": "Abandonner notre foi si les autres ne sont pas d'accord"
             },
             {
@@ -5110,6 +5185,7 @@
               "en": "To sleep all day long",
               "ru": "Спать целый день",
               "de": "Den ganzen Tag zu schlafen",
+              "uz": "Kun bo‘yi uxlaymiz",
               "fr": "Dormir toute la journée"
             }
           ],
@@ -5118,6 +5194,7 @@
             "en": "Remember why the youths left the town, and Who kept them safe for 309 years…",
             "ru": "Вспомни, зачем юноши ушли из города и Кто хранил их 309 лет…",
             "de": "Denk daran, warum die jungen Männer die Stadt verließen und Wer sie 309 Jahre lang beschützt hat…",
+            "uz": "Esla: yigitlar nega shaharni tashlab ketishdi va ularni 309 yil kim asradi?",
             "fr": "Souviens-toi pourquoi les jeunes ont quitté la ville, et Qui les a protégés pendant 309 ans…"
           },
           "praise": {
@@ -5125,10 +5202,12 @@
             "en": "Excellent, my son! Whoever holds to the truth and turns to Allah, Allah guides and protects them.",
             "ru": "Отлично, сынок! Кто держится за истину и обращается к Аллаху, того Аллах ведёт к добру и оберегает.",
             "de": "Ausgezeichnet, mein Junge! Wer an der Wahrheit festhält und sich Allah zuwendet, den leitet und beschützt Allah.",
+            "uz": "Juda soz, bolajonim! Kim haqni mahkam tutib, Allohdan panoh so‘rasa, Alloh unga yaxshilik yo‘lini ochadi va uni asraydi.",
             "fr": "Excellent ! Celui qui reste du côté de la vérité et se tourne vers Allah, Allah le guide et le protège."
           },
           "ru": "Так чему нас учит история обитателей пещеры?",
           "de": "Was lernen wir also aus der Geschichte der Leute der Höhle?",
+          "uz": "Xo‘sh, g‘or egalari qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire des gens de la Caverne nous apprend ?"
         },
         {
@@ -5138,6 +5217,7 @@
           "en": "Our Lord, grant us mercy from Yourself and guide us rightly! I will always hold firm to my faith.",
           "ru": "Господь наш, даруй нам милость от Тебя и устрой наше дело наилучшим образом! Я всегда буду крепко держаться за свою веру.",
           "de": "Unser Herr, gib uns Barmherzigkeit von Dir und leite uns recht! Ich werde immer fest an meinem Glauben halten.",
+          "uz": "Robbimiz, bizga O‘z huzuringdan rahmat bergin va ishimizni O‘zing to‘g‘rilagin! Men iymonimni doim mahkam tutaman.",
           "fr": "Notre Seigneur, donne-nous de Ta part une miséricorde et guide-nous ! Je resterai toujours fidèle à ma foi."
         },
         {
@@ -5150,6 +5230,7 @@
         "en": "You learned the story of the Companions of the Cave.",
         "ru": "Ты узнал историю обитателей пещеры.",
         "de": "Du hast die Geschichte der Leute der Höhle gelernt.",
+        "uz": "Sen g‘or egalari qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire des gens de la Caverne."
       },
       "narration": {
@@ -5157,6 +5238,7 @@
         "en": "Go to Sheikh Younis by the northern hills, north-east of the river.",
         "ru": "Иди к шейху Юнусу на северные холмы, к северо-востоку от реки.",
         "de": "Geh zu Scheich Younis bei den nördlichen Hügeln, nordöstlich vom Fluss.",
+        "uz": "Daryoning shimoli-sharqidagi shimoliy tepaliklarga, Yunus domlaning oldiga bor.",
         "fr": "Va voir Cheikh Younis près des collines du nord, au nord-est de la rivière."
       }
     },

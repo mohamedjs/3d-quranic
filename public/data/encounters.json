@@ -17401,6 +17401,7 @@
         "en": "Zakariyya and the Quiet Du'a",
         "ru": "Закария, мир ему, и тихая мольба",
         "de": "Zakariyya und das leise Bittgebet",
+        "uz": "Zakariyo alayhissalom va maxfiy duo",
         "fr": "Zakariyya et l'invocation à voix basse"
       },
       "host": "farmer",
@@ -17528,6 +17529,7 @@
         "en": "Hello, my boy! Come and hear about a quiet prayer that Allah heard.",
         "ru": "Здравствуй, сынок! Подойди, мы расскажем о тихой мольбе, которую услышал Аллах.",
         "de": "Hallo, mein Junge! Komm und hör von einem leisen Bittgebet, das Allah gehört hat.",
+        "uz": "Salom, bolajonim! Kel, senga Alloh eshitgan sokin bir duo haqida aytib beramiz.",
         "fr": "Bonjour, mon petit ! Viens, on va te parler d'une invocation à voix basse qu'Allah a entendue."
       },
       "locked": {
@@ -17535,6 +17537,7 @@
         "en": "Hello, my boy! First hear “Dawud: The Mountains and Birds Sing Praise” by the hills, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Дауд, мир ему: горы и птицы славят Аллаха» у холмов, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Dawud: Berge und Vögel loben Allah“ bei den Hügeln an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval tepaliklarda «Dovud alayhissalom: tog‘lar va qushlar tasbeh aytadi» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Dawud : les montagnes et les oiseaux glorifient Allah », c'est près des collines ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -17542,6 +17545,7 @@
         "en": "Call on Allah, even in a whisper: He hears you.",
         "ru": "Взывай к Аллаху даже шёпотом: Он слышит тебя.",
         "de": "Bitte Allah, auch ganz leise: Er hört dich.",
+        "uz": "Allohga sekin ovozda bo‘lsa ham duo qil, U seni eshitadi.",
         "fr": "Invoque Allah, même en chuchotant : Il t'entend."
       },
       "sources": [
@@ -17560,6 +17564,7 @@
           "en": "Hello, my boy! Today's story is about Allah's prophet Zakariyya, peace be upon him. He was a carpenter who worked with his own hands, and he called on Allah often.",
           "ru": "Здравствуй, сынок! Сегодня мы расскажем о пророке Аллаха Закарии, мир ему. Он был плотником, трудился своими руками и часто взывал к Аллаху.",
           "de": "Hallo, mein Junge! Heute geht es um Allahs Propheten Zakariyya, Friede sei mit ihm. Er war Zimmermann, arbeitete mit seinen eigenen Händen und betete oft zu Allah.",
+          "uz": "Salom, bolajonim! Bugungi qissamiz Allohning payg‘ambari Zakariyo alayhissalom haqida. U duradgor edi, o‘z qo‘li mehnati bilan kun kechirardi va Allohga ko‘p duo qilardi.",
           "fr": "Bonjour, mon petit ! Aujourd'hui, on va te parler du prophète Zakariyya, que la paix soit sur lui. Il était charpentier, il travaillait de ses mains, et il invoquait souvent Allah."
         },
         {
@@ -17569,6 +17574,7 @@
           "en": "Have you heard of Zakariyya, peace be upon him, before, my darling?",
           "ru": "Ты уже знаешь о Закарии, мир ему?",
           "de": "Hast du schon einmal von Zakariyya, Friede sei mit ihm, gehört, mein Schatz?",
+          "uz": "Zakariyo alayhissalom haqida oldin eshitganmisan, jonim?",
           "fr": "Tu as déjà entendu parler de Zakariyya, que la paix soit sur lui ?",
           "options": [
             {
@@ -17576,6 +17582,7 @@
               "en": "Yes, he looked after Maryam!",
               "ru": "Да, он заботился о Марьям!",
               "de": "Ja, er hat sich um Maryam gekümmert!",
+              "uz": "Ha, u Maryamga qaragan!",
               "fr": "Oui, c'est lui qui s'occupait de Maryam !",
               "reply": [
                 {
@@ -17584,6 +17591,7 @@
                   "en": "Well done, my darling! He took care of Maryam, peace be upon her, when she was little.",
                   "ru": "Молодец! Он заботился о Марьям, мир ей, когда она была маленькой.",
                   "de": "Gut gemacht, mein Schatz! Er sorgte für Maryam, Friede sei mit ihr, als sie klein war.",
+                  "uz": "Barakalla, jonim! U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan.",
                   "fr": "Bravo ! Il a pris soin de Maryam, que la paix soit sur elle, quand elle était petite."
                 }
               ]
@@ -17593,6 +17601,7 @@
               "en": "No, who is he?",
               "ru": "Нет, а кто он?",
               "de": "Nein, wer ist er?",
+              "uz": "Yo‘q, u kim?",
               "fr": "Non, c'est qui ?",
               "reply": [
                 {
@@ -17601,6 +17610,7 @@
                   "en": "He was a noble prophet who took care of Maryam, peace be upon her, when she was little.",
                   "ru": "Это благородный пророк, который заботился о Марьям, мир ей, когда она была маленькой.",
                   "de": "Er war ein edler Prophet, der für Maryam, Friede sei mit ihr, sorgte, als sie klein war.",
+                  "uz": "U ulug‘ payg‘ambar. U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan.",
                   "fr": "C'est un noble prophète qui a pris soin de Maryam, que la paix soit sur elle, quand elle était petite."
                 }
               ]
@@ -17622,6 +17632,7 @@
               "en": "What was it like when he looked after Maryam?",
               "ru": "А как жила Марьям под его опекой?",
               "de": "Wie war es, als er für Maryam sorgte?",
+              "uz": "Maryam uning qaramog‘ida qanday edi?",
               "fr": "Et comment ça se passait, avec Maryam ?",
               "reply": [
                 {
@@ -17630,6 +17641,7 @@
                   "en": "Every time he went to her in her place of prayer, he found food with her! He asked where it came from, and she told him it was from Allah.",
                   "ru": "Каждый раз, входя к ней в место молитвы, он находил у неё еду! Он спросил, откуда она, и Марьям сказала, что это от Аллаха.",
                   "de": "Jedes Mal, wenn er zu ihr in ihren Gebetsraum kam, fand er Essen bei ihr! Er fragte, woher es kommt, und sie sagte ihm, dass es von Allah ist.",
+                  "uz": "U har safar Maryamning ibodat qiladigan joyiga kirganida, uning oldida rizq ko‘rardi! U qayerdan kelganini so‘radi, Maryam esa Allohning huzuridan ekanini aytdi.",
                   "fr": "Chaque fois qu'il entrait dans son lieu de prière, il trouvait de la nourriture près d'elle ! Il lui a demandé d'où ça venait, et elle lui a dit que ça venait d'Allah."
                 },
                 {
@@ -17638,6 +17650,7 @@
                   "en": "Right there, Zakariyya called on his Lord and asked for a good child. He was a very old man, and he had no children.",
                   "ru": "И тогда Закария воззвал к своему Господу и попросил праведного ребёнка. Он был очень стар, и детей у него не было.",
                   "de": "Genau dort rief Zakariyya seinen Herrn an und bat um ein gutes Kind. Er war ein sehr alter Mann und hatte keine Kinder.",
+                  "uz": "O‘sha yerda Zakariyo Robbiga duo qilib, solih farzand so‘radi. U juda qari edi va farzandi yo‘q edi.",
                   "fr": "C'est là que Zakariyya a invoqué son Seigneur et a demandé un enfant pieux. Il était très âgé, et il n'avait pas d'enfant."
                 }
               ]
@@ -17659,6 +17672,7 @@
               "en": "Did he pray out loud?",
               "ru": "Он взывал громко?",
               "de": "Hat er laut gebetet?",
+              "uz": "U baland ovozda duo qildimi?",
               "fr": "Est-ce qu'il a invoqué à voix haute ?",
               "reply": [
                 {
@@ -17668,6 +17682,7 @@
                   "en": "No, he called on his Lord quietly, just between him and Allah. Allah hears even a whisper!",
                   "ru": "Нет, он воззвал к своему Господу тихо, наедине с Ним. Ведь Аллах слышит даже шёпот!",
                   "de": "Nein, er rief seinen Herrn ganz leise an, nur zwischen ihm und Allah. Allah hört sogar ein Flüstern!",
+                  "uz": "Yo‘q, u Robbiga maxfiy, o‘zi bilan Alloh o‘rtasida nido qildi. Alloh pichirlashni ham eshitadi!",
                   "fr": "Non, il a appelé son Seigneur tout bas, juste entre lui et Allah. Allah entend même un chuchotement !"
                 },
                 {
@@ -17676,6 +17691,7 @@
                   "en": "And although his hair had turned white, he never lost hope in his Lord.",
                   "ru": "И хотя его волосы уже побелели, он никогда не терял надежды на своего Господа.",
                   "de": "Und obwohl sein Haar schon weiß war, verlor er nie die Hoffnung auf seinen Herrn.",
+                  "uz": "Sochlari oqargan bo‘lsa ham, u Robbidan hech qachon umidini uzmadi.",
                   "fr": "Et même si ses cheveux étaient devenus blancs, il n'a jamais perdu espoir en son Seigneur."
                 }
               ]
@@ -17689,6 +17705,7 @@
           "en": "How did Zakariyya, peace be upon him, call on his Lord?",
           "ru": "Как Закария, мир ему, взывал к своему Господу?",
           "de": "Wie rief Zakariyya, Friede sei mit ihm, seinen Herrn an?",
+          "uz": "Zakariyo alayhissalom Robbiga qanday duo qildi?",
           "fr": "Comment Zakariyya, que la paix soit sur lui, a-t-il invoqué son Seigneur ?",
           "options": [
             {
@@ -17696,6 +17713,7 @@
               "en": "In a quiet voice, with a heart full of hope",
               "ru": "Тихим голосом и с надеждой в сердце",
               "de": "Mit leiser Stimme und einem Herzen voller Hoffnung",
+              "uz": "Sekin ovozda, umidga to‘la qalb bilan",
               "fr": "À voix basse, avec un cœur plein d'espoir",
               "correct": true
             },
@@ -17704,6 +17722,7 @@
               "en": "By shouting in the market",
               "ru": "Крича на рынке",
               "de": "Indem er auf dem Markt schrie",
+              "uz": "Bozorda baqirib",
               "fr": "En criant au marché"
             },
             {
@@ -17711,6 +17730,7 @@
               "en": "He didn't, because he was old",
               "ru": "Никак, потому что был стар",
               "de": "Gar nicht, weil er alt war",
+              "uz": "Qari bo‘lgani uchun duo qilmadi",
               "fr": "Il ne l'a pas fait, car il était âgé"
             }
           ],
@@ -17719,6 +17739,7 @@
             "en": "Remember: who hears a whisper?",
             "ru": "Вспомни: кто слышит шёпот?",
             "de": "Denk daran: Wer hört ein Flüstern?",
+            "uz": "Esla: pichirlashni kim eshitadi?",
             "fr": "Souviens-toi : qui entend les chuchotements ?"
           },
           "praise": {
@@ -17726,6 +17747,7 @@
             "en": "Well done, my darling! Allah is near, and He hears us at all times.",
             "ru": "Молодец! Аллах близко, Он слышит нас всегда.",
             "de": "Gut gemacht, mein Schatz! Allah ist nah und hört uns jederzeit.",
+            "uz": "Barakalla, jonim! Alloh yaqin, U bizni har doim eshitadi.",
             "fr": "Bravo ! Allah est proche, Il nous entend à tout moment."
           }
         },
@@ -17744,6 +17766,7 @@
               "en": "Did Allah answer him?",
               "ru": "И Аллах ответил ему?",
               "de": "Hat Allah ihn erhört?",
+              "uz": "Alloh uning duosini qabul qildimi?",
               "fr": "Est-ce qu'Allah l'a exaucé ?",
               "reply": [
                 {
@@ -17752,6 +17775,7 @@
                   "en": "Yes! The angels called to him while he stood praying, and gave him the good news of a son named Yahya!",
                   "ru": "Да! Ангелы воззвали к нему, когда он стоял в молитве, и обрадовали вестью о сыне по имени Яхья!",
                   "de": "Ja! Die Engel riefen ihn, während er im Gebet stand, und brachten ihm die frohe Botschaft von einem Sohn namens Yahya!",
+                  "uz": "Ha! U namoz o‘qib turganida farishtalar unga nido qilib, Yahyo ismli farzand xushxabarini berishdi!",
                   "fr": "Oui ! Les anges l'ont appelé alors qu'il priait debout, et lui ont annoncé la bonne nouvelle : un fils nommé Yahya !"
                 },
                 {
@@ -17760,6 +17784,7 @@
                   "en": "It was Allah who named him Yahya, and nobody had ever had that name before!",
                   "ru": "Имя Яхья дал ему Сам Аллах, и до него так никого не звали!",
                   "de": "Allah selbst gab ihm den Namen Yahya, und niemand hatte vorher so geheißen!",
+                  "uz": "Unga Yahyo deb ismni Allohning O‘zi qo‘ydi, undan oldin hech kimga bu ism berilmagan edi!",
                   "fr": "C'est Allah qui l'a nommé Yahya, et personne n'avait porté ce nom avant lui !"
                 }
               ]
@@ -17781,6 +17806,7 @@
               "en": "What was Yahya like when he grew up?",
               "ru": "А каким был Яхья?",
               "de": "Wie war Yahya?",
+              "uz": "Yahyo katta bo‘lganda qanday edi?",
               "fr": "Et comment était Yahya ?",
               "reply": [
                 {
@@ -17789,6 +17815,7 @@
                   "en": "Allah gave him wisdom while he was still a child. He was gentle and good, and kind to his mother and father. And he became a prophet like his father.",
                   "ru": "Аллах дал ему мудрость ещё в детстве. Он был добрым, богобоязненным и хорошо относился к отцу и матери. И он стал пророком, как его отец.",
                   "de": "Allah gab ihm schon als Kind Weisheit. Er war sanft und fromm und gut zu Mutter und Vater. Und er wurde ein Prophet wie sein Vater.",
+                  "uz": "Alloh unga yoshligidayoq hikmat berdi. U rahmdil, taqvodor va ota-onasiga mehribon edi. Otasi kabi payg‘ambar bo‘ldi.",
                   "fr": "Allah lui a donné la sagesse alors qu'il était encore enfant. Il était doux et pieux, et bon avec son père et sa mère. Et il est devenu prophète, comme son père."
                 }
               ]
@@ -17802,6 +17829,7 @@
           "en": "Come, let's hear the du'a of Zakariyya, peace be upon him, and how Allah answered him, from Surat al-Anbiya.",
           "ru": "Давай послушаем из суры «Аль-Анбия» мольбу Закарии, мир ему, и ответ Аллаха.",
           "de": "Komm, lass uns aus der Sure al-Anbiya das Bittgebet von Zakariyya, Friede sei mit ihm, hören und wie Allah ihn erhörte.",
+          "uz": "Kel, Zakariyo alayhissalomning duosini va Alloh uni qanday qabul qilganini Anbiyo surasidan eshitamiz.",
           "fr": "Viens, écoutons dans la sourate al-Anbiya l'invocation de Zakariyya, que la paix soit sur lui, et comment Allah l'a exaucé."
         },
         {
@@ -17816,6 +17844,7 @@
           "en": "So what do we learn from the story of Zakariyya, peace be upon him?",
           "ru": "Так чему нас учит история Закарии, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Zakariyya, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Zakariyo alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Zakariyya, que la paix soit sur lui, nous apprend ?",
           "options": [
             {
@@ -17823,6 +17852,7 @@
               "en": "To always call on Allah and never lose hope",
               "ru": "Всегда взывать к Аллаху и не терять надежды",
               "de": "Allah immer zu bitten und nie die Hoffnung zu verlieren",
+              "uz": "Allohga doim duo qilamiz va umidimizni uzmaymiz",
               "fr": "Toujours invoquer Allah et ne jamais perdre espoir",
               "correct": true
             },
@@ -17831,6 +17861,7 @@
               "en": "To stop praying if what we want takes time",
               "ru": "Перестать взывать, если приходится ждать",
               "de": "Mit dem Bitten aufzuhören, wenn es lange dauert",
+              "uz": "Istagan narsamiz kechiksa, duo qilishni to‘xtatamiz",
               "fr": "Arrêter d'invoquer si ça prend du temps"
             },
             {
@@ -17838,6 +17869,7 @@
               "en": "To ask only people for the hard things",
               "ru": "Просить о трудном только людей",
               "de": "Um Schweres nur Menschen zu bitten",
+              "uz": "Qiyin narsalarni faqat odamlardan so‘raymiz",
               "fr": "Demander les choses difficiles seulement aux gens"
             }
           ],
@@ -17846,6 +17878,7 @@
             "en": "Remember: he was very old. Did he stop praying?",
             "ru": "Вспомни: он был очень стар. Перестал ли он взывать?",
             "de": "Denk daran: Er war sehr alt. Hat er aufgehört zu bitten?",
+            "uz": "Esla: u juda qari edi, duo qilishni tashladimi?",
             "fr": "Souviens-toi : il était très âgé. Est-ce qu'il a arrêté d'invoquer ?"
           },
           "praise": {
@@ -17853,6 +17886,7 @@
             "en": "Excellent, my boy! Allah gives us what is good for us, at the right time.",
             "ru": "Отлично, сынок! Аллах даёт нам то, что для нас лучше, и в нужное время.",
             "de": "Ausgezeichnet, mein Junge! Allah gibt uns das, was gut für uns ist, zur richtigen Zeit.",
+            "uz": "Juda soz, bolajonim! Alloh bizga o‘zimiz uchun xayrli narsani o‘z vaqtida beradi.",
             "fr": "Excellent ! Allah nous donne ce qui est bon pour nous, au bon moment."
           }
         },
@@ -17863,6 +17897,7 @@
           "en": "Tonight I'll make a quiet du'a, and I'm sure Allah hears me!",
           "ru": "Сегодня вечером я тихо обращусь к Аллаху и знаю, что Он меня слышит!",
           "de": "Heute Abend mache ich ein leises Bittgebet, und ich bin sicher, dass Allah mich hört!",
+          "uz": "Men bu kecha Allohga sekin duo qilaman, U meni eshitishiga aminman!",
           "fr": "Ce soir, je ferai une invocation à voix basse, et je sais qu'Allah m'entend !"
         },
         {
@@ -17875,6 +17910,7 @@
         "en": "You learned the story of Zakariyya, peace be upon him, and the quiet du'a.",
         "ru": "Теперь ты знаешь историю Закарии, мир ему, и тихой мольбы.",
         "de": "Du hast die Geschichte von Zakariyya, Friede sei mit ihm, und dem leisen Bittgebet gelernt.",
+        "uz": "Sen Zakariyo alayhissalom va maxfiy duo qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Zakariyya, que la paix soit sur lui, et de l'invocation à voix basse."
       },
       "narration": {
@@ -17882,6 +17918,7 @@
         "en": "Go to Grandpa Salim and Grandma Amina in the northern fields, past the bridge and east of the road.",
         "ru": "Иди к дедушке Салиму и бабушке Амине на северные поля, за мостом, к востоку от дороги.",
         "de": "Geh zu Opa Salim und Oma Amina auf den nördlichen Feldern, hinter der Brücke und östlich vom Weg.",
+        "uz": "Shimoliy dalalarga, ko‘prikdan o‘tib, yo‘lning sharqiga bor, u yerda Salim bobo bilan Amina buvi bor.",
         "fr": "Va voir Papi Salim et Mamie Amina dans les champs du nord, après le pont, à l'est du chemin."
       }
     }

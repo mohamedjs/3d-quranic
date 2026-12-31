@@ -15,7 +15,7 @@ initDevPerfObservers();
 // to the background instead of killing it, so progress and the loaded world stay.
 if (window.Capacitor?.isNativePlatform?.()) {
   import('@capacitor/app').then(({ App }) => App.addListener('backButton', () => {
-    if (window.__gameMode?.() === 'panel') dispatchEvent(new KeyboardEvent('keydown', { code: 'Escape', key: 'Escape' }));
+    if (window.__gameMode?.() === 'panel' || document.querySelector('#support:not([data-closing])')) dispatchEvent(new KeyboardEvent('keydown', { code: 'Escape', key: 'Escape' }));
     else App.minimizeApp();
   })).catch(() => {});
 }

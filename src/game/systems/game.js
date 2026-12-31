@@ -451,7 +451,8 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     else if (mode === 'explore' && e.code === 'KeyJ') panel('journal');
     else if (mode === 'explore' && e.code === 'KeyK') panel('stories');
     else if (mode === 'explore' && e.code === 'KeyF' && !e.repeat) toggleWalk();
-    else if (mode === 'panel' && !reloadingForQuality && e.code === 'Escape') ui.closePanel?.();
+    // the support card also opens over the title screen, where the mode stays 'title'
+    else if (e.code === 'Escape' && !reloadingForQuality && (mode === 'panel' || document.querySelector('#support:not([data-closing])'))) ui.closePanel?.();
   });
   $('talk').onclick = () => nearNpc && startEncounter(nearNpc);
   // HUD zoom buttons: a tap steps, holding keeps zooming (smoothly, via the controller)

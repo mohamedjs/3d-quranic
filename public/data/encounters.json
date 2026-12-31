@@ -16364,6 +16364,7 @@
         "en": "Shu'ayb and the Fair Scale",
         "ru": "Шуайб, мир ему, и честные весы",
         "de": "Schuaib und die gerechte Waage",
+        "uz": "Shu’ayb alayhissalom va adolatli tarozi",
         "fr": "Shu'ayb et la balance juste"
       },
       "host": "hamdan",
@@ -16492,6 +16493,7 @@
         "en": "Hello, my boy! Come and see my scale, and hear about a prophet who taught people to trade fairly.",
         "ru": "Здравствуй, сынок! Посмотри на мои весы и послушай о пророке, который учил людей честно торговать.",
         "de": "Hallo, mein Junge! Schau dir meine Waage an und hör von einem Propheten, der die Menschen fairen Handel lehrte.",
+        "uz": "Salom, bolajonim! Kel, senga tarozimni ko‘rsataman va odamlarga savdoda adolatni o‘rgatgan bir payg‘ambar qissasini aytib beraman.",
         "fr": "Bonjour, mon grand ! Viens voir ma balance, et écoute l'histoire d'un prophète qui apprenait aux gens à vendre honnêtement."
       },
       "locked": {
@@ -16499,6 +16501,7 @@
         "en": "Hello, my boy! First hear “Adam: The Names and the Repentance” east of the oasis, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Адам, мир ему: имена и покаяние» к востоку от оазиса, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Adam: Die Namen und die Reue“ östlich der Oase an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval vohaning sharqida «Odam alayhissalom: ismlar va tavba» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Adam : les noms et le repentir », c'est à l'est de l'oasis ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -16506,6 +16509,7 @@
         "en": "Be fair, and give everyone their full share.",
         "ru": "Будь справедливым и отдавай каждому его долю полностью.",
         "de": "Sei gerecht und gib jedem seinen vollen Anteil.",
+        "uz": "Adolatli bo‘l, har kimga haqqini to‘liq ber.",
         "fr": "Sois juste, et donne à chacun toute sa part."
       },
       "sources": [
@@ -16524,6 +16528,7 @@
           "en": "Hello, my boy! This is my scale, the most important thing a trader has. Today's story is about Allah's prophet Shu'ayb, peace be upon him, who taught people to weigh fairly.",
           "ru": "Здравствуй, сынок! Это мои весы — самая важная вещь для торговца. Сегодня мы расскажем о пророке Аллаха Шуайбе, мир ему, который учил людей взвешивать честно.",
           "de": "Hallo, mein Junge! Das ist meine Waage, das Wichtigste für einen Händler. Heute geht es um Allahs Propheten Schuaib, Friede sei mit ihm, der die Menschen lehrte, gerecht zu wiegen.",
+          "uz": "Salom, bolajonim! Mana bu mening tarozim, savdogar uchun undan muhim narsa yo‘q. Bugungi qissamiz odamlarga tarozida adolatli bo‘lishni o‘rgatgan Allohning payg‘ambari Shu’ayb alayhissalom haqida.",
           "fr": "Bonjour, mon grand ! Voici ma balance, c'est ce qu'un marchand a de plus important. Aujourd'hui, on va te parler du prophète Shu'ayb, que la paix soit sur lui, qui apprenait aux gens à peser honnêtement."
         },
         {
@@ -16533,6 +16538,7 @@
           "en": "Do you know, my boy, how some people cheat with a scale?",
           "ru": "Ты знаешь, сынок, как некоторые обманывают на весах?",
           "de": "Weißt du, mein Junge, wie manche Leute mit der Waage betrügen?",
+          "uz": "Bolajonim, ba’zi odamlar tarozida qanday aldashini bilasanmi?",
           "fr": "Tu sais comment certaines personnes trichent avec une balance ?",
           "options": [
             {
@@ -16540,6 +16546,7 @@
               "en": "They give people less than they paid for!",
               "ru": "Дают людям меньше, чем положено!",
               "de": "Sie geben den Leuten weniger, als ihnen zusteht!",
+              "uz": "Odamlarga haqqidan kam berishadi!",
               "fr": "Ils donnent aux gens moins que leur dû !",
               "reply": [
                 {
@@ -16549,6 +16556,7 @@
                   "en": "Well done, my boy! The buyer pays for a full measure but gets less. That is unfair.",
                   "ru": "Молодец, сынок! Покупатель платит за полную меру, а получает меньше. Это несправедливо.",
                   "de": "Gut gemacht, mein Junge! Der Käufer bezahlt das volle Maß, bekommt aber weniger. Das ist ungerecht.",
+                  "uz": "Barakalla, bolajonim! Xaridor to‘liq o‘lchovning pulini to‘laydi, lekin kamroq oladi. Bu — zulm.",
                   "fr": "Bravo ! L'acheteur paie la mesure entière, mais il reçoit moins. C'est injuste."
                 }
               ]
@@ -16558,6 +16566,7 @@
               "en": "No, how do they cheat?",
               "ru": "Нет, а как?",
               "de": "Nein, wie denn?",
+              "uz": "Yo‘q, qanday aldashadi?",
               "fr": "Non, comment ils font ?",
               "reply": [
                 {
@@ -16567,6 +16576,7 @@
                   "en": "The buyer pays for a full measure, but they give him less and don't tell him. That is unfair.",
                   "ru": "Покупатель платит за полную меру, а ему дают меньше и молчат об этом. Это несправедливо.",
                   "de": "Der Käufer bezahlt das volle Maß, aber sie geben ihm weniger und sagen es ihm nicht. Das ist ungerecht.",
+                  "uz": "Xaridor to‘liq o‘lchovning pulini to‘laydi, ular esa unga aytmasdan kamroq berishadi. Bu — zulm.",
                   "fr": "L'acheteur paie la mesure entière, mais ils lui donnent moins sans rien dire. C'est injuste."
                 }
               ]
@@ -16588,6 +16598,7 @@
               "en": "Did Shu'ayb's people cheat?",
               "ru": "И народ Шуайба обманывал?",
               "de": "Haben Schuaibs Leute betrogen?",
+              "uz": "Shu’aybning qavmi aldarmidi?",
               "fr": "Et le peuple de Shu'ayb trichait ?",
               "reply": [
                 {
@@ -16597,6 +16608,7 @@
                   "en": "Yes. They lived in a place called Madyan and had plenty of good things, yet they still gave short measure and short weight.",
                   "ru": "Да. Они жили в месте под названием Мадьян, у них было много всего, и всё же они обмеривали и обвешивали.",
                   "de": "Ja. Sie lebten an einem Ort namens Madyan und hatten viel Gutes, und trotzdem gaben sie zu wenig Maß und Gewicht.",
+                  "uz": "Ha. Ular Madyan degan joyda yashashardi, ne’matlari ko‘p edi, shunday bo‘lsa ham o‘lchov va tarozidan urib qolishardi.",
                   "fr": "Oui. Ils vivaient dans un endroit appelé Madyan. Ils ne manquaient de rien, et pourtant ils trichaient sur les mesures et sur le poids."
                 },
                 {
@@ -16605,6 +16617,7 @@
                   "en": "And they worshipped others besides Allah. So Allah sent them Shu'ayb, peace be upon him, who was one of their own people.",
                   "ru": "И поклонялись они не Аллаху. Тогда Аллах послал к ним Шуайба, мир ему, — одного из них.",
                   "de": "Und sie beteten andere neben Allah an. Da sandte Allah ihnen Schuaib, Friede sei mit ihm, einen von ihnen.",
+                  "uz": "Ular Allohdan boshqaga sig‘inishardi. Shunda Alloh ularga o‘zlaridan bo‘lgan Shu’ayb alayhissalomni yubordi.",
                   "fr": "Et ils adoraient autre chose qu'Allah. Alors Allah leur a envoyé Shu'ayb, que la paix soit sur lui, qui était l'un des leurs."
                 }
               ]
@@ -16626,6 +16639,7 @@
               "en": "What did he tell them?",
               "ru": "И что он им говорил?",
               "de": "Was hat er ihnen gesagt?",
+              "uz": "U ularga nima dedi?",
               "fr": "Et que leur a-t-il dit ?",
               "reply": [
                 {
@@ -16634,6 +16648,7 @@
                   "en": "He called them to worship Allah alone, to give full measure and weight, and not to keep back what belongs to people.",
                   "ru": "Он призывал поклоняться одному Аллаху, мерить и взвешивать полностью и не лишать людей того, что им принадлежит.",
                   "de": "Er rief sie dazu auf, Allah allein anzubeten, volles Maß und Gewicht zu geben und den Leuten nichts von ihren Sachen wegzunehmen.",
+                  "uz": "U ularni yolg‘iz Allohga ibodat qilishga, o‘lchov va tarozini to‘liq qilishga, odamlarning haqqini kamaytirmaslikka chaqirdi.",
                   "fr": "Il les a appelés à adorer Allah seul, à donner la mesure et le poids complets, et à ne pas priver les gens de ce qui est à eux."
                 },
                 {
@@ -16642,6 +16657,7 @@
                   "en": "He taught them that the little they earn honestly is better than a lot that comes from cheating.",
                   "ru": "Он учил их, что честно заработанное малое лучше, чем многое, добытое обманом.",
                   "de": "Er lehrte sie, dass das Wenige, das man ehrlich verdient, besser ist als viel durch Betrug.",
+                  "uz": "U ularga halol topib, o‘zlariga qolgan ozgina narsa aldov bilan kelgan ko‘pdan yaxshiroq ekanini o‘rgatdi.",
                   "fr": "Il leur a appris que le peu qu'on gagne honnêtement vaut mieux que beaucoup gagné en trichant."
                 }
               ]
@@ -16656,6 +16672,7 @@
           "en": "What did Shu'ayb, peace be upon him, tell his people to do?",
           "ru": "Что Шуайб, мир ему, велел своему народу?",
           "de": "Wozu forderte Schuaib, Friede sei mit ihm, seine Leute auf?",
+          "uz": "Shu’ayb alayhissalom qavmiga nimani buyurgan?",
           "fr": "Qu'est-ce que Shu'ayb, que la paix soit sur lui, a demandé à son peuple ?",
           "options": [
             {
@@ -16663,6 +16680,7 @@
               "en": "To give full measure and weight",
               "ru": "Мерить и взвешивать полностью",
               "de": "Volles Maß und Gewicht zu geben",
+              "uz": "O‘lchov va tarozini to‘liq qilishni",
               "fr": "De donner la mesure et le poids complets",
               "correct": true
             },
@@ -16671,6 +16689,7 @@
               "en": "To build a big ship",
               "ru": "Построить большой корабль",
               "de": "Ein großes Schiff zu bauen",
+              "uz": "Katta kema qurishni",
               "fr": "De construire un grand bateau"
             },
             {
@@ -16678,6 +16697,7 @@
               "en": "To stop trading altogether",
               "ru": "Совсем перестать торговать",
               "de": "Ganz mit dem Handeln aufzuhören",
+              "uz": "Savdoni butunlay tashlashni",
               "fr": "D'arrêter complètement de vendre"
             }
           ],
@@ -16686,6 +16706,7 @@
             "en": "Look at the scale in my hand…",
             "ru": "Посмотри на весы у меня в руке…",
             "de": "Schau dir die Waage in meiner Hand an…",
+            "uz": "Qo‘limdagi taroziga qara…",
             "fr": "Regarde la balance dans ma main…"
           },
           "praise": {
@@ -16693,6 +16714,7 @@
             "en": "Well done, my boy! An honest trader always gives the full amount.",
             "ru": "Молодец, сынок! Честный торговец отдаёт всё сполна.",
             "de": "Gut gemacht, mein Junge! Ein ehrlicher Händler gibt immer die volle Menge.",
+            "uz": "Barakalla, bolajonim! Halol savdogar haqni to‘liq beradi.",
             "fr": "Bravo ! Un marchand honnête donne toujours la quantité complète."
           }
         },
@@ -16711,6 +16733,7 @@
               "en": "Did they listen to him?",
               "ru": "И они послушались?",
               "de": "Haben sie auf ihn gehört?",
+              "uz": "Ular uning gapiga quloq solishdimi?",
               "fr": "Est-ce qu'ils l'ont écouté ?",
               "reply": [
                 {
@@ -16719,6 +16742,7 @@
                   "en": "Some of them believed him. The others made fun of him and said: this is our money, and we'll do what we like with it!",
                   "ru": "Некоторые поверили ему. А другие смеялись и говорили: это наше имущество, что хотим, то и делаем!",
                   "de": "Einige glaubten ihm. Die anderen machten sich über ihn lustig und sagten: Das ist unser Geld, damit machen wir, was wir wollen!",
+                  "uz": "Ba’zilari unga iymon keltirdi, boshqalari esa ustidan kulib: «Bu bizning molimiz, u bilan nima xohlasak, shuni qilamiz!» deyishdi.",
                   "fr": "Certains ont cru en lui. Les autres se sont moqués de lui et ont dit : c'est notre argent, on en fait ce qu'on veut !"
                 },
                 {
@@ -16727,6 +16751,7 @@
                   "en": "He was patient with them. He told them he only wanted to put things right as best he could, and he put his trust in Allah.",
                   "ru": "Он был терпелив. Он сказал, что хочет лишь исправить всё, насколько сможет, и положился на Аллаха.",
                   "de": "Er hatte Geduld mit ihnen. Er sagte ihnen, dass er nur alles in Ordnung bringen will, so gut er kann, und er vertraute auf Allah.",
+                  "uz": "U ularga sabr qildi. Faqat qo‘lidan kelgancha isloh qilishni xohlashini aytdi va Allohga tavakkal qildi.",
                   "fr": "Il a été patient. Il leur a dit qu'il voulait seulement améliorer les choses autant qu'il le pouvait, et il a placé sa confiance en Allah."
                 }
               ]
@@ -16748,6 +16773,7 @@
               "en": "How did the story end?",
               "ru": "А чем всё закончилось?",
               "de": "Wie ging die Geschichte aus?",
+              "uz": "Qissa qanday tugadi?",
               "fr": "Et comment l'histoire s'est terminée ?",
               "reply": [
                 {
@@ -16756,6 +16782,7 @@
                   "en": "Allah saved Shu'ayb and those who believed with him, by His mercy. But those who kept on being unfair lost everything.",
                   "ru": "Аллах по Своей милости спас Шуайба и тех, кто уверовал вместе с ним. А те, кто упорствовал в несправедливости, потеряли всё.",
                   "de": "Allah rettete Schuaib und die Gläubigen mit ihm durch Seine Barmherzigkeit. Aber die, die weiter ungerecht waren, verloren alles.",
+                  "uz": "Alloh Shu’ayb bilan u bilan iymon keltirganlarni O‘z rahmati ila qutqardi. Zulmda davom etganlar esa hamma narsadan ayrilishdi.",
                   "fr": "Allah a sauvé Shu'ayb et ceux qui avaient cru avec lui, par Sa miséricorde. Mais ceux qui ont continué à être injustes ont tout perdu."
                 }
               ]
@@ -16769,6 +16796,7 @@
           "en": "Come, let's hear what Shu'ayb, peace be upon him, said to his people, from Surat ash-Shu'ara.",
           "ru": "Давай послушаем из суры «Аш-Шуара», что Шуайб, мир ему, сказал своему народу.",
           "de": "Komm, lass uns aus der Sure asch-Schuara hören, was Schuaib, Friede sei mit ihm, zu seinen Leuten sagte.",
+          "uz": "Kel, Shu’ayb alayhissalom qavmiga nima deganini Shuaro surasidan eshitamiz.",
           "fr": "Viens, écoutons dans la sourate ash-Shu'ara ce que Shu'ayb, que la paix soit sur lui, a dit à son peuple."
         },
         {
@@ -16783,6 +16811,7 @@
           "en": "So what do we learn from the story of Shu'ayb, peace be upon him?",
           "ru": "Так чему нас учит история Шуайба, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Schuaib, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Shu’ayb alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Shu'ayb, que la paix soit sur lui, nous apprend ?",
           "options": [
             {
@@ -16790,6 +16819,7 @@
               "en": "Never to cheat anyone, and to give everyone what is theirs",
               "ru": "Никого не обманывать и отдавать каждому то, что ему положено",
               "de": "Niemanden zu betrügen und jedem zu geben, was ihm zusteht",
+              "uz": "Hech kimni aldamaymiz va har kimga haqqini beramiz",
               "fr": "Ne jamais tricher, et donner à chacun ce qui lui revient",
               "correct": true
             },
@@ -16798,6 +16828,7 @@
               "en": "To cheat when nobody sees us",
               "ru": "Обманывать, когда никто не видит",
               "de": "Zu betrügen, wenn uns niemand sieht",
+              "uz": "Hech kim ko‘rmasa, aldaymiz",
               "fr": "Tricher quand personne ne nous voit"
             },
             {
@@ -16805,6 +16836,7 @@
               "en": "To take more than our share",
               "ru": "Брать больше, чем нам положено",
               "de": "Mehr zu nehmen, als uns zusteht",
+              "uz": "O‘z haqqimizdan ko‘proq olamiz",
               "fr": "Prendre plus que notre part"
             }
           ],
@@ -16813,6 +16845,7 @@
             "en": "Think of the fair scale: both sides level…",
             "ru": "Вспомни честные весы: обе чаши наравне…",
             "de": "Denk an die gerechte Waage: Beide Seiten sind gleich…",
+            "uz": "Adolatli tarozini esla: ikkala pallasi teng…",
             "fr": "Pense à la balance juste : les deux plateaux au même niveau…"
           },
           "praise": {
@@ -16820,6 +16853,7 @@
             "en": "Excellent, my boy! Allah always sees us, even when we play and when we are at school.",
             "ru": "Отлично, сынок! Аллах видит нас всегда, даже в игре и в школе.",
             "de": "Ausgezeichnet, mein Junge! Allah sieht uns immer, auch beim Spielen und in der Schule.",
+            "uz": "Juda soz, bolajonim! Alloh bizni doim ko‘rib turadi, o‘yinda ham, maktabda ham.",
             "fr": "Excellent ! Allah nous voit toujours, même quand on joue et quand on est à l'école."
           }
         },
@@ -16830,6 +16864,7 @@
           "en": "I will never cheat, not in games and not at school!",
           "ru": "Я никогда не буду обманывать, ни в игре, ни в учёбе!",
           "de": "Ich werde nie schummeln, nicht beim Spielen und nicht in der Schule!",
+          "uz": "Men hech qachon aldamayman, o‘yinda ham, o‘qishda ham!",
           "fr": "Je ne tricherai jamais, ni au jeu, ni à l'école !"
         },
         {
@@ -16842,6 +16877,7 @@
         "en": "You learned the story of Shu'ayb, peace be upon him, and the fair scale.",
         "ru": "Теперь ты знаешь историю Шуайба, мир ему, и честных весов.",
         "de": "Du hast die Geschichte von Schuaib, Friede sei mit ihm, und der gerechten Waage gelernt.",
+        "uz": "Sen Shu’ayb alayhissalom va adolatli tarozi qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Shu'ayb, que la paix soit sur lui, et de la balance juste."
       },
       "narration": {
@@ -16849,6 +16885,7 @@
         "en": "Go to Uncle Hamdan and Grandpa Salim on the desert road, east of the village.",
         "ru": "Иди к дяде Хамдану и дедушке Салиму на дороге в пустыню, к востоку от деревни.",
         "de": "Geh zu Onkel Hamdan und Opa Salim am Wüstenweg, östlich vom Dorf.",
+        "uz": "Qishloqning sharqidagi sahro yo‘liga bor, u yerda Hamdon amaki bilan Salim bobo bor.",
         "fr": "Va voir Oncle Hamdan et Papi Salim sur la route du désert, à l'est du village."
       }
     },

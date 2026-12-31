@@ -9,6 +9,7 @@ import { isMobile } from '../systems/quality.js';
 import { supportAvailable, loadProducts, buy } from '../systems/support.js';
 import { isTouchDevice } from './joystick.js';
 import { reviewAvailable, openReviewPage } from '../systems/review.js';
+import { SURAHS_UZ } from '../systems/surahsUz.js';
 
 // ---- UI kit assets (public/ui) -------------------------------------------------------------
 // The icon + ornament sprites are injected inline so <use href="#i-…"> works everywhere and
@@ -39,12 +40,12 @@ const MAP_X0 = -235, MAP_X1 = 265, MAP_Z0 = -178, MAP_Z1 = 179;
 const mapPct = (x, z) => [(x - MAP_X0) / (MAP_X1 - MAP_X0) * 100, (MAP_Z1 - z) / (MAP_Z1 - MAP_Z0) * 100];
 // Region pins as named on the concept board (falls back to the area's own name).
 const REGIONS = {
-  oasis: { ar: 'الواحة', en: 'Oasis', ru: 'Оазис', de: 'Oase', fr: 'Oasis', g: 'oasis' },
-  village: { ar: 'القرية', en: 'Village', ru: 'Деревня', de: 'Dorf', fr: 'Village', g: 'village' },
-  fields: { ar: 'النهر والمزارع', en: 'River & Farms', ru: 'Река и поля', de: 'Fluss & Felder', fr: 'Rivière et champs', g: 'fields' },
-  mountains: { ar: 'الجبال', en: 'Mountains', ru: 'Горы', de: 'Berge', fr: 'Montagnes', g: 'mountains' },
-  ruins: { ar: 'المدينة القديمة', en: 'Ancient Settlement', ru: 'Древнее поселение', de: 'Alte Siedlung', fr: 'Ancien village', g: 'ruins' },
-  desert: { ar: 'طريق الصحراء', en: 'Desert Path', ru: 'Пустынная тропа', de: 'Wüstenweg', fr: 'Chemin du désert', g: 'desert' },
+  oasis: { ar: 'الواحة', en: 'Oasis', ru: 'Оазис', de: 'Oase', fr: 'Oasis', uz: 'Voha', g: 'oasis' },
+  village: { ar: 'القرية', en: 'Village', ru: 'Деревня', de: 'Dorf', fr: 'Village', uz: 'Qishloq', g: 'village' },
+  fields: { ar: 'النهر والمزارع', en: 'River & Farms', ru: 'Река и поля', de: 'Fluss & Felder', fr: 'Rivière et champs', uz: 'Daryo va ekinzorlar', g: 'fields' },
+  mountains: { ar: 'الجبال', en: 'Mountains', ru: 'Горы', de: 'Berge', fr: 'Montagnes', uz: 'Tog‘lar', g: 'mountains' },
+  ruins: { ar: 'المدينة القديمة', en: 'Ancient Settlement', ru: 'Древнее поселение', de: 'Alte Siedlung', fr: 'Ancien village', uz: 'Qadimiy shaharcha', g: 'ruins' },
+  desert: { ar: 'طريق الصحراء', en: 'Desert Path', ru: 'Пустынная тропа', de: 'Wüstenweg', fr: 'Chemin du désert', uz: 'Sahro yo‘li', g: 'desert' },
 };
 
 export const STR = {
@@ -192,6 +193,35 @@ export const STR = {
     supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
     supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
     supPending: 'Le paiement est en attente. La boutique le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
+  },
+  uz: {
+    title: 'Qur’on bilan sayohat', alt: 'رحلة مع القرآن', tagline: 'Kashf et · Tingla · O‘rgan · Ulg‘ay', tagline2: 'استكشف · استمع · تعلّم · انمُ', cont: 'Davom etish', newGame: 'Yangi sayohat', settings: 'Sozlamalar',
+    talk: 'Gaplashish', journal: 'Bilim daftari', map: 'Dunyo xaritasi', mapSub: 'Qur’on qissalarini yana kashf et', newsKicker: 'Sayohatda yangilik', newsOk: 'Ajoyib!', newsUpdate: 'O‘yinni yangilash', newsLater: 'Keyinroq', unlocked: 'Bilim xazinasini ochding!', unlockedAlt: 'فتحتَ كنزًا من المعرفة', lesson: 'Nimani o‘rganamiz?', here: 'Sen shu yerdasan',
+    points: 'Bilim ballari', continue: 'Davom etish', nextStory: 'Yangi qissa ochildi', discovered: 'Yangi joy', explore: 'Dunyoni kashf et',
+    exploreSub: 'In sha Alloh, tez orada yangi qissalar bo‘ladi', soon: 'Tez orada', empty: 'Hali birorta qissa ochilmadi. Qishloqni aylanib, odamlar bilan gaplash!',
+    listenAgain: 'Yana tinglash', lang: 'Til', reciter: 'Qori', voice: 'Qahramonlar ovozi', meaning: 'Oyat ostida ma’nosini ko‘rsatish', auto: 'Suhbat o‘zi davom etsin',
+    volume: 'Tabiat tovushlari', music: 'Mayin ohang (odatda o‘chiq)', reset: 'Natijalarni o‘chirish', resetQ: 'Hamma natijalar o‘chirilsinmi?',
+    controls: 'WASD yoki strelkalar bilan yur · F seni qissaga olib boradi · qarash uchun sur · borish uchun yerga bos · uzoqlashib yuqoriga ko‘tarilish uchun g‘ildirak, + / − yoki ikki barmoq', zoomIn: 'Yaqinlashtirish', zoomOut: 'Uzoqlashtirish (tepadan ko‘rinish)', centerMe: 'Men qayerdaman', mapZoom: 'Xaritani surish uchun tort · kattalashtirish uchun g‘ildirak yoki ikki barmoq', loading: 'Oyatlar Quran.com saytidan yuklanyapti…',
+    offline: 'Quran.com saytiga ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘r.', noAudio: 'Bu qorida shu oyatlarning yozuvi yo‘q. Sozlamalardan boshqa qorini tanlab ko‘r.',
+    audioErr: 'Tilovatni eshittirib bo‘lmadi.', tapToPlay: 'Tilovatni boshlash uchun «Qayta urinish»ni bos.', retry: 'Qayta urinish', skip: 'O‘tkazib yuborish', reciting: 'Qori',
+    verse: 'Oyat', of: '/', tafsir: 'Tafsir al-Muyassar', translation: 'Ma’nosi (Muhammad Sodiq Muhammad Yusuf)', sources: 'Manbalar', building: 'Dunyo qurilyapti…', you: 'Sen',
+    voiceUnavailable: 'Hozir ovozlar ishlamayapti — qissani o‘qib davom ettirishing mumkin.', quality: 'Grafika sifati', qLite: 'Juda yengil · Lite',
+    changingLang: 'Til o‘zgartirilyapti… bir lahza', langStoryHint: 'Tilni qissa tugagandan keyin o‘zgartirish mumkin', changingQuality: 'Grafika o‘zgartirilyapti… bir lahza', qualityStoryHint: 'Grafika sifatini qissa tugagandan keyin o‘zgartirish mumkin',
+    guardToast: 'Bu sifat qurilmang uchun og‘irlik qildi — {level} darajasiga qaytarildi.',
+    install: 'O‘yinni o‘rnatish', appStoreTitle: '«Qur’on bilan sayohat» endi iPhone va iPadda!', appStoreText: 'Ilovani App Store’dan yuklab ol: tezroq ishlaydi va bir bosishda ochiladi.', appStoreGo: 'App Store’dan yuklab olish', installTitle: '«Qur’on bilan sayohat»ni qurilmangga o‘rnat', installText: 'Uni bosh ekrandan bir bosishda ochasan va internetsiz o‘ynaysan.', installNow: 'Hozir o‘rnatish', installed: 'O‘yin qurilmangga o‘rnatilgan ✓', installRow: 'O‘yinni o‘rnatish', iosHint: 'O‘rnatish uchun: Safari’da Ulashish ⬆︎ tugmasini, keyin «Bosh ekranga qo‘shish»ni bos.', updateReady: 'Yangi talqin tayyor — yangilash uchun bos', offlineReady: 'O‘yin internetsiz o‘ynashga tayyor',
+    dlAll: 'Internetsiz o‘ynash uchun hamma qissalarni yuklab olish', dlBusy: 'Yuklanyapti…', dlDone: 'Tayyor! Endi hamma qissalar internetsiz ishlaydi', dlSome: 'Ba’zi fayllar yuklanmadi — internet bor paytda qayta urinib ko‘r', dlNeedNet: 'Yuklab olish uchun internet kerak', dlHintApp: 'Hamma qissalarning oyat va tilovatlari (taxminan 15 MB), har 7 kunda yangilanadi. Ovoz va rasmlar ilovaning o‘zida bor', dlHint: 'Sening tilingdagi ovozlar, rasmlar, oyatlar va tilovatlar (taxminan 45 MB). Oyat va tilovatlar har 7 kunda yangilanadi',
+    offlineVerse: 'Bu oyatlarga birinchi safar internet kerak. Qissa davom etadi — ularni keyinroq Bilim daftaridan tinglaysan.', close: 'Yopish', partOf: 'Oyatning bir qismi:', simple: 'Sodda tushuntirish', showPath: 'Keyingi qissaga yo‘lni ko‘rsatish', combo: 'Barakalla!',
+    walk: 'Qissaga borish', stories: 'Qissalar', storiesSub: 'Borish uchun ochiq qissani tanla — qulflanganlari oldingilarini tugatsang ochiladi', stDone: 'Tugatilgan', stOpen: 'Ochiq', stLocked: 'Hali yopiq', stCurrent: 'Manziling', headingTo: 'Manzil', surah: 'Sura', meters: 'm', mapPick: 'Borish uchun qissa belgisiga bos', walkStuck: 'Yo‘lni oxirigacha bosib bo‘lmadi — biroz yurib, qayta urinib ko‘r', controlsTouch: 'Yurish uchun pastdagi dastakdan foydalan · kamerani burish uchun istalgan joyni sur · 👣 seni qissaga olib boradi',
+    heroTitle: 'Sayohat qahramonini tanla', heroHint: 'O‘g‘il bola yoki qiz bola bo‘lib o‘yna. Keyin sozlamalardan o‘zgartirish mumkin.', boy: 'O‘g‘il bola', girl: 'Qiz bola', hero: 'Qahramon',
+    diffTitle: 'Sayohat darajasini tanlang', diffHint: 'Har bir qissaga boradigan yo‘lda oltin tangalar bor. Qissa ochilishi uchun farzandingiz ularning bir qismini yig‘adi — yoshiga mosini tanlang (keyin sozlamalardan o‘zgartirish mumkin).',
+    easy: 'Oson', medium: 'O‘rtacha', hard: 'Qiyin', easySub: 'Har qissa tangalarining 20% ini yig‘', mediumSub: 'Har qissa tangalarining 50% ini yig‘', hardSub: 'Har qissa tangalarining 90% ini yig‘', back: 'Orqaga',
+    difficulty: 'Qiyinlik darajasi', diffNote: 'Hali ochilmagan qissalarga qo‘llanadi', gateObj: 'Tanga yig‘', gatePrep: 'Yo‘lga tangalar qo‘yilyapti…', gateOpen: 'Qissa ochildi! 🎉',
+    gateLine: n => `Qissani ochish uchun yo‘ldan yana ${n} ta tanga yig‘!`,
+    stGated: 'Tanga yig‘', stChain: 'Oldingi qissadan keyin', catEmpty: 'In sha Alloh, bu bo‘lim qissalari tez orada', coinsWord: 'tanga',
+    stickRow: 'Dastak tomoni', stickLeft: 'Chap', stickRight: 'O‘ng', rateRow: 'O‘yinni baholash', rateGo: 'Baholash', supRow: 'O‘yinni qo‘llab-quvvatlash', supOpen: 'Ota-onalar uchun', supGate: 'Ota-onalar uchun savol',
+    supText: 'Ixtiyoriy bir martalik to‘lov o‘yinni yaxshilashimizga yordam beradi. Hamma qissalar usiz ham ochiq.',
+    supPay: '{price} bilan qo‘llab-quvvatlash', supThanks: 'Qo‘llab-quvvatlaganingiz uchun rahmat!',
+    supPending: 'To‘lov kutilmoqda. Uni do‘kon yakunlaydi.', supError: 'To‘lov amalga oshmadi. Qayta urinib ko‘ring.',
   },
 };
 
@@ -534,7 +564,7 @@ export class UI {
   stories(player, npcs, current, onPick, opts = {}) {
     const S = this.S, lang = this.save.settings.lang, ar = lang === 'ar', wrap = document.createElement('div'); wrap.className = 'stories';
     const prog = opts.prog ?? this.prog;
-    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories', ru: 'Истории', de: 'Geschichten', fr: 'Histoires' }, ids: this.data.encounters.map(e => e.id) }];
+    const cats = prog?.categories ?? [{ id: 'quran', title: { ar: 'القصص', en: 'Stories', ru: 'Истории', de: 'Geschichten', fr: 'Histoires', uz: 'Qissalar' }, ids: this.data.encounters.map(e => e.id) }];
     const sub = document.createElement('p'); sub.className = 'sub'; sub.textContent = S.storiesSub; wrap.append(sub);
     const num = n => (ar ? arDigits(n) : String(n));
     const tt = o => (typeof o === 'string' ? o : this.t(o));
@@ -556,7 +586,7 @@ export class UI {
       const v = e.steps?.find(s => s.type === 'verses');
       let ref = '';
       if (v) {
-        const [su, a0] = v.from.split(':'), a1 = v.to.split(':')[1], name = SURAHS[su]?.[ar ? 0 : 1];
+        const [su, a0] = v.from.split(':'), a1 = v.to.split(':')[1], name = lang === 'uz' ? SURAHS_UZ[su - 1] : SURAHS[su]?.[ar ? 0 : 1];
         ref = `${S.surah} ${name ?? num(su)} ${num(a0)}${a1 !== a0 ? `–${num(a1)}` : ''}`;
       }
       const area = this.data.areas.find(a => a.id === e.area), R = REGIONS[e.area];
@@ -651,7 +681,7 @@ export class UI {
   settings(onReset, { canChangeQuality = true } = {}) {
     const S = this.S, st = this.save.settings, f = document.createElement('form'); f.className = 'settings';
     f.innerHTML = `
-      <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"${canChangeQuality ? '' : ' disabled'}><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option><option value="de">Deutsch</option><option value="fr">Français</option></select>${canChangeQuality ? '' : `<small class="note">${esc(S.langStoryHint)}</small>`}</label>
+      <label>${si('translate', 'sky')}<span class="lb">${esc(S.lang)}</span><select name="lang"${canChangeQuality ? '' : ' disabled'}><option value="ar">العربية</option><option value="en">English</option><option value="ru">Русский</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="uz">O‘zbekcha</option></select>${canChangeQuality ? '' : `<small class="note">${esc(S.langStoryHint)}</small>`}</label>
       <label>${si('star', 'coral')}<span class="lb">${esc(S.hero)}</span><select name="hero"><option value="boy">${esc(S.boy)}</option><option value="girl">${esc(S.girl)}</option></select></label>
       <label>${si('mic', 'teal')}<span class="lb">${esc(S.reciter)}</span><select name="reciter"><option value="${st.reciter}">…</option></select></label>
       <label>${si('medal', 'gold')}<span class="lb">${esc(S.difficulty)}</span><select name="difficulty">${DIFF_KEYS.map(d => `<option value="${d}">${esc(S[d])} · ${esc(S[d + 'Sub'])}</option>`).join('')}</select><small class="note">${esc(S.diffNote)}</small></label>

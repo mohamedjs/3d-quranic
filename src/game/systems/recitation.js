@@ -1,5 +1,6 @@
 // The Quran experience: verse text, recorded recitation, word-by-word highlighting.
 // Text and audio come only from QuranService. Nothing here is spoken by TTS.
+import { SURAHS_UZ } from './surahsUz.js';
 import { QuranService } from './quran.js';
 import { audioSrc } from './quranCache.js';
 import { waitUntilCalm } from './yield.js';
@@ -90,7 +91,7 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
           clip = { a, b, from: t0?.from, to: t1?.to, timed: !!(t0 && t1 && t1.to > t0.from) };
         }
         $('.q-surah').textContent = `سورة ${surah.nameArabic}`;
-        $('.q-sub').textContent = `Surah ${surah.nameSimple} · ${surah.nameTranslated}`;
+        $('.q-sub').textContent = lang === 'uz' ? `${SURAHS_UZ[surahNo - 1]} surasi` : `Surah ${surah.nameSimple} · ${surah.nameTranslated}`;
         const rc = reciters.find(r => r.id === reciter);
         $('.q-reciter').textContent = `${S.reciting}: ${rc ? rc.name + (rc.style ? ` (${rc.style})` : '') : '#' + reciter}`;
         $('.q-dots').innerHTML = verses.map(() => '<i></i>').join('');
@@ -123,7 +124,7 @@ export function playRecitation({ from, to, words: part, meaning: note }, { recit
       setMeaning('', '');
       if (!meaning) return;
       if (clip) { const t = note?.[lang] ?? (lang !== 'ar' ? note?.en : null) ?? note?.ar; if (t) setMeaning(t, `${S.simple} · ${v.key}`); lastWord = -1; return; }
-      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr') ? v.translationLocal || v.translation : v.translation; setMeaning(lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : `“${tx}”`, `${S.translation} · ${v.key}`); }
+      if (lang !== 'ar') { const tx = lang === 'ru' ? v.translationRu || v.translation : (lang === 'de' || lang === 'fr' || lang === 'uz') ? v.translationLocal || v.translation : v.translation; setMeaning(lang === 'de' ? `„${tx}“` : lang === 'fr' ? `« ${tx} »` : lang === 'uz' ? `«${tx}»` : `“${tx}”`, `${S.translation} · ${v.key}`); }
       else QuranService.getTafsir(v.key).then(t => { if (verses[i] === v) setMeaning(t.text, `${S.tafsir} · ${v.key}`); }).catch(() => {});
       lastWord = -1;
     }

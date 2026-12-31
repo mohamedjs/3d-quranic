@@ -21,7 +21,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
-from studio_split import norm, score  # noqa: E402  (same normalisation as the splitter)
+from studio_split import PROMPT, norm, score, uz_fold  # noqa: E402  (same normalisation as the splitter)
 
 MODEL = 'mobiuslabsgmbh/faster-whisper-large-v3-turbo'
 EDGE, MIN_SCORE = 6, 0.8
@@ -50,7 +50,8 @@ def edges(want, heard):
 
 
 PBUH = {'ar': ' صلى الله عليه وسلم ', 'en': ' peace be upon him ', 'ru': ' мир ему ',
-        'de': ' Friede sei mit ihm ', 'fr': ' paix et salut sur lui '}
+        'de': ' Friede sei mit ihm ', 'fr': ' paix et salut sur lui ',
+        'uz': ' sollallohu alayhi vasallam '}
 NUM_WORDS = [
     ('300', ('trois cents', 'dreihundert')),
     ('100', ('cent', 'hundert')),
@@ -82,13 +83,18 @@ def check(want, heard, lang=None):
         said = PBUH['ru'] if re.search('[а-яё]', want, re.I) else PBUH['en'] if re.search('[a-z]', want, re.I) else PBUH['ar']
     want = want.replace('ﷺ', said)
     heard = _normalize_whisper_variants(want, heard)
+    if lang == 'uz':
+        want, heard = uz_fold(want), uz_fold(heard)
     sc = score(want, heard)
     mp, xp, ms, xs = edges(want, heard)
     why = []
+    # Whisper often mishears a short Uzbek word at a line's edge: a misheard word leaves other letters in its place,
+    # a cut leaves (almost) none. So 6-8 "missing" letters with about as many others heard there pass in uz.
+    misheard = lambda miss, extra: lang == 'uz' and miss < 9 and extra >= miss - 2
     if sc < MIN_SCORE: why.append(f'score {sc:.2f}')
-    if mp >= EDGE: why.append(f'start cut: {mp} letters missing')
+    if mp >= EDGE and not misheard(mp, xp): why.append(f'start cut: {mp} letters missing')
     if xp >= EDGE: why.append(f'start: {xp} extra letters')
-    if ms >= EDGE: why.append(f'end cut: {ms} letters missing')
+    if ms >= EDGE and not misheard(ms, xs): why.append(f'end cut: {ms} letters missing')
     if xs >= EDGE: why.append(f'end: {xs} extra letters')
     return round(sc, 2), why
 
@@ -118,7 +124,7 @@ def main():
         if len(x) < 16000 * 0.3:
             return {'id': L['id'], 'text': L['text'], 'file': f, 'heard': '', 'score': 0, 'why': [f'empty file ({len(x) / 16000:.2f} s)']}
         xp = np.pad(x, (int(16000 * 0.3), int(16000 * 0.3)))
-        seg, _ = model.transcribe(xp, language=lang, beam_size=5, condition_on_previous_text=False)
+        seg, _ = model.transcribe(xp, language=lang, beam_size=5, condition_on_previous_text=False, initial_prompt=PROMPT.get(lang))
         heard = ''.join(s.text for s in seg).strip()
         sc, why = check(L['text'], heard, lang=lang)
         return {'id': L['id'], 'text': L['text'], 'file': f, 'heard': heard, 'score': sc, 'why': why}

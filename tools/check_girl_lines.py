@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the girl hero maps, voice-line lists, studio batches, and audio lookup for ar/en/fr/de/ru.
+"""Verify the girl hero maps, voice-line lists, studio batches, and audio lookup for ar/en/fr/de/ru/uz.
 
     python3 tools/check_girl_lines.py
 
@@ -17,7 +17,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGS = ('ar', 'en', 'fr', 'de', 'ru')
+LANGS = ('ar', 'en', 'fr', 'de', 'ru', 'uz')   # uz has no GIRL_UZ: same text for both heroes
 
 
 def load_js_girl_maps():
@@ -174,8 +174,8 @@ def main():
               f'{len(bs)} takes ({len(b_hers)} hers, {len(b_to_her)} said to her{extra})')
 
     print('\n=== 3. Simulated import + story walk (en, fr, de, ru) ===')
-    for l in ('en', 'fr', 'de', 'ru'):
-        g = girl_maps[l]
+    for l in ('en', 'fr', 'de', 'ru', 'uz'):
+        g = girl_maps.get(l, {})
         vl = json.loads((ROOT / f'tools/voice_lines_girl_{l}.json').read_text(encoding='utf-8'))
         sim = dict(manifest)
         for x in vl:

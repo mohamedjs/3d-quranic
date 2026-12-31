@@ -69,7 +69,7 @@ async function waitIfPaused() {
     await sleep(Math.min(pausedUntil - Date.now() + 50, 2500));
   }
 }
-const voiceFile = url => { const m = /^audio\/(?:(en|ru|de|fr)\/)?([^/]+)\//.exec(url); return m && { lang: m[1] || 'ar', story: m[2] }; };
+const voiceFile = url => { const m = /^audio\/(?:(en|ru|de|fr|uz)\/)?([^/]+)\//.exec(url); return m && { lang: m[1] || 'ar', story: m[2] }; };
 // The device keeps the voices of the language and hero in use only: the others are dropped.
 const forHero = (e, hero) => !e.hero || !hero || e.hero === hero;
 async function keepVoices({ lang, hero }) {

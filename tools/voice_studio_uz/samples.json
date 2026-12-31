@@ -1,0 +1,185 @@
+[
+ {
+  "id": "sample__narrator",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "narrator",
+  "voice": "Mako",
+  "style": "The game narrator: warm, friendly and encouraging, for children. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/narrator/narrator-9777cb9f0a",
+    "text": "Daryoning shimoliga, ko‘prikdan o‘tib, yo‘lning g‘arbiga bor, u yerda Amina buvi bilan Salim bobo bor."
+   },
+   {
+    "id": "uz/narrator/narrator-26f600e720",
+    "text": "Qishloqning g‘arbiy chetiga, voha yo‘lining shimoliga bor, u yerda Yunus domla bilan Hamdon amaki bor."
+   }
+  ],
+  "text": "Daryoning shimoliga, ko‘prikdan o‘tib, yo‘lning g‘arbiga bor, u yerda Amina buvi bilan Salim bobo bor.\n\nQishloqning g‘arbiy chetiga, voha yo‘lining shimoliga bor, u yerda Yunus domla bilan Hamdon amaki bor."
+ },
+ {
+  "id": "sample__zainab",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "zainab",
+  "voice": "Sulafat",
+  "style": "Grandma Zainab: an elderly, loving grandmother telling her grandson a Quran story. Warm, gentle, unhurried. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/isa-in-the-cradle/zainab-b249bb57b1",
+    "text": "Salom, jonim! Mana bu yerga, soyaga o‘tir. Xurmo daraxtlarini va yangi pishgan xurmolarni ko‘ryapsanmi? Qur’onda «Maryam» degan sura bor, unda muborak bir xurmo daraxti haqida qissa bor."
+   },
+   {
+    "id": "uz/isa-in-the-cradle/zainab-4e04ff4000",
+    "text": "Maryam kim ekanini bilasanmi?"
+   }
+  ],
+  "text": "Salom, jonim! Mana bu yerga, soyaga o‘tir. Xurmo daraxtlarini va yangi pishgan xurmolarni ko‘ryapsanmi? Qur’onda «Maryam» degan sura bor, unda muborak bir xurmo daraxti haqida qissa bor.\n\nMaryam kim ekanini bilasanmi?"
+ },
+ {
+  "id": "sample__amina",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "amina",
+  "voice": "Vindemiatrix",
+  "style": "Grandma Amina: a kind elderly grandmother. Soft, patient and caring, like a bedtime storyteller. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/musa-on-the-river/amina-ccfaae6ff2",
+    "text": "Ha! Alloh uni emizishi uchun onasiga qaytardi. Onasining ko‘zi quvondi, g‘ami ketdi va Allohning va’dasi haq ekanini bildi."
+   },
+   {
+    "id": "uz/musa-on-the-river/amina-56f40fdf0f",
+    "text": "Keyin Muso katta bo‘ldi va Alloh va’da qilganidek, uni ulul azm payg‘ambarlardan qildi."
+   }
+  ],
+  "text": "Ha! Alloh uni emizishi uchun onasiga qaytardi. Onasining ko‘zi quvondi, g‘ami ketdi va Allohning va’dasi haq ekanini bildi.\n\nKeyin Muso katta bo‘ldi va Alloh va’da qilganidek, uni ulul azm payg‘ambarlardan qildi."
+ },
+ {
+  "id": "sample__farmer",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "farmer",
+  "voice": "Algenib",
+  "style": "Grandpa Salim: an old village farmer. Deep, slightly gravelly, wise and kind; speaks slowly. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/the-guest-and-the-lamp/farmer-ba757ab39f",
+    "text": "Eri unga: «Ovqatingni tayyorla, chirog‘ingni yoq, bolalar kechki ovqat so‘rasa, ularni uxlatib qo‘y», dedi."
+   },
+   {
+    "id": "uz/the-guest-and-the-lamp/farmer-a5045455b1",
+    "text": "Sir mana shunda! Qorong‘ida mehmon ularning yemayotganini ko‘rmaydi va uyalmasdan, xotirjam ovqatlanadi."
+   }
+  ],
+  "text": "Eri unga: «Ovqatingni tayyorla, chirog‘ingni yoq, bolalar kechki ovqat so‘rasa, ularni uxlatib qo‘y», dedi.\n\nSir mana shunda! Qorong‘ida mehmon ularning yemayotganini ko‘rmaydi va uyalmasdan, xotirjam ovqatlanadi."
+ },
+ {
+  "id": "sample__hamdan",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "hamdan",
+  "voice": "Charon",
+  "style": "Uncle Hamdan: a friendly middle-aged village man. Clear, confident and warm. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/ibrahim-and-the-fire/hamdan-45ce2ecf1e",
+    "text": "Xo‘sh, Ibrohim alayhissalom qissasidan qanday saboq olamiz?"
+   },
+   {
+    "id": "uz/ibrahim-and-the-fire/hamdan-40c7f0a295",
+    "text": "Esla: Ibrohim «Bizga Allohning O‘zi yetarli» degandi…"
+   },
+   {
+    "id": "uz/ibrahim-and-the-fire/hamdan-aacd21eace",
+    "text": "Juda soz! Biror narsadan qo‘rqsang: «Bizga Allohning O‘zi yetarli, U qanday ham yaxshi vakil», de."
+   }
+  ],
+  "text": "Xo‘sh, Ibrohim alayhissalom qissasidan qanday saboq olamiz?\n\nEsla: Ibrohim «Bizga Allohning O‘zi yetarli» degandi…\n\nJuda soz! Biror narsadan qo‘rqsang: «Bizga Allohning O‘zi yetarli, U qanday ham yaxshi vakil», de."
+ },
+ {
+  "id": "sample__sheikh",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "sheikh",
+  "voice": "Iapetus",
+  "style": "Sheikh Younis, the village teacher (about 60): a calm, kind, scholarly man; clear, warm and measured, like a gentle teacher telling children a Quran story. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/adam-and-the-repentance/sheikh-ae6e4f8f33",
+    "text": "Yo‘q. Alloh ulardan so‘radi, ular esa faqat Alloh o‘rgatgan narsani bilishlarini aytishdi. Shunda Odam ularga ismlarni aytib berdi."
+   },
+   {
+    "id": "uz/adam-and-the-repentance/sheikh-25315a1cfb",
+    "text": "Shayton ularni vasvasa qildi va aldadi. Odam unutdi va ikkalasi daraxtdan yedi."
+   }
+  ],
+  "text": "Yo‘q. Alloh ulardan so‘radi, ular esa faqat Alloh o‘rgatgan narsani bilishlarini aytishdi. Shunda Odam ularga ismlarni aytib berdi.\n\nShayton ularni vasvasa qildi va aldadi. Odam unutdi va ikkalasi daraxtdan yedi."
+ },
+ {
+  "id": "sample__aunt",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "aunt",
+  "voice": "Aoede",
+  "style": "Aunt Salma, a cheerful village woman of about 35 who keeps the palm orchards; warm, bright and affectionate with children. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/sulayman-and-the-ant/aunt-fc2a1b9c64",
+    "text": "Salom, jonim! Qadamingni qayerga qo‘yayotganingga qara, bu yerda mayda chumolilar yuribdi! Kel, senga chiroyli bir qissa aytib beraman."
+   },
+   {
+    "id": "uz/sulayman-and-the-ant/aunt-86994cd8ca",
+    "text": "Kichik jonivorlarga rahm qil va har kuni Allohning ne’matlariga shukr ayt."
+   }
+  ],
+  "text": "Salom, jonim! Qadamingni qayerga qo‘yayotganingga qara, bu yerda mayda chumolilar yuribdi! Kel, senga chiroyli bir qissa aytib beraman.\n\nKichik jonivorlarga rahm qil va har kuni Allohning ne’matlariga shukr ayt."
+ },
+ {
+  "id": "sample__player",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "player",
+  "voice": "Leda",
+  "style": "The player: a curious eight-year-old Arab boy. A small, light, high child's voice, bright and eager, never an adult's; short breaths, a little shy and excited. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/sulayman-and-the-ant/player-28e72a8fd4",
+    "text": "Sulaymon alayhissalom uni eshitdimi?"
+   },
+   {
+    "id": "uz/sulayman-and-the-ant/player-7e7e7044c1",
+    "text": "Sulaymon alayhissalom jilmayganidan keyin nima dedi?"
+   },
+   {
+    "id": "uz/sulayman-and-the-ant/player-52ad8b9f86",
+    "text": "Ne’matlari uchun Allohga hamd bo‘lsin! Men har bir mitti jonivorga mehribon bo‘laman va unga hech qachon ozor bermayman!"
+   }
+  ],
+  "text": "Sulaymon alayhissalom uni eshitdimi?\n\nSulaymon alayhissalom jilmayganidan keyin nima dedi?\n\nNe’matlari uchun Allohga hamd bo‘lsin! Men har bir mitti jonivorga mehribon bo‘laman va unga hech qachon ozor bermayman!"
+ },
+ {
+  "id": "sample__player-girl",
+  "lang": "uz",
+  "enc": "sample",
+  "speaker": "player-girl",
+  "voice": "Zephyr",
+  "style": "The player as a girl: a curious eight-year-old Arab girl. A small, light, high child's voice, bright and sweet, never an adult's or a teen's; eager and a little shy, short breaths. Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), Arabic names said the way Uzbeks say them, natural storytelling for children. Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.",
+  "lines": [
+   {
+    "id": "uz/sulayman-and-the-ant/player-28e72a8fd4",
+    "text": "Sulaymon alayhissalom uni eshitdimi?"
+   },
+   {
+    "id": "uz/sulayman-and-the-ant/player-7e7e7044c1",
+    "text": "Sulaymon alayhissalom jilmayganidan keyin nima dedi?"
+   },
+   {
+    "id": "uz/sulayman-and-the-ant/player-52ad8b9f86",
+    "text": "Ne’matlari uchun Allohga hamd bo‘lsin! Men har bir mitti jonivorga mehribon bo‘laman va unga hech qachon ozor bermayman!"
+   }
+  ],
+  "text": "Sulaymon alayhissalom uni eshitdimi?\n\nSulaymon alayhissalom jilmayganidan keyin nima dedi?\n\nNe’matlari uchun Allohga hamd bo‘lsin! Men har bir mitti jonivorga mehribon bo‘laman va unga hech qachon ozor bermayman!"
+ }
+]

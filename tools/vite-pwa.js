@@ -32,7 +32,7 @@ function versionVoices(root, files) {
   const m = JSON.parse(fs.readFileSync(src, 'utf8')), out = {};
   const ver = f => (files.get(f) ? `${f}?v=${files.get(f).rev}` : f);
   for (const [k, v] of Object.entries(m)) out[k] = typeof v === 'string' && v.startsWith('audio/') ? ver(v) : v;
-  for (const lang of ['', '_en', '_ru']) {
+  for (const lang of ['', '_en', '_ru', '_uz']) {
     const lf = path.join(root, `tools/voice_lines${lang}.json`);
     if (!fs.existsSync(lf)) continue;
     for (const L of JSON.parse(fs.readFileSync(lf, 'utf8'))) {

@@ -762,6 +762,28 @@ async function recordSingleAttempt(page, take, attachEmail = null, downloadGuard
   }
 }
 
+// The owner wants recording to be silent on this computer: every sound of our tab is muted in the page (the system volume
+// and other tabs are untouched). The downloaded WAV is the server's audio, so it stays at full volume.
+function muteTab() {
+  if (window.__rehlaMuted) return;
+  window.__rehlaMuted = true;
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function (...a) { this.muted = true; return play.apply(this, a); };
+  document.addEventListener('play', (e) => { e.target.muted = true; }, true);
+  document.querySelectorAll('audio, video').forEach((el) => { el.muted = true; });
+  const connect = window.AudioNode?.prototype.connect;
+  if (!connect) return;
+  const sinks = new WeakMap();
+  window.AudioNode.prototype.connect = function (to, ...a) {
+    if (to instanceof window.AudioDestinationNode) {
+      let g = sinks.get(this.context);
+      if (!g) { g = this.context.createGain(); g.gain.value = 0; connect.call(g, to); sinks.set(this.context, g); }
+      return connect.call(this, g, ...a);
+    }
+    return connect.call(this, to, ...a);
+  };
+}
+
 async function main() {
   const { runAll, ids, attachEmail } = parseArgs(process.argv);
 
@@ -851,6 +873,8 @@ async function main() {
     } else {
       page = await context.newPage();
     }
+    await page.addInitScript(muteTab);
+    await page.evaluate(muteTab).catch(() => {});
 
     for (let i = 0; i < queue.length; i++) {
       const take = queue[i];

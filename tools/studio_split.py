@@ -107,7 +107,35 @@ def silences(x, a, b):
 PER_LINE = '--per-line' in sys.argv     # keep each line that passes even when others of its take fail
 
 
+def split_by_pauses(b, take, x):
+    """Fallback when Whisper loses its way in a long take: the takes are asked for a pause of two seconds between
+    paragraphs, so cut in the middle of the n-1 longest silences. Every line is still checked on its own."""
+    n = len(b['lines'])
+    voiced = silences(x, 0, len(x) // FRAME)
+    head = voiced[0][1] if voiced and voiced[0][0] == 0 else 0
+    tail = voiced[-1][0] if voiced and voiced[-1][1] >= len(x) // FRAME else len(x) // FRAME
+    runs = sorted((r for r in voiced if r[0] > head and r[1] < tail), key=lambda r: r[0] - r[1])[:n - 1]
+    if len(runs) < n - 1 or any((e - s) * FRAME / SR < 0.6 for s, e in runs):
+        return None
+    cuts = sorted((s + e) / 2 * FRAME / SR for s, e in runs)
+    edges = [max(0.0, head * FRAME / SR - .05)] + cuts + [min(len(x) / SR, tail * FRAME / SR + .08)]
+    res = [{'id': L['id'], 'want': L['text'], 'start': round(edges[i], 2), 'end': round(edges[i + 1], 2)}
+           for i, L in enumerate(b['lines'])]
+    return write_checked(b, take, res, per_line=PER_LINE)
+
+
 def split(b, take):
+    r = split_by_words(b, take)
+    if not r['ok'] and b['lang'] == 'uz':
+        p = split_by_pauses(b, take, load(take))
+        if p and (p['ok'] or sum(not l['why'] for l in p['lines']) > sum(not l['why'] for l in r.get('lines', []))):
+            if PER_LINE and not p['ok']:      # the lines of this cut are the ones on disk
+                return p
+            r = p
+    return r
+
+
+def split_by_words(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
     x = load(take)
@@ -198,6 +226,8 @@ def write_checked(b, take, res, per_line=False):
             if not i or not why: r['heard'], r['score'], r['why'] = heard, sc, why
             if not why: break
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
+        # a line read twice passes the word check (Whisper drops the repeat): the length gives it away
+        if b['lang'] == 'uz' and len(r['want']) > 20 and len(r['want']) / dur < 6.5: r['why'].append(f'too long ({dur:.1f} s): read twice?')
         ok &= not r['why']
     out = {'ok': ok, 'lines': res}
     LINES.mkdir(parents=True, exist_ok=True)

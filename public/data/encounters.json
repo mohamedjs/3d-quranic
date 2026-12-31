@@ -12144,6 +12144,7 @@
         "en": "Salih and the She-Camel",
         "ru": "Салих, мир ему, и верблюдица",
         "de": "Salih und die Kamelstute",
+        "uz": "Solih alayhissalom va tuya",
         "fr": "Salih et la chamelle"
       },
       "host": "farmer",
@@ -12272,6 +12273,7 @@
         "en": "Hello, my son! Come, let us tell you the story of Prophet Salih, peace be upon him, and the she-camel.",
         "ru": "Здравствуй, сынок! Подойди, мы расскажем тебе историю пророка Салиха, мир ему, и верблюдицы.",
         "de": "Hallo, mein Junge! Komm, wir erzählen dir die Geschichte des Propheten Salih, Friede sei mit ihm, und der Kamelstute.",
+        "uz": "Salom, bolajonim! Kel, senga Allohning payg‘ambari Solih alayhissalom va tuya qissasini aytib beramiz.",
         "fr": "Bonjour, mon petit ! Viens, on va te raconter l'histoire du prophète Salih, que la paix soit sur lui, et de la chamelle."
       },
       "locked": {
@@ -12279,6 +12281,7 @@
         "en": "Hello, my son! First hear “Sulayman (Solomon) and the Ant” in the oasis orchard, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Сулейман, мир ему, и муравей» в саду оазиса, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Sulayman (Salomo) und die Ameise“ im Garten der Oase an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval vohadagi bog‘da «Sulaymon alayhissalom va chumoli» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Sulayman (Salomon) et la fourmi », c'est dans le verger de l'oasis ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -12286,6 +12289,7 @@
         "en": "We keep our promise to Allah, and we are gentle with animals and never harm them.",
         "ru": "Мы храним обещание перед Аллахом и бережно относимся к животным.",
         "de": "Wir halten unser Versprechen gegenüber Allah, und wir sind sanft zu Tieren und tun ihnen nie weh.",
+        "uz": "Allohga bergan ahdimizda turamiz, jonivorlarga muloyim bo‘lib, ularga ozor bermaymiz.",
         "fr": "On tient notre promesse envers Allah, et on est doux avec les animaux, sans jamais leur faire de mal."
       },
       "sources": [
@@ -12306,6 +12310,7 @@
           "en": "Hello, my son! Here by this sandy trail, Uncle Hamdan and I remembered the story of an ancient people called “Thamud”.",
           "ru": "Здравствуй, сынок! Здесь, у этой песчаной тропы, мы с дядей Хамданом вспомнили историю древнего народа самудян.",
           "de": "Hallo, mein Junge! Hier an diesem sandigen Pfad haben Onkel Hamdan und ich uns an die Geschichte eines alten Volkes namens „Thamud“ erinnert.",
+          "uz": "Salom, bolajonim! Mana shu qumli yo‘lda Hamdon amaking ikkalamiz «Samud» degan qadimiy qavm haqidagi qissani esladik.",
           "fr": "Bonjour, mon grand ! Ici, près de cette piste de sable, Oncle Hamdan et moi, on s'est rappelé l'histoire d'un peuple très ancien, les « Thamud »."
         },
         {
@@ -12324,11 +12329,13 @@
                   "en": "Well done, my boy! Allah blessed them with palaces and homes carved in the mountains, and sent them His prophet Salih, peace be upon him.",
                   "ru": "Молодец, сынок! Аллах даровал им дворцы и дома, высеченные в горах, и послал к ним Своего пророка Салиха, мир ему.",
                   "de": "Gut gemacht, mein Junge! Allah segnete sie mit Palästen und Häusern, die in die Berge gehauen waren, und schickte ihnen Seinen Propheten Salih, Friede sei mit ihm.",
+                  "uz": "Barakalla, bolajonim! Alloh ularga qasrlar va tog‘larda yo‘nilgan uylar ne’mat qilib bergan va payg‘ambari Solih alayhissalomni yuborgan.",
                   "fr": "Bravo ! Allah leur avait donné des palais et des maisons taillées dans les montagnes, et Il leur a envoyé Son prophète Salih, que la paix soit sur lui."
                 }
               ],
               "ru": "Да, Аллах послал к ним Своего пророка Салиха, мир ему!",
               "de": "Ja — Allah hat Seinen Propheten Salih, Friede sei mit ihm, zu ihnen geschickt!",
+              "uz": "Ha, Alloh ularga payg‘ambari Solih alayhissalomni yuborgan!",
               "fr": "Oui — Allah leur a envoyé Son prophète Salih, que la paix soit sur lui !"
             },
             {
@@ -12341,16 +12348,19 @@
                   "en": "Allah gave Thamud strength and blessings; they built palaces and carved homes in the mountains, and Allah sent them Prophet Salih, peace be upon him.",
                   "ru": "Аллах дал самудянам силу и блага: они строили дворцы и высекали дома в горах, и Аллах послал к ним пророка Салиха, мир ему.",
                   "de": "Allah gab den Thamud Stärke und viele Gaben; sie bauten Paläste und hauten sich Häuser in die Berge, und Allah schickte ihnen den Propheten Salih, Friede sei mit ihm.",
+                  "uz": "Alloh Samudga kuch-quvvat va ne’matlar berdi. Ular qasrlar qurishdi, tog‘larni yo‘nib uylar yasashdi. Alloh ularga payg‘ambari Solih alayhissalomni yubordi.",
                   "fr": "Allah avait donné aux Thamud de la force et beaucoup de bienfaits : ils construisaient des palais et taillaient des maisons dans les montagnes. Et Allah leur a envoyé le prophète Salih, que la paix soit sur lui."
                 }
               ],
               "ru": "Нет, расскажите мне о них!",
               "de": "Nein — erzähl mir von ihnen!",
+              "uz": "Yo‘q, ular haqida menga aytib bering!",
               "fr": "Non — parle-moi d'eux !"
             }
           ],
           "ru": "Ты слышал о народе самудян, которые высекали дома в горах?",
           "de": "Hast du schon vom Volk der Thamud gehört, das sich Häuser in die Berge gehauen hat?",
+          "uz": "Tog‘lardan uy yo‘nib yasagan «Samud» qavmi haqida eshitganmisan?",
           "fr": "Tu as entendu parler du peuple de Thamud, qui taillait ses maisons dans les montagnes ?"
         },
         {
@@ -12369,6 +12379,7 @@
                   "en": "He gently called them to worship Allah alone, thank Him for His blessings, and not spread harm on the earth.",
                   "ru": "Он мягко призывал их поклоняться одному Аллаху, благодарить Его за милости и не творить зла на земле.",
                   "de": "Er rief sie sanft dazu auf, Allah allein zu dienen, Ihm für Seine Gaben zu danken und kein Unheil auf der Erde zu stiften.",
+                  "uz": "U ularni muloyimlik bilan yolg‘iz Allohga ibodat qilishga, Uning ne’matlariga shukr qilishga va yer yuzida buzg‘unchilik qilmaslikka chaqirgan.",
                   "fr": "Il les appelait avec douceur à adorer Allah seul, à Le remercier pour Ses bienfaits, et à ne pas faire le mal sur la terre."
                 },
                 {
@@ -12377,11 +12388,13 @@
                   "en": "Yet most of them rejected him and asked for a sign, so Allah gave them a clear sign: a remarkable she-camel from Allah.",
                   "ru": "Но большинство из них не поверили ему и попросили знамение, и тогда Аллах даровал им ясное знамение — удивительную верблюдицу.",
                   "de": "Doch die meisten von ihnen lehnten ihn ab und verlangten ein Zeichen, darum gab Allah ihnen ein deutliches Zeichen: eine besondere Kamelstute von Allah.",
+                  "uz": "Lekin ularning ko‘pi uni yolg‘onchiga chiqarib, mo‘jiza talab qilishdi. Shunda Alloh ularga ochiq bir mo‘jiza berdi: Alloh tarafidan ulkan bir urg‘ochi tuya.",
                   "fr": "Mais la plupart l'ont rejeté et ont demandé un signe. Alors Allah leur a donné un signe très clair : une chamelle extraordinaire, venue d'Allah."
                 }
               ],
               "ru": "К чему призывал Салих, мир ему, свой народ?",
               "de": "Wozu hat Salih, Friede sei mit ihm, sein Volk aufgerufen?",
+              "uz": "Solih alayhissalom qavmini nimaga chaqirgan?",
               "fr": "À quoi Salih, que la paix soit sur lui, appelait-il son peuple ?"
             }
           ],
@@ -12406,6 +12419,7 @@
                   "en": "Salih, peace be upon him, told them the water was shared: one day for the she-camel to drink, and another known day for them.",
                   "ru": "Салих, мир ему, сообщил им, что вода поделена по очереди: один день пьёт верблюдица, а другой день пьют они.",
                   "de": "Salih, Friede sei mit ihm, sagte ihnen, dass das Wasser geteilt wird: ein Tag, an dem die Kamelstute trinkt, und ein anderer, bestimmter Tag für sie.",
+                  "uz": "Solih alayhissalom ularga suv u bilan tuya o‘rtasida taqsimlanganini aytdi: bir kun tuya ichadi, ma’lum bir kun esa o‘zlari ichishadi.",
                   "fr": "Salih, que la paix soit sur lui, leur a dit que l'eau serait partagée : un jour pour la chamelle, et un autre jour pour eux."
                 },
                 {
@@ -12414,11 +12428,13 @@
                   "en": "As the Quran says: “This is a she-camel; for her is a time of drink, and for you is a time of drink on a known day,” and he warned them: “Do not touch her with harm.”",
                   "ru": "Как сказано в Коране: «Вот верблюдица: ей пить в один день, а вам пить в известный день», и он предупредил их: «Не причиняйте ей зла».",
                   "de": "So wie der Koran sagt: „Dies ist eine Kamelstute; sie hat ihren Anteil an Wasser, und ihr habt euren Anteil an einem bestimmten Tag“, und er warnte sie: „Tut ihr nichts Böses an.“",
+                  "uz": "Qur’onda aytilganidek: «Mana bu tuya, unga suv ichish navbati bor, sizlarga ham ma’lum kunning ichish navbati bor». Va ularni ogohlantirdi: «Unga yomonlik ila tegmanglar».",
                   "fr": "Comme le dit le Coran : « Voici une chamelle ; à elle de boire un jour, et à vous de boire un jour fixé. » Et il les a prévenus : « Ne lui faites aucun mal. »"
                 }
               ],
               "ru": "В чём было испытание с этой верблюдицей?",
               "de": "Was war die Prüfung mit dieser Kamelstute?",
+              "uz": "Bu tuyada qanday sinov bor edi?",
               "fr": "Quelle était l'épreuve avec cette chamelle ?"
             }
           ],
@@ -12439,6 +12455,7 @@
               "correct": true,
               "ru": "Давать ей пить в её день и не причинять ей вреда",
               "de": "Sie an ihrem Tag trinken zu lassen und ihr nie wehzutun",
+              "uz": "O‘z kunida uni suv ichgani qo‘yib, ozor bermaslikni",
               "fr": "La laisser boire son jour et ne jamais lui faire de mal"
             },
             {
@@ -12446,6 +12463,7 @@
               "en": "To stop her from drinking water",
               "ru": "Не пускать её к воде",
               "de": "Sie am Trinken zu hindern",
+              "uz": "Unga suv ichirmaslikni",
               "fr": "L'empêcher de boire de l'eau"
             },
             {
@@ -12453,6 +12471,7 @@
               "en": "To chase her away from the mountains",
               "ru": "Прогнать её подальше от гор",
               "de": "Sie aus den Bergen zu verjagen",
+              "uz": "Uni tog‘lardan haydab yuborishni",
               "fr": "La chasser des montagnes"
             }
           ],
@@ -12461,6 +12480,7 @@
             "en": "Remember the warning of Salih, peace be upon him: “Do not touch her with harm”…",
             "ru": "Вспомни предупреждение Салиха, мир ему: «Не причиняйте ей зла»…",
             "de": "Denk an die Warnung von Salih, Friede sei mit ihm: „Tut ihr nichts Böses an“…",
+            "uz": "Solih alayhissalomning ogohlantirishini esla: «Unga yomonlik ila tegmanglar»…",
             "fr": "Souviens-toi de l'avertissement de Salih, que la paix soit sur lui : « Ne lui faites aucun mal »…"
           },
           "praise": {
@@ -12468,10 +12488,12 @@
             "en": "Well done, my son! He told them to let her drink on her day and never harm her.",
             "ru": "Молодец, сынок! Он велел оставлять ей её день для питья и не обижать её.",
             "de": "Gut gemacht, mein Junge! Er sagte ihnen, sie sollten sie an ihrem Tag trinken lassen und ihr nie wehtun.",
+            "uz": "Barakalla, bolajonim! U tuyani o‘z kunida suv ichgani qo‘yishni va unga yomonlik qilmaslikni buyurgan.",
             "fr": "Bravo ! Il leur a dit de la laisser boire le jour prévu, et de ne jamais lui faire de mal."
           },
           "ru": "Что Салих, мир ему, велел своему народу о верблюдице?",
           "de": "Was hat Salih, Friede sei mit ihm, seinem Volk über die Kamelstute gesagt?",
+          "uz": "Solih alayhissalom qavmiga tuya haqida nimani buyurgan?",
           "fr": "Qu'a dit Salih, que la paix soit sur lui, à son peuple au sujet de la chamelle ?"
         },
         {
@@ -12490,6 +12512,7 @@
                   "en": "Sadly, no! They rejected their prophet and harmed the she-camel, despite the warning of Salih, peace be upon him: “the she-camel of Allah and her drink.”",
                   "ru": "К сожалению, нет! Они отвергли пророка и причинили верблюдице вред, вопреки предупреждению Салиха, мир ему, беречь верблюдицу Аллаха и её водопой.",
                   "de": "Leider nein! Sie lehnten ihren Propheten ab und taten der Kamelstute etwas an, trotz der Warnung von Salih, Friede sei mit ihm: „Die Kamelstute Allahs und ihr Trinkanteil!“",
+                  "uz": "Afsuski, yo‘q! Ular payg‘ambarini yolg‘onchiga chiqarishdi va Solih alayhissalom: «Allohning tuyasiga va uning suv ichishiga tegmanglar», deb ogohlantirganiga qaramay, tuyaga ozor berishdi.",
                   "fr": "Malheureusement non ! Ils ont rejeté leur prophète et ont fait du mal à la chamelle, alors que Salih, que la paix soit sur lui, les avait prévenus : « La chamelle d'Allah et son tour de boire ! »"
                 },
                 {
@@ -12498,11 +12521,13 @@
                   "en": "So Allah's punishment came upon those who denied because of their wrongdoing, and Allah saved Salih, peace be upon him, and the believers by His mercy.",
                   "ru": "Тогда наказание Аллаха постигло неверующих за их грех, а Салиха, мир ему, и уверовавших с ним Аллах спас по Своей милости.",
                   "de": "Darum kam Allahs Strafe über die, die leugneten, wegen ihres Unrechts, und Allah rettete Salih, Friede sei mit ihm, und die Gläubigen durch Seine Barmherzigkeit.",
+                  "uz": "Shunda gunohlari sababli yolg‘onchiga chiqarganlarga Allohning azobi tushdi, Alloh esa Solih alayhissalomni va u bilan iymon keltirganlarni O‘z rahmati ila qutqardi.",
                   "fr": "Alors le châtiment d'Allah est tombé sur ceux qui avaient refusé de croire, à cause de leur injustice. Et Allah, dans Sa miséricorde, a sauvé Salih, que la paix soit sur lui, et les croyants."
                 }
               ],
               "ru": "Сохранили ли самудяне это обещание?",
               "de": "Hat das Volk der Thamud dieses Versprechen gehalten?",
+              "uz": "Samud qavmi bu ahdda turdimi?",
               "fr": "Le peuple de Thamud a-t-il tenu cette promesse ?"
             }
           ],
@@ -12518,6 +12543,7 @@
           "en": "Come, let's listen to the verses from Surat ash-Shams in the sheikh's voice.",
           "ru": "Давай послушаем аяты из суры «Аш-Шамс» в чтении шейха.",
           "de": "Komm, lass uns die Verse aus der Sure asch-Schams mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Shams surasi oyatlarini qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les versets de la sourate ach-Chams."
         },
         {
@@ -12532,6 +12558,7 @@
           "en": "Every creature around us is a trust from Allah; kindness to animals and obeying Allah lead to safety.",
           "ru": "Каждое создание вокруг — доверенное нам от Аллаха; доброта к животным и послушание Аллаху ведут к спасению.",
           "de": "Jedes Geschöpf um uns herum ist uns von Allah anvertraut; Freundlichkeit zu Tieren und Gehorsam gegenüber Allah führen zu Sicherheit.",
+          "uz": "Atrofimizdagi har bir jonivor — Allohning omonati. Hayvonlarga muloyimlik va Allohga itoat najot yo‘lidir.",
           "fr": "Chaque créature autour de nous, Allah nous la confie. Être doux avec les animaux et obéir à Allah, c'est ça qui nous protège."
         },
         {
@@ -12546,6 +12573,7 @@
               "correct": true,
               "ru": "Хранить обещание перед Аллахом и бережно относиться к животным",
               "de": "Unser Versprechen gegenüber Allah zu halten und gut zu Tieren zu sein",
+              "uz": "Allohga bergan ahdimizda turamiz, hayvonlarga muloyim bo‘lamiz va ozor bermaymiz",
               "fr": "Tenir notre promesse envers Allah et être doux avec les animaux"
             },
             {
@@ -12553,6 +12581,7 @@
               "en": "To break a promise when no one is looking",
               "ru": "Нарушать обещание, когда никто не видит",
               "de": "Ein Versprechen zu brechen, wenn niemand hinschaut",
+              "uz": "Hech kim ko‘rmasa, va’dani buzamiz",
               "fr": "Rompre une promesse quand personne ne regarde"
             },
             {
@@ -12560,6 +12589,7 @@
               "en": "To forget Allah's blessings upon us",
               "ru": "Забывать о милостях Аллаха",
               "de": "Allahs Gaben an uns zu vergessen",
+              "uz": "Allohning bizga bergan ne’matlarini unutamiz",
               "fr": "Oublier les bienfaits d'Allah sur nous"
             }
           ],
@@ -12568,6 +12598,7 @@
             "en": "Remember why Salih, peace be upon him, warned them not to harm the she-camel…",
             "ru": "Вспомни, почему Салих, мир ему, предупреждал не причинять зла верблюдице…",
             "de": "Denk daran, warum Salih, Friede sei mit ihm, sie gewarnt hat, der Kamelstute nichts anzutun…",
+            "uz": "Esla: Solih alayhissalom nega ularni tuyaga ozor bermaslikdan ogohlantirgan?",
             "fr": "Souviens-toi pourquoi Salih, que la paix soit sur lui, les a avertis de ne pas faire de mal à la chamelle…"
           },
           "praise": {
@@ -12575,10 +12606,12 @@
             "en": "Excellent, my boy! Keeping our promise to Allah and showing mercy to animals are among the finest manners.",
             "ru": "Отлично, сынок! Верность обещанию перед Аллахом и милосердие к животным — прекрасные качества.",
             "de": "Ausgezeichnet, mein Junge! Unser Versprechen gegenüber Allah zu halten und barmherzig zu Tieren zu sein gehört zum allerbesten Benehmen.",
+            "uz": "Juda soz, bolajonim! Allohga bergan ahdda turish va hayvonlarga rahm qilish eng chiroyli xulqlardandir.",
             "fr": "Excellent ! Tenir sa promesse envers Allah et être gentil avec les animaux, ce sont de très belles manières."
           },
           "ru": "Так чему нас учит история Салиха, мир ему, и верблюдицы?",
           "de": "Was lernen wir also aus der Geschichte von Salih, Friede sei mit ihm, und der Kamelstute?",
+          "uz": "Xo‘sh, Solih alayhissalom va tuya qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Salih, que la paix soit sur lui, et de la chamelle nous apprend ?"
         },
         {
@@ -12588,6 +12621,7 @@
           "en": "I will obey Allah, keep my promise, and be gentle with every animal I meet!",
           "ru": "Я буду слушаться Аллаха, сдерживать обещания и беречь каждое животное!",
           "de": "Ich werde Allah gehorchen, mein Versprechen halten und sanft zu jedem Tier sein, dem ich begegne!",
+          "uz": "Men Allohga itoat qilaman, ahdimda turaman va ko‘rgan har bir hayvonga muloyim bo‘laman!",
           "fr": "J'obéirai à Allah, je tiendrai ma promesse, et je serai doux avec tous les animaux que je croise !"
         },
         {
@@ -12600,6 +12634,7 @@
         "en": "You learned the story of Salih, peace be upon him, and the she-camel.",
         "ru": "Ты узнал историю Салиха, мир ему, и верблюдицы.",
         "de": "Du hast die Geschichte von Salih, Friede sei mit ihm, und der Kamelstute gelernt.",
+        "uz": "Sen Solih alayhissalom va tuya qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Salih, que la paix soit sur lui, et de la chamelle."
       },
       "narration": {
@@ -12607,6 +12642,7 @@
         "en": "Go to Grandpa Salim and Uncle Hamdan beside the desert trail in the Eastern Fields.",
         "ru": "Иди к дедушке Салиму и дяде Хамдану у пустынной тропы в Восточных полях.",
         "de": "Geh zu Opa Salim und Onkel Hamdan neben dem Wüstenpfad auf den Östlichen Feldern.",
+        "uz": "Sharqiy dalalardagi sahro yo‘li yoniga, Salim bobo bilan Hamdon amakining oldiga bor.",
         "fr": "Va voir Papi Salim et Oncle Hamdan près de la piste du désert, dans les champs de l'Est."
       }
     },

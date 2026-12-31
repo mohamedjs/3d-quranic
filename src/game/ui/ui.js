@@ -218,7 +218,7 @@ export const STR = {
     difficulty: 'Qiyinlik darajasi', diffNote: 'Hali ochilmagan qissalarga qo‘llanadi', gateObj: 'Tanga yig‘', gatePrep: 'Yo‘lga tangalar qo‘yilyapti…', gateOpen: 'Qissa ochildi! 🎉',
     gateLine: n => `Qissani ochish uchun yo‘ldan yana ${n} ta tanga yig‘!`,
     stGated: 'Tanga yig‘', stChain: 'Oldingi qissadan keyin', catEmpty: 'In sha Alloh, bu bo‘lim qissalari tez orada', coinsWord: 'tanga',
-    stickRow: 'Dastak tomoni', stickLeft: 'Chap', stickRight: 'O‘ng', rateRow: 'O‘yinni baholash', rateGo: 'Baholash', supRow: 'O‘yinni qo‘llab-quvvatlash', supOpen: 'Ota-onalar uchun', supGate: 'Ota-onalar uchun savol', supPick: 'Miqdorni tanlang',
+    stickRow: 'Dastak tomoni', stickLeft: 'Chap', stickRight: 'O‘ng', rateRow: 'O‘yinni baholash', rateGo: 'Baholash', supRow: 'O‘yinni qo‘llab-quvvatlash', supOpen: 'Ota-onalar uchun', supGate: 'Ota-onalar uchun savol', supPick: 'Summani tanlang',
     supText: 'Ixtiyoriy bir martalik to‘lov o‘yinni yaxshilashimizga yordam beradi. Hamma qissalar usiz ham ochiq.',
     supPay: '{price} bilan qo‘llab-quvvatlash', supThanks: 'Qo‘llab-quvvatlaganingiz uchun rahmat!',
     supPending: 'To‘lov kutilmoqda. Uni do‘kon yakunlaydi.', supError: 'To‘lov amalga oshmadi. Qayta urinib ko‘ring.',

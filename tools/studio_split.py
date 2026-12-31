@@ -186,9 +186,13 @@ def write_checked(b, take, res, per_line=False):
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(dst)],
                                    capture_output=True, text=True).stdout.strip() or 0)
         xp = np.pad(load(dst), (int(SR * 0.3), int(SR * 0.3)))
-        seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False, initial_prompt=PROMPT.get(b['lang']))
-        r['heard'] = ''.join(sg.text for sg in seg).strip()
-        r['score'], r['why'] = check(r['want'], r['heard'], lang=b['lang'])
+        # with a prompt Whisper sometimes drops a line's first words: a failing uz line gets a second hearing without it
+        for i, prompt in enumerate([PROMPT[b['lang']], None] if b['lang'] in PROMPT else [None]):
+            seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False, initial_prompt=prompt)
+            heard = ''.join(sg.text for sg in seg).strip()
+            sc, why = check(r['want'], heard, lang=b['lang'])
+            if not i or not why: r['heard'], r['score'], r['why'] = heard, sc, why
+            if not why: break
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
         ok &= not r['why']
     out = {'ok': ok, 'lines': res}

@@ -11612,6 +11612,7 @@
         "en": "Sulayman (Solomon) and the Ant",
         "ru": "Сулейман, мир ему, и муравей",
         "de": "Sulayman (Salomo) und die Ameise",
+        "uz": "Sulaymon alayhissalom va chumoli",
         "fr": "Sulayman (Salomon) et la fourmi"
       },
       "host": "aunt",
@@ -11740,6 +11741,7 @@
         "en": "Hello, my darling! Watch where you step — there are little ants walking here! Come, let me tell you a lovely story.",
         "ru": "Здравствуй, мой милый! Смотри под ноги — тут бегут маленькие муравьи! Подойди, я расскажу тебе чудесную историю.",
         "de": "Hallo, mein Schatz! Pass auf, wo du hintrittst — hier laufen kleine Ameisen! Komm, ich erzähle dir eine schöne Geschichte.",
+        "uz": "Salom, jonim! Qadamingni qayerga qo‘yayotganingga qara, bu yerda mayda chumolilar yuribdi! Kel, senga chiroyli bir qissa aytib beraman.",
         "fr": "Bonjour, mon chéri ! Fais attention où tu marches, il y a de petites fourmis par ici ! Viens, je vais te raconter une belle histoire."
       },
       "locked": {
@@ -11747,6 +11749,7 @@
         "en": "Hello, my darling! First hear “Yunus (Jonah) and the Whale” by the riverbank, then come to us.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Юнус, мир ему, и кит» на берегу реки, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Yunus (Jona) und der Wal“ am Flussufer an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval daryo bo‘yida «Yunus alayhissalom va kit» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Yunus (Jonas) et la baleine », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -11754,6 +11757,7 @@
         "en": "Be kind to tiny creatures, and thank Allah for His blessings every day.",
         "ru": "Береги маленьких созданий и каждый день благодари Аллаха за Его милости.",
         "de": "Sei gut zu kleinen Geschöpfen und danke Allah jeden Tag für Seine Gaben.",
+        "uz": "Kichik jonivorlarga rahm qil va har kuni Allohning ne’matlariga shukr ayt.",
         "fr": "Sois doux avec les petites bêtes, et remercie Allah pour tout ce qu'Il te donne, chaque jour."
       },
       "sources": [
@@ -11770,6 +11774,7 @@
           "en": "Hello, my darling! I am Aunt Salma, the orchard keeper. I was checking the palms with Grandma Amina when I saw a line of tiny ants, and we remembered the story of Allah's prophet Sulayman, peace be upon him, and the ant.",
           "ru": "Здравствуй, мой милый! Я тётя Сальма, хозяйка сада. Я осматривала пальмы вместе с бабушкой Аминой, увидела цепочку маленьких муравьёв — и мы вспомнили историю пророка Аллаха Сулеймана, мир ему, и муравья.",
           "de": "Hallo, mein Schatz! Ich bin Tante Salma, die Hüterin des Palmengartens. Ich habe mit Oma Amina nach den Palmen geschaut, als ich eine Reihe winziger Ameisen sah, und wir haben uns an die Geschichte von Allahs Propheten Sulayman, Friede sei mit ihm, und der Ameise erinnert.",
+          "uz": "Salom, jonim! Men Salma xolaman, bog‘ egasiman. Amina buvi bilan xurmolarni ko‘zdan kechirayotgan edik, mayda chumolilar qatorini ko‘rib, Allohning payg‘ambari Sulaymon alayhissalom va chumoli qissasi esimizga tushdi.",
           "fr": "Bonjour, mon chéri ! Je suis Tante Salma, je m'occupe du verger. Je regardais les palmiers avec Mamie Amina quand on a vu une file de toutes petites fourmis… et ça nous a fait penser à l'histoire du prophète Sulayman, que la paix soit sur lui, et de la fourmi."
         },
         {
@@ -11788,11 +11793,13 @@
                   "en": "Well done, my darling! Allah taught him the language of birds and gave him a great kingdom — yet he was always humble and grateful to Allah.",
                   "ru": "Молодец, мой милый! Аллах научил его языку птиц и даровал ему великое царство, но при этом он всегда оставался скромным и благодарным Аллаху.",
                   "de": "Gut gemacht, mein Schatz! Allah lehrte ihn die Sprache der Vögel und gab ihm ein großes Königreich — und trotzdem war er immer bescheiden und dankbar zu Allah.",
+                  "uz": "Barakalla, jonim! Alloh unga qushlar tilini o‘rgatdi va ulkan podshohlik berdi. Shunday bo‘lsa ham, u doim kamtar edi va Allohga shukr qilardi.",
                   "fr": "Bravo ! Allah lui a appris le langage des oiseaux et lui a donné un grand royaume. Et pourtant, il est toujours resté humble et reconnaissant envers Allah."
                 }
               ],
               "ru": "Он понимал язык птиц и животных!",
               "de": "Er konnte die Sprache der Vögel und Tiere verstehen!",
+              "uz": "U qushlar va hayvonlarning tilini tushunardi!",
               "fr": "Il comprenait le langage des oiseaux et des animaux !"
             },
             {
@@ -11805,16 +11812,19 @@
                   "en": "With all my heart, little one! Allah gave Sulayman, peace be upon him, great knowledge and a kingdom, and taught him the language of birds — so he could understand them and tiny creatures too!",
                   "ru": "С удовольствием, малыш! Аллах даровал Сулейману, мир ему, великое знание и царство, научил его языку птиц — он понимал даже крошечных созданий!",
                   "de": "Von ganzem Herzen gern, Kleiner! Allah gab Sulayman, Friede sei mit ihm, großes Wissen und ein Königreich und lehrte ihn die Sprache der Vögel — so konnte er sie und auch winzige Geschöpfe verstehen!",
+                  "uz": "Jonim bilan, jajjim! Alloh Sulaymon alayhissalomga ilm va ulkan podshohlik berdi, unga qushlar tilini o‘rgatdi. U qushlarning ovozini ham, mitti jonivorlar nima deyayotganini ham tushunardi!",
                   "fr": "Avec plaisir ! Allah a donné à Sulayman, que la paix soit sur lui, un grand savoir et un royaume, et lui a appris le langage des oiseaux. Il pouvait les comprendre, et même les toutes petites bêtes !"
                 }
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl es mir!",
+              "uz": "Yo‘q, menga aytib bering!",
               "fr": "Non — raconte-moi !"
             }
           ],
           "ru": "Знаешь ли ты, какой удивительный дар Аллах дал Своему пророку Сулейману, сыну Дауда, мир им обоим?",
           "de": "Kennst du die erstaunliche Gabe, die Allah Seinem Propheten Sulayman, dem Sohn von Dawud, Friede sei mit ihnen, geschenkt hat?",
+          "uz": "Alloh O‘z payg‘ambari Sulaymon ibn Dovud alayhimassalomga qanday ajoyib ne’mat berganini bilasanmi?",
           "fr": "Tu sais quel don extraordinaire Allah a fait à Son prophète Sulayman, fils de Dawud, que la paix soit sur eux ?"
         },
         {
@@ -11833,6 +11843,7 @@
                   "en": "One day, Sulayman, peace be upon him, set out with his great army of humans, jinn, and birds, all marching in neat order.",
                   "ru": "Однажды Сулейман, мир ему, отправился в путь со своим большим войском из людей, джиннов и птиц — все они шли стройным порядком.",
                   "de": "Eines Tages zog Sulayman, Friede sei mit ihm, mit seinem großen Heer aus Menschen, Dschinn und Vögeln los, und alle marschierten in schöner Ordnung.",
+                  "uz": "Kunlarning birida Sulaymon alayhissalom insonlar, jinlar va qushlardan iborat katta qo‘shini bilan yo‘lga chiqdi, hammasi saf tortib, tartib bilan borardi.",
                   "fr": "Un jour, Sulayman, que la paix soit sur lui, partit avec sa grande armée d'hommes, de djinns et d'oiseaux, tous marchant en bon ordre."
                 },
                 {
@@ -11841,11 +11852,13 @@
                   "en": "And they came upon the Valley of the Ants — a place where many ants lived.",
                   "ru": "И они подошли к Долине муравьёв — месту, где жило много муравьёв.",
                   "de": "Und sie kamen zum Tal der Ameisen — einem Ort, an dem viele Ameisen lebten.",
+                  "uz": "Ular chumolilar vodiysidan, ya’ni juda ko‘p chumoli yashaydigan joydan o‘tishdi.",
                   "fr": "Et ils arrivèrent à la vallée des fourmis — un endroit où vivaient beaucoup de fourmis."
                 }
               ],
               "ru": "А что случилось в истории про муравья?",
               "de": "Was ist in der Geschichte mit der Ameise passiert?",
+              "uz": "Chumoli qissasida nima bo‘lgan?",
               "fr": "Que s'est-il passé dans l'histoire de la fourmi ?"
             }
           ],
@@ -11870,6 +11883,7 @@
                   "en": "A tiny ant saw the mighty army approaching. Caring for her fellow ants, she called out: “O ants, enter your homes so that Sulayman and his soldiers do not crush you while they do not notice.”",
                   "ru": "Маленький муравей увидел приближающееся огромное войско, позаботился о своих собратьях и крикнул: «О муравьи! Войдите в свои жилища, чтобы Сулейман и его воины не раздавили вас, сами того не замечая».",
                   "de": "Eine winzige Ameise sah das mächtige Heer näher kommen. Weil sie sich um die anderen Ameisen sorgte, rief sie: „O ihr Ameisen, geht in eure Wohnungen, damit Sulayman und seine Heerscharen euch nicht zertreten, ohne es zu merken.“",
+                  "uz": "Kichkina bir chumoli ulkan qo‘shin kelayotganini ko‘rdi, sheriklari uchun qo‘rqdi va ovozi boricha qichqirdi: «Ey chumolilar, inlaringizga kiringlar, tag‘in Sulaymon va uning lashkarlari o‘zlari sezmagan holda sizlarni bosib ketmasin!»",
                   "fr": "Une toute petite fourmi vit approcher la puissante armée. Soucieuse de ses sœurs, elle cria : « Ô fourmis, entrez dans vos demeures, de peur que Sulayman et ses armées ne vous écrasent sans s'en rendre compte. »"
                 },
                 {
@@ -11878,11 +11892,13 @@
                   "en": "Look how wise and fair the ant was! She warned her fellows, and added “while they do not notice” — knowing they would never hurt them on purpose.",
                   "ru": "Посмотри, какой умный и справедливый был муравей! Он предупредил остальных и добавил «сами того не замечая», зная, что они не причинят вреда нарочно.",
                   "de": "Schau, wie klug und gerecht die Ameise war! Sie warnte die anderen und fügte hinzu „ohne es zu merken“ — denn sie wusste, dass sie ihnen niemals absichtlich wehtun würden.",
+                  "uz": "Chumolining aqli va insofiga qara! U sheriklarini ogohlantirdi va «o‘zlari sezmagan holda» dedi, ya’ni ular bizga ataylab ozor bermasligini bilardi.",
                   "fr": "Regarde comme la fourmi était sage et juste ! Elle a prévenu ses sœurs, et elle a ajouté « sans s'en rendre compte », parce qu'elle savait qu'ils ne leur feraient jamais de mal exprès."
                 }
               ],
               "ru": "И что сделал муравей?",
               "de": "Was hat die Ameise gemacht?",
+              "uz": "Chumoli nima qildi?",
               "fr": "Qu'a fait la fourmi ?"
             }
           ],
@@ -11907,11 +11923,13 @@
                   "en": "Yes! By Allah's miracle he heard and understood her. He was not proud and did not ignore the tiny ant — Allah says of him: “so he smiled, laughing at her words”, delighted by her care for the ants and by Allah's blessing!",
                   "ru": "Да! По чуду Аллаха он услышал и понял его слова. Он не возгордился и не прошёл мимо крошечного муравья — Аллах сказал о нём: «он улыбнулся, засмеявшись его словам», радуясь его заботе и милости Аллаха!",
                   "de": "Ja! Durch Allahs Wunder hörte und verstand er sie. Er war nicht hochmütig und überhörte die winzige Ameise nicht — Allah sagt über ihn: „Da lächelte er, belustigt über ihre Worte“, voller Freude über ihre Sorge um die Ameisen und über Allahs Gabe!",
+                  "uz": "Ha! Allohning mo‘jizasi bilan uni eshitdi va so‘zini tushundi. U kibrlanmadi, mitti chumolini e’tiborsiz qoldirmadi. Alloh u haqda: «Uning so‘zidan tabassum qilib kuldi», degan. Chumolining sheriklariga g‘amxo‘rligidan va Alloh bergan ne’matdan quvonib jilmaydi!",
                   "fr": "Oui ! Par un miracle d'Allah, il l'a entendue et l'a comprise. Il n'était pas orgueilleux, il n'a pas ignoré la petite fourmi. Allah dit de lui : « Il sourit, amusé par ses paroles », content qu'elle prenne soin des autres fourmis, et heureux du bienfait d'Allah !"
                 }
               ],
               "ru": "И Сулейман, мир ему, услышал его?",
               "de": "Hat Sulayman, Friede sei mit ihm, sie gehört?",
+              "uz": "Sulaymon alayhissalom uni eshitdimi?",
               "fr": "Sulayman, que la paix soit sur lui, l'a-t-il entendue ?"
             }
           ],
@@ -11932,6 +11950,7 @@
               "correct": true,
               "ru": "Чтобы предупредить их и они успели спрятаться в жилищах",
               "de": "Um sie zu warnen, damit sie in ihre Wohnungen gehen und in Sicherheit sind",
+              "uz": "Inlariga kirib, omon qolishlari uchun ogohlantirdi",
               "fr": "Pour les prévenir d'entrer dans leurs demeures et rester en sécurité"
             },
             {
@@ -11939,6 +11958,7 @@
               "en": "To play with them on the road",
               "ru": "Чтобы поиграть с ними на дороге",
               "de": "Um mit ihnen auf dem Weg zu spielen",
+              "uz": "Yo‘lda ular bilan o‘ynamoqchi edi",
               "fr": "Pour jouer avec elles sur le chemin"
             },
             {
@@ -11946,6 +11966,7 @@
               "en": "Because she was angry at the other ants",
               "ru": "Потому что сердился на других муравьёв",
               "de": "Weil sie wütend auf die anderen Ameisen war",
+              "uz": "Chumolilardan jahli chiqqandi",
               "fr": "Parce qu'elle était fâchée contre les autres fourmis"
             }
           ],
@@ -11954,6 +11975,7 @@
             "en": "Remember what she said: “Enter your homes”…",
             "ru": "Вспомни слова муравья: «Войдите в свои жилища»…",
             "de": "Denk daran, was sie sagte: „Geht in eure Wohnungen“…",
+            "uz": "Uning gapini esla: «Inlaringizga kiringlar»…",
             "fr": "Souviens-toi de ce qu'elle a dit : « Entrez dans vos demeures »…"
           },
           "praise": {
@@ -11961,10 +11983,12 @@
             "en": "Well done, my darling! She cared deeply about keeping the other ants safe.",
             "ru": "Молодец, мой милый! Муравей заботился о безопасности всех остальных.",
             "de": "Gut gemacht, mein Schatz! Es war ihr sehr wichtig, die anderen Ameisen zu beschützen.",
+            "uz": "Barakalla, jonim! U boshqa chumolilarning omon qolishini o‘ylagan edi.",
             "fr": "Bravo ! Elle voulait vraiment protéger les autres fourmis."
           },
           "ru": "Зачем муравей позвал остальных муравьёв, когда увидел войско?",
           "de": "Warum hat die Ameise die anderen Ameisen gerufen, als sie das Heer sah?",
+          "uz": "Qo‘shinni ko‘rgan chumoli nega boshqa chumolilarni chaqirdi?",
           "fr": "Pourquoi la fourmi a-t-elle appelé les autres quand elle a vu l'armée ?"
         },
         {
@@ -11983,6 +12007,7 @@
                   "en": "He immediately turned to Allah in gratitude and prayer, saying: “My Lord, enable me to be grateful for Your favour which You have bestowed upon me and upon my parents, and to do righteous deeds that please You.”",
                   "ru": "Он сразу обратился к Аллаху с благодарностью и мольбой: «Господь мой! Внуши мне быть благодарным за Твою милость, которую Ты оказал мне и моим родителям, и совершать праведные дела, которыми Ты будешь доволен».",
                   "de": "Er wandte sich sofort dankbar und betend an Allah und sagte: „Mein Herr, gib mir ein, für Deine Gunst dankbar zu sein, die Du mir und meinen Eltern erwiesen hast, und rechtschaffen zu handeln, womit Du zufrieden bist.“",
+                  "uz": "U darrov Allohga shukr va duo bilan yuzlandi: «Robbim, menga va ota-onamga bergan ne’matingga shukr qilishimga va Sen rozi bo‘ladigan solih amal qilishimga meni muvaffaq qilgin».",
                   "fr": "Il se tourna tout de suite vers Allah avec reconnaissance et prière, en disant : « Seigneur, permets-moi de rendre grâce pour le bienfait dont Tu m'as comblé ainsi que mes parents, et de faire une bonne œuvre que Tu agrées. »"
                 },
                 {
@@ -11991,11 +12016,13 @@
                   "en": "Even though he was a great prophet and king, he remembered that every blessing comes from Allah, and asked Him to help him be grateful, do good, and include him among His righteous servants.",
                   "ru": "Хотя он был великим пророком и царём, он помнил, что каждая милость — от Аллаха, и просил помочь ему быть благодарным, творить добро и ввести его по Своей милости в число праведных рабов.",
                   "de": "Obwohl er ein großer Prophet und König war, erinnerte er sich daran, dass jede Gabe von Allah kommt, und bat Ihn, ihm zu helfen, dankbar zu sein, Gutes zu tun und ihn zu Seinen rechtschaffenen Dienern zu zählen.",
+                  "uz": "U payg‘ambar va ulug‘ podshoh bo‘lsa ham, har bir ne’mat Allohdan ekanini unutmadi. Allohdan shukr qilish va solih amal qilishda yordam berishini va uni O‘z rahmati bilan solih bandalari qatoriga kiritishini so‘radi.",
                   "fr": "Même s'il était un grand prophète et un roi, il n'oubliait pas que tout vient d'Allah. Il Lui demandait de l'aider à être reconnaissant, à faire le bien, et à être parmi Ses serviteurs vertueux."
                 }
               ],
               "ru": "А что сказал Сулейман, мир ему, после того как улыбнулся?",
               "de": "Was hat Sulayman, Friede sei mit ihm, gesagt, nachdem er gelächelt hatte?",
+              "uz": "Sulaymon alayhissalom jilmayganidan keyin nima dedi?",
               "fr": "Qu'a dit Sulayman, que la paix soit sur lui, après avoir souri ?"
             }
           ],
@@ -12011,6 +12038,7 @@
           "en": "Come, let's hear the two verses with the ant's words and the prayer of Sulayman, peace be upon him, in the sheikh's voice.",
           "ru": "Давай послушаем в чтении шейха два аята о словах муравья и мольбе Сулеймана, мир ему.",
           "de": "Komm, lass uns die beiden Verse mit den Worten der Ameise und dem Bittgebet von Sulayman, Friede sei mit ihm, mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, chumolining so‘zi va Sulaymon alayhissalomning duosi bor ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les deux versets où parle la fourmi, et où Sulayman, que la paix soit sur lui, fait son invocation."
         },
         {
@@ -12030,6 +12058,7 @@
               "correct": true,
               "ru": "Беречь маленьких созданий и всегда благодарить Аллаха за Его милости",
               "de": "Uns um kleine Geschöpfe zu kümmern und Allah immer für Seine Gaben zu danken",
+              "uz": "Kichik jonivorlarga rahm qilamiz va Allohning ne’matlariga doim shukr qilamiz",
               "fr": "Prendre soin des petites créatures et toujours remercier Allah pour Ses bienfaits"
             },
             {
@@ -12037,6 +12066,7 @@
               "en": "That tiny creatures do not matter at all",
               "ru": "Что маленькие создания совсем не важны",
               "de": "Dass winzige Geschöpfe überhaupt nicht wichtig sind",
+              "uz": "Kichik jonivorlarning umuman ahamiyati yo‘q",
               "fr": "Que les petites créatures n'ont aucune importance"
             },
             {
@@ -12044,6 +12074,7 @@
               "en": "To boast when Allah gives us many blessings",
               "ru": "Гордиться, когда Аллах даёт нам много благ",
               "de": "Anzugeben, wenn Allah uns viele Gaben schenkt",
+              "uz": "Alloh ko‘p ne’mat bersa, kibrlanamiz",
               "fr": "Nous vanter quand Allah nous donne beaucoup de bienfaits"
             }
           ],
@@ -12052,6 +12083,7 @@
             "en": "Remember how Sulayman, peace be upon him, treated the tiny ant, and how he thanked Allah…",
             "ru": "Вспомни, как Сулейман, мир ему, отнёсся к маленькому муравью и как поблагодарил Аллаха…",
             "de": "Denk daran, wie Sulayman, Friede sei mit ihm, die winzige Ameise behandelt hat und wie er Allah gedankt hat…",
+            "uz": "Sulaymon alayhissalom mitti chumoliga qanday muomala qilganini va Allohga qanday shukr qilganini esla…",
             "fr": "Souviens-toi comment Sulayman, que la paix soit sur lui, a traité la petite fourmi, et comment il a remercié Allah…"
           },
           "praise": {
@@ -12059,10 +12091,12 @@
             "en": "Excellent, my darling! Every creature Allah made deserves kindness, and every blessing deserves gratitude.",
             "ru": "Отлично, мой милый! Каждое создание Аллаха достойно доброты, а каждая милость — благодарности.",
             "de": "Ausgezeichnet, mein Schatz! Jedes Geschöpf, das Allah gemacht hat, verdient Freundlichkeit, und jede Gabe verdient Dankbarkeit.",
+            "uz": "Juda soz, jonim! Alloh yaratgan har bir jonivor rahm-shafqatga loyiq, har bir ne’mat esa shukrga loyiq.",
             "fr": "Excellent ! Chaque créature d'Allah mérite qu'on soit doux avec elle, et chaque bienfait mérite qu'on dise merci."
           },
           "ru": "Так чему нас учит история Сулеймана, мир ему, и муравья?",
           "de": "Was lernen wir also aus der Geschichte von Sulayman, Friede sei mit ihm, und der Ameise?",
+          "uz": "Xo‘sh, Sulaymon alayhissalom va chumoli qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Sulayman, que la paix soit sur lui, et de la fourmi nous apprend ?"
         },
         {
@@ -12072,6 +12106,7 @@
           "en": "Praise be to Allah for His blessings! I will be gentle with every little creature and never hurt it!",
           "ru": "Хвала Аллаху за Его милости! Я буду беречь каждое маленькое создание и никогда не обижу его!",
           "de": "Gelobt sei Allah für Seine Gaben! Ich werde sanft zu jedem kleinen Geschöpf sein und ihm nie wehtun!",
+          "uz": "Ne’matlari uchun Allohga hamd bo‘lsin! Men har bir mitti jonivorga mehribon bo‘laman va unga hech qachon ozor bermayman!",
           "fr": "Louange à Allah pour tout ce qu'Il nous donne ! Je serai doux avec toutes les petites bêtes, et je ne leur ferai jamais de mal !"
         },
         {
@@ -12084,6 +12119,7 @@
         "en": "You learned the story of Sulayman, peace be upon him, and the ant.",
         "ru": "Ты узнал историю Сулеймана, мир ему, и муравья.",
         "de": "Du hast die Geschichte von Sulayman, Friede sei mit ihm, und der Ameise gelernt.",
+        "uz": "Sen Sulaymon alayhissalom va chumoli qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Sulayman, que la paix soit sur lui, et de la fourmi."
       },
       "narration": {
@@ -12091,6 +12127,7 @@
         "en": "Go to Aunt Salma and Grandma Amina in the oasis orchard, east of the pond among the palms.",
         "ru": "Иди к тёте Сальме и бабушке Амине в сад оазиса, к востоку от пруда среди пальм.",
         "de": "Geh zu Tante Salma und Oma Amina in den Garten der Oase, östlich vom Teich zwischen den Palmen.",
+        "uz": "Vohadagi bog‘ga, hovuzdan sharqdagi xurmolar orasiga bor, u yerda Salma xola bilan Amina buvi bor.",
         "fr": "Va voir Tante Salma et Mamie Amina dans le verger de l'oasis, à l'est de l'étang, parmi les palmiers."
       }
     },

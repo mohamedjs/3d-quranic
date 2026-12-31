@@ -8653,6 +8653,7 @@
         "en": "Ibrahim (Abraham): The Fire Made Cool",
         "ru": "Ибрахим, мир ему: прохладный огонь",
         "de": "Ibrahim (Abraham): Das Feuer, das kühl wurde",
+        "uz": "Ibrohim alayhissalom: salqin bo‘lgan olov",
         "fr": "Ibrahim (Abraham) : le feu devenu frais"
       },
       "host": "hamdan",
@@ -8781,6 +8782,7 @@
         "en": "Hello, little one! Do you know the story of the young man who feared no one but Allah?",
         "ru": "Здравствуй, малыш! Ты знаешь историю о юноше, который боялся только Аллаха?",
         "de": "Hallo, Kleiner! Kennst du die Geschichte von dem jungen Mann, der niemanden fürchtete außer Allah?",
+        "uz": "Salom, jajji mehmon! Allohdan boshqa hech kimdan qo‘rqmagan yigitning qissasini bilasanmi?",
         "fr": "Bonjour, mon petit ! Tu connais l'histoire du jeune homme qui n'avait peur de personne, à part Allah ?"
       },
       "locked": {
@@ -8788,6 +8790,7 @@
         "en": "Hello, little one! First hear “Nuh and the Ark” by the riverbank, then come to us.",
         "ru": "Здравствуй, малыш! Сначала послушай историю «Нух и ковчег» на берегу реки, а потом приходи к нам.",
         "de": "Hallo, Kleiner! Hör dir zuerst „Nuh und die Arche“ am Flussufer an, dann komm zu uns.",
+        "uz": "Salom, jajji mehmon! Avval daryo bo‘yida «Nuh va kema» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Nuh et l'arche », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -8795,6 +8798,7 @@
         "en": "Think with your mind, worship Allah alone, and trust in Him.",
         "ru": "Думай своей головой, поклоняйся одному Аллаху и уповай на Него.",
         "de": "Denk mit deinem Verstand, diene Allah allein und vertrau auf Ihn.",
+        "uz": "Aqlingni ishlatib o‘yla, yolg‘iz Allohga ibodat qil va Unga tavakkal qil.",
         "fr": "Réfléchis avec ta tête, adore Allah seul, et fais-Lui confiance."
       },
       "sources": [
@@ -8813,6 +8817,7 @@
           "en": "Hello, little one! Today's story is about Allah's prophet Ibrahim, peace be upon him, the friend of the Most Merciful. He was a clever young man who thought with his mind and loved Allah.",
           "ru": "Здравствуй, малыш! Наша сегодняшняя история о пророке Аллаха Ибрахиме, мир ему, друге Милостивого. Он был умным юношей, думал своей головой и любил Аллаха.",
           "de": "Hallo, Kleiner! Die Geschichte von heute handelt von Allahs Propheten Ibrahim, Friede sei mit ihm, dem Freund des Allerbarmers. Er war ein kluger junger Mann, der mit seinem Verstand nachdachte und Allah liebte.",
+          "uz": "Salom, jajji mehmon! Bugungi qissamiz Allohning payg‘ambari Ibrohim alayhissalom, ya’ni Xalilur Rahmon haqida. U aqlini ishlatib o‘ylaydigan, Allohni yaxshi ko‘radigan zukko yigit edi.",
           "fr": "Bonjour, mon petit ! Aujourd'hui, on va te parler du prophète Ibrahim, que la paix soit sur lui, l'ami intime du Tout Miséricordieux. C'était un jeune homme intelligent, qui réfléchissait beaucoup et qui aimait Allah."
         },
         {
@@ -8831,11 +8836,13 @@
                   "en": "Right, my son. They carved statues with their own hands — and then worshipped them!",
                   "ru": "Верно, сынок. Они вырезали статуи своими руками, а потом им поклонялись!",
                   "de": "Richtig, mein Junge. Sie schnitzten Statuen mit ihren eigenen Händen — und beteten sie dann an!",
+                  "uz": "To‘g‘ri, bolajonim. Ular o‘z qo‘llari bilan haykal yo‘nishar, keyin o‘shanga sig‘inishardi!",
                   "fr": "C'est ça. Ils fabriquaient des statues de leurs propres mains… et ensuite ils les adoraient !"
                 }
               ],
               "ru": "Идолам?",
               "de": "Götzen?",
+              "uz": "Butlargami?",
               "fr": "Des idoles ?"
             },
             {
@@ -8848,16 +8855,19 @@
                   "en": "They carved statues with their own hands — and then worshipped them!",
                   "ru": "Они вырезали статуи своими руками, а потом им поклонялись!",
                   "de": "Sie schnitzten Statuen mit ihren eigenen Händen — und beteten sie dann an!",
+                  "uz": "Ular o‘z qo‘llari bilan haykal yo‘nishar, keyin o‘shanga sig‘inishardi!",
                   "fr": "Ils fabriquaient des statues de leurs propres mains… et ensuite ils les adoraient !"
                 }
               ],
               "ru": "Нет, чему?",
               "de": "Nein — was denn?",
+              "uz": "Yo‘q, nimaga?",
               "fr": "Non, quoi ?"
             }
           ],
           "ru": "Ты знаешь, чему поклонялся его народ?",
           "de": "Weißt du, was sein Volk angebetet hat?",
+          "uz": "Uning qavmi nimaga sig‘inganini bilasanmi?",
           "fr": "Tu sais ce que son peuple adorait ?"
         },
         {
@@ -8876,6 +8886,7 @@
                   "en": "Ibrahim asked them: “What are these statues you are so devoted to?” They said: “We found our fathers worshipping them.”",
                   "ru": "Ибрахим спросил их: «Что это за статуи, которым вы так преданно служите?» Они сказали: «Мы видели, что наши отцы им поклонялись».",
                   "de": "Ibrahim fragte sie: „Was sind das für Bildwerke, denen ihr so ergeben seid?“ Sie sagten: „Wir fanden schon unsere Väter dabei, wie sie sie anbeteten.“",
+                  "uz": "Ibrohim ulardan: «Manavi siz ibodatiga berilayotgan haykallar nima?» deb so‘radi. Ular: «Ota-bobolarimiz ularga ibodat qilganini ko‘rganmiz», deyishdi.",
                   "fr": "Ibrahim leur a demandé : « Que sont ces statues auxquelles vous êtes si attachés ? » Ils ont répondu : « Nos pères les adoraient déjà. »"
                 },
                 {
@@ -8884,11 +8895,13 @@
                   "en": "He told them: your Lord is the Lord of the heavens and the earth, who created them — He alone deserves to be worshipped.",
                   "ru": "И он сказал им: ваш Господь — Господь небес и земли, Который их сотворил, и только Он достоин поклонения.",
                   "de": "Er sagte ihnen: Euer Herr ist der Herr der Himmel und der Erde, der sie erschaffen hat — Er allein verdient es, angebetet zu werden.",
+                  "uz": "U ularga shunday dedi: Robbingiz — osmonlar va yerning Robbi, ularni yaratgan Zot, faqat Uning O‘zi ibodatga loyiq.",
                   "fr": "Il leur a dit : votre Seigneur, c'est le Seigneur des cieux et de la terre, Celui qui les a créés. Lui seul mérite d'être adoré."
                 }
               ],
               "ru": "А что сказал им Ибрахим?",
               "de": "Was hat Ibrahim zu ihnen gesagt?",
+              "uz": "Ibrohim ularga nima dedi?",
               "fr": "Qu'est-ce qu'Ibrahim leur a dit ?"
             }
           ],
@@ -8913,6 +8926,7 @@
                   "en": "No. So Ibrahim wanted to show them with their own eyes that idols are no use at all. When his people went out of town for a festival, he went to the idols…",
                   "ru": "Нет. Тогда Ибрахим захотел показать им своими глазами, что идолы совсем бесполезны. Когда его народ ушёл из города на свой праздник, он пошёл к идолам…",
                   "de": "Nein. Darum wollte Ibrahim ihnen mit ihren eigenen Augen zeigen, dass Götzen überhaupt nichts nützen. Als sein Volk zu einem Fest aus der Stadt ging, ging er zu den Götzen…",
+                  "uz": "Yo‘q. Shunda Ibrohim butlarning hech narsaga yaramasligini ularga o‘z ko‘zlari bilan ko‘rsatmoqchi bo‘ldi. Qavmi bayramga shahardan chiqib ketganda, u butlarning oldiga bordi…",
                   "fr": "Non. Alors Ibrahim a voulu leur montrer, de leurs propres yeux, que les idoles ne servent à rien. Un jour de fête, quand tout le monde est sorti de la ville, il est allé voir les idoles…"
                 },
                 {
@@ -8922,11 +8936,13 @@
                   "en": "…and broke them to pieces — all except the biggest one, which he left, so that they might go back to it and ask.",
                   "ru": "…и разбил их на куски, кроме самого большого идола. Его он оставил, чтобы они вернулись к нему и спросили.",
                   "de": "…und zerschlug sie in Stücke — alle außer dem größten, den ließ er stehen, damit sie vielleicht zu ihm zurückkehren und ihn fragen.",
+                  "uz": "…va ularni parcha-parcha qilib sindirdi. Faqat eng katta butni qoldirdi, toki ular qaytib kelib, undan so‘rab ko‘rishsin.",
                   "fr": "…et il les a cassées en morceaux. Toutes, sauf la plus grande, qu'il a laissée, pour qu'ils viennent peut-être lui poser des questions."
                 }
               ],
               "ru": "А они послушали его?",
               "de": "Haben sie zugehört?",
+              "uz": "Ular uning gapini eshitishdimi?",
               "fr": "Ils l'ont écouté ?"
             }
           ],
@@ -8952,6 +8968,7 @@
                   "en": "When they came back they said: “Who did this to our gods?” They brought Ibrahim and asked him. He said: “Rather, this biggest one of them did it — so ask them, if they can speak!”",
                   "ru": "Когда они вернулись, то сказали: «Кто сделал это с нашими богами?» Они привели Ибрахима и спросили его. Он сказал: «Нет, это сделал вот этот, самый большой из них. Спросите их, если они умеют говорить!»",
                   "de": "Als sie zurückkamen, sagten sie: „Wer hat das mit unseren Göttern gemacht?“ Sie holten Ibrahim und fragten ihn. Er sagte: „Nein, dieser Größte von ihnen hat es getan — also fragt sie doch, wenn sie sprechen können!“",
+                  "uz": "Ular qaytib kelib: «Xudolarimizni kim bunday qildi?» deyishdi. Ibrohimni olib kelib, so‘rashdi. U: «Yo‘q, buni manavi kattasi qildi. Agar gapira olsalar, ulardan so‘rab ko‘ringlar», dedi.",
                   "fr": "À leur retour, ils ont dit : « Qui a fait ça à nos dieux ? » Ils ont fait venir Ibrahim pour l'interroger. Il a répondu : « C'est plutôt la plus grande d'entre elles qui l'a fait. Demandez-leur donc, si elles peuvent parler ! »"
                 },
                 {
@@ -8961,11 +8978,13 @@
                   "en": "He wanted them to think: how can you worship something that can't speak, and can't even protect itself? And deep down they knew the idols could not speak.",
                   "ru": "Он хотел, чтобы они подумали: как можно поклоняться тому, что не говорит и не может даже защитить себя? И в душе они поняли, что идолы не говорят.",
                   "de": "Er wollte, dass sie nachdenken: Wie könnt ihr etwas anbeten, das nicht sprechen und sich nicht einmal selbst schützen kann? Und tief im Inneren wussten sie, dass die Götzen nicht sprechen konnten.",
+                  "uz": "U ularni o‘ylantirmoqchi edi: gapirmaydigan, o‘zini himoya qilolmaydigan narsaga qanday sig‘inasizlar? Ular ham ichlarida butlarning gapirmasligini bilib qolishdi.",
                   "fr": "Il voulait les faire réfléchir : comment adorer quelque chose qui ne parle pas, et qui ne peut même pas se protéger ? Et au fond d'eux, ils savaient bien que les idoles ne parlent pas."
                 }
               ],
               "ru": "А почему он оставил большого идола?",
               "de": "Warum hat er den großen Götzen stehen lassen?",
+              "uz": "Nega u katta butni qoldirdi?",
               "fr": "Pourquoi a-t-il laissé la grande idole ?"
             }
           ],
@@ -8990,6 +9009,7 @@
                   "en": "Sadly, no. They got angry and stubborn, and decided to throw Ibrahim into a huge fire.",
                   "ru": "К сожалению, нет. Они разозлились, заупрямились и решили бросить Ибрахима в огромный огонь.",
                   "de": "Leider nein. Sie wurden wütend und stur und beschlossen, Ibrahim in ein riesiges Feuer zu werfen.",
+                  "uz": "Afsuski, yo‘q. Jahllari chiqib, o‘jarlik qilishdi va Ibrohimni ulkan olovga tashlashga qaror qilishdi.",
                   "fr": "Malheureusement non. Ils se sont mis en colère, ils se sont entêtés, et ils ont décidé de jeter Ibrahim dans un immense feu."
                 },
                 {
@@ -8998,11 +9018,13 @@
                   "en": "But Ibrahim put his trust in Allah. He said great words: “Allah is enough for us, and He is the best to rely on.”",
                   "ru": "Но Ибрахим уповал на Аллаха и сказал великие слова: «Нам достаточно Аллаха, и Он — лучший Покровитель». То есть: Аллаха нам хватит, и Он лучше всех, на Кого можно положиться.",
                   "de": "Aber Ibrahim vertraute auf Allah. Er sagte große Worte: „Allah genügt uns, und Er ist der beste Beschützer, auf den man sich verlassen kann.“",
+                  "uz": "Lekin Ibrohim Allohga tavakkal qildi va ulug‘ bir so‘z aytdi: «Bizga Allohning O‘zi yetarli, U qanday ham yaxshi vakil!» Ya’ni: Alloh bizga kifoya, suyanishimiz uchun eng yaxshisi Uning O‘zi.",
                   "fr": "Mais Ibrahim a fait confiance à Allah. Il a dit ces belles paroles : « Allah nous suffit, et Il est le meilleur garant. »"
                 }
               ],
               "ru": "А после этого они уверовали?",
               "de": "Haben sie danach geglaubt?",
+              "uz": "Shundan keyin iymon keltirishdimi?",
               "fr": "Ils ont cru après ça ?"
             }
           ],
@@ -9028,6 +9050,7 @@
                   "en": "Here is the miracle! Allah said: “O fire, be cool and safe for Ibrahim!” And the fire became cool and gentle — it did not hurt him at all!",
                   "ru": "Вот и чудо! Аллах сказал: «О огонь, стань прохладой и миром для Ибрахима!» И огонь стал прохладным и мягким и совсем не навредил ему!",
                   "de": "Jetzt kommt das Wunder! Allah sagte: „O Feuer, sei kühl und unversehrt für Ibrahim!“ Und das Feuer wurde kühl und sanft — es tat ihm überhaupt nicht weh!",
+                  "uz": "Mo‘jiza shu yerda! Alloh: «Ey olov, sen Ibrohimga salqin va salomatlik bo‘l!» dedi. Olov salqin va yoqimli bo‘lib qoldi, unga umuman zarar yetkazmadi!",
                   "fr": "Et voici le miracle ! Allah a dit : « Ô feu, sois fraîcheur et salut pour Ibrahim ! » Et le feu est devenu frais et doux. Il ne lui a fait aucun mal !"
                 },
                 {
@@ -9037,11 +9060,13 @@
                   "en": "Fire only burns by Allah’s permission, because Allah created it. Ibrahim came out safe and sound — Allah saved him.",
                   "ru": "Огонь жжёт только с позволения Аллаха, потому что Аллах его сотворил. Ибрахим вышел из огня целым и невредимым — Аллах спас его.",
                   "de": "Feuer brennt nur mit Allahs Erlaubnis, denn Allah hat es erschaffen. Ibrahim kam heil und unversehrt heraus — Allah hat ihn gerettet.",
+                  "uz": "Olov faqat Allohning izni bilan kuydiradi, chunki uni Alloh yaratgan. Ibrohim undan sog‘-salomat chiqdi, Alloh uni qutqardi.",
                   "fr": "Le feu ne brûle que si Allah le permet, car c'est Allah qui l'a créé. Ibrahim en est sorti sain et sauf : Allah l'avait sauvé."
                 }
               ],
               "ru": "А что сделал огонь?",
               "de": "Und was hat das Feuer gemacht?",
+              "uz": "Olov nima qildi?",
               "fr": "Et le feu, qu'est-ce qu'il a fait ?"
             }
           ],
@@ -9062,6 +9087,7 @@
               "correct": true,
               "ru": "Стань прохладой и миром для Ибрахима",
               "de": "Sei kühl und unversehrt für Ibrahim",
+              "uz": "Ibrohimga salqin va salomatlik bo‘l",
               "fr": "Sois fraîcheur et salut pour Ibrahim"
             },
             {
@@ -9069,6 +9095,7 @@
               "en": "Burn even more",
               "ru": "Гори ещё сильнее",
               "de": "Brenn noch stärker",
+              "uz": "Yanada qattiqroq yon",
               "fr": "Brûle encore plus fort"
             },
             {
@@ -9076,6 +9103,7 @@
               "en": "Go out tomorrow",
               "ru": "Погасни завтра",
               "de": "Geh morgen aus",
+              "uz": "Ertaga o‘ch",
               "fr": "Éteins-toi demain"
             }
           ],
@@ -9084,6 +9112,7 @@
             "en": "The fire became cool and gentle…",
             "ru": "Огонь стал прохладным и мягким…",
             "de": "Das Feuer wurde kühl und sanft…",
+            "uz": "Olov salqin va yoqimli bo‘lib qolgandi…",
             "fr": "Le feu est devenu frais et doux…"
           },
           "praise": {
@@ -9091,10 +9120,12 @@
             "en": "Well done! Allah has power over all things.",
             "ru": "Молодец! Аллах властен над всем.",
             "de": "Gut gemacht! Allah hat Macht über alle Dinge.",
+            "uz": "Barakalla! Alloh hamma narsaga qodir.",
             "fr": "Bravo ! Allah peut tout faire."
           },
           "ru": "Что Аллах сказал огню?",
           "de": "Was hat Allah zum Feuer gesagt?",
+          "uz": "Alloh olovga nima dedi?",
           "fr": "Qu'est-ce qu'Allah a dit au feu ?"
         },
         {
@@ -9124,6 +9155,7 @@
               "correct": true,
               "ru": "Думать своей головой, поклоняться одному Аллаху и уповать на Него",
               "de": "Mit unserem Verstand nachzudenken, Allah allein zu dienen und auf Ihn zu vertrauen",
+              "uz": "Aqlimizni ishlatib o‘ylaymiz, yolg‘iz Allohga ibodat qilamiz va Unga tavakkal qilamiz",
               "fr": "Réfléchir, adorer Allah seul et Lui faire confiance"
             },
             {
@@ -9131,6 +9163,7 @@
               "en": "To do whatever everyone does without thinking",
               "ru": "Делать то, что делают все, не думая",
               "de": "Ohne nachzudenken zu tun, was alle tun",
+              "uz": "Hamma nima qilsa, o‘ylamasdan shuni qilamiz",
               "fr": "Faire comme tout le monde sans réfléchir"
             },
             {
@@ -9138,6 +9171,7 @@
               "en": "To be afraid of everything",
               "ru": "Бояться всего на свете",
               "de": "Vor allem Angst zu haben",
+              "uz": "Hamma narsadan qo‘rqamiz",
               "fr": "Avoir peur de tout"
             }
           ],
@@ -9146,6 +9180,7 @@
             "en": "Remember what Ibrahim said: “Allah is enough for us…”",
             "ru": "Вспомни: Ибрахим сказал «Нам достаточно Аллаха, и Он — лучший Покровитель»…",
             "de": "Denk daran, was Ibrahim sagte: „Allah genügt uns…“",
+            "uz": "Esla: Ibrohim «Bizga Allohning O‘zi yetarli» degandi…",
             "fr": "Souviens-toi de ce qu'a dit Ibrahim : « Allah nous suffit… »"
           },
           "praise": {
@@ -9153,10 +9188,12 @@
             "en": "Excellent! And whenever you are afraid, say: “Allah is enough for us, and He is the best to rely on.”",
             "ru": "Отлично! А если тебе станет страшно, скажи: «Нам достаточно Аллаха, и Он — лучший Покровитель».",
             "de": "Ausgezeichnet! Und wenn du Angst hast, sag: „Allah genügt uns, und Er ist der beste Beschützer, auf den man sich verlassen kann.“",
+            "uz": "Juda soz! Biror narsadan qo‘rqsang: «Bizga Allohning O‘zi yetarli, U qanday ham yaxshi vakil», de.",
             "fr": "Excellent ! Et chaque fois que tu as peur, dis : « Allah nous suffit, et Il est le meilleur garant. »"
           },
           "ru": "Так чему нас учит история Ибрахима, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Ibrahim?",
+          "uz": "Xo‘sh, Ibrohim alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Ibrahim nous apprend ?"
         },
         {
@@ -9166,6 +9203,7 @@
           "en": "Allah is enough for us, and He is the best to rely on!",
           "ru": "Нам достаточно Аллаха, и Он — лучший Покровитель!",
           "de": "Allah genügt uns, und Er ist der beste Beschützer, auf den man sich verlassen kann!",
+          "uz": "Bizga Allohning O‘zi yetarli, U qanday ham yaxshi vakil!",
           "fr": "Allah nous suffit, et Il est le meilleur garant !"
         },
         {
@@ -9178,6 +9216,7 @@
         "en": "You learned the story of Ibrahim, peace be upon him, and the fire made cool.",
         "ru": "Ты узнал историю Ибрахима, мир ему, и прохладного огня.",
         "de": "Du hast die Geschichte von Ibrahim, Friede sei mit ihm, und dem Feuer, das kühl wurde, gelernt.",
+        "uz": "Sen Ibrohim alayhissalom va salqin bo‘lgan olov qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Ibrahim, que la paix soit sur lui, et du feu devenu frais."
       },
       "narration": {
@@ -9185,6 +9224,7 @@
         "en": "Go to the eastern fields on the road to the Old Homestead — Uncle Hamdan and Grandpa Salim are waiting for you.",
         "ru": "Иди в Восточные поля на дороге к старому дому, дядя Хамдан и дедушка Салим ждут тебя.",
         "de": "Geh zu den östlichen Feldern auf dem Weg zum alten Gehöft — Onkel Hamdan und Opa Salim warten auf dich.",
+        "uz": "Eski hovliga boradigan yo‘ldagi sharqiy dalalarga bor, Hamdon amaki bilan Salim bobo seni kutishyapti.",
         "fr": "Va aux champs de l'Est, sur la route de la vieille ferme : Oncle Hamdan et Papi Salim t'attendent."
       }
     },
@@ -9201,6 +9241,7 @@
         "en": "Musa (Moses): The Baby on the River",
         "ru": "Муса, мир ему: младенец на реке",
         "de": "Musa (Mose): Das Baby auf dem Fluss",
+        "uz": "Muso alayhissalom: daryodagi chaqaloq",
         "fr": "Musa (Moïse) : le bébé sur le fleuve"
       },
       "host": "amina",
@@ -9302,6 +9343,7 @@
         "en": "Hello, my darling! Look at the canal water flowing… it comes from the Nile. Come, let me tell you about a baby the Nile carried.",
         "ru": "Здравствуй, мой хороший! Посмотри, как течёт вода в канале… Эта вода приходит из Нила. Иди сюда, я расскажу тебе о младенце, которого нёс Нил.",
         "de": "Hallo, mein Schatz! Schau, wie das Wasser im Kanal fließt… es kommt vom Nil. Komm, ich erzähle dir von einem Baby, das der Nil getragen hat.",
+        "uz": "Salom, jonim! Ariqda oqayotgan suvga qara… bu suv Nildan keladi. Kel, senga Nil oqizib ketgan bir chaqaloq haqida aytib beraman.",
         "fr": "Bonjour, mon chéri ! Regarde l'eau du canal qui coule… elle vient du Nil. Viens, je vais te parler d'un bébé que le Nil a emporté."
       },
       "locked": {
@@ -9309,6 +9351,7 @@
         "en": "Hello, my darling! First hear “Ibrahim and the Fire Made Cool” in the eastern fields, then come back to me.",
         "ru": "Здравствуй, мой хороший! Сначала послушай историю «Ибрахим и прохладный огонь» в Восточных полях, а потом приходи ко мне.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Ibrahim und das Feuer, das kühl wurde“ auf den östlichen Feldern an, dann komm wieder zu mir.",
+        "uz": "Salom, jonim! Avval sharqiy dalalarda «Ibrohim va salqin olov» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Ibrahim et le feu devenu frais », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -9316,6 +9359,7 @@
         "en": "Allah's promise is true — so don't be afraid, and don't be sad.",
         "ru": "Обещание Аллаха — истина, поэтому не бойся и не грусти.",
         "de": "Allahs Versprechen ist wahr — darum hab keine Angst und sei nicht traurig.",
+        "uz": "Allohning va’dasi haq, shuning uchun qo‘rqma va xafa bo‘lma.",
         "fr": "La promesse d'Allah est vraie : alors n'aie pas peur, et ne sois pas triste."
       },
       "sources": [
@@ -9333,6 +9377,7 @@
           "en": "Hello, my darling! A very long time ago, here in Egypt, on the banks of the Nile, a little baby was born who became a great prophet: Musa, peace be upon him.",
           "ru": "Здравствуй, мой хороший! Очень-очень давно здесь, в Египте, на берегу Нила, родился малыш, который стал великим пророком, — Муса, мир ему.",
           "de": "Hallo, mein Schatz! Vor sehr langer Zeit wurde hier in Ägypten, am Ufer des Nils, ein kleines Baby geboren, das ein großer Prophet wurde: Musa, Friede sei mit ihm.",
+          "uz": "Salom, jonim! Juda-juda qadim zamonda, mana shu Misrda, Nil bo‘yida bir kichkina chaqaloq tug‘ilgan, u keyin ulug‘ payg‘ambar bo‘lgan. Bu — Muso alayhissalom.",
           "fr": "Bonjour, mon chéri ! Il y a très, très longtemps, ici en Égypte, au bord du Nil, un petit bébé est né, et il est devenu un grand prophète : Musa, que la paix soit sur lui."
         },
         {
@@ -9351,11 +9396,13 @@
                   "en": "Listen, my darling. It's a story about a mother who loved her son, and a promise from Allah.",
                   "ru": "Слушай, мой хороший. Это история о маме, которая любила своего сына, и об обещании Аллаха.",
                   "de": "Hör zu, mein Schatz. Es ist eine Geschichte über eine Mutter, die ihren Sohn liebte, und über ein Versprechen von Allah.",
+                  "uz": "Eshit, jonim. Bu o‘g‘lini yaxshi ko‘rgan ona va Allohning va’dasi haqidagi qissa.",
                   "fr": "Avec plaisir ! C'est l'histoire d'une maman qui aimait son fils, et d'une promesse d'Allah."
                 }
               ],
               "ru": "Нет, бабушка, расскажи мне!",
               "de": "Nein, Oma — erzähl sie mir!",
+              "uz": "Yo‘q, buvijon, aytib bering!",
               "fr": "Non, Mamie, raconte !"
             },
             {
@@ -9368,16 +9415,19 @@
                   "en": "That's right! Listen to the story from the beginning.",
                   "ru": "Верно! Послушай историю с самого начала.",
                   "de": "Richtig! Hör dir die Geschichte von Anfang an an.",
+                  "uz": "To‘g‘ri! Qissani boshidan eshit.",
                   "fr": "C'est ça ! Écoute, je te raconte tout depuis le début."
                 }
               ],
               "ru": "Я слышал про сундучок на реке…",
               "de": "Ich habe von einer Kiste auf dem Fluss gehört…",
+              "uz": "Daryodagi quticha haqida eshitgandim…",
               "fr": "J'ai entendu parler d'un coffre sur le fleuve…"
             }
           ],
           "ru": "Ты знаешь историю Мусы, когда он был младенцем?",
           "de": "Kennst du die Geschichte von Musa als Baby?",
+          "uz": "Musoning chaqaloqligidagi qissasini bilasanmi?",
           "fr": "Tu connais l'histoire de Musa quand il était bébé ?"
         },
         {
@@ -9397,11 +9447,13 @@
                   "en": "Egypt had a cruel, proud king called Pharaoh. He was unjust to the Children of Israel and ordered his soldiers to harm their little boys.",
                   "ru": "В Египте был жестокий и высокомерный царь по имени Фараон. Он притеснял сынов Исраиля и приказывал своим воинам вредить их маленьким детям.",
                   "de": "Ägypten hatte einen grausamen, hochmütigen König namens Pharao. Er war ungerecht zu den Kindern Israels und befahl seinen Soldaten, ihren kleinen Jungen zu schaden.",
+                  "uz": "Misrda Fir’avn degan zolim, mutakabbir podshoh bor edi. U Bani Isroilga zulm qilar va askarlariga ularning kichkina o‘g‘il bolalariga yomonlik qilishni buyurardi.",
                   "fr": "L'Égypte avait un roi méchant et orgueilleux, Pharaon. Il était injuste avec les enfants d'Israël, et il ordonnait à ses soldats de faire du mal à leurs petits garçons."
                 }
               ],
               "ru": "А почему мама Мусы боялась?",
               "de": "Warum hatte Musas Mutter Angst?",
+              "uz": "Musoning onasi nega qo‘rqayotgandi?",
               "fr": "Pourquoi la maman de Musa avait peur ?"
             }
           ],
@@ -9427,6 +9479,7 @@
                   "en": "Allah inspired her — He put it in her heart — to nurse him, and when she feared for him, to put him in a box and place it on the river.",
                   "ru": "Аллах внушил ей — то есть вложил в её сердце, — чтобы она кормила его, а если испугается за него — положила его в сундучок и опустила в реку.",
                   "de": "Allah gab es ihr ein — Er legte es in ihr Herz —, ihn zu stillen und ihn, wenn sie um ihn fürchtete, in eine Kiste zu legen und sie auf den Fluss zu setzen.",
+                  "uz": "Alloh uning qalbiga soldi: bolani emizsin, uning uchun qo‘rqsa, qutiga solib, daryoga tashlasin.",
                   "fr": "Allah lui a mis dans le cœur l'idée de l'allaiter, et, si elle avait peur pour lui, de le mettre dans un coffre et de le poser sur le fleuve."
                 },
                 {
@@ -9436,11 +9489,13 @@
                   "en": "And Allah gave her a beautiful promise: “Do not fear and do not grieve — We will return him to you and make him one of the messengers.”",
                   "ru": "И Аллах дал ей прекрасное обещание: «Не бойся и не печалься! Мы вернём его тебе и сделаем одним из посланников».",
                   "de": "Und Allah gab ihr ein wunderschönes Versprechen: „Fürchte dich nicht und sei nicht traurig — Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen.“",
+                  "uz": "Alloh unga chiroyli va’da berdi: «Qo‘rqma, xafa bo‘lma, Biz albatta uni senga qaytarguvchimiz va payg‘ambarlardan qilguvchimiz».",
                   "fr": "Et Allah lui a fait une belle promesse : « N'aie pas peur et ne sois pas triste. Nous te le rendrons et ferons de lui l'un des messagers. »"
                 }
               ],
               "ru": "А что сделала мама Мусы?",
               "de": "Was hat Musas Mutter gemacht?",
+              "uz": "Musoning onasi nima qildi?",
               "fr": "Et qu'est-ce qu'elle a fait, la maman de Musa ?"
             }
           ],
@@ -9466,6 +9521,7 @@
                   "en": "Yes. She put him in the box and let it float on the Nile, with Allah watching over him. And she told his sister: “Follow him” — walk after him and see where he goes.",
                   "ru": "Да. Она положила его в сундучок и пустила по водам Нила, а Аллах охранял его. И сказала его сестре: «Иди за ним» — то есть иди следом и смотри, куда он поплывёт.",
                   "de": "Ja. Sie legte ihn in die Kiste und ließ sie auf dem Nil treiben, und Allah wachte über ihn. Und sie sagte zu seiner Schwester: „Folge ihm“ — geh ihm nach und schau, wohin er treibt.",
+                  "uz": "Ha, uni qutiga solib, Nil suvida oqizib yubordi, Alloh esa uni asrab turdi. Keyin bolaning opasiga: «Ortidan bor», dedi, ya’ni orqasidan yurib, qayerga borishini kuzat.",
                   "fr": "Oui. Elle l'a mis dans le coffre et l'a laissé flotter sur le Nil, sous la protection d'Allah. Et elle a dit à sa fille : « Suis-le ! » Autrement dit : marche derrière lui et regarde où il va."
                 },
                 {
@@ -9475,11 +9531,13 @@
                   "en": "So his sister walked along the bank, watching from far away, and no one noticed her.",
                   "ru": "Его сестра шла по берегу и наблюдала издалека, и никто её не заметил.",
                   "de": "Also ging seine Schwester am Ufer entlang und beobachtete ihn von Weitem, und niemand bemerkte sie.",
+                  "uz": "Opasi qirg‘oq bo‘ylab yurib, uni uzoqdan kuzatdi, hech kim sezmadi.",
                   "fr": "Alors la sœur de Musa a marché le long de la rive en le surveillant de loin, et personne ne l'a remarquée."
                 }
               ],
               "ru": "И она правда опустила его в реку?",
               "de": "Hat sie ihn wirklich auf den Fluss gesetzt?",
+              "uz": "U rostdan ham bolasini daryoga qo‘ydimi?",
               "fr": "Elle l'a vraiment posé sur le fleuve ?"
             }
           ],
@@ -9505,6 +9563,7 @@
                   "en": "The water took him right to Pharaoh's own palace! Pharaoh's household picked him up. But Allah had placed love for him in people's hearts — everyone who saw him loved him.",
                   "ru": "Вода принесла его прямо во дворец самого Фараона! Люди Фараона подобрали его. Но Аллах одарил его Своей любовью, и каждый, кто его видел, полюбил его.",
                   "de": "Das Wasser brachte ihn direkt zum Palast des Pharao! Die Leute des Pharao hoben ihn auf. Aber Allah hatte Liebe zu ihm in die Herzen der Menschen gelegt — jeder, der ihn sah, hatte ihn lieb.",
+                  "uz": "Suv uni to‘g‘ri Fir’avnning saroyiga olib bordi! Fir’avn ahli uni tutib olishdi. Lekin Alloh unga O‘z tarafidan muhabbat solgan edi, shuning uchun uni ko‘rgan har kim yaxshi ko‘rib qolardi.",
                   "fr": "L'eau l'a emmené tout droit au palais de Pharaon ! Les gens de Pharaon l'ont recueilli. Mais Allah avait mis de l'amour pour lui dans les cœurs : tous ceux qui le voyaient l'aimaient."
                 },
                 {
@@ -9514,11 +9573,13 @@
                   "en": "Pharaoh's wife said: “This child is a joy for me and for you. Leave him with us — perhaps he will benefit us, or we will adopt him as a son.”",
                   "ru": "Жена Фараона сказала: «Этот ребёнок — радость для меня и для тебя. Оставьте его нам. Может, он будет нам полезен или мы возьмём его в сыновья».",
                   "de": "Die Frau des Pharao sagte: „Dieses Kind ist eine Augenweide für mich und für dich. Lass es bei uns — vielleicht wird es uns nützen, oder wir nehmen es als Sohn an.“",
+                  "uz": "Fir’avnning xotini: «Bu bola men uchun ham, sen uchun ham ko‘z quvonchidir, uni bizga qoldiringlar. Balki bizga foydasi tegar yoki uni bola qilib olarmiz», dedi.",
                   "fr": "La femme de Pharaon a dit : « Cet enfant est une joie pour moi et pour toi. Garde-le avec nous : peut-être qu'il nous sera utile, ou qu'on l'adoptera comme fils. »"
                 }
               ],
               "ru": "А куда его принесла вода?",
               "de": "Wohin hat ihn das Wasser gebracht?",
+              "uz": "Suv uni qayerga olib bordi?",
               "fr": "Où est-ce que l'eau l'a emmené ?"
             }
           ],
@@ -9543,6 +9604,7 @@
                   "en": "Here's the wonder! Allah made him refuse to nurse from any woman, and the palace people didn't know what to do.",
                   "ru": "Вот чудо! Аллах сделал так, что он не брал грудь ни у одной женщины, и во дворце не знали, что делать.",
                   "de": "Jetzt kommt das Wunder! Allah ließ ihn die Brust jeder Frau ablehnen, und die Leute im Palast wussten nicht, was sie tun sollten.",
+                  "uz": "Ajoyibi shu yerda! Alloh uni hech bir ayolni emmaydigan qilib qo‘ydi. Saroy ahli nima qilishni bilmay qoldi.",
                   "fr": "C'est là que c'est merveilleux ! Allah a fait que le bébé refuse le lait de toutes les femmes, et au palais, plus personne ne savait quoi faire."
                 },
                 {
@@ -9551,11 +9613,13 @@
                   "en": "Then his sister came and said: “Shall I show you a family who will look after him for you, and care for him sincerely?”",
                   "ru": "Тогда пришла его сестра и сказала: «Показать вам семью, которая будет растить его для вас и искренне о нём заботиться?»",
                   "de": "Dann kam seine Schwester und sagte: „Soll ich euch eine Familie zeigen, die für euch auf ihn aufpasst und es gut mit ihm meint?“",
+                  "uz": "Shunda opasi kelib: «Uni siz uchun o‘z qaramog‘iga oladigan va unga chin dildan g‘amxo‘rlik qiladigan bir xonadonni aytib beraymi?» dedi.",
                   "fr": "Alors sa sœur est venue et a dit : « Vous voulez que je vous montre une famille qui s'occupera de lui et en prendra bien soin ? »"
                 }
               ],
               "ru": "А кто кормил его во дворце?",
               "de": "Wer hat ihn im Palast gestillt?",
+              "uz": "Saroyda uni kim emizdi?",
               "fr": "Et qui l'a nourri au palais ?"
             }
           ],
@@ -9580,6 +9644,7 @@
                   "en": "Yes! Allah returned him to his mother so she could nurse him. She was comforted, her sadness gone, and she knew Allah's promise is true.",
                   "ru": "Да! Аллах вернул его маме, чтобы она кормила его. Её глаза порадовались, она перестала грустить и узнала, что обещание Аллаха — истина.",
                   "de": "Ja! Allah brachte ihn zu seiner Mutter zurück, damit sie ihn stillen konnte. Sie war getröstet, ihre Traurigkeit war weg, und sie wusste, dass Allahs Versprechen wahr ist.",
+                  "uz": "Ha! Alloh uni emizishi uchun onasiga qaytardi. Onasining ko‘zi quvondi, g‘ami ketdi va Allohning va’dasi haq ekanini bildi.",
                   "fr": "Oui ! Allah l'a rendu à sa maman pour qu'elle l'allaite. Elle a été consolée, sa tristesse est partie, et elle a su que la promesse d'Allah est vraie."
                 },
                 {
@@ -9588,11 +9653,13 @@
                   "en": "Then Musa grew up, and Allah made him one of the five greatest messengers — just as He had promised.",
                   "ru": "Потом Муса вырос, и Аллах сделал его пророком, одним из самых стойких посланников, как и обещал.",
                   "de": "Dann wuchs Musa auf, und Allah machte ihn zu einem der fünf größten Gesandten — genau wie Er es versprochen hatte.",
+                  "uz": "Keyin Muso katta bo‘ldi va Alloh va’da qilganidek, uni ulul azm payg‘ambarlardan qildi.",
                   "fr": "Ensuite, Musa a grandi, et Allah a fait de lui l'un des cinq plus grands messagers, exactement comme Il l'avait promis."
                 }
               ],
               "ru": "И он вернулся к маме?!",
               "de": "Und er kam zurück zu seiner Mutter?!",
+              "uz": "U onasiga qaytdimi?!",
               "fr": "Et il est retourné chez sa mère ?!"
             }
           ],
@@ -9621,6 +9688,7 @@
               "en": "Pharaoh",
               "ru": "Фараон",
               "de": "Der Pharao",
+              "uz": "Fir’avn",
               "fr": "Pharaon"
             },
             {
@@ -9628,6 +9696,7 @@
               "en": "Just the box",
               "ru": "Только сундучок",
               "de": "Nur die Kiste",
+              "uz": "Qutining o‘zi",
               "fr": "Seulement le coffre"
             }
           ],
@@ -9636,6 +9705,7 @@
             "en": "Remember Allah's promise to his mother: “We will return him to you”…",
             "ru": "Вспомни обещание Аллаха его маме: «Мы вернём его тебе»…",
             "de": "Denk an Allahs Versprechen an seine Mutter: „Wir werden ihn dir zurückbringen“…",
+            "uz": "Allohning onasiga bergan va’dasini esla: «Biz uni senga qaytarguvchimiz»…",
             "fr": "Souviens-toi de la promesse d'Allah à sa maman : « Nous te le rendrons »…"
           },
           "praise": {
@@ -9643,10 +9713,12 @@
             "en": "Well done! Allah protected him and returned him to his mother, just as He promised.",
             "ru": "Молодец! Аллах сберёг его и вернул маме, как и обещал.",
             "de": "Gut gemacht! Allah hat ihn beschützt und zu seiner Mutter zurückgebracht, genau wie Er es versprochen hatte.",
+            "uz": "Barakalla! Alloh uni asradi va va’da qilganidek onasiga qaytardi.",
             "fr": "Bravo ! Allah l'a protégé et l'a rendu à sa maman, comme Il l'avait promis."
           },
           "ru": "Кто хранил маленького Мусу на реке?",
           "de": "Wer hat das Baby Musa auf dem Fluss beschützt?",
+          "uz": "Kichkina Musoni daryoda kim asradi?",
           "fr": "Qui a protégé le bébé Musa sur le fleuve ?"
         },
         {
@@ -9656,6 +9728,7 @@
           "en": "Come, let's hear the verse with Allah's promise to Musa's mother, in the sheikh's voice.",
           "ru": "Давай послушаем голосом шейха аят с обещанием Аллаха маме Мусы.",
           "de": "Komm, lass uns den Vers mit Allahs Versprechen an Musas Mutter mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Allohning Musoning onasiga bergan va’dasi bor oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh le verset où Allah fait Sa promesse à la maman de Musa."
         },
         {
@@ -9675,6 +9748,7 @@
               "correct": true,
               "ru": "Обещание Аллаха — истина, и Аллах хранит того, кто уповает на Него",
               "de": "Allahs Versprechen ist wahr, und Allah beschützt die, die Ihm vertrauen",
+              "uz": "Allohning va’dasi haq, Alloh O‘ziga tavakkal qilganlarni asraydi",
               "fr": "La promesse d'Allah est vraie, et Allah protège ceux qui Lui font confiance"
             },
             {
@@ -9682,6 +9756,7 @@
               "en": "That Pharaoh was kind",
               "ru": "Что Фараон был добрым",
               "de": "Dass der Pharao freundlich war",
+              "uz": "Fir’avn rahmdil edi",
               "fr": "Que Pharaon était gentil"
             },
             {
@@ -9689,6 +9764,7 @@
               "en": "To always be afraid",
               "ru": "Всегда бояться",
               "de": "Immer Angst zu haben",
+              "uz": "Doim qo‘rqib yurish kerak",
               "fr": "Avoir toujours peur"
             }
           ],
@@ -9697,6 +9773,7 @@
             "en": "Remember: did Allah's promise to Musa's mother come true?",
             "ru": "Вспомни: сбылось ли обещание Аллаха маме Мусы?",
             "de": "Denk daran: Ist Allahs Versprechen an Musas Mutter wahr geworden?",
+            "uz": "Esla: Allohning Musoning onasiga bergan va’dasi amalga oshdimi?",
             "fr": "Souviens-toi : est-ce que la promesse d'Allah à la maman de Musa s'est réalisée ?"
           },
           "praise": {
@@ -9704,6 +9781,7 @@
             "en": "Excellent! And remember how much your mother loves you — just as Musa's mother loved him.",
             "ru": "Отлично! И помни, как тебя любит твоя мама, — ведь мама Мусы тоже очень его любила.",
             "de": "Ausgezeichnet! Und denk daran, wie sehr deine Mutter dich liebt — so wie Musas Mutter ihn geliebt hat.",
+            "uz": "Juda soz! Onangning seni qanchalik yaxshi ko‘rishini unutma, Musoning onasi ham uni juda yaxshi ko‘rardi.",
             "fr": "Excellent ! Et n'oublie pas combien ta maman t'aime, comme la maman de Musa l'aimait."
           },
           "ru": "Так чему нас учит эта история?",
@@ -9718,6 +9796,7 @@
           "en": "I'll trust in Allah, and love and obey my mother!",
           "ru": "Я буду уповать на Аллаха, любить маму и слушаться её!",
           "de": "Ich vertraue auf Allah und liebe meine Mutter und gehorche ihr!",
+          "uz": "Men Allohga tavakkal qilaman, onamni yaxshi ko‘raman va unga quloq solaman!",
           "fr": "Je ferai confiance à Allah, et j'aimerai ma maman et je l'écouterai !"
         },
         {
@@ -9730,6 +9809,7 @@
         "en": "You learned the story of baby Musa, peace be upon him, on the river.",
         "ru": "Ты узнал историю Мусы, мир ему, младенца на реке.",
         "de": "Du hast die Geschichte vom Baby Musa, Friede sei mit ihm, auf dem Fluss gelernt.",
+        "uz": "Sen daryodagi chaqaloq Muso alayhissalom qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire du bébé Musa, que la paix soit sur lui, sur le fleuve."
       },
       "narration": {
@@ -9737,6 +9817,7 @@
         "en": "Visit Grandma Amina by the western canal among the fields, north-west of the village.",
         "ru": "Навести бабушку Амину у западного канала среди полей, к северо-западу от деревни.",
         "de": "Besuche Oma Amina am westlichen Kanal zwischen den Feldern, nordwestlich vom Dorf.",
+        "uz": "Qishloqning shimoli-g‘arbida, dalalar orasidagi g‘arbiy ariq bo‘yidagi Amina buviga bor.",
         "fr": "Va voir Mamie Amina près du canal ouest, au milieu des champs, au nord-ouest du village."
       }
     },

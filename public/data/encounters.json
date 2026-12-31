@@ -2992,6 +2992,7 @@
         "en": "Enter Houses by Their Doors",
         "ru": "Входите в дома через двери",
         "de": "Geht durch die Türen in die Häuser",
+        "uz": "Uylarga eshigidan kiringlar",
         "fr": "Entrez dans les maisons par leurs portes"
       },
       "host": "hamdan",
@@ -3011,6 +3012,7 @@
             "en": "Your Neighbour",
             "ru": "Твой сосед",
             "de": "Dein Nachbar",
+            "uz": "Qo‘shning",
             "fr": "Ton voisin"
           },
           "look": {
@@ -3083,6 +3085,7 @@
         "en": "Hello, little one! How do you get into your house — through the door, or over the wall?",
         "ru": "Здравствуй, малыш! Как ты входишь в свой дом: через дверь или через стену?",
         "de": "Hallo, Kleiner! Wie kommst du in dein Haus — durch die Tür oder über die Mauer?",
+        "uz": "Salom, jajji mehmon! Uyingizga qayerdan kirasan: eshikdanmi yoki devordanmi?",
         "fr": "Bonjour, mon petit ! Dis-moi, tu rentres chez toi par la porte, ou en passant par-dessus le mur ?"
       },
       "locked": {
@@ -3090,6 +3093,7 @@
         "en": "Hello, little one! First hear “The Date Clusters” in the palm grove, then come back to me.",
         "ru": "Здравствуй, малыш! Сначала послушай историю «Грозди фиников» в пальмовом саду, а потом приходи ко мне.",
         "de": "Hallo, Kleiner! Hör dir zuerst „Die Dattelbüschel“ im Palmenhain an, dann komm wieder zu mir.",
+        "uz": "Salom, jajji mehmon! Avval xurmozorda «Xurmo shingillari» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Les régimes de dattes », c'est dans la palmeraie ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -3097,6 +3101,7 @@
         "en": "Goodness is in your heart and your good deeds — not in strange customs.",
         "ru": "Добро — в твоём сердце и в твоих добрых делах, а не в странных обычаях.",
         "de": "Das Gute liegt in deinem Herzen und in deinen guten Taten — nicht in seltsamen Bräuchen.",
+        "uz": "Yaxshilik g‘alati odatlarda emas, qalbingda va solih amalingda.",
         "fr": "Le vrai bien, il est dans ton cœur et dans tes bonnes actions, pas dans des coutumes bizarres."
       },
       "sources": [
@@ -3115,6 +3120,7 @@
           "en": "Hello, little one! Look at this beautiful wooden door.",
           "ru": "Здравствуй, малыш! Посмотри на эту красивую деревянную дверь.",
           "de": "Hallo, Kleiner! Schau dir diese schöne Holztür an.",
+          "uz": "Salom, jajji mehmon! Mana bu chiroyli yog‘och eshikka qara.",
           "fr": "Bonjour, mon petit ! Regarde cette belle porte en bois."
         },
         {
@@ -3134,11 +3140,13 @@
                   "en": "Well done! But would you believe that, long ago, at certain times some people would not go in through the door?",
                   "ru": "Молодец! А поверишь ли ты, что когда-то давно люди в определённое время не входили через дверь?",
                   "de": "Gut gemacht! Aber würdest du glauben, dass vor langer Zeit manche Leute zu bestimmten Zeiten nicht durch die Tür hineingingen?",
+                  "uz": "Barakalla! Lekin ishonasanmi, qadimda ba’zi odamlar ayrim paytlarda eshikdan kirmas edi?",
                   "fr": "Bravo ! Mais tu sais quoi ? Il y a très longtemps, à certains moments, des gens n'entraient pas par la porte !"
                 }
               ],
               "ru": "Через дверь, конечно!",
               "de": "Durch die Tür, natürlich!",
+              "uz": "Eshikdan, albatta!",
               "fr": "Par la porte, bien sûr !"
             },
             {
@@ -3152,16 +3160,19 @@
                   "en": "No, little one! But listen: long ago, at certain times, some people would not go in through the door!",
                   "ru": "Нет, малыш! Но послушай: когда-то давно люди в определённое время не входили через дверь!",
                   "de": "Nein, Kleiner! Aber hör zu: Vor langer Zeit gingen manche Leute zu bestimmten Zeiten nicht durch die Tür hinein!",
+                  "uz": "Yo‘q, jajji mehmon! Eshit-chi: qadimda ba’zi odamlar ayrim paytlarda eshikdan kirmas edi!",
                   "fr": "Mais non ! Écoute plutôt : il y a très longtemps, à certains moments, des gens n'entraient pas par la porte !"
                 }
               ],
               "ru": "Через окно!",
               "de": "Durchs Fenster!",
+              "uz": "Derazadan!",
               "fr": "Par la fenêtre !"
             }
           ],
           "ru": "Быстрый вопрос: как люди входят в свои дома?",
           "de": "Eine kurze Frage: Wie gehen die Leute in ihre Häuser?",
+          "uz": "Tez bir savol: odamlar uyiga qayerdan kiradi?",
           "fr": "Petite question : comment est-ce qu'on entre dans sa maison ?"
         },
         {
@@ -3181,6 +3192,7 @@
                   "en": "Al-Bara' ibn 'Azib, may Allah be pleased with him, said: “This verse was revealed about us. When the Ansar went on Hajj and came back, they would not enter their houses by the doors, but from the back.”",
                   "ru": "Аль-Бара ибн Азиб (р.а.) рассказал: «Этот аят был ниспослан о нас. Когда ансары возвращались из хаджа, они входили в дома не через двери, а с задней стороны».",
                   "de": "Al-Bara' ibn 'Azib, möge Allah Wohlgefallen an ihm haben, sagte: „Dieser Vers wurde über uns offenbart. Wenn die Ansar von der Haddsch zurückkamen, gingen sie nicht durch die Türen in ihre Häuser, sondern von hinten.“",
+                  "uz": "Baro ibn Ozib roziyallohu anhu shunday aytgan: «Bu oyat biz haqimizda nozil bo‘lgan. Ansorlar haj qilib qaytganlarida uylariga eshik tarafidan emas, orqasidan kirishardi».",
                   "fr": "Al-Bara' ibn 'Azib, qu'Allah l'agrée, a dit : « Ce verset a été révélé pour nous. Quand les Ansar revenaient du Hajj, ils n'entraient pas chez eux par la porte, mais par l'arrière. »"
                 },
                 {
@@ -3190,11 +3202,13 @@
                   "en": "It was an old custom from before Islam, and they thought it was “birr” — righteousness.",
                   "ru": "Это был старый обычай времён джахилии — они думали, что это благочестие, то есть доброе дело.",
                   "de": "Das war ein alter Brauch aus der Zeit vor dem Islam, und sie dachten, das sei „Birr“ — Frömmigkeit.",
+                  "uz": "Bu islomdan avvalgi johiliyat davridan qolgan eski odat edi, ular buni «birr», ya’ni yaxshilik deb o‘ylashardi.",
                   "fr": "C'était une vieille coutume d'avant l'islam, et ils croyaient que c'était du « birr », c'est-à-dire une bonne action."
                 }
               ],
               "ru": "Не входили через дверь? А когда это было?",
               "de": "Nicht durch die Tür? Wann war das?",
+              "uz": "Eshikdan kirishmasdimi? Qachon shunday bo‘lgan?",
               "fr": "Pas par la porte ? C'était quand ?"
             }
           ],
@@ -3220,6 +3234,7 @@
                   "en": "Al-Bara' said: “Then a man of the Ansar came and went in through his door — and it was as if he was blamed for it.”",
                   "ru": "Аль-Бара (р.а.) сказал: один человек из ансаров пришёл и вошёл через свою дверь, и его за это как будто стали упрекать.",
                   "de": "Al-Bara' sagte: „Dann kam ein Mann von den Ansar und ging durch seine Tür hinein — und es war, als würde man ihn dafür tadeln.“",
+                  "uz": "Baro roziyallohu anhu aytgan: «Ansorlardan bir kishi kelib, o‘z eshigidan kirdi, shunda go‘yo buning uchun uni ayblashdi».",
                   "fr": "Al-Bara' raconte : « Puis un homme des Ansar est arrivé et il est entré par sa porte… et les gens le lui ont reproché. »"
                 },
                 {
@@ -3228,11 +3243,13 @@
                   "en": "In other words: some people found fault with him for using the door, the normal way!",
                   "ru": "То есть некоторые люди осуждали его за то, что он вошёл через дверь, как обычно входят люди!",
                   "de": "Mit anderen Worten: Manche Leute fanden es falsch, dass er die Tür benutzte, also den ganz normalen Weg!",
+                  "uz": "Ya’ni, u hamma odatda kiradigandek eshikdan kirgani uchun ba’zilar uni koyishdi!",
                   "fr": "Tu te rends compte ? On lui reprochait de passer par la porte, tout simplement !"
                 }
               ],
               "ru": "А что было потом?",
               "de": "Und was ist dann passiert?",
+              "uz": "Keyin nima bo‘ldi?",
               "fr": "Et ensuite, que s'est-il passé ?"
             }
           ],
@@ -3253,6 +3270,7 @@
               "correct": true,
               "ru": "Нет, он вошёл через дверь, и это правильно",
               "de": "Nein — er hat die Tür benutzt, und das war richtig",
+              "uz": "Yo‘q, eshikdan kirdi, to‘g‘risi ham shu",
               "fr": "Non — il a utilisé la porte, et c'était bien"
             },
             {
@@ -3260,6 +3278,7 @@
               "en": "Yes, he should have climbed the wall",
               "ru": "Да, ему надо было перелезть через стену",
               "de": "Ja, er hätte über die Mauer klettern sollen",
+              "uz": "Ha, u devorga tirmashib chiqishi kerak edi",
               "fr": "Oui, il aurait dû escalader le mur"
             },
             {
@@ -3267,6 +3286,7 @@
               "en": "Yes, because people blamed him",
               "ru": "Да, ведь люди его упрекали",
               "de": "Ja, weil die Leute ihn getadelt haben",
+              "uz": "Ha, chunki odamlar uni koyishdi",
               "fr": "Oui, parce que les gens le lui reprochaient"
             }
           ],
@@ -3275,6 +3295,7 @@
             "en": "Does going in the back way bring us closer to Allah? Think…",
             "ru": "Разве вход с задней стороны дома делает нас ближе к Аллаху? Подумай…",
             "de": "Bringt uns der Weg durch die Hintertür näher zu Allah? Überleg mal…",
+            "uz": "Uyga orqadan kirish bizni Allohga yaqinroq qiladimi? O‘ylab ko‘r…",
             "fr": "Entrer par l'arrière nous rapproche-t-il d'Allah ? Réfléchis…"
           },
           "praise": {
@@ -3282,10 +3303,12 @@
             "en": "Well done! And that is exactly what Allah made clear in the Quran.",
             "ru": "Молодец! Именно это Аллах разъяснил в Коране.",
             "de": "Gut gemacht! Und genau das hat Allah im Koran klargemacht.",
+            "uz": "Barakalla! Alloh Qur’onda ham xuddi shuni tushuntirib bergan.",
             "fr": "Bravo ! Et c'est exactement ce qu'Allah a rendu clair dans le Coran."
           },
           "ru": "Как ты думаешь, был ли неправ тот человек, который вошёл через дверь?",
           "de": "Was meinst du — hat der Mann, der seine Tür benutzte, etwas falsch gemacht?",
+          "uz": "Sening-cha, eshikdan kirgan o‘sha kishi xato qildimi?",
           "fr": "À ton avis, l'homme qui est passé par sa porte avait-il tort ?"
         },
         {
@@ -3305,11 +3328,13 @@
                   "en": "The verse came down: righteousness is not entering houses from the back — righteousness is being mindful of Allah; so enter houses by their doors.",
                   "ru": "И был ниспослан аят: благочестие не в том, чтобы входить в дома с задней стороны, а благочестив тот, кто боится Аллаха. Входите в дома через двери.",
                   "de": "Der Vers wurde herabgesandt: Frömmigkeit heißt nicht, von hinten in die Häuser zu gehen — Frömmigkeit heißt, Allah zu fürchten und an Ihn zu denken; also geht durch die Türen in die Häuser.",
+                  "uz": "Shunday oyat nozil bo‘ldi: yaxshilik uylarga orqasidan kirishingiz emas, yaxshilik — taqvo qilgan kishining ishidir, uylarga eshiklaridan kiringlar.",
                   "fr": "Allah a révélé un verset : le bien, ce n'est pas d'entrer chez soi par l'arrière, le bien, c'est de craindre Allah. Alors entrez dans les maisons par leurs portes !"
                 }
               ],
               "ru": "И что ниспослал Аллах?",
               "de": "Was hat Allah offenbart?",
+              "uz": "Alloh nima nozil qildi?",
               "fr": "Qu'est-ce qu'Allah a révélé ?"
             }
           ],
@@ -3334,11 +3359,13 @@
                   "en": "Righteousness is taqwa: obeying Allah, being mindful of Him and doing good. Strange customs that Allah never commanded are not righteousness.",
                   "ru": "Благочестие — это богобоязненность: слушаться Аллаха, помнить, что Он видит тебя, и делать добро. А странные обычаи, которые Аллах не велел, — это не благочестие.",
                   "de": "Frömmigkeit ist Taqwa: Allah gehorchen, an Ihn denken und Gutes tun. Seltsame Bräuche, die Allah nie befohlen hat, sind keine Frömmigkeit.",
+                  "uz": "Yaxshilik — bu taqvo: Allohga itoat qilish, U ko‘rib turganini unutmaslik va yaxshi ishlar qilish. Alloh buyurmagan g‘alati odatlar esa yaxshilik emas.",
                   "fr": "Le vrai bien, c'est la taqwa : obéir à Allah, penser à Lui et faire de bonnes actions. Les coutumes bizarres qu'Allah n'a jamais demandées, ce n'est pas ça, le bien."
                 }
               ],
               "ru": "Значит, что такое настоящее благочестие?",
               "de": "Und was ist echte Frömmigkeit?",
+              "uz": "Unda haqiqiy yaxshilik nima?",
               "fr": "Alors c'est quoi, la vraie piété ?"
             }
           ],
@@ -3354,6 +3381,7 @@
           "en": "Come, let's hear the verse in the sheikh's voice. Listen for “so enter houses by their doors”.",
           "ru": "Давай послушаем аят в чтении шейха. Обрати внимание на слова: «Входите в дома через двери».",
           "de": "Komm, lass uns den Vers mit der Stimme des Scheichs anhören. Achte auf „also geht durch die Türen in die Häuser“.",
+          "uz": "Kel, oyatni qorining ovozida eshitamiz. «Uylarga eshiklaridan kiringlar» degan so‘zga quloq tut.",
           "fr": "Viens, écoutons le verset avec la voix du cheikh. Fais attention à « entrez donc dans les maisons par leurs portes »."
         },
         {
@@ -3368,6 +3396,7 @@
           "en": "At the start of the verse Allah mentions the new moons — the crescent we see at the start of every month — as a way for people to tell the times, and the time of Hajj.",
           "ru": "А в начале аята Аллах упомянул молодые месяцы — полумесяц, который мы видим в начале каждого месяца, — и сказал, что они определяют сроки для людей и для хаджа.",
           "de": "Am Anfang des Verses erwähnt Allah die Neumonde — die Mondsichel, die wir am Anfang jedes Monats sehen — als Zeitangabe für die Menschen und für die Zeit der Haddsch.",
+          "uz": "Oyatning boshida Alloh hilollarni, ya’ni har oy boshida ko‘radigan yangi oyni eslaydi. Ular odamlarga vaqtni va haj paytini bilish uchundir.",
           "fr": "Au début du verset, Allah parle aussi des nouvelles lunes, le croissant qu'on voit au début de chaque mois : il aide les gens à connaître les dates, et le moment du Hajj."
         },
         {
@@ -3382,6 +3411,7 @@
               "correct": true,
               "ru": "Настоящее добро — в богобоязненности и добрых делах, а не в странных обычаях",
               "de": "Das echte Gute liegt in Taqwa und guten Taten, nicht in seltsamen Bräuchen",
+              "uz": "Haqiqiy yaxshilik g‘alati odatlarda emas, taqvo va solih amalda",
               "fr": "Le vrai bien, c'est la taqwa et les bonnes actions, pas les coutumes bizarres"
             },
             {
@@ -3389,6 +3419,7 @@
               "en": "The stranger the custom, the better",
               "ru": "Чем страннее обычай, тем он лучше",
               "de": "Je seltsamer der Brauch, desto besser",
+              "uz": "Odat qancha g‘alati bo‘lsa, shuncha yaxshi",
               "fr": "Plus la coutume est bizarre, mieux c'est"
             },
             {
@@ -3396,6 +3427,7 @@
               "en": "I do what everyone does, even if it's wrong",
               "ru": "Делать как все, даже если это неправильно",
               "de": "Ich mache, was alle machen, auch wenn es falsch ist",
+              "uz": "Xato bo‘lsa ham, hamma nima qilsa, shuni qilaman",
               "fr": "Je fais comme tout le monde, même si c'est mal"
             }
           ],
@@ -3404,6 +3436,7 @@
             "en": "Remember: what does the verse say righteousness is?",
             "ru": "Вспомни: о каком благочестии говорится в аяте?",
             "de": "Denk daran: Was ist laut dem Vers Frömmigkeit?",
+            "uz": "Esla: oyat nimani yaxshilik deb aytdi?",
             "fr": "Souviens-toi : d'après le verset, c'est quoi, le vrai bien ?"
           },
           "praise": {
@@ -3411,6 +3444,7 @@
             "en": "Excellent! And we are never ashamed of doing what is right, even if some people blame us.",
             "ru": "Отлично! И мы не стесняемся поступать правильно, даже если кто-то нас упрекает.",
             "de": "Ausgezeichnet! Und wir schämen uns nie, das Richtige zu tun, auch wenn manche Leute uns tadeln.",
+            "uz": "Juda soz! Ba’zilar koyisa ham, to‘g‘ri ish qilishdan uyalmaymiz.",
             "fr": "Excellent ! Et on n'a jamais honte de faire ce qui est juste, même si certains se moquent de nous."
           },
           "ru": "Так чему нас учит эта история?",
@@ -3425,6 +3459,7 @@
           "en": "From today I'll always use the door — and say Bismillah!",
           "ru": "С сегодняшнего дня я буду входить через дверь и говорить: «Бисмиллях — с именем Аллаха!»",
           "de": "Ab heute benutze ich immer die Tür — und sage Bismillah!",
+          "uz": "Bugundan boshlab eshikdan kiraman va «Bismillah» deyman!",
           "fr": "À partir d'aujourd'hui, je passerai toujours par la porte, et je dirai Bismillah !"
         },
         {
@@ -3437,6 +3472,7 @@
         "en": "You learned the story of “enter houses by their doors”.",
         "ru": "Ты узнал историю «Входите в дома через двери».",
         "de": "Du hast die Geschichte „Geht durch die Türen in die Häuser“ gelernt.",
+        "uz": "Sen «Uylarga eshigidan kiringlar» qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire « Entrez dans les maisons par leurs portes »."
       },
       "narration": {
@@ -3444,6 +3480,7 @@
         "en": "Visit Uncle Hamdan at his front door, north-east of the village.",
         "ru": "Навести дядю Хамдана у двери его дома, на северо-востоке деревни.",
         "de": "Besuche Onkel Hamdan an seiner Haustür, nordöstlich vom Dorf.",
+        "uz": "Qishloqning shimoli-sharqidagi Hamdon amakining uyiga, eshigi oldiga bor.",
         "fr": "Rends visite à Oncle Hamdan devant sa porte, au nord-est du village."
       }
     },
@@ -3460,6 +3497,7 @@
         "en": "The New Qibla",
         "ru": "Новая кибла",
         "de": "Die neue Qibla",
+        "uz": "Yangi qibla",
         "fr": "La nouvelle qibla"
       },
       "host": "sheikh",
@@ -3471,6 +3509,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -3478,6 +3517,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -3514,6 +3554,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -3587,6 +3628,7 @@
         "en": "Peace be upon you, my son! A wide courtyard… a lovely place to pray.",
         "ru": "Ассаляму алейкум, сынок! Просторный двор… прекрасное место для намаза.",
         "de": "Friede sei mit dir, mein Junge! Ein weiter Hof… ein schöner Ort zum Beten.",
+        "uz": "Assalomu alaykum, bolajonim! Keng hovli… namoz o‘qishga juda chiroyli joy.",
         "fr": "Assalamou alaykoum, mon petit ! Quelle grande cour… c'est un bel endroit pour prier."
       },
       "locked": {
@@ -3594,6 +3636,7 @@
         "en": "Hello, my son! First hear “Enter Houses by Their Doors” in the village, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Входите в дома через двери» в деревне, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Geht durch die Türen in die Häuser“ im Dorf an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval qishloqda «Uylarga eshigidan kiringlar» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Entrez dans les maisons par leurs portes », c'est au village ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -3601,6 +3644,7 @@
         "en": "Hurry to obey Allah — He never lets your good deeds go to waste.",
         "ru": "Спеши повиноваться Аллаху: Аллах не даст пропасть твоим делам.",
         "de": "Beeil dich, Allah zu gehorchen — Er lässt deine guten Taten niemals verloren gehen.",
+        "uz": "Alloh taologa itoat qilishga shoshil, Alloh qilgan amalingni zoye qilmaydi.",
         "fr": "Obéis vite à Allah : Il ne laisse jamais tes bonnes actions se perdre."
       },
       "sources": [
@@ -3619,6 +3663,7 @@
           "en": "Peace be upon you, my son! Here we are in a wide courtyard — a lovely place to pray.",
           "ru": "Ассаляму алейкум, сынок! Мы на просторном дворе — прекрасном месте для намаза.",
           "de": "Friede sei mit dir, mein Junge! Hier sind wir in einem weiten Hof — ein schöner Ort zum Beten.",
+          "uz": "Assalomu alaykum, bolajonim! Biz keng hovlidamiz, namoz o‘qishga juda chiroyli joy.",
           "fr": "Assalamou alaykoum, mon grand ! Nous voici dans une grande cour, un bel endroit pour prier."
         },
         {
@@ -3638,11 +3683,13 @@
                   "en": "Well done! The Kaaba is our qibla. But did you know the Muslims once prayed toward somewhere else for a while?",
                   "ru": "Молодец! Кааба — наша кибла. А знаешь ли ты, что какое-то время мусульмане молились в другую сторону?",
                   "de": "Gut gemacht! Die Kaaba ist unsere Qibla. Aber wusstest du, dass die Muslime eine Zeit lang in eine andere Richtung gebetet haben?",
+                  "uz": "Barakalla! Ka’ba — bizning qiblamiz. Lekin bilasanmi, musulmonlar bir muddat boshqa tomonga qarab namoz o‘qishgan?",
                   "fr": "Bravo ! La Kaaba est notre qibla*. Mais savais-tu que les musulmans ont prié un temps vers un autre endroit ? (*la qibla : la direction vers laquelle on prie, la Kaaba à La Mecque)"
                 }
               ],
               "ru": "К Каабе в Мекке!",
               "de": "Zur Kaaba in Mekka!",
+              "uz": "Makkadagi Ka’ba tomonga!",
               "fr": "Vers la Kaaba, à La Mecque !"
             },
             {
@@ -3656,16 +3703,19 @@
                   "en": "We face the Kaaba in Makkah — it is our qibla. But did you know the Muslims once prayed toward somewhere else for a while?",
                   "ru": "Мы обращаемся к Каабе в Мекке — это наша кибла. А знаешь ли ты, что какое-то время мусульмане молились в другую сторону?",
                   "de": "Wir wenden uns zur Kaaba in Mekka — sie ist unsere Qibla. Aber wusstest du, dass die Muslime eine Zeit lang in eine andere Richtung gebetet haben?",
+                  "uz": "Makkadagi Ka’baga yuzlanamiz, u bizning qiblamiz. Lekin bilasanmi, musulmonlar bir muddat boshqa tomonga qarab namoz o‘qishgan?",
                   "fr": "Nous nous tournons vers la Kaaba à La Mecque — c'est notre qibla*. Mais savais-tu que les musulmans ont prié un temps vers un autre endroit ? (*la qibla : la direction vers laquelle on prie, la Kaaba à La Mecque)"
                 }
               ],
               "ru": "Не знаю…",
               "de": "Ich weiß es nicht…",
+              "uz": "Bilmayman…",
               "fr": "Je ne sais pas…"
             }
           ],
           "ru": "Скажи мне: в какую сторону мы обращаемся, когда совершаем намаз?",
           "de": "Sag mir: In welche Richtung wenden wir uns, wenn wir beten?",
+          "uz": "Qani, ayt-chi: namoz o‘qiganda qaysi tomonga yuzlanamiz?",
           "fr": "Dis-moi : vers où est-ce qu'on se tourne quand on prie ?"
         },
         {
@@ -3685,6 +3735,7 @@
                   "en": "Al-Bara' ibn 'Azib, may Allah be pleased with him, told that the Messenger of Allah ﷺ prayed toward Bayt al-Maqdis (Jerusalem) for sixteen or seventeen months.",
                   "ru": "Аль-Бара ибн Азиб (р.а.) рассказал, что Посланник Аллаха ﷺ молился в сторону Иерусалима шестнадцать или семнадцать месяцев.",
                   "de": "Al-Bara' ibn 'Azib, möge Allah Wohlgefallen an ihm haben, erzählte, dass der Gesandte Allahs ﷺ sechzehn oder siebzehn Monate lang in Richtung Bait al-Maqdis (Jerusalem) betete.",
+                  "uz": "Baro ibn Ozib roziyallohu anhu aytib bergan: Rasululloh ﷺ o‘n olti yoki o‘n yetti oy Baytul Maqdisga qarab namoz o‘qiganlar.",
                   "fr": "Al-Bara' ibn 'Azib, qu'Allah l'agrée, raconte que le Messager d'Allah ﷺ a prié vers Bayt al-Maqdis (Jérusalem) pendant seize ou dix-sept mois."
                 },
                 {
@@ -3693,11 +3744,13 @@
                   "en": "Bayt al-Maqdis is where the blessed al-Aqsa Mosque is — and this was after the Prophet ﷺ had moved to Madinah.",
                   "ru": "В Иерусалиме находится благословенная мечеть аль-Акса. Это было после того, как Пророк ﷺ переселился в Медину.",
                   "de": "In Bait al-Maqdis steht die gesegnete Al-Aqsa-Moschee — und das war, nachdem der Prophet ﷺ nach Medina ausgewandert war.",
+                  "uz": "Muborak Aqso masjidi Baytul Maqdisda joylashgan. Bu Payg‘ambarimiz ﷺ Madinaga hijrat qilganlaridan keyin bo‘lgan.",
                   "fr": "C'est à Bayt al-Maqdis que se trouve la mosquée bénie d'Al-Aqsa. C'était après que le Prophète ﷺ s'est installé à Médine."
                 }
               ],
               "ru": "В какую сторону они молились?",
               "de": "In welche Richtung haben sie gebetet?",
+              "uz": "Qaysi tomonga qarab namoz o‘qishgan?",
               "fr": "Vers où priaient-ils ?"
             }
           ],
@@ -3723,6 +3776,7 @@
                   "en": "Al-Bara' said: the Messenger of Allah ﷺ loved to be turned toward the Kaaba.",
                   "ru": "Аль-Бара (р.а.) сказал: Посланнику Аллаха ﷺ хотелось, чтобы его обратили к Каабе.",
                   "de": "Al-Bara' sagte: Der Gesandte Allahs ﷺ wünschte sich sehr, zur Kaaba gewandt zu werden.",
+                  "uz": "Baro roziyallohu anhu aytgan: Rasululloh ﷺ Ka’baga yuzlantirilishlarini yaxshi ko‘rardilar.",
                   "fr": "Al-Bara' raconte que le Messager d'Allah ﷺ aimait beaucoup se tourner vers la Kaaba."
                 },
                 {
@@ -3732,11 +3786,13 @@
                   "en": "So Allah revealed: “We have seen the turning of your face toward the heaven” — Allah saw His Prophet ﷺ lifting his face to the sky, waiting for his Lord's command — and He told him to face the Sacred Mosque in prayer. So he turned toward the Kaaba.",
                   "ru": "И Аллах ниспослал: «Мы видим, как ты обращаешь лицо к небу» — то есть Аллах видел, как Его Пророк ﷺ поднимал лицо к небу, ожидая повеления Господа. И Аллах велел ему обращаться в намазе к Заповедной мечети, и он повернулся к Каабе.",
                   "de": "Da offenbarte Allah: „Wir sehen ja, wie du dein Gesicht dem Himmel zuwendest“ — Allah sah, wie Sein Prophet ﷺ sein Gesicht zum Himmel hob und auf den Befehl seines Herrn wartete — und Er sagte ihm, er solle sich beim Gebet zur Heiligen Moschee wenden. Da wandte er sich zur Kaaba.",
+                  "uz": "Shunda Alloh: «Gohida yuzing osmonda kezayotganini ko‘ramiz» degan oyatni nozil qildi. Ya’ni, Alloh Payg‘ambarining ﷺ Robbidan buyruq kutib, osmonga qarayotganini ko‘rib turardi. So‘ng unga namozda Masjidul Haromga yuzlanishni buyurdi va u zot Ka’baga yuzlandilar.",
                   "fr": "Alors Allah révéla : « Nous te voyons tourner ton visage vers le ciel » — Allah voyait Son Prophète ﷺ lever le visage vers le ciel, en attendant l'ordre de son Seigneur — et Il lui dit de se tourner vers la Mosquée sacrée pour prier. Il se tourna alors vers la Kaaba."
                 }
               ],
               "ru": "А какую киблу любил Пророк ﷺ?",
               "de": "Welche Qibla hat der Prophet ﷺ geliebt?",
+              "uz": "Payg‘ambarimiz ﷺ qaysi qiblani yaxshi ko‘rardilar?",
               "fr": "Quelle qibla le Prophète ﷺ aimait-il ?"
             }
           ],
@@ -3762,6 +3818,7 @@
                   "en": "Al-Bara' said: a man prayed with the Prophet ﷺ, then went out after the prayer and passed by some of the Ansar who were praying 'Asr, facing Bayt al-Maqdis.",
                   "ru": "Аль-Бара (р.а.) сказал: один человек помолился вместе с Пророком ﷺ, а потом вышел и проходил мимо ансаров, которые совершали послеполуденный намаз в сторону Иерусалима.",
                   "de": "Al-Bara' sagte: Ein Mann betete mit dem Propheten ﷺ, ging nach dem Gebet hinaus und kam an einigen von den Ansar vorbei, die gerade das 'Asr-Gebet beteten, in Richtung Bait al-Maqdis.",
+                  "uz": "Baro roziyallohu anhu aytgan: bir kishi Payg‘ambarimiz ﷺ bilan namoz o‘qidi, namozdan keyin chiqib, Baytul Maqdisga qarab asr namozini o‘qiyotgan ansorlarning yonidan o‘tdi.",
                   "fr": "Al-Bara' raconte qu'un homme a prié avec le Prophète ﷺ. En sortant, il est passé devant des gens des Ansar qui faisaient la prière de 'Asr, tournés vers Bayt al-Maqdis."
                 },
                 {
@@ -3771,11 +3828,13 @@
                   "en": "He told them he bore witness that he had prayed with the Messenger of Allah ﷺ, and that he had turned toward the Kaaba.",
                   "ru": "И он сказал: «Свидетельствую, что я молился с Посланником Аллаха ﷺ и что он повернулся к Каабе».",
                   "de": "Er sagte ihnen, er bezeuge, dass er mit dem Gesandten Allahs ﷺ gebetet habe und dass dieser sich zur Kaaba gewandt habe.",
+                  "uz": "U o‘zi Rasululloh ﷺ bilan namoz o‘qiganiga va u zot Ka’baga yuzlanganlariga guvohlik berishini aytdi.",
                   "fr": "Il leur a dit : « Je vous le jure, je viens de prier avec le Messager d'Allah ﷺ, et il s'est tourné vers la Kaaba ! »"
                 }
               ],
               "ru": "А как люди узнали, что кибла изменилась?",
               "de": "Wie haben die Leute erfahren, dass sich die Qibla geändert hatte?",
+              "uz": "Qibla o‘zgarganini odamlar qanday bilib olishdi?",
               "fr": "Comment les gens ont-ils su que la qibla avait changé ?"
             }
           ],
@@ -3801,11 +3860,13 @@
                   "en": "Al-Bara' said: the people turned round until they were facing the Kaaba. They turned while still praying — they didn't even wait to finish!",
                   "ru": "Аль-Бара (р.а.) сказал: и люди повернулись к Каабе. Они развернулись прямо во время намаза и не стали ждать, пока его закончат!",
                   "de": "Al-Bara' sagte: Die Leute drehten sich um, bis sie zur Kaaba gewandt waren. Sie drehten sich mitten im Gebet — sie haben nicht einmal gewartet, bis sie fertig waren!",
+                  "uz": "Baro roziyallohu anhu aytgan: ular Ka’baga yuzlanguncha burilishdi. Namozni tugatishni ham kutmay, namoz ichida burilib olishdi!",
                   "fr": "Al-Bara' raconte qu'ils se sont tournés vers la Kaaba au milieu de leur prière. Ils n'ont même pas attendu de finir !"
                 }
               ],
               "ru": "И что они сделали прямо во время намаза?",
               "de": "Was haben sie gemacht, mitten in ihrem Gebet?",
+              "uz": "Ular namoz o‘qib turgan joyida nima qilishdi?",
               "fr": "Et qu'est-ce qu'ils ont fait, au milieu de leur prière ?"
             }
           ],
@@ -3826,6 +3887,7 @@
               "correct": true,
               "ru": "Потому что они любят повиноваться Аллаху и спешат к этому",
               "de": "Weil sie es liebten, Allah zu gehorchen, und sich damit beeilten",
+              "uz": "Chunki ular Allohga itoat qilishni yaxshi ko‘rishardi va bunga shoshilishardi",
               "fr": "Parce qu'ils aimaient obéir à Allah, et vite !"
             },
             {
@@ -3833,6 +3895,7 @@
               "en": "Because they were tired of standing",
               "ru": "Потому что они устали стоять",
               "de": "Weil sie vom Stehen müde waren",
+              "uz": "Chunki ular tik turib charchab qolishgandi",
               "fr": "Parce qu'ils étaient fatigués d'être debout"
             },
             {
@@ -3840,6 +3903,7 @@
               "en": "Because the sun was in their eyes",
               "ru": "Потому что солнце светило им в глаза",
               "de": "Weil die Sonne sie blendete",
+              "uz": "Chunki quyosh ko‘zlariga tushayotgandi",
               "fr": "Parce que le soleil les éblouissait"
             }
           ],
@@ -3848,6 +3912,7 @@
             "en": "Think: Allah's command came… what does a believer do?",
             "ru": "Подумай: пришло повеление Аллаха… что делает верующий?",
             "de": "Überleg mal: Allahs Befehl ist gekommen… was macht ein Gläubiger?",
+            "uz": "O‘ylab ko‘r: Allohning buyrug‘i keldi… mo‘min nima qiladi?",
             "fr": "Réfléchis : quand l'ordre d'Allah arrive, que fait un croyant ?"
           },
           "praise": {
@@ -3855,10 +3920,12 @@
             "en": "Well done! They hurried to obey Allah straight away.",
             "ru": "Молодец! Они сразу поспешили повиноваться Аллаху.",
             "de": "Gut gemacht! Sie haben sich beeilt, Allah sofort zu gehorchen.",
+            "uz": "Barakalla! Ular Allohga itoat qilishga darrov shoshilishdi.",
             "fr": "Bravo ! Ils ont obéi à Allah tout de suite."
           },
           "ru": "Почему сподвижники сразу повернулись прямо во время намаза?",
           "de": "Warum haben sich die Gefährten, möge Allah Wohlgefallen an ihnen haben, sofort umgedreht, mitten im Gebet?",
+          "uz": "Nega sahobalar roziyallohu anhum namoz o‘qib turib, darrov burilishdi?",
           "fr": "Pourquoi les Compagnons, qu'Allah les agrée, se sont-ils tournés tout de suite, en pleine prière ?"
         },
         {
@@ -3877,11 +3944,13 @@
                   "en": "People really did ask that! And Allah revealed: “Allah would never let your faith go to waste” — meaning the prayers they had prayed toward Bayt al-Maqdis were not lost. Allah never lets anyone's good deeds go to waste.",
                   "ru": "Люди и правда об этом спрашивали! И Аллах ниспослал: «Аллах не даст пропасть вашей вере» — то есть ваши намазы в сторону Иерусалима не пропадут. Аллах не даёт пропасть ничьим делам.",
                   "de": "Genau das haben die Leute damals gefragt! Und Allah offenbarte: „Allah wird euren Glauben nicht verloren gehen lassen“ — das heißt, die Gebete, die sie in Richtung Bait al-Maqdis gebetet hatten, waren nicht verloren. Allah lässt die guten Taten von niemandem verloren gehen.",
+                  "uz": "Odamlar buni rostdan ham so‘rashgan! Shunda Alloh: «Alloh iymoningizni zoye qilmas» degan oyatni nozil qildi. Ya’ni, Baytul Maqdisga qarab o‘qigan namozlaringiz zoye bo‘lmaydi. Alloh hech kimning amalini zoye qilmaydi.",
                   "fr": "Les gens ont vraiment posé cette question ! Et Allah a révélé : « Allah ne fera pas perdre votre foi. » Autrement dit, les prières faites vers Bayt al-Maqdis ne sont pas perdues. Allah ne laisse jamais se perdre les bonnes actions de personne."
                 }
               ],
               "ru": "А что же с намазами тех, кто умер до того, как изменилась кибла?",
               "de": "Und was ist mit den Gebeten der Leute, die gestorben sind, bevor sich die Qibla geändert hat?",
+              "uz": "Qibla o‘zgarishidan oldin vafot etganlarning namozi nima bo‘ladi?",
               "fr": "Et les prières des gens morts avant que la qibla change ?"
             }
           ],
@@ -3897,6 +3966,7 @@
           "en": "Come, let's hear the verse that changed the qibla, in the sheikh's voice.",
           "ru": "Давай послушаем в чтении шейха аят, с которым изменилась кибла.",
           "de": "Komm, lass uns den Vers, der die Qibla geändert hat, mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, qibla o‘zgargan oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh le verset qui a changé la qibla."
         },
         {
@@ -3912,6 +3982,7 @@
           "en": "Ever since, Muslims all over the world face the Kaaba in every prayer — and here in this courtyard, we face it too.",
           "ru": "С того дня мусульмане по всему миру в каждом намазе обращаются к Каабе. И мы здесь, на этом дворе, тоже обращаемся к ней.",
           "de": "Seitdem wenden sich Muslime auf der ganzen Welt bei jedem Gebet zur Kaaba — und hier in diesem Hof wenden wir uns auch zu ihr.",
+          "uz": "O‘sha kundan beri dunyoning hamma joyidagi musulmonlar har namozda Ka’baga yuzlanishadi. Biz ham mana shu hovlida unga qarab turamiz.",
           "fr": "Depuis ce jour, les musulmans du monde entier se tournent vers la Kaaba à chaque prière. Et ici, dans cette cour, on se tourne vers elle aussi."
         },
         {
@@ -3926,6 +3997,7 @@
               "correct": true,
               "ru": "Спешить повиноваться Аллаху и знать, что Аллах не даст пропасть нашим делам",
               "de": "Dass wir uns beeilen, Allah zu gehorchen — und dass Allah unsere guten Taten nie verloren gehen lässt",
+              "uz": "Allohga itoat qilishga shoshilish kerak, Alloh qilgan amalimizni zoye qilmaydi",
               "fr": "Obéir vite à Allah, et savoir qu'Il ne perd jamais nos bonnes actions"
             },
             {
@@ -3933,6 +4005,7 @@
               "en": "To wait a long time before obeying",
               "ru": "Долго медлить, прежде чем послушаться",
               "de": "Dass wir lange warten, bevor wir gehorchen",
+              "uz": "Itoat qilishdan oldin uzoq paysalga solish kerak",
               "fr": "Attendre longtemps avant d'obéir"
             },
             {
@@ -3940,6 +4013,7 @@
               "en": "That the qibla doesn't matter",
               "ru": "Что кибла не важна",
               "de": "Dass die Qibla nicht wichtig ist",
+              "uz": "Qiblaning ahamiyati yo‘q",
               "fr": "Que la qibla n'a pas d'importance"
             }
           ],
@@ -3948,6 +4022,7 @@
             "en": "Remember what the Ansar did during 'Asr prayer…",
             "ru": "Вспомни, что сделали ансары во время послеполуденного намаза…",
             "de": "Denk daran, was die Ansar während des 'Asr-Gebets gemacht haben…",
+            "uz": "Ansorlar asr namozida nima qilganini esla…",
             "fr": "Souviens-toi de ce qu'ont fait les Ansar pendant la prière de 'Asr…"
           },
           "praise": {
@@ -3955,6 +4030,7 @@
             "en": "Excellent! We obey Allah with love and without delay, trusting that He never wastes our deeds.",
             "ru": "Отлично! Мы повинуемся Аллаху с любовью и без промедления и верим, что Он не даст пропасть нашим делам.",
             "de": "Ausgezeichnet! Wir gehorchen Allah mit Liebe und ohne zu zögern, und wir vertrauen darauf, dass Er unsere Taten nie verloren gehen lässt.",
+            "uz": "Juda soz! Allohga muhabbat bilan, tez itoat qilamiz va U amalimizni zoye qilmasligiga ishonamiz.",
             "fr": "Excellent ! On obéit à Allah avec amour et sans attendre, sûrs qu'Il ne perd jamais nos bonnes actions."
           },
           "ru": "Так чему нас учит эта история?",
@@ -3969,6 +4045,7 @@
           "en": "When I pray I'll face the Kaaba — and I'll hurry to obey Allah!",
           "ru": "Когда я буду совершать намаз, я обращусь к Каабе и буду спешить повиноваться Аллаху!",
           "de": "Wenn ich bete, wende ich mich zur Kaaba — und ich beeile mich, Allah zu gehorchen!",
+          "uz": "Namoz o‘qisam, Ka’baga yuzlanaman va Allohga itoat qilishga shoshilaman!",
           "fr": "Quand je prierai, je me tournerai vers la Kaaba, et j'obéirai vite à Allah !"
         },
         {
@@ -3981,6 +4058,7 @@
         "en": "You learned the story of the new qibla.",
         "ru": "Ты узнал историю о новой кибле.",
         "de": "Du hast die Geschichte der neuen Qibla gelernt.",
+        "uz": "Sen yangi qibla qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de la nouvelle qibla."
       },
       "narration": {
@@ -3988,6 +4066,7 @@
         "en": "Go to the wide courtyard of the old house — Sheikh Younis and Uncle Hamdan are waiting there.",
         "ru": "Иди на просторный двор старого дома: шейх Юнус и дядя Хамдан ждут тебя там.",
         "de": "Geh zum weiten Hof des alten Hauses — Scheich Younis und Onkel Hamdan warten dort.",
+        "uz": "Eski hovlidagi keng sahnga bor, Yunus domla bilan Hamdon amaki seni kutishyapti.",
         "fr": "Va dans la grande cour de la vieille maison : Cheikh Younis et Oncle Hamdan t'y attendent."
       }
     },
@@ -4610,6 +4689,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -4617,6 +4697,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -6123,6 +6204,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -7729,6 +7811,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -8266,6 +8349,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -10474,6 +10558,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -10481,6 +10566,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -11545,6 +11631,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -11979,6 +12066,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -11986,6 +12074,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -12935,6 +13024,7 @@
             "en": "The Trader",
             "ru": "Торговец",
             "de": "Der Händler",
+            "uz": "Savdogar",
             "fr": "Le marchand"
           },
           "look": {
@@ -13412,6 +13502,7 @@
             "en": "Your Neighbour",
             "ru": "Твой сосед",
             "de": "Dein Nachbar",
+            "uz": "Qo‘shning",
             "fr": "Ton voisin"
           },
           "look": {
@@ -14407,6 +14498,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -14414,6 +14506,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -14450,6 +14543,7 @@
             "en": "Your Neighbour",
             "ru": "Твой сосед",
             "de": "Dein Nachbar",
+            "uz": "Qo‘shning",
             "fr": "Ton voisin"
           },
           "look": {
@@ -14958,6 +15052,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -14965,6 +15060,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {
@@ -15426,6 +15522,7 @@
             "en": "Your Neighbour",
             "ru": "Твой сосед",
             "de": "Dein Nachbar",
+            "uz": "Qo‘shning",
             "fr": "Ton voisin"
           },
           "look": {
@@ -15918,6 +16015,7 @@
             "en": "Sheikh Younis",
             "ru": "Шейх Юнус",
             "de": "Scheich Younis",
+            "uz": "Yunus domla",
             "fr": "Cheikh Younis"
           },
           "role": {
@@ -15925,6 +16023,7 @@
             "en": "The Village Teacher",
             "ru": "Учитель деревни",
             "de": "Der Lehrer des Dorfes",
+            "uz": "Qishloq muallimi",
             "fr": "Le maître du village"
           },
           "look": {

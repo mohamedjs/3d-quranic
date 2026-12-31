@@ -135,7 +135,7 @@ No new dependency (plain `fetch`, as now). No env vars needed.
    not reachable (schema not exposed). Security + performance advisors clean.
 2. Local build with `localStorage['quran-journey-telemetry']='1'`: visit, ready, start, story, time rows appear,
    with no extra columns.
-3. After merge to `main` (deploys GitHub Pages and Railway): open https://mohamedjs.github.io/3d-quranic/ once,
+3. After merge to `main` (deploys GitHub Pages): open https://mohamedjs.github.io/3d-quranic/ once,
    see the POST return 201 and the new row in `stats.daily`.
 4. Android app keeps sending to the dead project until a new build is released — schedule an app update.
 

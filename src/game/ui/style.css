@@ -342,6 +342,7 @@ html[dir="rtl"] #title .credit { left: auto; right: 7vw; }
 #title h1 { margin: 0; padding: 0 .12em; font: 700 clamp(52px, 8.4vw, 112px)/1.25 var(--display); min-height: 1.25em; display: flex; align-items: center; justify-content: center;
   background: var(--gold-text); -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 3px 12px rgba(55, 28, 4, .65)); }
+html[lang="uz"] #title h1 { font-size: clamp(42px, 6vw, 84px); }   /* the Uzbek name is long */
 #title .alt { margin: -.15em 0 0; font: 700 clamp(20px, 2.6vw, 32px)/1.35 'Cormorant Garamond', 'Cormorant Fallback', serif; min-height: 1.35em; color: #fff1d0; letter-spacing: .14em; text-transform: uppercase; text-shadow: 0 2px 12px rgba(40, 20, 0, .7); }
 html:not([lang="ar"]) #title .alt { font-family: 'Aref Ruqaa', 'Aref Ruqaa Fallback', serif; letter-spacing: 0; text-transform: none; font-size: clamp(26px, 3.2vw, 40px); }
 #title .rule { width: clamp(200px, 26vw, 300px); height: 16px; margin: 10px 0 8px; }

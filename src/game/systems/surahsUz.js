@@ -10,6 +10,6 @@ export const SURAHS_UZ = [
   'Nuh', 'Jin', 'Muzzammil', 'Muddassir', 'Qiyomat', 'Inson', 'Mursalot', 'Naba’', 'Nozi’ot', 'Abasa',
   'Takvir', 'Infitor', 'Mutaffifun', 'Inshiqoq', 'Buruj', 'Toriq', 'A’lo', 'G‘oshiya', 'Fajr', 'Balad',
   'Shams', 'Layl', 'Zuho', 'Sharh', 'Tiyn', 'Alaq', 'Qadr', 'Bayyina', 'Zalzala', 'Odiyot',
-  'Qori’a', 'Takosur', 'Asr', 'Humaza', 'Fiyl', 'Quraysh', 'Mo‘un', 'Kavsar', 'Kofirun', 'Nasr',
+  'Qori’a', 'Takosur', 'Asr', 'Humaza', 'Fil', 'Quraysh', 'Mo‘un', 'Kavsar', 'Kofirun', 'Nasr',
   'Masad', 'Ixlos', 'Falaq', 'Nos',
 ];

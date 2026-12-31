@@ -15273,6 +15273,7 @@
         "en": "Sa'd ibn Abi Waqqas: The Night Guard",
         "ru": "Саад ибн Абу Ваккас: ночной страж",
         "de": "Sad ibn Abi Waqqas: Der Wächter in der Nacht",
+        "uz": "Sa’d ibn Abu Vaqqos: tungi qo‘riqchi",
         "fr": "Sa'd ibn Abi Waqqas : le gardien de la nuit"
       },
       "host": "sheikh",
@@ -15403,6 +15404,7 @@
         "en": "Assalamu alaykum, my boy! Come and hear about a man who stayed up at night to guard someone he loved.",
         "ru": "Ассаляму алейкум, сынок! Подойди, послушай о человеке, который не спал ночью, охраняя того, кого любил.",
         "de": "Assalamu alaikum, mein Junge! Komm und hör von einem Mann, der nachts wach blieb, um jemanden zu bewachen, den er liebte.",
+        "uz": "Assalomu alaykum, bolajonim! Kel, yaxshi ko‘rgan zotini qo‘riqlash uchun tuni bilan uxlamagan bir kishi haqida aytib beramiz.",
         "fr": "Assalamou alaykoum, mon grand ! Viens, on va te parler d'un homme qui a veillé la nuit pour protéger quelqu'un qu'il aimait."
       },
       "locked": {
@@ -15410,6 +15412,7 @@
         "en": "Hello, my boy! First hear “Abu Ubayda ibn al-Jarrah: The Trustworthy One” north of the river, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Абу Убайда ибн аль-Джаррах: самый надёжный» к северу от реки, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Abu Ubayda ibn al-Dscharrah: Der Vertrauenswürdige“ nördlich vom Fluss an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval daryoning shimolida «Abu Ubayda ibn Jarroh: ummatning amini» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Abu Ubayda ibn al-Jarrah : l'homme de confiance », c'est au nord de la rivière ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -15417,6 +15420,7 @@
         "en": "Help the people you love, without waiting to be asked.",
         "ru": "Помогай тем, кого любишь, не дожидаясь просьбы.",
         "de": "Hilf den Menschen, die du liebst, ohne darauf zu warten, dass sie dich bitten.",
+        "uz": "Yaxshi ko‘rganlaringga, so‘rashlarini kutmasdan, yordam berishga shoshil.",
         "fr": "Aide ceux que tu aimes, sans attendre qu'ils te le demandent."
       },
       "sources": [
@@ -15438,6 +15442,7 @@
           "en": "Assalamu alaykum, my boy! Imagine Madinah on a quiet night. Everyone is asleep, and one man is walking through the dark towards the house of the Prophet ﷺ… to guard him!",
           "ru": "Ассаляму алейкум, сынок! Представь себе Медину тихой ночью. Все спят, и только один человек идёт в темноте к дому Пророка ﷺ… чтобы охранять его!",
           "de": "Assalamu alaikum, mein Junge! Stell dir Medina in einer ruhigen Nacht vor. Alle schlafen, und ein einziger Mann geht durch die Dunkelheit zum Haus des Propheten ﷺ… um ihn zu bewachen!",
+          "uz": "Assalomu alaykum, bolajonim! Sokin bir kechada Madinani tasavvur qil: odamlar uxlayapti, faqat bir kishi qorong‘ida Payg‘ambarimizning ﷺ uyiga qarab ketyapti… u zotni qo‘riqlash uchun!",
           "fr": "Assalamou alaykoum, mon grand ! Imagine Médine par une nuit calme. Tout le monde dort, et un seul homme marche dans le noir vers la maison du Prophète ﷺ… pour le protéger !"
         },
         {
@@ -15447,6 +15452,7 @@
           "en": "Do you know who this guard is, my boy?",
           "ru": "Ты знаешь, кто этот страж, сынок?",
           "de": "Weißt du, wer dieser Wächter ist, mein Junge?",
+          "uz": "Bu qo‘riqchi kim ekanini bilasanmi, bolajonim?",
           "fr": "Tu sais qui est ce gardien ?",
           "options": [
             {
@@ -15454,6 +15460,7 @@
               "en": "Sa'd ibn Abi Waqqas!",
               "ru": "Саад ибн Абу Ваккас!",
               "de": "Sad ibn Abi Waqqas!",
+              "uz": "Sa’d ibn Abu Vaqqos!",
               "fr": "Sa'd ibn Abi Waqqas !",
               "reply": [
                 {
@@ -15462,6 +15469,7 @@
                   "en": "That's right! Sa'd ibn Abi Waqqas, may Allah be pleased with him, one of the ten who were promised Paradise.",
                   "ru": "Верно! Саад ибн Абу Ваккас, да будет доволен им Аллах, один из десяти, кого обрадовали вестью о Рае.",
                   "de": "Richtig! Sad ibn Abi Waqqas, möge Allah Wohlgefallen an ihm haben, einer der zehn, denen das Paradies versprochen wurde.",
+                  "uz": "To‘g‘ri! Sa’d ibn Abu Vaqqos roziyallohu anhu, jannat bashorati berilgan o‘n kishidan biri.",
                   "fr": "C'est ça ! Sa'd ibn Abi Waqqas, qu'Allah l'agrée, un des dix à qui le Paradis a été promis."
                 }
               ]
@@ -15471,6 +15479,7 @@
               "en": "No, who was that man?",
               "ru": "Нет, кто был этот человек?",
               "de": "Nein, wer war dieser Mann?",
+              "uz": "Yo‘q, u kim edi?",
               "fr": "Non, c'était qui, cet homme ?",
               "reply": [
                 {
@@ -15479,6 +15488,7 @@
                   "en": "It was Sa'd ibn Abi Waqqas, may Allah be pleased with him, one of the ten who were promised Paradise.",
                   "ru": "Это был Саад ибн Абу Ваккас, да будет доволен им Аллах, один из десяти, кого обрадовали вестью о Рае.",
                   "de": "Es war Sad ibn Abi Waqqas, möge Allah Wohlgefallen an ihm haben, einer der zehn, denen das Paradies versprochen wurde.",
+                  "uz": "U Sa’d ibn Abu Vaqqos roziyallohu anhu edi, jannat bashorati berilgan o‘n kishidan biri.",
                   "fr": "C'était Sa'd ibn Abi Waqqas, qu'Allah l'agrée, un des dix à qui le Paradis a été promis."
                 }
               ]
@@ -15500,6 +15510,7 @@
               "en": "Why did he come at night?",
               "ru": "А почему он пришёл ночью?",
               "de": "Warum kam er in der Nacht?",
+              "uz": "Nega u kechasi keldi?",
               "fr": "Pourquoi est-il venu la nuit ?",
               "reply": [
                 {
@@ -15509,6 +15520,7 @@
                   "en": "That night the Prophet ﷺ lay awake, and he wished that a good man from among his companions would guard him.",
                   "ru": "В ту ночь Пророк ﷺ не спал и пожелал, чтобы его охранял праведный человек из его сподвижников.",
                   "de": "In dieser Nacht lag der Prophet ﷺ wach und wünschte sich, dass ein rechtschaffener Mann unter seinen Gefährten ihn bewacht.",
+                  "uz": "O‘sha kechasi Payg‘ambarimiz ﷺ uxlamadilar va sahobalaridan bir solih kishi o‘zlarini qo‘riqlashini orzu qildilar.",
                   "fr": "Cette nuit-là, le Prophète ﷺ ne dormait pas, et il a souhaité qu'un homme pieux parmi ses compagnons veille sur lui."
                 },
                 {
@@ -15518,6 +15530,7 @@
                   "en": "And nobody had asked Sa'd! He felt worried for the Prophet ﷺ in his heart, so he came all by himself.",
                   "ru": "И никто не просил Саада! Он почувствовал в сердце тревогу за Пророка ﷺ и пришёл сам.",
                   "de": "Und niemand hatte Sad darum gebeten! Er machte sich in seinem Herzen Sorgen um den Propheten ﷺ und kam von selbst.",
+                  "uz": "Sa’ddan esa hech kim hech narsa so‘ramagandi! U qalbida Payg‘ambarimiz ﷺ uchun xavotir sezdi va o‘zi keldi.",
                   "fr": "Et personne n'avait rien demandé à Sa'd ! Il s'inquiétait pour le Prophète ﷺ dans son cœur, alors il est venu de lui-même."
                 }
               ]
@@ -15539,6 +15552,7 @@
               "en": "What happened when he arrived?",
               "ru": "Что было, когда он пришёл?",
               "de": "Was geschah, als er ankam?",
+              "uz": "U yetib kelganda nima bo‘ldi?",
               "fr": "Que s'est-il passé quand il est arrivé ?",
               "reply": [
                 {
@@ -15548,6 +15562,7 @@
                   "en": "The Prophet ﷺ heard his gear clinking and asked who was there. Sa'd answered that he had come to guard him.",
                   "ru": "Пророк ﷺ услышал звон его оружия и спросил, кто там. Саад ответил, что пришёл его охранять.",
                   "de": "Der Prophet ﷺ hörte seine Waffen klirren und fragte, wer da sei. Sad antwortete, dass er gekommen war, um ihn zu bewachen.",
+                  "uz": "Payg‘ambarimiz ﷺ uning qurol-yarog‘i ovozini eshitib, kim ekanini so‘radilar. Sa’d u zotni qo‘riqlagani kelganini aytdi.",
                   "fr": "Le Prophète ﷺ a entendu le bruit de ses armes et a demandé qui était là. Sa'd a répondu qu'il venait veiller sur lui."
                 },
                 {
@@ -15557,6 +15572,7 @@
                   "en": "The Prophet ﷺ prayed for him, and then he slept soundly.",
                   "ru": "Пророк ﷺ помолился за него, а потом крепко уснул.",
                   "de": "Da betete der Prophet ﷺ für ihn, und dann schlief er tief und fest.",
+                  "uz": "Payg‘ambarimiz ﷺ uning haqqiga duo qildilar, keyin qattiq uyquga ketdilar.",
                   "fr": "Le Prophète ﷺ a prié pour lui, puis il s'est endormi profondément."
                 }
               ]
@@ -15570,6 +15586,7 @@
           "en": "Why did Sa'd, may Allah be pleased with him, come that night?",
           "ru": "Почему Саад, да будет доволен им Аллах, пришёл в ту ночь?",
           "de": "Warum kam Sad, möge Allah Wohlgefallen an ihm haben, in dieser Nacht?",
+          "uz": "Sa’d roziyallohu anhu o‘sha kechasi nega keldi?",
           "fr": "Pourquoi Sa'd, qu'Allah l'agrée, est-il venu cette nuit-là ?",
           "options": [
             {
@@ -15577,6 +15594,7 @@
               "en": "To guard the Prophet ﷺ, because he was worried about him",
               "ru": "Чтобы охранять Пророка ﷺ, потому что тревожился за него",
               "de": "Um den Propheten ﷺ zu bewachen, weil er sich Sorgen machte",
+              "uz": "Payg‘ambarimizdan ﷺ xavotir olib, u zotni qo‘riqlash uchun",
               "fr": "Pour veiller sur le Prophète ﷺ, car il s'inquiétait pour lui",
               "correct": true
             },
@@ -15585,6 +15603,7 @@
               "en": "To look for his camel",
               "ru": "Чтобы искать свою верблюдицу",
               "de": "Um sein Kamel zu suchen",
+              "uz": "Tuyasini qidirish uchun",
               "fr": "Pour chercher sa chamelle"
             },
             {
@@ -15592,6 +15611,7 @@
               "en": "To buy some food",
               "ru": "Чтобы купить еды",
               "de": "Um Essen zu kaufen",
+              "uz": "Ovqat sotib olish uchun",
               "fr": "Pour acheter à manger"
             }
           ],
@@ -15600,6 +15620,7 @@
             "en": "Remember what Sa'd felt in his heart…",
             "ru": "Вспомни, что Саад почувствовал в сердце…",
             "de": "Denk daran, was Sad in seinem Herzen fühlte…",
+            "uz": "Sa’d qalbida nima sezganini esla…",
             "fr": "Souviens-toi de ce que Sa'd ressentait dans son cœur…"
           },
           "praise": {
@@ -15607,6 +15628,7 @@
             "en": "Well done, my boy! When you love someone, you look after them.",
             "ru": "Молодец, сынок! Кто любит, тот заботится.",
             "de": "Gut gemacht, mein Junge! Wer jemanden liebt, kümmert sich um ihn.",
+            "uz": "Barakalla, bolajonim! Kim birovni yaxshi ko‘rsa, unga g‘amxo‘rlik qiladi.",
             "fr": "Bravo ! Quand on aime quelqu'un, on prend soin de lui."
           }
         },
@@ -15625,6 +15647,7 @@
               "en": "Did the Prophet ﷺ pray for Sa'd another time?",
               "ru": "А Пророк ﷺ ещё молился за Саада?",
               "de": "Hat der Prophet ﷺ noch einmal für Sad gebetet?",
+              "uz": "Payg‘ambarimiz ﷺ Sa’d uchun yana duo qilganlarmi?",
               "fr": "Le Prophète ﷺ a-t-il encore prié pour Sa'd ?",
               "reply": [
                 {
@@ -15633,6 +15656,7 @@
                   "en": "Yes! Once Sa'd was very ill. The Prophet ﷺ visited him, gently wiped his face, and asked Allah to heal him.",
                   "ru": "Да! Однажды Саад тяжело заболел. Пророк ﷺ навестил его, провёл рукой по его лицу и попросил Аллаха исцелить его.",
                   "de": "Ja! Einmal war Sad sehr krank. Der Prophet ﷺ besuchte ihn, strich ihm über das Gesicht und bat Allah, ihn zu heilen.",
+                  "uz": "Ha! Bir safar Sa’d qattiq kasal bo‘ldi. Payg‘ambarimiz ﷺ uni ko‘rgani kelib, yuzini siladilar va Allohdan unga shifo so‘radilar.",
                   "fr": "Oui ! Un jour, Sa'd était très malade. Le Prophète ﷺ lui a rendu visite, a passé la main sur son visage et a demandé à Allah de le guérir."
                 },
                 {
@@ -15641,6 +15665,7 @@
                   "en": "And Allah healed him! See how they cared for each other.",
                   "ru": "И Аллах исцелил его! Вот как они заботились друг о друге.",
                   "de": "Und Allah heilte ihn! So haben sie sich umeinander gekümmert.",
+                  "uz": "Va Alloh unga shifo berdi! Ular bir-biriga mana shunday g‘amxo‘rlik qilishardi.",
                   "fr": "Et Allah l'a guéri ! Tu vois comme ils prenaient soin les uns des autres."
                 }
               ]
@@ -15662,6 +15687,7 @@
               "en": "Did his companions keep guarding him every night?",
               "ru": "И сподвижники охраняли его каждую ночь?",
               "de": "Haben seine Gefährten ihn weiter jede Nacht bewacht?",
+              "uz": "Sahobalari u zotni har kecha qo‘riqlayverishdimi?",
               "fr": "Ses compagnons ont-ils continué à veiller sur lui ?",
               "reply": [
                 {
@@ -15670,6 +15696,7 @@
                   "en": "They guarded him until Allah sent down: “And Allah will protect you from the people.” Then he told them they could leave, because Allah was protecting him.",
                   "ru": "Они охраняли его, пока Аллах не ниспослал: «Аллах защитит тебя от людей». Тогда он сказал им расходиться, потому что его хранит Аллах.",
                   "de": "Sie bewachten ihn, bis Allah herabsandte: „Und Allah wird dich vor den Menschen schützen.“ Da sagte er ihnen, dass sie gehen können, weil Allah ihn beschützt.",
+                  "uz": "Ular qo‘riqlab turishardi, toki Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha. Shunda Payg‘ambarimiz ﷺ ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi.",
                   "fr": "Ils ont veillé sur lui jusqu'à ce qu'Allah révèle : « Et Allah te protégera des gens. » Alors il leur a dit de rentrer, car Allah le protégeait."
                 }
               ]
@@ -15683,6 +15710,7 @@
           "en": "Come, let's hear these words from Surat al-Ma'idah, recited for us.",
           "ru": "Давай послушаем эти слова из суры «Аль-Маида» в чтении чтеца.",
           "de": "Komm, lass uns diese Worte aus der Sure al-Maida anhören, schön vorgetragen.",
+          "uz": "Kel, Moida surasidagi shu so‘zlarni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons ces mots de la sourate al-Ma'ida avec la voix du récitateur."
         },
         {
@@ -15698,6 +15726,7 @@
             "en": "And Allah will protect you and keep you safe from people.",
             "ru": "И Аллах защитит тебя и сохранит от людей.",
             "de": "Und Allah wird dich beschützen und vor den Menschen bewahren.",
+            "uz": "Alloh seni himoya qiladi va odamlarning ozoridan asraydi.",
             "fr": "Et Allah te protège et te garde des gens."
           }
         },
@@ -15708,6 +15737,7 @@
           "en": "So what do we learn from the story of Sa'd, may Allah be pleased with him?",
           "ru": "Так чему нас учит история Саада, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Sad, möge Allah Wohlgefallen an ihm haben?",
+          "uz": "Xo‘sh, Sa’d roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Sa'd, qu'Allah l'agrée, nous apprend ?",
           "options": [
             {
@@ -15715,6 +15745,7 @@
               "en": "To care for those we love, and help them before they ask",
               "ru": "Заботиться о тех, кого любим, и помогать им раньше, чем они попросят",
               "de": "Uns um die zu kümmern, die wir lieben, und ihnen zu helfen, bevor sie fragen",
+              "uz": "Yaxshi ko‘rganlarimizga g‘amxo‘rlik qilamiz va so‘ramaslaridan oldin yordam beramiz",
               "fr": "Prendre soin de ceux qu'on aime, et les aider avant qu'ils demandent",
               "correct": true
             },
@@ -15723,6 +15754,7 @@
               "en": "To leave someone in need all alone",
               "ru": "Оставлять нуждающегося одного",
               "de": "Jemanden, der Hilfe braucht, allein zu lassen",
+              "uz": "Muhtojni yolg‘iz qoldiramiz",
               "fr": "Laisser tout seul celui qui a besoin d'aide"
             },
             {
@@ -15730,6 +15762,7 @@
               "en": "To help people only so that they praise us",
               "ru": "Помогать только ради похвалы",
               "de": "Anderen nur zu helfen, damit sie uns loben",
+              "uz": "Odamlarga faqat bizni maqtashlari uchun yordam beramiz",
               "fr": "Aider les gens seulement pour être félicités"
             }
           ],
@@ -15738,6 +15771,7 @@
             "en": "Remember: did anyone ask Sa'd to come?",
             "ru": "Вспомни: просил ли кто-нибудь Саада прийти?",
             "de": "Denk daran: Hat jemand Sad gebeten zu kommen?",
+            "uz": "Esla: Sa’ddan kelishini birov so‘raganmidi?",
             "fr": "Souviens-toi : est-ce qu'on avait demandé à Sa'd de venir ?"
           },
           "praise": {
@@ -15745,6 +15779,7 @@
             "en": "Excellent, my boy! And it is Allah who protects us, by night and by day.",
             "ru": "Отлично, сынок! А хранит нас Аллах, и ночью, и днём.",
             "de": "Ausgezeichnet, mein Junge! Und Allah ist es, der uns beschützt, bei Nacht und bei Tag.",
+            "uz": "Juda soz, bolajonim! Asraguvchi Allohdir, U bizni kechayu kunduz asraydi.",
             "fr": "Excellent ! Et c'est Allah qui nous protège, la nuit comme le jour."
           }
         },
@@ -15755,6 +15790,7 @@
           "en": "I will help my mum and dad before they even ask!",
           "ru": "Я буду помогать папе и маме раньше, чем они попросят!",
           "de": "Ich helfe Mama und Papa, noch bevor sie mich darum bitten!",
+          "uz": "Men dadam bilan oyimga, ular so‘ramasidan oldin yordam beraman!",
           "fr": "J'aiderai papa et maman avant même qu'ils me le demandent !"
         },
         {
@@ -15767,6 +15803,7 @@
         "en": "You learned the story of Sa'd ibn Abi Waqqas, the night guard.",
         "ru": "Теперь ты знаешь историю Саада ибн Абу Ваккаса, ночного стража.",
         "de": "Du hast die Geschichte von Sad ibn Abi Waqqas gelernt, dem Wächter in der Nacht.",
+        "uz": "Sen tungi qo‘riqchi Sa’d ibn Abu Vaqqos qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Sa'd ibn Abi Waqqas, le gardien de la nuit."
       },
       "narration": {
@@ -15774,6 +15811,7 @@
         "en": "Go to Sheikh Younis and Uncle Hamdan at the western edge of the village, north of the oasis road.",
         "ru": "Иди к шейху Юнусу и дяде Хамдану на западную окраину деревни, к северу от дороги в оазис.",
         "de": "Geh zu Scheich Younis und Onkel Hamdan am Westrand des Dorfes, nördlich vom Weg zur Oase.",
+        "uz": "Qishloqning g‘arbiy chetiga, voha yo‘lining shimoliga bor, u yerda Yunus domla bilan Hamdon amaki bor.",
         "fr": "Va voir Cheikh Younis et Oncle Hamdan à la sortie ouest du village, au nord du chemin de l'oasis."
       }
     },

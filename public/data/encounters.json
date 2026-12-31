@@ -11038,6 +11038,7 @@
         "en": "Yunus (Jonah) and the Whale",
         "ru": "Юнус, мир ему, и кит",
         "de": "Yunus (Jona) und der Wal",
+        "uz": "Yunus alayhissalom va kit",
         "fr": "Yunus (Jonas) et la baleine"
       },
       "host": "sheikh",
@@ -11165,6 +11166,7 @@
         "en": "Peace be upon you, my son! Come to the riverbank — we will tell you the story of Prophet Yunus, peace be upon him.",
         "ru": "Ассаляму алейкум, сынок! Подойди к берегу реки — мы расскажем тебе историю пророка Юнуса, мир ему.",
         "de": "Friede sei mit dir, mein Junge! Komm ans Flussufer — wir erzählen dir die Geschichte des Propheten Yunus, Friede sei mit ihm.",
+        "uz": "Assalomu alaykum, bolajonim! Daryo bo‘yiga kel, senga Allohning payg‘ambari Yunus alayhissalom qissasini aytib beramiz.",
         "fr": "Assalamou alaykoum, mon grand ! Viens au bord de la rivière, on va te raconter l'histoire du prophète Yunus, que la paix soit sur lui."
       },
       "locked": {
@@ -11172,6 +11174,7 @@
         "en": "Hello, my son! First hear “Muhammad ﷺ: The Truthful, the Trustworthy” at the foot of the hills, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Мухаммад ﷺ: правдивый и надёжный» у подножия холмов, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Muhammad ﷺ: Der Wahrhaftige, der Vertrauenswürdige“ am Fuß der Hügel an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval tepaliklar etagida «Muhammad ﷺ: rostgo‘y va ishonchli» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Muhammad ﷺ : le Véridique, le Digne de confiance », c'est au pied des collines ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -11179,6 +11182,7 @@
         "en": "In every hardship, turn to Allah and call upon Him — He hears you and saves you.",
         "ru": "В любой трудности обращайся к Аллаху с мольбой — Он слышит тебя и спасает.",
         "de": "Wende dich in jeder Not an Allah und bitte Ihn — Er hört dich und rettet dich.",
+        "uz": "Har qanday qiyinchilikda Allohga yuzlan va Unga duo qil, U seni eshitadi va qutqaradi.",
         "fr": "Quand c'est difficile, tourne-toi vers Allah et prie-Le : Il t'entend et Il te sauve."
       },
       "sources": [
@@ -11198,6 +11202,7 @@
           "en": "Peace be upon you, my son! I am Sheikh Younis, the village teacher. My name always reminds me of a great story in the Quran: the story of Allah's prophet Yunus, peace be upon him.",
           "ru": "Ассаляму алейкум, сынок! Я шейх Юнус, учитель деревни. Моё имя всегда напоминает мне великую историю из Корана: историю пророка Аллаха Юнуса, мир ему.",
           "de": "Friede sei mit dir, mein Junge! Ich bin Scheich Younis, der Lehrer des Dorfes. Mein Name erinnert mich immer an eine großartige Geschichte im Koran: die Geschichte von Allahs Propheten Yunus, Friede sei mit ihm.",
+          "uz": "Assalomu alaykum, bolajonim! Men Yunus domlaman, qishloq muallimiman. Ismim menga doim Qur’ondagi ulug‘ bir qissani eslatadi: Allohning payg‘ambari Yunus alayhissalom qissasini.",
           "fr": "Assalamou alaykoum, mon petit ! Je suis Cheikh Younis, le maître du village. Mon nom me fait toujours penser à une grande histoire du Coran : celle du prophète Yunus, que la paix soit sur lui."
         },
         {
@@ -11216,11 +11221,13 @@
                   "en": "Well done, my son! And in his story there is a great supplication that Muslims everywhere learn by heart. Let's hear the story from the beginning.",
                   "ru": "Молодец, сынок! И в его истории есть великая мольба, которую знают мусульмане по всему миру. Давай послушаем историю с самого начала.",
                   "de": "Gut gemacht, mein Junge! Und in seiner Geschichte gibt es ein großartiges Bittgebet, das Muslime überall auswendig lernen. Lass uns die Geschichte von Anfang an hören.",
+                  "uz": "Barakalla, bolajonim! Uning qissasida hamma yerdagi musulmonlar yod biladigan ulug‘ bir duo bor. Kel, qissani boshidan eshitamiz.",
                   "fr": "Bravo ! Et dans son histoire, il y a une invocation que les musulmans du monde entier connaissent par cœur. Je te raconte tout depuis le début."
                 }
               ],
               "ru": "Да, пророк, которого проглотил большой кит!",
               "de": "Ja, ein Prophet, den ein großer Wal verschluckt hat!",
+              "uz": "Ha, katta kit yutib yuborgan payg‘ambar!",
               "fr": "Oui, un prophète avalé par une grosse baleine !"
             },
             {
@@ -11233,6 +11240,7 @@
                   "en": "Gladly, my son! Listen to how Allah saved Yunus, peace be upon him, when he called out to Him sincerely.",
                   "ru": "С радостью, сынок! Послушай, как Аллах спас Юнуса, мир ему, когда он искренне воззвал к Нему.",
                   "de": "Sehr gern, mein Junge! Hör zu, wie Allah Yunus, Friede sei mit ihm, gerettet hat, als er Ihn aufrichtig anrief.",
+                  "uz": "Jonim bilan, bolajonim! Yunus alayhissalom chin dildan iltijo qilganida Alloh uni qanday qutqarganini eshit.",
                   "fr": "Avec plaisir ! Écoute comment Allah a sauvé Yunus, que la paix soit sur lui, quand il L'a prié sincèrement."
                 }
               ],
@@ -11244,6 +11252,7 @@
           ],
           "ru": "Ты слышал раньше историю Юнуса, мир ему, которого Коран называет «обладателем кита»?",
           "de": "Hast du schon einmal die Geschichte von Yunus, Friede sei mit ihm, gehört — „Dhu an-Nun“, dem Mann mit dem Wal?",
+          "uz": "Yunus alayhissalom, ya’ni «Zun-Nun», kit egasi qissasini oldin eshitganmisan?",
           "fr": "Tu connais l'histoire de Yunus, que la paix soit sur lui, « Dhu an-Nun », l'homme de la baleine ?"
         },
         {
@@ -11262,6 +11271,7 @@
                   "en": "Allah sent Yunus, peace be upon him, to his people to call them to worship Allah alone. At first they did not listen, so he left them in anger before Allah gave him permission.",
                   "ru": "Аллах послал Юнуса, мир ему, к его народу, чтобы он призвал их поклоняться одному Аллаху. Сначала они не послушались, и он в гневе ушёл от них раньше, чем Аллах позволил ему.",
                   "de": "Allah schickte Yunus, Friede sei mit ihm, zu seinem Volk, um es dazu aufzurufen, Allah allein zu dienen. Zuerst hörten sie nicht auf ihn, darum verließ er sie im Zorn, bevor Allah es ihm erlaubt hatte.",
+                  "uz": "Alloh Yunus alayhissalomni qavmini yolg‘iz Allohga ibodat qilishga chaqirish uchun yuborgan. Lekin ular avvaliga unga quloq solmadi, shunda u Alloh izn berishidan oldin g‘azablanib, ularning orasidan chiqib ketdi.",
                   "fr": "Allah envoya Yunus, que la paix soit sur lui, vers son peuple pour l'appeler à adorer Allah seul. Au début, ils ne l'écoutèrent pas, alors il les quitta en colère avant qu'Allah le lui permette."
                 },
                 {
@@ -11270,11 +11280,13 @@
                   "en": "He went to the sea and boarded a ship full of people and goods — called in the Quran “the laden ship”.",
                   "ru": "Он пошёл к морю и сел на корабль, полный людей и грузов, который Коран называет «нагруженным кораблём».",
                   "de": "Er ging zum Meer und stieg auf ein Schiff voller Menschen und Waren — im Koran heißt es „das beladene Schiff“.",
+                  "uz": "U dengizga borib, odam va yukka to‘la kemaga chiqdi. Qur’on uni «to‘lgan kema» deb ataydi.",
                   "fr": "Il alla à la mer et monta sur un bateau plein de gens et de marchandises — le Coran l'appelle « le bateau chargé »."
                 }
               ],
               "ru": "Почему Юнус, мир ему, ушёл от своего народа?",
               "de": "Warum hat Yunus, Friede sei mit ihm, sein Volk verlassen?",
+              "uz": "Yunus alayhissalom nega qavmini tashlab ketdi?",
               "fr": "Pourquoi Yunus, que la paix soit sur lui, a-t-il quitté son peuple ?"
             }
           ],
@@ -11299,6 +11311,7 @@
                   "en": "The ship was in trouble at sea, so the passengers drew lots to see who should leave to lighten the ship. The lot fell on Yunus, peace be upon him.",
                   "ru": "Корабль попал в беду в море, и путники бросили жребий, чтобы решить, кому сойти ради облегчения судна. Жребий выпал на Юнуса, мир ему.",
                   "de": "Das Schiff geriet auf dem Meer in Not, darum losten die Passagiere, wer von Bord gehen sollte, um das Schiff leichter zu machen. Das Los fiel auf Yunus, Friede sei mit ihm.",
+                  "uz": "Kema dengizda qiyin ahvolda qoldi. Yo‘lovchilar kemani yengillashtirish uchun kim tushishini bilishga qur’a tashlashdi. Qur’a Yunus alayhissalomga chiqdi.",
                   "fr": "Le bateau était en difficulté en mer, alors les passagers tirèrent au sort pour savoir qui devait partir pour alléger le bateau. Le sort tomba sur Yunus, que la paix soit sur lui."
                 },
                 {
@@ -11307,11 +11320,13 @@
                   "en": "He entered the sea, and Allah commanded a great whale to swallow him gently without harming him — so he stayed alive inside the whale's belly.",
                   "ru": "Он оказался в море, и Аллах велел огромному киту проглотить его бережно, не причинив ему вреда, так что он остался жив во чреве кита.",
                   "de": "Er ging ins Meer, und Allah befahl einem großen Wal, ihn sanft zu verschlucken, ohne ihm zu schaden — so blieb er im Bauch des Wals am Leben.",
+                  "uz": "U dengizga tashlandi. Alloh ulkan bir kitga unga ozor bermasdan, ohista yutishni buyurdi va u kitning qornida tirik qoldi.",
                   "fr": "Il entra dans la mer, et Allah ordonna à une grande baleine de l'avaler doucement sans lui faire de mal — ainsi il resta vivant dans le ventre de la baleine."
                 }
               ],
               "ru": "А что случилось на корабле?",
               "de": "Was ist auf dem Schiff passiert?",
+              "uz": "Kemada nima bo‘ldi?",
               "fr": "Que s'est-il passé sur le bateau ?"
             }
           ],
@@ -11336,6 +11351,7 @@
                   "en": "Yunus, peace be upon him, was in layers of darkness: the darkness of night, the darkness of the sea, and the darkness of the whale's belly. Yet he never despaired! He glorified Allah and called out: “There is no god except You; Glory be to You; indeed I have been of the wrongdoers.”",
                   "ru": "Юнус, мир ему, оказался во мраке ночи, во мраке моря и во мраке чрева кита. Но он не отчаялся! Он стал прославлять Аллаха и воззвал с великой мольбой: «Нет божества, кроме Тебя, Пречист Ты! Воистину, я был из числа несправедливых».",
                   "de": "Yunus, Friede sei mit ihm, war in mehreren Finsternissen: der Finsternis der Nacht, der Finsternis des Meeres und der Finsternis im Bauch des Wals. Aber er verzweifelte nie! Er pries Allah und rief: „Es gibt keinen Gott außer Dir. Preis sei Dir! Ich gehöre wahrlich zu den Ungerechten.“",
+                  "uz": "Yunus alayhissalom qavat-qavat zulmatlar ichida edi: tun zulmati, dengiz zulmati va kit qornining zulmati. Lekin u hech ham umidini uzmadi! Aksincha, Allohni poklab, ulug‘ duo bilan nido qildi: «Sendan o‘zga iloh yo‘q, Sen poksan, albatta, men zolimlardan bo‘ldim».",
                   "fr": "Yunus, que la paix soit sur lui, était dans plusieurs ténèbres : la nuit, la mer et le ventre de la baleine. Pourtant il ne désespéra jamais ! Il glorifia Allah et s'écria : « Pas de divinité à part Toi ! Gloire à Toi ! J'ai été vraiment parmi les injustes. »"
                 },
                 {
@@ -11344,11 +11360,13 @@
                   "en": "Meaning: O Lord, none deserves worship except You, You are perfect above all flaws, and I admit my mistake and turn back to You.",
                   "ru": "То есть: о Господь, никто не достоин поклонения, кроме Тебя, Ты совершенен, а я признаю свою ошибку и каюсь перед Тобой.",
                   "de": "Das heißt: O Herr, niemand verdient Anbetung außer Dir, Du bist über jeden Makel erhaben, und ich gebe meinen Fehler zu und kehre zu Dir zurück.",
+                  "uz": "Ya’ni: ey Robbim, Sendan boshqa ibodatga haqli zot yo‘q, Sen har qanday kamchilikdan poksan, men xatomni tan olaman va Senga tavba qilaman.",
                   "fr": "Ça veut dire : ô mon Seigneur, personne d'autre que Toi ne mérite d'être adoré, Tu es parfait, et je reconnais mon erreur et je reviens vers Toi."
                 }
               ],
               "ru": "Во чреве кита?! И что сделал Юнус, мир ему?",
               "de": "Im Wal?! Was hat Yunus, Friede sei mit ihm, gemacht?",
+              "uz": "Kitning qornida-ya?! Yunus alayhissalom nima qildi?",
               "fr": "Dans la baleine ?! Qu'a fait Yunus, que la paix soit sur lui ?"
             }
           ],
@@ -11369,6 +11387,7 @@
               "correct": true,
               "ru": "Прославлял Аллаха и искренне молил Его",
               "de": "Er pries Allah und rief Ihn aufrichtig an",
+              "uz": "Allohni poklab, chin qalbdan Unga duo qildi",
               "fr": "Il a glorifié Allah et L'a invoqué sincèrement"
             },
             {
@@ -11376,6 +11395,7 @@
               "en": "He gave up and stayed silent without praying",
               "ru": "Отчаялся, замолчал и не стал молиться",
               "de": "Er gab auf und schwieg, ohne zu beten",
+              "uz": "Umidini uzib, jim qoldi, Allohga duo qilmadi",
               "fr": "Il a abandonné et s'est tu sans prier"
             },
             {
@@ -11383,6 +11403,7 @@
               "en": "He grew angrier and did not turn back",
               "ru": "Ещё сильнее рассердился и не раскаялся",
               "de": "Er wurde noch wütender und kehrte nicht um",
+              "uz": "Yana ham jahli chiqib, tavba qilmadi",
               "fr": "Il s'est fâché encore plus et n'est pas revenu"
             }
           ],
@@ -11391,6 +11412,7 @@
             "en": "Remember the beautiful prayer he said in the darkness…",
             "ru": "Вспомни прекрасную мольбу, которую он произнёс во мраке…",
             "de": "Denk an das schöne Bittgebet, das er in der Dunkelheit sprach…",
+            "uz": "U zulmatlar ichida aytgan chiroyli duoni esla…",
             "fr": "Souviens-toi de la belle invocation qu'il a dite dans l'obscurité…"
           },
           "praise": {
@@ -11398,10 +11420,12 @@
             "en": "Well done! He remembered Allah, glorified Him, and prayed sincerely.",
             "ru": "Молодец! Он поминал Аллаха, прославлял Его и искренне молился.",
             "de": "Gut gemacht! Er gedachte Allahs, pries Ihn und betete aufrichtig.",
+            "uz": "Barakalla! U Allohni zikr qildi, Uni poklab, chin dildan duo qildi.",
             "fr": "Bravo ! Il s'est souvenu d'Allah, L'a glorifié et L'a prié sincèrement."
           },
           "ru": "Что делал Юнус, мир ему, находясь во чреве кита?",
           "de": "Was hat Yunus, Friede sei mit ihm, im Bauch des Wals gemacht?",
+          "uz": "Yunus alayhissalom kitning qornida nima qildi?",
           "fr": "Qu'a fait Yunus, que la paix soit sur lui, dans le ventre de la baleine ?"
         },
         {
@@ -11420,6 +11444,7 @@
                   "en": "Yes, my son! Allah says: “So We answered him and saved him from distress — and thus do We save the believers.” Allah commanded the whale to place him safely on the shore.",
                   "ru": "Да, сынок! Всевышний Аллах сказал: «Мы ответили ему и спасли его от печали. Так Мы спасаем верующих». И Аллах велел киту вынести его живым и невредимым на берег.",
                   "de": "Ja, mein Junge! Allah sagt: „Da erhörten Wir ihn und erretteten ihn aus dem Kummer — und so erretten Wir die Gläubigen.“ Allah befahl dem Wal, ihn sicher an den Strand zu legen.",
+                  "uz": "Ha, bolajonim! Alloh taolo: «Biz uning duosini ijobat qildik va unga g‘amdan najot berdik. Mo‘minlarga shunday najot berurmiz», degan. Alloh kitga uni sog‘-salomat qirg‘oqqa chiqarishni buyurdi.",
                   "fr": "Oui ! Allah dit : « Nous l'exauçâmes et le sauvâmes de l'angoisse ; et c'est ainsi que Nous sauvons les croyants. » Allah a ordonné à la baleine de le déposer, sain et sauf, sur le rivage."
                 },
                 {
@@ -11428,11 +11453,13 @@
                   "en": "Yunus, peace be upon him, was tired and unwell, so Allah made a gourd plant grow over him — with wide, soft leaves to shade, protect, and nourish him until he grew strong again.",
                   "ru": "Юнус, мир ему, был слаб и болен, и Аллах вырастил над ним тыквенное растение с широкими мягкими листьями, которое укрывало его тенью и питало, пока он не поправился и не окреп.",
                   "de": "Yunus, Friede sei mit ihm, war müde und krank, darum ließ Allah eine Kürbispflanze über ihm wachsen — mit breiten, weichen Blättern, die ihm Schatten gaben, ihn schützten und stärkten, bis er wieder kräftig war.",
+                  "uz": "Yunus alayhissalom charchagan va kasal edi. Alloh uning ustiga qovoq o‘simligini o‘stirdi. Uning keng, yumshoq barglari soya solib, asrab, ozuqa berdi, toki u tuzalib, kuchga kirguncha.",
                   "fr": "Yunus, que la paix soit sur lui, était fatigué et malade, alors Allah fit pousser au-dessus de lui une plante de courge — avec de larges feuilles douces pour lui donner de l'ombre, le protéger et le nourrir jusqu'à ce qu'il redevienne fort."
                 }
               ],
               "ru": "И Аллах ответил на его мольбу?",
               "de": "Hat Allah sein Gebet erhört?",
+              "uz": "Alloh uning duosini qabul qildimi?",
               "fr": "Allah a-t-il répondu à sa prière ?"
             }
           ],
@@ -11457,11 +11484,13 @@
                   "en": "Allah sent him again to his people — a hundred thousand or more. And this time they believed in Allah, so Allah had mercy on them and let them enjoy life for a while!",
                   "ru": "Аллах снова послал его к его народу — их было сто тысяч или даже больше. И на этот раз они уверовали в Аллаха, и Аллах помиловал их и дал им пользоваться благами до определённого срока!",
                   "de": "Allah schickte ihn wieder zu seinem Volk — hunderttausend oder mehr Menschen. Und diesmal glaubten sie an Allah, darum erbarmte sich Allah ihrer und ließ sie eine Zeit lang das Leben genießen!",
+                  "uz": "Alloh uni yana qavmiga yubordi, ular yuz ming yoki undan ham ko‘p edi. Bu safar ular Allohga iymon keltirishdi, Alloh ularga rahm qildi va ularni ma’lum muddatgacha hayotdan bahramand qildi!",
                   "fr": "Allah l'envoya de nouveau vers son peuple — cent mille personnes ou plus. Et cette fois, ils crurent en Allah, alors Allah leur fit miséricorde et les laissa profiter de la vie pour un temps !"
                 }
               ],
               "ru": "А что случилось с народом Юнуса потом?",
               "de": "Und was ist danach mit dem Volk von Yunus passiert?",
+              "uz": "Shundan keyin Yunusning qavmiga nima bo‘ldi?",
               "fr": "Et qu'est-il arrivé au peuple de Yunus ensuite ?"
             }
           ],
@@ -11477,6 +11506,7 @@
           "en": "Come, let's hear the two verses with the prayer and rescue of Yunus, peace be upon him, in the sheikh's voice.",
           "ru": "Давай послушаем в чтении шейха два аята о мольбе и спасении Юнуса, мир ему.",
           "de": "Komm, lass uns die beiden Verse mit dem Bittgebet und der Rettung von Yunus, Friede sei mit ihm, mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Yunus alayhissalomning duosi va qutulishi haqidagi ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les deux versets où Yunus fait son invocation et où Allah le sauve."
         },
         {
@@ -11496,6 +11526,7 @@
               "correct": true,
               "ru": "Обращаться к Аллаху с мольбой в любой беде и никогда не отчаиваться",
               "de": "Uns in jeder Not an Allah zu wenden, zu Ihm zu beten und nie zu verzweifeln",
+              "uz": "Har qanday qiyinchilikda Allohga yuzlanib, duo qilamiz va hech qachon umidsiz bo‘lmaymiz",
               "fr": "Nous tourner vers Allah et Le prier dans chaque difficulté, sans jamais désespérer"
             },
             {
@@ -11503,6 +11534,7 @@
               "en": "To give up quickly whenever we face trouble",
               "ru": "Сразу сдаваться при любой трудности",
               "de": "Schnell aufzugeben, wenn wir Probleme haben",
+              "uz": "Qiyinchilikka duch kelsak, darrov taslim bo‘lamiz",
               "fr": "Abandonner vite dès qu'on a un problème"
             },
             {
@@ -11510,6 +11542,7 @@
               "en": "That praying does not change anything",
               "ru": "Что мольба ничего не меняет",
               "de": "Dass Beten nichts ändert",
+              "uz": "Duo hech narsani o‘zgartirmaydi",
               "fr": "Que prier ne change rien"
             }
           ],
@@ -11518,6 +11551,7 @@
             "en": "Remember what Allah said after Yunus's prayer: “And thus do We save the believers”…",
             "ru": "Вспомни слова Аллаха после мольбы Юнуса: «Так Мы спасаем верующих»…",
             "de": "Denk daran, was Allah nach dem Gebet von Yunus sagte: „Und so erretten Wir die Gläubigen“…",
+            "uz": "Esla: Yunus alayhissalom duosidan keyin Alloh nima degan? «Mo‘minlarga shunday najot berurmiz»…",
             "fr": "Souviens-toi de ce qu'Allah a dit après l'invocation de Yunus : « c'est ainsi que Nous sauvons les croyants »…"
           },
           "praise": {
@@ -11525,10 +11559,12 @@
             "en": "Excellent, my son! Whoever calls on Allah sincerely in distress, Allah relieves their worry.",
             "ru": "Отлично, сынок! Кто искренне обращается к Аллаху в трудную минуту, тому Аллах дарует облегчение.",
             "de": "Ausgezeichnet, mein Junge! Wer Allah in der Not aufrichtig anruft, dem nimmt Allah seine Sorgen.",
+            "uz": "Juda soz, bolajonim! Kim tanglikda Allohga chin dildan duo qilsa, Alloh uning g‘amini ketkazadi.",
             "fr": "Excellent ! Celui qui prie Allah sincèrement quand ça va mal, Allah lui enlève ses soucis."
           },
           "ru": "Так чему нас учит история Юнуса, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Yunus, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Yunus alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Yunus, que la paix soit sur lui, nous apprend ?"
         },
         {
@@ -11538,6 +11574,7 @@
           "en": "I'll learn this prayer by heart and say it in every hardship: There is no god except You, Glory be to You, indeed I have been of the wrongdoers!",
           "ru": "Я выучу эту мольбу и буду повторять её в каждой трудности: нет божества, кроме Тебя, Пречист Ты, воистину я был несправедливым!",
           "de": "Ich lerne dieses Bittgebet auswendig und sage es in jeder Not: Es gibt keinen Gott außer Dir, Preis sei Dir, ich gehöre wahrlich zu den Ungerechten!",
+          "uz": "Men bu duoni yod olib, har qiyinchilikda aytaman: Sendan o‘zga iloh yo‘q, Sen poksan, albatta, men zolimlardan bo‘ldim!",
           "fr": "Je vais apprendre cette invocation par cœur et la dire à chaque fois que c'est difficile : Pas de divinité à part Toi, gloire à Toi, j'ai été vraiment parmi les injustes !"
         },
         {
@@ -11550,6 +11587,7 @@
         "en": "You learned the story of Yunus, peace be upon him, and the whale.",
         "ru": "Ты узнал историю Юнуса, мир ему, и кита.",
         "de": "Du hast die Geschichte von Yunus, Friede sei mit ihm, und dem Wal gelernt.",
+        "uz": "Sen Yunus alayhissalom va kit qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Yunus, que la paix soit sur lui, et de la baleine."
       },
       "narration": {
@@ -11557,6 +11595,7 @@
         "en": "Go to Sheikh Younis and Grandpa Salim on the riverbank, west of the bridge north of the fields.",
         "ru": "Иди к шейху Юнусу и дедушке Салиму на берег реки, к западу от моста, севернее полей.",
         "de": "Geh zu Scheich Younis und Opa Salim am Flussufer, westlich der Brücke nördlich der Felder.",
+        "uz": "Daryo bo‘yiga, dalalarning shimolidagi ko‘prikdan g‘arbga bor, u yerda Yunus domla bilan Salim bobo bor.",
         "fr": "Va voir Cheikh Younis et Papi Salim au bord de la rivière, à l'ouest du pont, au nord des champs."
       }
     },

@@ -107,34 +107,71 @@ def silences(x, a, b):
 PER_LINE = '--per-line' in sys.argv     # keep each line that passes even when others of its take fail
 
 
+def split_by_pauses(b, take, x):
+    """Fallback when Whisper loses its way in a long take: the takes are asked for a pause of two seconds between
+    paragraphs, so cut in the middle of the n-1 longest silences. Every line is still checked on its own."""
+    n = len(b['lines'])
+    voiced = silences(x, 0, len(x) // FRAME)
+    head = voiced[0][1] if voiced and voiced[0][0] == 0 else 0
+    tail = voiced[-1][0] if voiced and voiced[-1][1] >= len(x) // FRAME else len(x) // FRAME
+    runs = sorted((r for r in voiced if r[0] > head and r[1] < tail), key=lambda r: r[0] - r[1])[:n - 1]
+    if len(runs) < n - 1 or any((e - s) * FRAME / SR < 0.6 for s, e in runs):
+        return None
+    cuts = sorted((s + e) / 2 * FRAME / SR for s, e in runs)
+    edges = [max(0.0, head * FRAME / SR - .05)] + cuts + [min(len(x) / SR, tail * FRAME / SR + .08)]
+    res = [{'id': L['id'], 'want': L['text'], 'start': round(edges[i], 2), 'end': round(edges[i + 1], 2)}
+           for i, L in enumerate(b['lines'])]
+    return write_checked(b, take, res, per_line=PER_LINE)
+
+
 def split(b, take):
+    r = split_by_words(b, take)
+    if not r['ok'] and b['lang'] == 'uz':
+        # --per-line: the second cut deletes the files of the lines it fails, so keep the first cut's good ones
+        files = [LINES / (L['id'].replace('/', '__') + '.wav') for L in b['lines']]
+        good = {f: f.read_bytes() for f in files if f.exists()} if PER_LINE else {}
+        p = split_by_pauses(b, take, load(take))
+        if p and (p['ok'] or sum(not l['why'] for l in p['lines']) > sum(not l['why'] for l in r.get('lines', []))):
+            if PER_LINE and not p['ok']:      # the lines of this cut are the ones on disk
+                return p
+            r = p
+        for f, data in good.items():
+            f.write_bytes(data)
+    return r
+
+
+def split_by_words(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
     x = load(take)
     fold = uz_fold if b['lang'] == 'uz' else norm
     pad = int(SR * 0.3)
     xp = np.pad(x, (pad, pad))
-    words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
-                                                       initial_prompt=(PROMPT.get(b['lang'], '') + ' ' + ' '.join(l['text'] for l in b['lines']))[:400].strip())[0]
-             for w in sg.words]
-    hc, ht = [], []                                   # heard letters and their times
-    for w in words:
-        t = fold(w.word)
-        ws = max(0.0, w.start - 0.3)
-        we = max(ws, w.end - 0.3)
-        for i, c in enumerate(t):
-            hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
     wc, wl = [], []                                   # wanted letters and their line index
     for li, L in enumerate(b['lines']):
         for c in fold(L['text']):
             wc.append(c); wl.append(li)
-    m = difflib.SequenceMatcher(None, wc, hc, autojunk=False)
-    first, last = {}, {}
-    for blk in m.get_matching_blocks():
-        for k in range(blk.size):
-            li, t = wl[blk.a + k], ht[blk.b + k]
-            first.setdefault(li, t); last[li] = t
     n = len(b['lines'])
+    script = (PROMPT.get(b['lang'], '') + ' ' + ' '.join(l['text'] for l in b['lines']))[:400].strip()
+    # uz: the script in the prompt can make Whisper skip those very words, so it gets the short prompt, then none
+    for prompt in ([PROMPT[b['lang']], None] if b['lang'] in PROMPT else [script]):
+        words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True,
+                                                           condition_on_previous_text=False, initial_prompt=prompt)[0]
+                 for w in sg.words]
+        hc, ht = [], []                               # heard letters and their times
+        for w in words:
+            t = fold(w.word)
+            ws = max(0.0, w.start - 0.3)
+            we = max(ws, w.end - 0.3)
+            for i, c in enumerate(t):
+                hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
+        m = difflib.SequenceMatcher(None, wc, hc, autojunk=False)
+        first, last = {}, {}
+        for blk in m.get_matching_blocks():
+            for k in range(blk.size):
+                li, t = wl[blk.a + k], ht[blk.b + k]
+                first.setdefault(li, t); last[li] = t
+        if len(first) == n: break
     if len(first) < n:
         miss = [b['lines'][i]['id'] for i in range(n) if i not in first]
         return {'ok': False, 'error': 'lines not heard at all: ' + ', '.join(miss)}
@@ -194,6 +231,8 @@ def write_checked(b, take, res, per_line=False):
             if not i or not why: r['heard'], r['score'], r['why'] = heard, sc, why
             if not why: break
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')
+        # a line read twice passes the word check (Whisper drops the repeat): the length gives it away
+        if b['lang'] == 'uz' and len(r['want']) > 20 and len(r['want']) / dur < 6.5: r['why'].append(f'too long ({dur:.1f} s): read twice?')
         ok &= not r['why']
     out = {'ok': ok, 'lines': res}
     LINES.mkdir(parents=True, exist_ok=True)

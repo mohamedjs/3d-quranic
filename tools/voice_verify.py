@@ -91,7 +91,8 @@ def check(want, heard, lang=None):
     # Whisper often mishears a short Uzbek word at a line's edge: a misheard word leaves other letters in its place,
     # a cut leaves (almost) none. So 6-8 "missing" letters with about as many others heard there pass in uz.
     misheard = lambda miss, extra: lang == 'uz' and miss < 9 and extra >= miss - 2
-    if sc < MIN_SCORE: why.append(f'score {sc:.2f}')
+    # uz: a right line scores 0.75+ (Whisper's spelling), a wrong one under 0.4
+    if sc < (0.7 if lang == 'uz' else MIN_SCORE): why.append(f'score {sc:.2f}')
     if mp >= EDGE and not misheard(mp, xp): why.append(f'start cut: {mp} letters missing')
     if xp >= EDGE: why.append(f'start: {xp} extra letters')
     if ms >= EDGE and not misheard(ms, xs): why.append(f'end cut: {ms} letters missing')

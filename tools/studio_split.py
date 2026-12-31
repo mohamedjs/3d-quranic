@@ -114,27 +114,31 @@ def split(b, take):
     fold = uz_fold if b['lang'] == 'uz' else norm
     pad = int(SR * 0.3)
     xp = np.pad(x, (pad, pad))
-    words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
-                                                       initial_prompt=(PROMPT.get(b['lang'], '') + ' ' + ' '.join(l['text'] for l in b['lines']))[:400].strip())[0]
-             for w in sg.words]
-    hc, ht = [], []                                   # heard letters and their times
-    for w in words:
-        t = fold(w.word)
-        ws = max(0.0, w.start - 0.3)
-        we = max(ws, w.end - 0.3)
-        for i, c in enumerate(t):
-            hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
     wc, wl = [], []                                   # wanted letters and their line index
     for li, L in enumerate(b['lines']):
         for c in fold(L['text']):
             wc.append(c); wl.append(li)
-    m = difflib.SequenceMatcher(None, wc, hc, autojunk=False)
-    first, last = {}, {}
-    for blk in m.get_matching_blocks():
-        for k in range(blk.size):
-            li, t = wl[blk.a + k], ht[blk.b + k]
-            first.setdefault(li, t); last[li] = t
     n = len(b['lines'])
+    script = (PROMPT.get(b['lang'], '') + ' ' + ' '.join(l['text'] for l in b['lines']))[:400].strip()
+    # uz: the script in the prompt can make Whisper skip those very words, so it gets the short prompt, then none
+    for prompt in ([PROMPT[b['lang']], None] if b['lang'] in PROMPT else [script]):
+        words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True,
+                                                           condition_on_previous_text=False, initial_prompt=prompt)[0]
+                 for w in sg.words]
+        hc, ht = [], []                               # heard letters and their times
+        for w in words:
+            t = fold(w.word)
+            ws = max(0.0, w.start - 0.3)
+            we = max(ws, w.end - 0.3)
+            for i, c in enumerate(t):
+                hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
+        m = difflib.SequenceMatcher(None, wc, hc, autojunk=False)
+        first, last = {}, {}
+        for blk in m.get_matching_blocks():
+            for k in range(blk.size):
+                li, t = wl[blk.a + k], ht[blk.b + k]
+                first.setdefault(li, t); last[li] = t
+        if len(first) == n: break
     if len(first) < n:
         miss = [b['lines'][i]['id'] for i in range(n) if i not in first]
         return {'ok': False, 'error': 'lines not heard at all: ' + ', '.join(miss)}

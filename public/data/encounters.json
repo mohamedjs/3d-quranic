@@ -12659,6 +12659,7 @@
         "en": "Ayyub (Job) and Beautiful Patience",
         "ru": "Аюб, мир ему, и прекрасное терпение",
         "de": "Ayyub (Hiob) und die schöne Geduld",
+        "uz": "Ayyub alayhissalom va chiroyli sabr",
         "fr": "Ayyub (Job) et la belle patience"
       },
       "host": "sheikh",
@@ -12787,6 +12788,7 @@
         "en": "Peace be upon you, my son! Come hear the story of Prophet Ayyub, peace be upon him, and his beautiful patience.",
         "ru": "Ассаляму алейкум, сынок! Подойди послушать историю пророка Аюба, мир ему, и его прекрасного терпения.",
         "de": "Friede sei mit dir, mein Junge! Komm und hör die Geschichte des Propheten Ayyub, Friede sei mit ihm, und seiner schönen Geduld.",
+        "uz": "Assalomu alaykum, bolajonim! Kel, Allohning payg‘ambari Ayyub alayhissalom va uning chiroyli sabri haqidagi qissani eshitamiz.",
         "fr": "Assalamou alaykoum, mon petit ! Viens écouter l'histoire du prophète Ayyub, que la paix soit sur lui, et de sa belle patience."
       },
       "locked": {
@@ -12794,6 +12796,7 @@
         "en": "Hello, my son! First hear “Salih and the She-Camel” in the Eastern Fields, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Салих, мир ему, и верблюдица» в Восточных полях, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Salih und die Kamelstute“ auf den Östlichen Feldern an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval sharqiy dalalarda «Solih alayhissalom va tuya» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Salih et la chamelle », c'est dans les champs de l'Est ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -12801,6 +12804,7 @@
         "en": "In sickness or hardship, we stay patient and pray to Allah — He is the Most Merciful.",
         "ru": "В болезни и трудности мы проявляем терпение и молим Аллаха — Он Милосерднейший из милосердных.",
         "de": "In Krankheit oder Not bleiben wir geduldig und beten zu Allah — Er ist der Barmherzigste.",
+        "uz": "Kasal bo‘lsak yoki charchasak, sabr qilib, Allohga duo qilamiz, U rahmlilarning eng rahmlisi.",
         "fr": "Quand on est malade ou que c'est difficile, on reste patient et on prie Allah : Il est le plus Miséricordieux."
       },
       "sources": [
@@ -12818,6 +12822,7 @@
           "en": "Peace be upon you, my son! How soothing the cool water sounds here! Grandma Amina and I were remembering Prophet Ayyub, peace be upon him.",
           "ru": "Ассаляму алейкум, сынок! Как приятно шумит прохладная вода! Мы с бабушкой Аминой вспомнили историю пророка Аюба, мир ему.",
           "de": "Friede sei mit dir, mein Junge! Wie beruhigend das kühle Wasser hier klingt! Oma Amina und ich haben uns an den Propheten Ayyub, Friede sei mit ihm, erinnert.",
+          "uz": "Assalomu alaykum, bolajonim! Bu yerda muzdek suvning ovozi qanday yoqimli! Amina buvi ikkalamiz Allohning payg‘ambari Ayyub alayhissalom qissasini eslayotgandik.",
           "fr": "Assalamou alaykoum, mon grand ! Le bruit de l'eau fraîche est tellement apaisant ici ! Mamie Amina et moi, on parlait justement du prophète Ayyub, que la paix soit sur lui."
         },
         {
@@ -12836,11 +12841,13 @@
                   "en": "Well done, my darling! I am so glad to hear that. Prophet Ayyub, peace be upon him, was the finest example of beautiful patience.",
                   "ru": "Молодец, мой милый! Я так рада твоему ответу. Именно таким прекрасным примером терпения был пророк Аюб, мир ему.",
                   "de": "Gut gemacht, mein Schatz! Wie schön, das zu hören. Der Prophet Ayyub, Friede sei mit ihm, war das allerbeste Beispiel für schöne Geduld.",
+                  "uz": "Barakalla, jonim! Javobingdan xursand bo‘ldim. Allohning payg‘ambari Ayyub alayhissalom chiroyli sabrda mana shunday o‘rnak bo‘lgan.",
                   "fr": "Bravo ! Ça me fait très plaisir. Le prophète Ayyub, que la paix soit sur lui, est le plus bel exemple de patience."
                 }
               ],
               "ru": "Терпеть и просить Аллаха об исцелении!",
               "de": "Geduldig bleiben und zu Allah beten, dass Er uns heilt!",
+              "uz": "Sabr qilib, Allohdan shifo so‘rab duo qilamiz!",
               "fr": "Rester patients et prier Allah de nous guérir !"
             },
             {
@@ -12853,16 +12860,19 @@
                   "en": "Feeling sad is natural, my son, yet a believer stays patient and turns to Allah in prayer, just as Prophet Ayyub, peace be upon him, did.",
                   "ru": "Грустить естественно, сынок, но верующий проявляет терпение и обращается к Аллаху с мольбой, как пророк Аюб, мир ему.",
                   "de": "Traurig zu sein ist natürlich, mein Junge, aber ein Gläubiger bleibt geduldig und wendet sich im Gebet an Allah, so wie es der Prophet Ayyub, Friede sei mit ihm, getan hat.",
+                  "uz": "Xafa bo‘lish tabiiy, bolajonim, lekin mo‘min sabr qiladi va Allohning payg‘ambari Ayyub alayhissalom qilganidek, duo bilan Allohga yuzlanadi.",
                   "fr": "C'est normal d'être triste, mais le croyant reste patient et se tourne vers Allah en Le priant, comme l'a fait le prophète Ayyub, que la paix soit sur lui."
                 }
               ],
               "ru": "Грустить и не знать, что делать",
               "de": "Traurig sein und nicht wissen, was ich tun soll",
+              "uz": "Juda xafa bo‘lamiz va nima qilishni bilmay qolamiz",
               "fr": "Être triste et ne pas savoir quoi faire"
             }
           ],
           "ru": "Когда мы болеем или устаём, мой милый, что нам делать?",
           "de": "Wenn wir uns krank oder müde fühlen, mein Schatz, was sollen wir dann tun?",
+          "uz": "Kasal bo‘lsak yoki charchasak, nima qilamiz, jonim?",
           "fr": "Quand on se sent malade ou fatigué, qu'est-ce qu'on doit faire ?"
         },
         {
@@ -12881,6 +12891,7 @@
                   "en": "Allah tested His prophet Ayyub, peace be upon him, with severe illness and the loss of his family for a long time, yet he stayed patient and grateful and never despaired.",
                   "ru": "Аллах испытал Своего пророка Аюба, мир ему, тяжёлой болезнью и потерей семьи на долгое время, но он оставался терпеливым, благодарным и никогда не отчаивался.",
                   "de": "Allah prüfte Seinen Propheten Ayyub, Friede sei mit ihm, lange Zeit mit schwerer Krankheit und dem Verlust seiner Familie, doch er blieb geduldig und dankbar und verzweifelte nie.",
+                  "uz": "Alloh O‘z payg‘ambari Ayyub alayhissalomni uzoq vaqt og‘ir kasallik va oilasidan ayrilish bilan sinadi. U sabr qildi, Allohga shukr aytdi va hech qachon umidini uzmadi.",
                   "fr": "Allah éprouva Son prophète Ayyub, que la paix soit sur lui, par une grave maladie et la perte de sa famille pendant longtemps, mais il resta patient et reconnaissant et ne désespéra jamais."
                 },
                 {
@@ -12889,11 +12900,13 @@
                   "en": "He did not complain to people; instead he turned to Allah with gentle hope and prayed: “Indeed, harm has touched me, and You are the Most Merciful of the merciful.”",
                   "ru": "Он не жаловался людям, а обратился сердцем к Аллаху с мягкой мольбой: «Воистину, меня коснулась беда, а ведь Ты — Милосерднейший из милосердных».",
                   "de": "Er beklagte sich nicht bei den Menschen; stattdessen wandte er sich voller sanfter Hoffnung an Allah und betete: „Mich hat Unheil getroffen, und Du bist der Barmherzigste der Barmherzigen.“",
+                  "uz": "U odamlarga shikoyat qilmadi, balki qalbi bilan Allohga yuzlanib, odob va umid bilan duo qildi: «Albatta, meni zarar tutdi. Sening O‘zing rahmlilarning eng rahmlisisan».",
                   "fr": "Il ne se plaignit pas aux gens ; il se tourna vers Allah avec un doux espoir et pria : « Le mal m'a touché, et Tu es le plus Miséricordieux des miséricordieux. »"
                 }
               ],
               "ru": "Какое испытание прошёл Аюб, мир ему?",
               "de": "Welche Prüfung hat Ayyub, Friede sei mit ihm, erlebt?",
+              "uz": "Ayyub alayhissalom qanday sinovni boshidan o‘tkazgan?",
               "fr": "Quelle épreuve Ayyub, que la paix soit sur lui, a-t-il traversée ?"
             }
           ],
@@ -12918,6 +12931,7 @@
                   "en": "Yes, my son! Allah answered him and told him to strike the ground with his foot, and cool, pure water sprang up for him.",
                   "ru": "Да, сынок! Аллах ответил ему и велел ударить ногой о землю — и забил прохладный чистый источник.",
                   "de": "Ja, mein Junge! Allah erhörte ihn und sagte ihm, er solle mit dem Fuß auf den Boden stampfen, und kühles, reines Wasser sprudelte für ihn hervor.",
+                  "uz": "Ha, bolajonim! Alloh uning duosini ijobat qildi va unga oyog‘i bilan yerga tepishni buyurdi, shunda muzdek, tiniq suv otilib chiqdi.",
                   "fr": "Oui ! Allah lui a répondu et lui a dit de frapper le sol du pied, et une eau fraîche et pure a jailli pour lui."
                 },
                 {
@@ -12926,11 +12940,13 @@
                   "en": "Allah told him: “Strike with your foot: this is cool water to wash with and to drink.” He washed and drank, and Allah healed him and removed every hardship!",
                   "ru": "Аллах сказал ему: «Ударь ногой: вот прохладная вода для омовения и питья». Он омылся и напился, и Аллах полностью исцелил его и снял всю беду!",
                   "de": "Allah sagte ihm: „Stampf mit deinem Fuß auf: Hier ist kühles Wasser zum Waschen und zum Trinken.“ Er wusch sich und trank, und Allah heilte ihn und nahm alle Not von ihm!",
+                  "uz": "Alloh unga: «Oyog‘ing ila tepgin! Bu cho‘miladigan va ichiladigan sovuq suvdir», dedi. U cho‘mildi va ichdi, Alloh unga shifo berib, barcha zararini ketkazdi!",
                   "fr": "Allah lui a dit : « Frappe du pied : voici une eau fraîche pour te laver et pour boire. » Il s'est lavé, il a bu, et Allah l'a guéri et lui a enlevé toutes ses difficultés !"
                 }
               ],
               "ru": "И Аллах ответил на мольбу Аюба, мир ему?",
               "de": "Hat Allah das Gebet von Ayyub, Friede sei mit ihm, erhört?",
+              "uz": "Alloh Ayyub alayhissalomning duosini qabul qildimi?",
               "fr": "Allah a-t-il répondu à la prière d'Ayyub, que la paix soit sur lui ?"
             }
           ],
@@ -12951,6 +12967,7 @@
               "correct": true,
               "ru": "«Воистину, меня коснулась беда, а ведь Ты — Милосерднейший из милосердных»",
               "de": "„Mich hat Unheil getroffen, und Du bist der Barmherzigste der Barmherzigen“",
+              "uz": "«Meni zarar tutdi, Sen rahmlilarning eng rahmlisisan»",
               "fr": "« Le mal m'a touché, et Tu es le plus Miséricordieux des miséricordieux »"
             },
             {
@@ -12958,6 +12975,7 @@
               "en": "“Our Lord, give us good in this world and good in the Hereafter”",
               "ru": "«Господь наш! Даруй нам добро в этом мире и добро в Последней жизни»",
               "de": "„Unser Herr, gib uns in dieser Welt Gutes und im Jenseits Gutes“",
+              "uz": "«Robbimiz, bizga bu dunyoda ham yaxshilik, oxiratda ham yaxshilik bergin»",
               "fr": "« Notre Seigneur, donne-nous le bien ici-bas et le bien dans l'au-delà »"
             },
             {
@@ -12965,6 +12983,7 @@
               "en": "“My Lord, expand for me my chest”",
               "ru": "«Господь мой! Раскрой для меня мою грудь»",
               "de": "„Mein Herr, weite mir meine Brust“",
+              "uz": "«Robbim, ko‘ksimni keng qilgin»",
               "fr": "« Seigneur, ouvre-moi ma poitrine »"
             }
           ],
@@ -12973,6 +12992,7 @@
             "en": "Remember the gentle prayer where he called on Allah's mercy…",
             "ru": "Вспомни мягкую мольбу, в которой он упомянул милость Аллаха…",
             "de": "Denk an das sanfte Bittgebet, in dem er Allahs Barmherzigkeit anrief…",
+            "uz": "U Allohning rahmatini eslagan muloyim duoni esla…",
             "fr": "Souviens-toi de sa douce invocation, quand il demandait la miséricorde d'Allah…"
           },
           "praise": {
@@ -12980,10 +13000,12 @@
             "en": "Well done, my darling! He prayed to Allah politely, trusting in His mercy.",
             "ru": "Молодец, мой милый! Он обратился к Аллаху с мягкостью и верой в Его милость.",
             "de": "Gut gemacht, mein Schatz! Er betete höflich zu Allah und vertraute auf Seine Barmherzigkeit.",
+            "uz": "Barakalla, jonim! U Allohga odob bilan, Uning rahmatiga ishonib duo qildi.",
             "fr": "Bravo ! Il a prié Allah avec politesse, sûr de Sa miséricorde."
           },
           "ru": "С какой мольбой Аюб, мир ему, обратился к Господу в болезни?",
           "de": "Wie hat Ayyub, Friede sei mit ihm, in seiner Krankheit zu seinem Herrn gebetet?",
+          "uz": "Kasalligi og‘irlashganda Ayyub alayhissalom Robbiga qanday duo qilgan?",
           "fr": "Comment Ayyub, que la paix soit sur lui, a-t-il prié son Seigneur pendant sa maladie ?"
         },
         {
@@ -13002,6 +13024,7 @@
                   "en": "Allah restored his family to him and the like of them along with them, as a mercy from Him and a reminder for every patient worshipper.",
                   "ru": "Аллах вернул ему семью и ещё столько же вместе с ними — по Своей милости и в напоминание всем терпеливым верующим.",
                   "de": "Allah gab ihm seine Familie zurück und noch einmal so viele dazu, als Barmherzigkeit von Ihm und als Erinnerung für jeden geduldigen Diener.",
+                  "uz": "Alloh unga oilasini va ular bilan birga yana shunchasini qaytarib berdi. Bu O‘zining rahmati va har bir sabrli ibodatkor uchun eslatma edi.",
                   "fr": "Allah lui rendit sa famille, et autant avec elle, par miséricorde de Sa part et comme rappel pour tout serviteur patient."
                 },
                 {
@@ -13010,11 +13033,13 @@
                   "en": "And Allah praised him in the Quran with the loveliest words: “Indeed, We found him patient — an excellent servant!” How great is the reward of the patient!",
                   "ru": "И Аллах похвалил его в Коране прекрасными словами: «Воистину, Мы нашли его терпеливым — прекрасный раб!» Как велика награда терпеливых!",
                   "de": "Und Allah lobte ihn im Koran mit den schönsten Worten: „Wir fanden ihn wahrlich standhaft — welch ein vortrefflicher Diener!“ Wie groß ist die Belohnung der Geduldigen!",
+                  "uz": "Alloh uni Qur’onda eng chiroyli so‘zlar bilan maqtadi: «Biz uni sabrli topdik. U qanday ham yaxshi banda!» Sabr qiluvchilarning mukofoti naqadar ulug‘!",
                   "fr": "Et Allah fit son éloge dans le Coran avec les plus beaux mots : « Nous l'avons trouvé vraiment patient — quel excellent serviteur ! » Comme la récompense des patients est grande !"
                 }
               ],
               "ru": "А что Аллах даровал Аюбу, мир ему, после исцеления?",
               "de": "Was hat Allah Ayyub, Friede sei mit ihm, gegeben, nachdem Er ihn geheilt hatte?",
+              "uz": "Alloh Ayyub alayhissalomga shifo bergandan keyin yana nima berdi?",
               "fr": "Qu'est-ce qu'Allah a donné à Ayyub, que la paix soit sur lui, après l'avoir guéri ?"
             }
           ],
@@ -13030,6 +13055,7 @@
           "en": "Come, let's listen to the two verses from Surat al-Anbiya in the sheikh's voice.",
           "ru": "Давай послушаем два аята из суры «Аль-Анбия» в чтении шейха.",
           "de": "Komm, lass uns die beiden Verse aus der Sure al-Anbiya mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Anbiyo surasidan ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les deux versets de la sourate al-Anbiya."
         },
         {
@@ -13044,6 +13070,7 @@
           "en": "Whenever I felt tired or unwell, I remembered the prayer of Ayyub, peace be upon him, and felt peace because Allah is the Most Merciful.",
           "ru": "Всякий раз, когда я уставала или болела, я вспоминала мольбу Аюба, мир ему, и на душе становилось спокойно, ведь Аллах — Милосерднейший.",
           "de": "Immer wenn ich mich müde oder krank fühlte, habe ich an das Bittgebet von Ayyub, Friede sei mit ihm, gedacht und Ruhe gefunden, weil Allah der Barmherzigste ist.",
+          "uz": "Charchagan yoki kasal bo‘lgan paytlarimda Ayyub alayhissalomning duosini eslardim va ko‘nglim xotirjam bo‘lardi, chunki Alloh rahmlilarning eng rahmlisi.",
           "fr": "Moi, chaque fois que je me sentais fatigué ou malade, je pensais à l'invocation d'Ayyub, que la paix soit sur lui, et ça m'apaisait, parce qu'Allah est le plus Miséricordieux."
         },
         {
@@ -13058,6 +13085,7 @@
               "correct": true,
               "ru": "Проявлять терпение в болезни и трудности и молиться, веря в милость Аллаха",
               "de": "In Krankheit und Not geduldig zu sein und im Vertrauen auf Allahs Barmherzigkeit zu beten",
+              "uz": "Kasallik va charchoqda sabr qilamiz, Allohga duo qilib, Uning rahmatiga ishonamiz",
               "fr": "Être patients dans la maladie et la difficulté, et prier en ayant confiance en la miséricorde d'Allah"
             },
             {
@@ -13065,6 +13093,7 @@
               "en": "To get angry and always complain when we feel unwell",
               "ru": "Сердиться и постоянно жаловаться, когда устаём",
               "de": "Wütend zu werden und uns immer zu beklagen, wenn es uns nicht gut geht",
+              "uz": "Charchasak, doim jahl qilib, shikoyat qilamiz",
               "fr": "Nous fâcher et toujours nous plaindre quand ça ne va pas"
             },
             {
@@ -13072,6 +13101,7 @@
               "en": "To forget praying when we are sick",
               "ru": "Забывать о мольбе во время болезни",
               "de": "Das Beten zu vergessen, wenn wir krank sind",
+              "uz": "Kasal bo‘lganimizda duo qilishni unutamiz",
               "fr": "Oublier de prier quand nous sommes malades"
             }
           ],
@@ -13080,6 +13110,7 @@
             "en": "Remember how Allah praised Ayyub, peace be upon him: “Indeed, We found him patient”…",
             "ru": "Вспомни, как Аллах похвалил Аюба, мир ему: «Мы нашли его терпеливым»…",
             "de": "Denk daran, wie Allah Ayyub, Friede sei mit ihm, gelobt hat: „Wir fanden ihn wahrlich standhaft“…",
+            "uz": "Esla: Alloh Ayyub alayhissalomni qanday maqtagan: «Biz uni sabrli topdik»…",
             "fr": "Souviens-toi comment Allah a fait l'éloge d'Ayyub, que la paix soit sur lui : « Nous l'avons trouvé vraiment patient »…"
           },
           "praise": {
@@ -13087,10 +13118,12 @@
             "en": "Excellent, my son! Beautiful patience and prayer open the doors of mercy and healing.",
             "ru": "Отлично, сынок! Прекрасное терпение и мольба открывают двери милости и исцеления.",
             "de": "Ausgezeichnet, mein Junge! Schöne Geduld und Gebet öffnen die Türen der Barmherzigkeit und der Heilung.",
+            "uz": "Juda soz, bolajonim! Chiroyli sabr va duo rahmat bilan shifo eshiklarini ochadi.",
             "fr": "Excellent ! La belle patience et la prière ouvrent les portes de la miséricorde et de la guérison."
           },
           "ru": "Так чему нас учит история Аюба, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Ayyub, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Ayyub alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Ayyub, que la paix soit sur lui, nous apprend ?"
         },
         {
@@ -13100,6 +13133,7 @@
           "en": "Whenever I am sick or tired, I will be patient and pray: O Lord, You are the Most Merciful!",
           "ru": "Если я заболею или устану, я буду терпеть и молиться: о Господь, Ты — Милосерднейший!",
           "de": "Immer wenn ich krank oder müde bin, werde ich geduldig sein und beten: O Herr, Du bist der Barmherzigste!",
+          "uz": "Kasal bo‘lsam yoki charchasam, sabr qilib, Allohga duo qilaman: Ey Robbim, Sen rahmlilarning eng rahmlisisan!",
           "fr": "Chaque fois que je serai malade ou fatigué, je serai patient et je prierai : ô Seigneur, Tu es le plus Miséricordieux !"
         },
         {
@@ -13112,6 +13146,7 @@
         "en": "You learned the story of Ayyub, peace be upon him, and beautiful patience.",
         "ru": "Ты узнал историю Аюба, мир ему, и прекрасного терпения.",
         "de": "Du hast die Geschichte von Ayyub, Friede sei mit ihm, und der schönen Geduld gelernt.",
+        "uz": "Sen Ayyub alayhissalom va chiroyli sabr qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Ayyub, que la paix soit sur lui, et de la belle patience."
       },
       "narration": {
@@ -13119,6 +13154,7 @@
         "en": "Go to Sheikh Younis and Grandma Amina on the north riverbank, east of the bridge.",
         "ru": "Иди к шейху Юнусу и бабушке Амине на северный берег реки, к востоку от моста.",
         "de": "Geh zu Scheich Younis und Oma Amina am nördlichen Flussufer, östlich der Brücke.",
+        "uz": "Daryoning shimoliy qirg‘og‘iga, ko‘prikdan sharqqa bor, u yerda Yunus domla bilan Amina buvi bor.",
         "fr": "Va voir Cheikh Younis et Mamie Amina sur la rive nord de la rivière, à l'est du pont."
       }
     },

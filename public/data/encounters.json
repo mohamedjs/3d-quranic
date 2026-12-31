@@ -692,6 +692,7 @@
         "en": "The Winter and Summer Journeys",
         "ru": "Зимнее и летнее путешествие",
         "de": "Die Winter- und Sommerreise",
+        "uz": "Qishki va yozgi safar",
         "fr": "Le voyage d'hiver et d'été"
       },
       "character": {
@@ -700,6 +701,7 @@
           "en": "Uncle Hamdan",
           "ru": "Дядя Хамдан",
           "de": "Onkel Hamdan",
+          "uz": "Hamdon amaki",
           "fr": "Oncle Hamdan"
         },
         "role": {
@@ -707,6 +709,7 @@
           "en": "The Caravan Trader",
           "ru": "Хозяин каравана",
           "de": "Der Karawanenhändler",
+          "uz": "Karvon egasi",
           "fr": "Le marchand caravanier"
         },
         "look": {
@@ -758,6 +761,7 @@
         "en": "Welcome, welcome! I've just come back from a long journey with my camel.",
         "ru": "Добро пожаловать! Я только что вернулся из долгого пути со своим верблюдом.",
         "de": "Willkommen, willkommen! Ich bin gerade von einer langen Reise mit meinem Kamel zurückgekommen.",
+        "uz": "Xush kelibsan! Tuyam bilan uzoq safardan hozirgina qaytdim.",
         "fr": "Bienvenue, bienvenue ! Je rentre tout juste d'un long voyage avec mon chameau."
       },
       "locked": {
@@ -765,6 +769,7 @@
         "en": "Hello, little one! First hear Grandma Zainab and Grandpa Salim's story at their house, then come back to me.",
         "ru": "Здравствуй, малыш! Сначала послушай историю бабушки Зейнаб и дедушки Салима у их дома, а потом приходи ко мне.",
         "de": "Hallo, Kleiner! Hör dir zuerst die Geschichte von Oma Zainab und Opa Salim bei ihrem Haus an, dann komm wieder zu mir.",
+        "uz": "Salom, jajji mehmon! Avval Zaynab buvi bilan Salim boboning uyiga borib, qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -772,6 +777,7 @@
         "en": "Every time you eat and are full, say: Alhamdulillah!",
         "ru": "Каждый раз, когда поешь и насытишься, говори: «Альхамдулиллях — хвала Аллаху!»",
         "de": "Jedes Mal, wenn du gegessen hast und satt bist, sag: Alhamdulillah!",
+        "uz": "Har safar ovqat yeb to‘yganingda, «Alhamdulillah» de!",
         "fr": "Quand tu as bien mangé et que tu n'as plus faim, n'oublie pas de dire : Alhamdulillah !"
       },
       "sources": [
@@ -786,6 +792,7 @@
           "en": "Welcome! Do you like journeys and caravans?",
           "ru": "Добро пожаловать! Ты любишь путешествия и караваны?",
           "de": "Willkommen! Magst du Reisen und Karawanen?",
+          "uz": "Xush kelibsan! Safarlar bilan karvonlarni yaxshi ko‘rasanmi?",
           "fr": "Bienvenue ! Tu aimes les voyages et les caravanes ?"
         },
         {
@@ -798,6 +805,7 @@
               "en": "Yes!",
               "ru": "Да!",
               "de": "Ja!",
+              "uz": "Ha!",
               "fr": "Oui !"
             },
             {
@@ -805,11 +813,13 @@
               "en": "Where did they travel?",
               "ru": "А куда они ездили?",
               "de": "Wohin sind sie gereist?",
+              "uz": "Ular qayerga safar qilishardi?",
               "fr": "Où est-ce qu'ils voyageaient ?"
             }
           ],
           "ru": "Было одно племя, которое каждый год совершало два больших путешествия. Хочешь узнать его историю?",
           "de": "Es gab einen Stamm, der jedes Jahr zwei große Reisen machte. Möchtest du davon hören?",
+          "uz": "Bir qabila har yili ikkita katta safarga chiqardi. Uning qissasini bilishni xohlaysanmi?",
           "fr": "Il y avait une tribu qui faisait deux grands voyages chaque année. Tu veux que je te raconte ?"
         },
         {
@@ -819,6 +829,7 @@
           "en": "In Makkah lived the tribe of Quraysh — the Prophet's ﷺ tribe. Makkah is a dry valley where hardly any crops grow.",
           "ru": "В Мекке жило племя курайшитов — племя Пророка ﷺ. Мекка — сухая долина, где почти ничего не растёт.",
           "de": "In Mekka lebte der Stamm der Quraisch — der Stamm des Propheten ﷺ. Mekka ist ein trockenes Tal, in dem kaum etwas wächst.",
+          "uz": "Makkada Quraysh qabilasi, ya’ni Payg‘ambarimizning ﷺ qabilasi yashardi. Makka — qurg‘oq vodiy, u yerda deyarli hech qanday ekin unmaydi.",
           "fr": "À La Mecque vivait la tribu de Quraych — la tribu du Prophète ﷺ. La Mecque est une vallée sèche où presque rien ne pousse."
         },
         {
@@ -828,6 +839,7 @@
           "en": "So their caravans travelled to Yemen in the winter and to Ash-Sham in the summer, to trade and to bring back food.",
           "ru": "Зимой их караваны ходили в Йемен, а летом — в Шам, чтобы торговать и привозить еду.",
           "de": "Darum reisten ihre Karawanen im Winter in den Jemen und im Sommer nach Asch-Scham, um Handel zu treiben und Essen mitzubringen.",
+          "uz": "Shuning uchun ularning karvonlari savdo qilish va oziq-ovqat olib kelish uchun qishda Yamanga, yozda Shomga borardi.",
           "fr": "Alors leurs caravanes allaient au Yémen en hiver et au Châm en été, pour faire du commerce et rapporter de la nourriture."
         },
         {
@@ -837,6 +849,7 @@
           "en": "And they travelled in safety, because people respected them as the people of Makkah — the neighbours of Allah's House.",
           "ru": "И путешествовали они в безопасности, потому что люди уважали их как жителей Мекки, соседей Дома Аллаха.",
           "de": "Und sie reisten in Sicherheit, weil die Menschen sie als Leute von Mekka achteten — als Nachbarn des Hauses Allahs.",
+          "uz": "Ular xotirjam safar qilishardi, chunki odamlar ularni Makka ahli, Alloh uyining qo‘shnilari deb hurmat qilishardi.",
           "fr": "Et pendant leurs voyages, personne ne les attaquait : tout le monde les respectait, parce qu'ils habitaient La Mecque, à côté de la Maison d'Allah."
         },
         {
@@ -858,6 +871,7 @@
               "en": "The camels",
               "ru": "Верблюды",
               "de": "Die Kamele",
+              "uz": "Tuyalar",
               "fr": "Les chameaux"
             },
             {
@@ -865,6 +879,7 @@
               "en": "The traders on their own",
               "ru": "Только торговцы",
               "de": "Die Händler ganz allein",
+              "uz": "Savdogarlarning o‘zlari",
               "fr": "Les marchands tout seuls"
             }
           ],
@@ -873,6 +888,7 @@
             "en": "Camels carry the food… but who created the food and kept the road safe?",
             "ru": "Верблюды везут еду… но кто создал эту еду и хранил дорогу?",
             "de": "Die Kamele tragen das Essen… aber wer hat das Essen erschaffen und den Weg sicher gemacht?",
+            "uz": "Tuyalar oziq-ovqatni tashiydi… lekin o‘sha ovqatni kim yaratdi va yo‘lni kim asradi?",
             "fr": "Les chameaux portent la nourriture… mais qui a créé la nourriture et rendu la route sûre ?"
           },
           "praise": {
@@ -880,10 +896,12 @@
             "en": "That's right! Every blessing is from Allah.",
             "ru": "Верно! Все блага — от Аллаха.",
             "de": "Richtig! Jede Gabe kommt von Allah.",
+            "uz": "To‘g‘ri! Hamma ne’mat Allohdan.",
             "fr": "C'est ça ! Tous les bienfaits viennent d'Allah."
           },
           "ru": "Кто дал курайшитам еду и безопасность?",
           "de": "Wer hat den Quraisch ihr Essen und ihre Sicherheit gegeben?",
+          "uz": "Qurayshga rizqni ham, omonlikni ham kim berdi?",
           "fr": "Qui a donné à Quraych leur nourriture et leur sécurité ?"
         },
         {
@@ -892,6 +910,7 @@
           "en": "Allah reminded them of these blessings in Surat Quraysh — the surah right after Surat Al-Fil. Listen!",
           "ru": "Аллах напомнил им об этих благах в суре «Курайш» — она идёт сразу после суры «Слон». Послушай!",
           "de": "Allah hat sie in der Sure Quraisch an diese Gaben erinnert — das ist die Sure direkt nach der Sure Al-Fil. Hör zu!",
+          "uz": "Alloh bu ne’matlarni ularga Quraysh surasida eslatdi. Bu sura Fil surasidan keyin darrov keladi. Eshit!",
           "fr": "Allah leur a rappelé ces bienfaits dans la sourate Quraych — la sourate juste après la sourate Al-Fil. Écoute !"
         },
         {
@@ -905,6 +924,7 @@
           "en": "Allah fed them against hunger and made them safe from fear, so He told them to worship the Lord of this House. We do the same: we thank Allah for our food and safety, and we worship Him.",
           "ru": "Аллах накормил их, избавив от голода, и дал им безопасность, избавив от страха, и велел им поклоняться Господу этого Дома. И мы так же: благодарим Аллаха за еду и безопасность и поклоняемся Ему.",
           "de": "Allah hat sie gegen den Hunger gespeist und vor der Angst sicher gemacht, darum sagte Er ihnen, sie sollen dem Herrn dieses Hauses dienen. Wir machen es genauso: Wir danken Allah für unser Essen und unsere Sicherheit, und wir dienen Ihm.",
+          "uz": "Alloh ularni ochlikda to‘ydirdi, qo‘rquvdan omon qildi va shu Uyning Robbiga ibodat qilishni buyurdi. Biz ham shunday: ovqat va tinchlik uchun Allohga shukr qilamiz va Unga ibodat qilamiz.",
           "fr": "Allah les a nourris quand ils avaient faim et les a rassurés quand ils avaient peur. Alors Il leur a demandé d'adorer le Seigneur de cette Maison. Et nous aussi, on remercie Allah pour notre nourriture et notre sécurité, et on L'adore."
         },
         {
@@ -918,6 +938,7 @@
               "correct": true,
               "ru": "Альхамдулиллях — хвала Аллаху",
               "de": "Alhamdulillah",
+              "uz": "Alhamdulillah",
               "fr": "Alhamdulillah"
             },
             {
@@ -925,6 +946,7 @@
               "en": "Nothing",
               "ru": "Ничего не говорю",
               "de": "Gar nichts",
+              "uz": "Hech narsa demayman",
               "fr": "Rien du tout"
             },
             {
@@ -932,6 +954,7 @@
               "en": "I got it all by myself",
               "ru": "Я сам всё это добыл",
               "de": "Das habe ich mir ganz allein besorgt",
+              "uz": "Buni o‘zim topib keldim",
               "fr": "Je l'ai eu tout seul"
             }
           ],
@@ -940,6 +963,7 @@
             "en": "We thank the One who gave us the food…",
             "ru": "Мы благодарим Того, Кто дал нам еду…",
             "de": "Wir danken Dem, der uns das Essen gegeben hat…",
+            "uz": "Bizga ovqat bergan Zotga shukr aytamiz…",
             "fr": "On remercie Celui qui nous a donné à manger…"
           },
           "praise": {
@@ -947,10 +971,12 @@
             "en": "Well done! Alhamdulillah for every blessing.",
             "ru": "Молодец! Хвала Аллаху за каждое благо.",
             "de": "Gut gemacht! Alhamdulillah für jede Gabe.",
+            "uz": "Barakalla! Har bir ne’mat uchun alhamdulillah.",
             "fr": "Bravo ! Alhamdulillah pour chaque bienfait."
           },
           "ru": "Когда ты вкусно поешь и насытишься, что ты говоришь?",
           "de": "Wenn du ein leckeres Essen beendet hast, was sagst du dann?",
+          "uz": "Mazali ovqat yeb to‘yganingda, nima deysan?",
           "fr": "Quand tu finis un bon repas, qu'est-ce que tu dis ?"
         },
         {
@@ -963,6 +989,7 @@
         "en": "You learned about the Winter and Summer Journeys.",
         "ru": "Ты узнал историю о зимнем и летнем путешествии.",
         "de": "Du hast von der Winter- und Sommerreise gelernt.",
+        "uz": "Sen qishki va yozgi safar qissasini o‘rganding.",
         "fr": "Tu as appris le voyage d'hiver et d'été."
       },
       "narration": {
@@ -970,6 +997,7 @@
         "en": "Go to Uncle Hamdan in the eastern fields — the caravan master is waiting for you.",
         "ru": "Иди к дяде Хамдану на Восточные поля: хозяин каравана ждёт тебя.",
         "de": "Geh zu Onkel Hamdan auf den östlichen Feldern — der Karawanenführer wartet auf dich.",
+        "uz": "Sharqiy dalalardagi Hamdon amakining oldiga bor, karvon egasi seni kutyapti.",
         "fr": "Va voir Oncle Hamdan dans les champs de l'Est : le chef de caravane t'attend."
       }
     },
@@ -986,6 +1014,7 @@
         "en": "The Dream of Yusuf",
         "ru": "Сон Юсуфа",
         "de": "Der Traum von Yusuf",
+        "uz": "Yusufning tushi",
         "fr": "Le rêve de Yusuf"
       },
       "character": {
@@ -994,6 +1023,7 @@
           "en": "Grandma Amina",
           "ru": "Бабушка Амина",
           "de": "Oma Amina",
+          "uz": "Amina buvi",
           "fr": "Mamie Amina"
         },
         "role": {
@@ -1001,6 +1031,7 @@
           "en": "The Oasis Storyteller",
           "ru": "Рассказчица оазиса",
           "de": "Die Erzählerin der Oase",
+          "uz": "Vohaning ertakchi momosi",
           "fr": "La conteuse de l'oasis"
         },
         "look": {
@@ -1047,6 +1078,7 @@
         "en": "Peace be upon you, dear! Come and rest in the shade.",
         "ru": "Ассаляму алейкум, мой милый! Иди отдохни в тени.",
         "de": "Friede sei mit dir, mein Lieber! Komm und ruh dich im Schatten aus.",
+        "uz": "Assalomu alaykum, jonim! Kel, soyada biroz dam ol.",
         "fr": "Assalamou alaykoum, mon chéri ! Viens te reposer à l'ombre."
       },
       "locked": {
@@ -1054,6 +1086,7 @@
         "en": "Hello, dear! First go to Grandma Zainab's house by the canal — she and Grandpa Salim have a story for you.",
         "ru": "Здравствуй, мой милый! Сначала сходи к дому бабушки Зейнаб у канала: у неё и дедушки Салима есть для тебя история.",
         "de": "Hallo, mein Lieber! Geh zuerst zum Haus von Oma Zainab am Kanal — sie und Opa Salim haben eine Geschichte für dich.",
+        "uz": "Salom, jonim! Avval ariq bo‘yidagi Zaynab buvining uyiga bor, u bilan Salim boboda sen uchun qissa bor.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter l'histoire de Mamie Zainab et Papi Salim, c'est chez eux, près du canal ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -1061,6 +1094,7 @@
         "en": "Always tell your mum and dad what matters to you — they love you.",
         "ru": "Всегда рассказывай папе и маме о том, что для тебя важно: они тебя любят.",
         "de": "Erzähl deiner Mama und deinem Papa immer, was dir wichtig ist — sie haben dich lieb.",
+        "uz": "Seni o‘ylantirayotgan narsalarni doim dadang bilan oyingga aytib ber, ular seni yaxshi ko‘rishadi.",
         "fr": "Raconte toujours à ta maman et à ton papa ce qui compte pour toi : ils t'aiment très fort."
       },
       "sources": [
@@ -1076,6 +1110,7 @@
           "en": "Peace be upon you, dear! Sit here in the shade of the palms.",
           "ru": "Ассаляму алейкум, мой милый! Садись здесь, в тени пальм.",
           "de": "Friede sei mit dir, mein Lieber! Setz dich hier in den Schatten der Palmen.",
+          "uz": "Assalomu alaykum, jonim! Mana bu yerga, xurmolar soyasiga o‘tir.",
           "fr": "Assalamou alaykoum, mon chéri ! Assieds-toi ici, à l'ombre des palmiers."
         },
         {
@@ -1088,6 +1123,7 @@
               "en": "Yes, sometimes!",
               "ru": "Да, иногда!",
               "de": "Ja, manchmal!",
+              "uz": "Ha, ba’zan!",
               "fr": "Oui, parfois !"
             },
             {
@@ -1095,11 +1131,13 @@
               "en": "No, I forget them",
               "ru": "Нет, забываю",
               "de": "Nein, ich vergesse sie",
+              "uz": "Yo‘q, unutib qo‘yaman",
               "fr": "Non, je les oublie"
             }
           ],
           "ru": "Ты помнишь свои сны, когда просыпаешься?",
           "de": "Erinnerst du dich an deine Träume, wenn du aufwachst?",
+          "uz": "Uyg‘onganingda tushlaring esingda qoladimi?",
           "fr": "Tu te souviens de tes rêves quand tu te réveilles ?"
         },
         {
@@ -1109,6 +1147,7 @@
           "en": "There was a boy called Yusuf, the son of Prophet Ya'qub, peace be upon them both. In a dream, Yusuf saw eleven stars, the sun and the moon — all bowing down to him!",
           "ru": "Жил-был мальчик по имени Юсуф, сын пророка Якуба (мир им обоим). Однажды Юсуф увидел во сне одиннадцать звёзд, солнце и луну — и они склонялись перед ним!",
           "de": "Es gab einen Jungen namens Yusuf, den Sohn des Propheten Ya'qub, Friede sei mit ihnen beiden. Im Traum sah Yusuf elf Sterne, die Sonne und den Mond — und alle warfen sich vor ihm nieder!",
+          "uz": "Yusuf degan bir bola bor edi. U Ya’qub payg‘ambarning o‘g‘li edi, ikkalalariga Allohning salomi bo‘lsin. Yusuf tushida o‘n bitta yulduz, quyosh va oy o‘ziga sajda qilayotganini ko‘rdi!",
           "fr": "Il y avait un garçon nommé Yusuf, le fils du Prophète Ya'qub, que la paix soit sur eux deux. Dans un rêve, Yusuf vit onze étoiles, le soleil et la lune — et tous se prosternaient devant lui !"
         },
         {
@@ -1118,6 +1157,7 @@
           "en": "Yusuf told his father about the dream. His father Ya'qub loved him very much and said: “My son, don't tell your brothers about your dream, in case they become jealous and plot against you.”",
           "ru": "Юсуф рассказал свой сон отцу. Якуб очень любил его и сказал: «Сынок, не рассказывай свой сон братьям, чтобы они не позавидовали и не задумали против тебя зла».",
           "de": "Yusuf erzählte seinem Vater von dem Traum. Sein Vater Ya'qub liebte ihn sehr und sagte: „Mein Sohn, erzähl deinen Brüdern nichts von deinem Traum, sonst werden sie vielleicht neidisch und schmieden eine List gegen dich.“",
+          "uz": "Yusuf tushini dadasiga aytib berdi. Dadasi Ya’qub alayhissalom uni juda yaxshi ko‘rardi va unga shunday dedi: «O‘g‘ilcham, tushingni akalaringga aytma, tag‘in senga hasad qilib, yomonlik o‘ylab yurishmasin».",
           "fr": "Yusuf raconta son rêve à son père. Ya'qub l'aimait beaucoup et lui dit : « Mon fils, ne raconte pas ton rêve à tes frères, sinon ils risquent d'être jaloux et de te faire du mal. »"
         },
         {
@@ -1131,6 +1171,7 @@
               "correct": true,
               "ru": "Своему отцу Якубу",
               "de": "Seinem Vater Ya'qub",
+              "uz": "Dadasi Ya’qubga",
               "fr": "À son père, Ya'qub"
             },
             {
@@ -1138,6 +1179,7 @@
               "en": "His brothers",
               "ru": "Своим братьям",
               "de": "Seinen Brüdern",
+              "uz": "Akalariga",
               "fr": "À ses frères"
             },
             {
@@ -1145,6 +1187,7 @@
               "en": "He told no one",
               "ru": "Никому не рассказал",
               "de": "Niemandem",
+              "uz": "Hech kimga aytmadi",
               "fr": "À personne"
             }
           ],
@@ -1153,6 +1196,7 @@
             "en": "He told the one who loved him most and gave him good advice…",
             "ru": "Он рассказал тому, кто очень его любит и даёт добрый совет…",
             "de": "Er erzählte es dem, der ihn am meisten liebte und ihm gute Ratschläge gab…",
+            "uz": "U tushini o‘zini juda yaxshi ko‘radigan va to‘g‘ri maslahat beradigan kishiga aytdi…",
             "fr": "Il l'a raconté à celui qui l'aimait le plus et lui donnait de bons conseils…"
           },
           "praise": {
@@ -1160,10 +1204,12 @@
             "en": "Well done! He told his father.",
             "ru": "Молодец! Он рассказал отцу.",
             "de": "Gut gemacht! Er hat es seinem Vater erzählt.",
+            "uz": "Barakalla! U dadasiga aytib berdi.",
             "fr": "Bravo ! Il l'a raconté à son père."
           },
           "ru": "Кому Юсуф рассказал свой сон?",
           "de": "Wem hat Yusuf von seinem Traum erzählt?",
+          "uz": "Yusuf tushini kimga aytib berdi?",
           "fr": "À qui Yusuf a-t-il raconté son rêve ?"
         },
         {
@@ -1172,6 +1218,7 @@
           "en": "Allah tells us about this in Surat Yusuf. Let's listen to the two verses.",
           "ru": "Аллах рассказывает нам об этом в суре «Юсуф». Давай послушаем эти два аята.",
           "de": "Allah erzählt uns davon in der Sure Yusuf. Lass uns die beiden Verse anhören.",
+          "uz": "Alloh bizga buni Yusuf surasida aytib beradi. Kel, ikkita oyatni eshitamiz.",
           "fr": "Allah nous le raconte dans la sourate Yusuf. Écoutons les deux versets."
         },
         {
@@ -1185,6 +1232,7 @@
           "en": "Yusuf teaches us to share our secrets and worries with our parents, because they love us and give us good advice. And many years later, Yusuf's dream came true — a beautiful story you'll hear the rest of one day!",
           "ru": "Юсуф учит нас рассказывать свои секреты и тревоги папе и маме: они нас любят и дают добрый совет. А сон Юсуфа сбылся через много лет — это прекрасная история, и когда-нибудь ты услышишь её продолжение!",
           "de": "Yusuf lehrt uns, unsere Geheimnisse und Sorgen mit unseren Eltern zu teilen, weil sie uns lieben und uns gut beraten. Und viele Jahre später wurde Yusufs Traum wahr — eine wunderschöne Geschichte, deren Rest du eines Tages hören wirst!",
+          "uz": "Yusufdan shuni o‘rganamizki, sirlarimizni va bizni bezovta qilayotgan narsalarni dada-oyimizga aytishimiz kerak, chunki ular bizni yaxshi ko‘rishadi va to‘g‘ri maslahat berishadi. Yusufning tushi ko‘p yillardan keyin ro‘yobga chiqqan. Bu ham chiroyli qissa, davomini bir kuni eshitasan!",
           "fr": "Yusuf nous apprend à confier nos secrets et nos soucis à nos parents, parce qu'ils nous aiment et nous donnent de bons conseils. Et bien des années plus tard, son rêve s'est réalisé… mais ça, c'est une autre histoire que tu entendras un jour !"
         },
         {
@@ -1198,6 +1246,7 @@
               "correct": true,
               "ru": "Папе и маме",
               "de": "Meiner Mama und meinem Papa",
+              "uz": "Dadam bilan oyimga",
               "fr": "À ma maman et à mon papa"
             },
             {
@@ -1205,6 +1254,7 @@
               "en": "A stranger I don't know",
               "ru": "Незнакомому человеку",
               "de": "Einem Fremden, den ich nicht kenne",
+              "uz": "O‘zim tanimaydigan begona odamga",
               "fr": "À un inconnu"
             }
           ],
@@ -1213,6 +1263,7 @@
             "en": "Like Yusuf: who loves you most of all?",
             "ru": "Как Юсуф: кто любит тебя больше всех?",
             "de": "Wie Yusuf: Wer hat dich am allerliebsten?",
+            "uz": "Yusufga o‘xshab o‘ylab ko‘r: seni hammadan ko‘p kim yaxshi ko‘radi?",
             "fr": "Comme Yusuf : qui t'aime le plus au monde ?"
           },
           "praise": {
@@ -1220,10 +1271,12 @@
             "en": "Wonderful! That's just what Yusuf did.",
             "ru": "Замечательно! Так и поступил Юсуф.",
             "de": "Wunderbar! Genau das hat Yusuf gemacht.",
+            "uz": "Ajoyib! Yusuf ham xuddi shunday qilgan.",
             "fr": "Merveilleux ! C'est exactement ce qu'a fait Yusuf."
           },
           "ru": "Если у тебя что-то важное, кому ты об этом расскажешь?",
           "de": "Wenn du etwas Wichtiges erzählen möchtest, wem erzählst du es?",
+          "uz": "Muhim bir gaping bo‘lsa, uni kimga aytasan?",
           "fr": "Si tu as quelque chose d'important à dire, à qui tu le dis ?"
         },
         {
@@ -1236,6 +1289,7 @@
         "en": "You learned about the Dream of Yusuf.",
         "ru": "Ты узнал историю о сне Юсуфа.",
         "de": "Du hast vom Traum von Yusuf gelernt.",
+        "uz": "Sen Yusufning tushi haqidagi qissani o‘rganding.",
         "fr": "Tu as appris le rêve de Yusuf."
       },
       "narration": {
@@ -1243,6 +1297,7 @@
         "en": "Visit Grandma Amina in the palm oasis — she has a story about a wonderful dream.",
         "ru": "Навести бабушку Амину в пальмовом оазисе: она знает историю об удивительном сне.",
         "de": "Besuche Oma Amina in der Palmenoase — sie hat eine Geschichte über einen wunderbaren Traum.",
+        "uz": "Xurmozor vohasidagi Amina buviningnikiga bor, unda ajoyib bir tush haqida hikoya bor.",
         "fr": "Rends visite à Mamie Amina dans l'oasis des palmiers — elle a une histoire sur un rêve merveilleux."
       }
     },
@@ -1259,6 +1314,7 @@
         "en": "The White Thread and the Black Thread",
         "ru": "Белая нить и чёрная нить",
         "de": "Der weiße Faden und der schwarze Faden",
+        "uz": "Oq ip va qora ip",
         "fr": "Le fil blanc et le fil noir"
       },
       "host": "amina",
@@ -1270,6 +1326,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -1277,6 +1334,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -1348,6 +1406,7 @@
         "en": "Hello, my darling! Come — I have a story for you about two wonderful threads.",
         "ru": "Здравствуй, мой милый! Иди сюда, у меня есть история о двух удивительных нитях.",
         "de": "Hallo, mein Schatz! Komm — ich habe eine Geschichte für dich über zwei wunderbare Fäden.",
+        "uz": "Salom, jonim! Kel, senga ikkita ajoyib ip haqida qissa aytib beraman.",
         "fr": "Bonjour, mon chéri ! Viens, j'ai une histoire pour toi sur deux fils un peu spéciaux."
       },
       "locked": {
@@ -1355,6 +1414,7 @@
         "en": "Hello, my darling! First hear “The People of the Elephant” at Grandma Zainab's house, then come back to me.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Люди слона» у дома бабушки Зейнаб, а потом приходи ко мне.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Die Leute des Elefanten“ bei Oma Zainabs Haus an, dann komm wieder zu mir.",
+        "uz": "Salom, jonim! Avval Zaynab buvining uyiga borib, «Fil egalari» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Les gens de l'Éléphant », c'est chez Mamie Zainab ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -1362,6 +1422,7 @@
         "en": "If you don't understand something, ask someone who knows — that is how we learn.",
         "ru": "Если что-то непонятно, спроси того, кто знает, — так мы и учимся.",
         "de": "Wenn du etwas nicht verstehst, frag jemanden, der es weiß — so lernen wir.",
+        "uz": "Biror narsani tushunmasang, biladigan odamdan so‘ra, biz shunday o‘rganamiz.",
         "fr": "Quand tu ne comprends pas quelque chose, demande à quelqu'un qui sait : c'est comme ça qu'on apprend !"
       },
       "sources": [
@@ -1380,6 +1441,7 @@
           "en": "Hello, my darling! I was looking out of this window at the sky before dawn. Did you know there is a verse in the Quran about a white thread and a black thread?",
           "ru": "Здравствуй, мой милый! Я смотрела из этого окна на небо перед рассветом. А ты знаешь, что в Коране есть аят, где говорится о белой нити и чёрной нити?",
           "de": "Hallo, mein Schatz! Ich habe gerade aus diesem Fenster in den Himmel vor der Morgendämmerung geschaut. Wusstest du, dass es im Koran einen Vers über einen weißen Faden und einen schwarzen Faden gibt?",
+          "uz": "Salom, jonim! Men shu derazadan tong otishidan oldingi osmonga qarab turgandim. Bilasanmi, Qur’onda oq ip va qora ip haqida gap boradigan oyat bor?",
           "fr": "Bonjour, mon chéri ! Je regardais le ciel par cette fenêtre avant l'aube. Tu savais qu'il y a un verset du Coran sur un fil blanc et un fil noir ?"
         },
         {
@@ -1398,11 +1460,13 @@
                   "en": "Listen, then — and whenever a question comes to you, ask.",
                   "ru": "Тогда слушай, а если появится вопрос — спрашивай.",
                   "de": "Dann hör zu — und wenn dir eine Frage einfällt, frag.",
+                  "uz": "Unda eshit, xayolingga qanday savol kelsa, so‘rayver.",
                   "fr": "Avec plaisir ! Je te raconte, et si tu as une question, n'hésite pas."
                 }
               ],
               "ru": "Да, бабушка, расскажи мне!",
               "de": "Ja, Oma, erzähl!",
+              "uz": "Ha, buvijon, aytib bering!",
               "fr": "Oui, Mamie, raconte !"
             },
             {
@@ -1415,16 +1479,19 @@
                   "en": "A lovely question! That is exactly what some people thought the first time. Listen to the story.",
                   "ru": "Хороший вопрос! Именно так сначала и подумали некоторые люди. Послушай историю.",
                   "de": "Eine schöne Frage! Genau das haben manche Leute beim ersten Mal gedacht. Hör dir die Geschichte an.",
+                  "uz": "Yaxshi savol! Ba’zi odamlar ham avvaliga xuddi shunday deb o‘ylashgan. Qissani eshit.",
                   "fr": "Bonne question ! C'est exactement ce que certains ont cru au début. Écoute la suite."
                 }
               ],
               "ru": "Нити? Как нитки для шитья?",
               "de": "Fäden? So wie Nähfäden?",
+              "uz": "Ip? Tikadigan ipga o‘xshaganmi?",
               "fr": "Des fils ? Comme des fils à coudre ?"
             }
           ],
           "ru": "Хочешь услышать их историю?",
           "de": "Möchtest du ihre Geschichte hören?",
+          "uz": "Ularning qissasini eshitishni xohlaysanmi?",
           "fr": "Tu veux entendre leur histoire ?"
         },
         {
@@ -1435,6 +1502,7 @@
           "en": "In Ramadan we fast from dawn until sunset. The Companion Sahl ibn Sa'd, may Allah be pleased with him, told that when Allah's words “eat and drink until the white thread becomes distinct to you from the black thread” were revealed, the words “of dawn” had not yet been revealed.",
           "ru": "В Рамадан мы постимся от рассвета до заката. Сподвижник Сахль ибн Саад (р.а.) рассказал: когда Аллах ниспослал слова «Ешьте и пейте, пока не станет различима для вас белая нить от чёрной нити», слов «на рассвете» ещё не было.",
           "de": "Im Ramadan fasten wir von der Morgendämmerung bis zum Sonnenuntergang. Der Gefährte Sahl ibn Sa'd, möge Allah Wohlgefallen an ihm haben, erzählte: Als Allahs Worte „esst und trinkt, bis sich für euch der weiße Faden vom schwarzen Faden klar unterscheidet“ offenbart wurden, waren die Worte „der Morgendämmerung“ noch nicht offenbart.",
+          "uz": "Ramazonda biz tong otishidan quyosh botgunicha ro‘za tutamiz. Sahoba Sahl ibn Sa’d roziyallohu anhu shunday aytib bergan: Alloh taoloning «Oq ip qora ipdan ajralguncha yeb-ichaveringlar» degan so‘zi nozil bo‘lganda, «tongdan» degan so‘z hali nozil bo‘lmagan edi.",
           "fr": "Pendant le Ramadan, nous jeûnons de l'aube jusqu'au coucher du soleil. Le Compagnon Sahl ibn Sa'd, qu'Allah l'agrée, raconta que lorsque les paroles d'Allah « mangez et buvez jusqu'à ce que se distingue pour vous le fil blanc du fil noir » furent révélées, les mots « de l'aube » n'avaient pas encore été révélés."
         },
         {
@@ -1454,6 +1522,7 @@
                   "en": "Sahl said: when some men wanted to fast, one of them would tie a white thread and a black thread to his leg.",
                   "ru": "Сахль (р.а.) сказал: некоторые мужчины, когда хотели поститься, привязывали к ноге белую нить и чёрную нить.",
                   "de": "Sahl sagte: Wenn einige Männer fasten wollten, band sich einer von ihnen einen weißen und einen schwarzen Faden ans Bein.",
+                  "uz": "Sahl roziyallohu anhu aytgan: ba’zi kishilar ro‘za tutmoqchi bo‘lsa, oyog‘iga oq ip bilan qora ipni bog‘lab olardi.",
                   "fr": "Sahl raconte que certains hommes, quand ils voulaient jeûner, attachaient un fil blanc et un fil noir à leur jambe."
                 },
                 {
@@ -1463,11 +1532,13 @@
                   "en": "And he would keep on eating until the two threads became clear enough for him to see.",
                   "ru": "И ели до тех пор, пока не могли различить эти две нити.",
                   "de": "Und er aß so lange weiter, bis er die beiden Fäden deutlich sehen konnte.",
+                  "uz": "Va ikkala ip aniq ko‘rinadigan bo‘lguncha yeb-ichaverardi.",
                   "fr": "Et il continuait de manger jusqu'à ce qu'il voie clairement les deux fils."
                 }
               ],
               "ru": "А что сделали люди, когда услышали этот аят?",
               "de": "Und was haben die Leute gemacht, als sie diesen Vers hörten?",
+              "uz": "Odamlar bu oyatni eshitganda nima qilishdi?",
               "fr": "Et qu'est-ce que les gens ont fait quand ils ont entendu ce verset ?"
             }
           ],
@@ -1493,11 +1564,13 @@
                   "en": "In the dark of night you can hardly tell the two threads apart. So he waited until there was enough light to tell the white from the black. That is how they understood the verse at first.",
                   "ru": "В ночной темноте две нити почти не различить. Вот он и ждал, пока станет достаточно светло, чтобы отличить белую от чёрной. Так они сначала поняли этот аят.",
                   "de": "Im Dunkel der Nacht kann man die beiden Fäden kaum auseinanderhalten. Also wartete er, bis es hell genug war, um den weißen vom schwarzen zu unterscheiden. So haben sie den Vers zuerst verstanden.",
+                  "uz": "Tun qorong‘isida ikkita ipni bir-biridan ajratish juda qiyin. Shuning uchun oqini qorasidan ajratgudek yorug‘ tushishini kutardi. Ular oyatni avvaliga shunday tushunishgan.",
                   "fr": "Dans le noir, on voit à peine les deux fils. Alors il attendait qu'il fasse assez clair pour voir le blanc et le noir. Voilà comment ils avaient compris le verset au début."
                 }
               ],
               "ru": "Настоящую нитку на ногу? А разве он видел её в темноте?",
               "de": "Ein echter Faden am Bein? Konnte er ihn im Dunkeln sehen?",
+              "uz": "Oyog‘iga rostakam ip bog‘laganmi? Qorong‘ida uni ko‘ra olarmidi?",
               "fr": "Un vrai fil sur sa jambe ? Il pouvait le voir dans le noir ?"
             }
           ],
@@ -1523,6 +1596,7 @@
                   "en": "Afterwards Allah revealed the words “of dawn”. Sahl said: then they knew that He meant the night and the day.",
                   "ru": "Потом Аллах ниспослал слова «на рассвете». Сахль (р.а.) сказал: и тогда они поняли, что речь идёт о ночи и дне.",
                   "de": "Danach offenbarte Allah die Worte „der Morgendämmerung“. Sahl sagte: Da wussten sie, dass Er die Nacht und den Tag meinte.",
+                  "uz": "Shundan keyin Alloh «tongdan» degan so‘zni nozil qildi. Sahl roziyallohu anhu aytgan: shunda ular bu so‘z kecha bilan kunduz haqida ekanini bilishdi.",
                   "fr": "Ensuite, Allah a révélé les mots « de l'aube ». Et là, raconte Sahl, ils ont compris qu'Il parlait de la nuit et du jour."
                 },
                 {
@@ -1532,11 +1606,13 @@
                   "en": "So the white thread is the whiteness of day that appears on the horizon at dawn, and the black thread is the blackness of night — a thin line of light that Allah draws across the sky every morning!",
                   "ru": "Белая нить — это свет дня, который появляется на горизонте на рассвете, а чёрная нить — это темнота ночи. Тонкая полоска света, которую Аллах рисует на небе каждое утро!",
                   "de": "Der weiße Faden ist also das Weiß des Tages, das in der Morgendämmerung am Horizont erscheint, und der schwarze Faden ist das Schwarz der Nacht — eine dünne Lichtlinie, die Allah jeden Morgen über den Himmel zieht!",
+                  "uz": "Demak, oq ip — tong paytida ufqda ko‘rinadigan kunduz oqligi, qora ip esa tun qorong‘isi. Alloh har tongda osmonga chizib qo‘yadigan ingichka nur chizig‘i!",
                   "fr": "Le fil blanc, c'est la lumière du jour qui apparaît à l'horizon au lever du jour, et le fil noir, c'est l'obscurité de la nuit. Une fine ligne de lumière qu'Allah trace dans le ciel chaque matin !"
                 }
               ],
               "ru": "А как они узнали правильный смысл?",
               "de": "Und wie haben sie die richtige Bedeutung gelernt?",
+              "uz": "To‘g‘ri ma’nosini qanday bilib olishdi?",
               "fr": "Et comment ont-ils appris le vrai sens ?"
             }
           ],
@@ -1557,6 +1633,7 @@
               "correct": true,
               "ru": "Свет дня и темнота ночи на рассвете",
               "de": "Das Weiß des Tages und das Schwarz der Nacht in der Morgendämmerung",
+              "uz": "Tong paytidagi kunduz oqligi va tun qorong‘isini",
               "fr": "Le blanc du jour et le noir de la nuit à l'aube"
             },
             {
@@ -1564,6 +1641,7 @@
               "en": "Two threads we tie to our legs",
               "ru": "Две нитки, которые мы привязываем к ногам",
               "de": "Zwei Fäden, die wir uns ans Bein binden",
+              "uz": "Oyog‘imizga bog‘laydigan ikkita ipni",
               "fr": "Deux fils qu'on attache à nos jambes"
             },
             {
@@ -1571,6 +1649,7 @@
               "en": "The threads of a new robe",
               "ru": "Нитки от новой одежды",
               "de": "Die Fäden eines neuen Gewands",
+              "uz": "Yangi ko‘ylakning iplarini",
               "fr": "Les fils d'une nouvelle robe"
             }
           ],
@@ -1579,6 +1658,7 @@
             "en": "Remember the words that came afterwards: “of dawn”…",
             "ru": "Вспомни слова, которые были ниспосланы потом: «на рассвете»…",
             "de": "Denk an die Worte, die danach kamen: „der Morgendämmerung“…",
+            "uz": "Keyin nozil bo‘lgan so‘zni esla: «tongdan»…",
             "fr": "Souviens-toi des mots venus ensuite : « de l'aube »…"
           },
           "praise": {
@@ -1586,10 +1666,12 @@
             "en": "Well done, my darling! They are the light of dawn and the darkness of night.",
             "ru": "Молодец, мой милый! Это свет рассвета и темнота ночи.",
             "de": "Gut gemacht, mein Schatz! Es sind das Licht der Morgendämmerung und die Dunkelheit der Nacht.",
+            "uz": "Barakalla, jonim! Bu tong yorug‘i bilan tun qorong‘isi.",
             "fr": "Bravo ! C'est la lumière de l'aube et l'obscurité de la nuit."
           },
           "ru": "Что значат белая нить и чёрная нить в этом аяте?",
           "de": "Was bedeuten der weiße Faden und der schwarze Faden im Vers?",
+          "uz": "Oyatdagi oq ip va qora ip nimani bildiradi?",
           "fr": "Que veulent dire le fil blanc et le fil noir dans le verset ?"
         },
         {
@@ -1609,11 +1691,13 @@
                   "en": "We eat suhoor at night — dates, water and milk — and when dawn breaks and that white thread shows on the horizon, we stop eating and drinking until sunset.",
                   "ru": "Ночью мы едим сухур — финики, воду и молоко. А когда наступает рассвет и на горизонте появляется та белая нить, мы перестаём есть и пить до заката.",
                   "de": "Wir essen den Suhur in der Nacht — Datteln, Wasser und Milch — und wenn die Morgendämmerung anbricht und dieser weiße Faden am Horizont erscheint, hören wir bis zum Sonnenuntergang auf zu essen und zu trinken.",
+                  "uz": "Saharlikni kechasi qilamiz: xurmo, suv, sut bilan. Tong otib, ufqda o‘sha oq ip ko‘rinsa, quyosh botguncha yeyish-ichishni to‘xtatamiz.",
                   "fr": "On prend le suhur la nuit, avec des dattes, de l'eau et du lait. Et quand l'aube se lève et que ce fil blanc apparaît à l'horizon, on arrête de manger et de boire jusqu'au coucher du soleil."
                 }
               ],
               "ru": "Значит, когда мы заканчиваем сухур?",
               "de": "Und wann hören wir mit dem Suhur auf?",
+              "uz": "Unda saharlik qilishni qachon to‘xtatamiz?",
               "fr": "Alors quand est-ce qu'on arrête le suhur ?"
             }
           ],
@@ -1629,6 +1713,7 @@
           "en": "Come, let's listen to this part of the verse in the sheikh's voice. Listen for the words “of dawn”!",
           "ru": "Давай послушаем эту часть аята в чтении шейха. Обрати внимание на слова «на рассвете»!",
           "de": "Komm, lass uns diesen Teil des Verses mit der Stimme des Scheichs anhören. Achte auf die Worte „der Morgendämmerung“!",
+          "uz": "Kel, oyatning shu qismini qorining ovozida eshitamiz. «Tongdan» degan so‘zga quloq tut!",
           "fr": "Viens, écoutons cette partie du verset avec la voix du cheikh. Fais attention aux mots « de l'aube » !"
         },
         {
@@ -1644,6 +1729,7 @@
             "en": "Eat and drink in the nights of Ramadan until the white of day shows clearly from the black of night at dawn; then complete the fast until nightfall (sunset).",
             "ru": "Ешьте и пейте ночами Рамадана, пока не станет различим для вас свет дня от темноты ночи на рассвете, а затем соблюдайте пост до ночи (до заката солнца).",
             "de": "Esst und trinkt in den Nächten des Ramadan, bis sich das Weiß des Tages in der Morgendämmerung klar vom Schwarz der Nacht abhebt; dann vollendet das Fasten bis zum Einbruch der Nacht (Sonnenuntergang).",
+            "uz": "Ramazon kechalarida tong otayotganda kunduz oqligi tun qorasidan ajralib ko‘ringuncha yeb-ichaveringlar, keyin ro‘zani kechgacha (quyosh botguncha) to‘liq tutinglar.",
             "fr": "Mangez et buvez pendant les nuits du Ramadan jusqu'à ce que le blanc du jour se distingue clairement du noir de la nuit à l'aube ; puis accomplissez le jeûne jusqu'à la tombée de la nuit (le coucher du soleil)."
           }
         },
@@ -1654,6 +1740,7 @@
           "en": "You see? The Companions, may Allah be pleased with them, wanted to obey Allah exactly — and when the meaning wasn't clear to them, Allah in His mercy made it clear.",
           "ru": "Видишь? Сподвижники хотели во всём повиноваться Аллаху, и когда смысл был им неясен, Аллах по Своей милости разъяснил его.",
           "de": "Siehst du? Die Gefährten, möge Allah Wohlgefallen an ihnen haben, wollten Allah ganz genau gehorchen — und als ihnen die Bedeutung nicht klar war, hat Allah sie in Seiner Barmherzigkeit klargemacht.",
+          "uz": "Ko‘rdingmi? Sahobalar roziyallohu anhum Allohning aytganini aniq bajarishni xohlashdi, ma’nosi ularga ravshan bo‘lmaganda esa Alloh O‘z rahmati bilan tushuntirib berdi.",
           "fr": "Tu vois ? Les Compagnons voulaient obéir à Allah exactement. Et quand ils ne comprenaient pas bien, Allah, dans Sa miséricorde, leur a tout expliqué."
         },
         {
@@ -1668,6 +1755,7 @@
               "correct": true,
               "ru": "Если я не понимаю что-то в Коране, я спрашиваю и узнаю правильный смысл",
               "de": "Wenn ich etwas im Koran nicht verstehe, frage ich und lerne seine wahre Bedeutung",
+              "uz": "Qur’ondagi biror narsani tushunmasam, so‘rab, to‘g‘ri ma’nosini o‘rganaman",
               "fr": "Si je ne comprends pas quelque chose dans le Coran, je demande et j'apprends son vrai sens"
             },
             {
@@ -1675,6 +1763,7 @@
               "en": "I work out every word on my own, however I guess",
               "ru": "Я сам понимаю каждое слово так, как мне кажется",
               "de": "Ich deute jedes Wort allein, so wie ich es rate",
+              "uz": "Har bir so‘zni o‘zimcha, qanday o‘ylasam, shunday tushunib olaveraman",
               "fr": "J'explique chaque mot tout seul, au hasard"
             },
             {
@@ -1682,6 +1771,7 @@
               "en": "It doesn't matter whether I understand",
               "ru": "Неважно, понимаю я или нет",
               "de": "Es ist egal, ob ich es verstehe",
+              "uz": "Tushunishimning ahamiyati yo‘q",
               "fr": "Peu importe si je comprends"
             }
           ],
@@ -1690,6 +1780,7 @@
             "en": "Remember: when the meaning wasn't clear to the Companions… what happened?",
             "ru": "Вспомни: когда сподвижникам был неясен смысл… что произошло?",
             "de": "Denk daran: Als den Gefährten die Bedeutung nicht klar war… was ist passiert?",
+            "uz": "Esla: ma’no sahobalarga ravshan bo‘lmaganda… nima bo‘ldi?",
             "fr": "Souviens-toi : quand le sens n'était pas clair pour les Compagnons… que s'est-il passé ?"
           },
           "praise": {
@@ -1697,6 +1788,7 @@
             "en": "Excellent! We ask people of knowledge and we learn — and Allah makes things clear for us.",
             "ru": "Отлично! Мы спрашиваем знающих людей и учимся, а Аллах разъясняет нам.",
             "de": "Ausgezeichnet! Wir fragen Menschen mit Wissen und lernen — und Allah macht uns die Dinge klar.",
+            "uz": "Juda soz! Ilm egalaridan so‘rab o‘rganamiz, Alloh ham bizga tushuntirib beradi.",
             "fr": "Excellent ! On pose nos questions à ceux qui savent, et on apprend. Et Allah nous rend les choses claires."
           },
           "ru": "Так чему нас учит эта история?",
@@ -1711,6 +1803,7 @@
           "en": "I'll look at the horizon at dawn to see the white thread!",
           "ru": "Я посмотрю на горизонт на рассвете, чтобы увидеть белую нить!",
           "de": "Ich schaue in der Morgendämmerung zum Horizont, um den weißen Faden zu sehen!",
+          "uz": "Oq ipni ko‘rish uchun tong paytida ufqqa qarayman!",
           "fr": "Je regarderai l'horizon à l'aube pour voir le fil blanc !"
         },
         {
@@ -1723,6 +1816,7 @@
         "en": "You learned the story of the white thread and the black thread.",
         "ru": "Ты узнал историю о белой нити и чёрной нити.",
         "de": "Du hast die Geschichte vom weißen und schwarzen Faden gelernt.",
+        "uz": "Sen oq ip va qora ip qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire du fil blanc et du fil noir."
       },
       "narration": {
@@ -1730,6 +1824,7 @@
         "en": "Go to Grandma Amina at her window in the west of the village.",
         "ru": "Иди к бабушке Амине: она у окна своего дома на западе деревни.",
         "de": "Geh zu Oma Amina an ihrem Fenster im Westen des Dorfes.",
+        "uz": "Qishloqning g‘arbidagi uyida, deraza oldida o‘tirgan Amina buviga bor.",
         "fr": "Va voir Mamie Amina à sa fenêtre, à l'ouest du village."
       }
     },
@@ -2159,6 +2254,7 @@
             "en": "Eat and drink in the nights of Ramadan until the white of day shows clearly from the black of night at dawn; then complete the fast until nightfall (sunset).",
             "ru": "Ешьте и пейте ночами Рамадана, пока не станет различим для вас свет дня от темноты ночи на рассвете, а затем соблюдайте пост до ночи (до заката солнца).",
             "de": "Esst und trinkt in den Nächten des Ramadan, bis sich das Weiß des Tages in der Morgendämmerung klar vom Schwarz der Nacht abhebt; dann vollendet das Fasten bis zum Einbruch der Nacht (Sonnenuntergang).",
+            "uz": "Ramazon kechalarida tong otayotganda kunduz oqligi tun qorasidan ajralib ko‘ringuncha yeb-ichaveringlar, keyin ro‘zani kechgacha (quyosh botguncha) to‘liq tutinglar.",
             "fr": "Mangez et buvez pendant les nuits du Ramadan jusqu'à ce que le blanc du jour se distingue clairement du noir de la nuit à l'aube ; puis accomplissez le jeûne jusqu'à la tombée de la nuit (le coucher du soleil)."
           }
         },
@@ -2827,6 +2923,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -3329,6 +3426,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -3837,6 +3935,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -3844,6 +3943,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -4958,6 +5058,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -4965,6 +5066,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -5412,6 +5514,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -5930,6 +6033,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -5966,6 +6070,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -5973,6 +6078,7 @@
             "en": "The Village Storyteller",
             "ru": "Деревенская рассказчица",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -6954,6 +7060,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -6961,6 +7068,7 @@
             "en": "The Village Storyteller",
             "ru": "Деревенская рассказчица",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -7531,6 +7639,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -8067,6 +8176,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -8612,6 +8722,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -8619,6 +8730,7 @@
             "en": "The Village Storyteller",
             "ru": "Деревенская рассказчица",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -9728,6 +9840,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -9735,6 +9848,7 @@
             "en": "The Village Storyteller",
             "ru": "Деревенская рассказчица",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -10845,6 +10959,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -10852,6 +10967,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -11337,6 +11453,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -11813,6 +11930,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -11820,6 +11938,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -12722,6 +12841,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -12758,6 +12878,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -12765,6 +12886,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -13196,6 +13318,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -13696,6 +13819,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -13703,6 +13827,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {
@@ -14229,6 +14354,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -15202,6 +15328,7 @@
             "en": "Uncle Hamdan",
             "ru": "Дядя Хамдан",
             "de": "Onkel Hamdan",
+            "uz": "Hamdon amaki",
             "fr": "Oncle Hamdan"
           },
           "role": {
@@ -16198,6 +16325,7 @@
             "en": "Grandma Amina",
             "ru": "Бабушка Амина",
             "de": "Oma Amina",
+            "uz": "Amina buvi",
             "fr": "Mamie Amina"
           },
           "role": {
@@ -16205,6 +16333,7 @@
             "en": "The Village Storyteller",
             "ru": "Рассказчица деревни",
             "de": "Die Erzählerin des Dorfes",
+            "uz": "Qishloq ertakchisi",
             "fr": "La conteuse du village"
           },
           "look": {

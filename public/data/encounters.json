@@ -15828,6 +15828,7 @@
         "en": "Adam: The Names and the Repentance",
         "ru": "Адам, мир ему: имена и покаяние",
         "de": "Adam: Die Namen und die Reue",
+        "uz": "Odam alayhissalom: ismlar va tavba",
         "fr": "Adam : les noms et le repentir"
       },
       "host": "aunt",
@@ -15956,6 +15957,7 @@
         "en": "Hello, my darling! Come and hear about the very first human Allah created.",
         "ru": "Здравствуй, мой милый! Подойди, мы расскажем о самом первом человеке, которого создал Аллах.",
         "de": "Hallo, mein Schatz! Komm und hör vom allerersten Menschen, den Allah erschaffen hat.",
+        "uz": "Salom, jonim! Kel, senga Alloh yaratgan birinchi inson haqida aytib beramiz.",
         "fr": "Bonjour, mon chéri ! Viens, on va te parler du tout premier homme qu'Allah a créé."
       },
       "locked": {
@@ -15963,6 +15965,7 @@
         "en": "Hello, my darling! First hear “Ayyub (Job) and Beautiful Patience” in River & Farms, then come to us.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Аюб, мир ему, и прекрасное терпение» у реки и полей, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Ayyub (Hiob) und die schöne Geduld“ bei Fluss & Felder an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval daryo va dalalarda «Ayyub alayhissalom va chiroyli sabr» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon chéri ! Si tu veux écouter « Ayyub (Job) et la belle patience », c'est au bord de la rivière ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -15970,6 +15973,7 @@
         "en": "If you make a mistake, say “Astaghfirullah” and put it right.",
         "ru": "Если ошибёшься, скажи: «Астагфируллах» — и исправь ошибку.",
         "de": "Wenn du einen Fehler machst, sag „Astaghfirullah“ und mach es wieder gut.",
+        "uz": "Xato qilsang, «Astag‘firulloh» de va xatoingni tuzat.",
         "fr": "Si tu fais une erreur, dis « Astaghfirullah » et répare-la."
       },
       "sources": [
@@ -15988,6 +15992,7 @@
           "en": "Hello, my darling! Look at this clay under the palms… From clay Allah created the first human: Adam, peace be upon him, the father of all people.",
           "ru": "Здравствуй, мой милый! Посмотри на эту глину под пальмами… Из глины Аллах создал первого человека — Адама, мир ему, отца всех людей.",
           "de": "Hallo, mein Schatz! Schau dir den Lehm unter den Palmen an… Aus Lehm hat Allah den ersten Menschen erschaffen: Adam, Friede sei mit ihm, den Vater aller Menschen.",
+          "uz": "Salom, jonim! Xurmolar ostidagi bu loyga qara… Alloh birinchi insonni loydan yaratgan: u Odam alayhissalom, hamma odamlarning otasi.",
           "fr": "Bonjour, mon chéri ! Regarde cette argile sous les palmiers… C'est avec de l'argile qu'Allah a créé le premier homme : Adam, que la paix soit sur lui, le père de tous les humains."
         },
         {
@@ -15997,6 +16002,7 @@
           "en": "Do you know what Allah taught Adam, peace be upon him?",
           "ru": "Ты знаешь, чему Аллах научил Адама, мир ему?",
           "de": "Weißt du, was Allah Adam, Friede sei mit ihm, gelehrt hat?",
+          "uz": "Alloh Odam alayhissalomga nimani o‘rgatganini bilasanmi?",
           "fr": "Tu sais ce qu'Allah a appris à Adam, que la paix soit sur lui ?",
           "options": [
             {
@@ -16004,6 +16010,7 @@
               "en": "He taught him the names!",
               "ru": "Он научил его именам!",
               "de": "Er lehrte ihn die Namen!",
+              "uz": "Unga ismlarni o‘rgatgan!",
               "fr": "Il lui a appris les noms !",
               "reply": [
                 {
@@ -16012,6 +16019,7 @@
                   "en": "Well done, my boy! He taught him the names of all things.",
                   "ru": "Молодец, сынок! Он научил его именам всех вещей.",
                   "de": "Gut gemacht, mein Junge! Er lehrte ihn die Namen aller Dinge.",
+                  "uz": "Barakalla, bolajonim! U Odamga hamma narsaning ismini o‘rgatdi.",
                   "fr": "Bravo ! Il lui a appris les noms de toutes les choses."
                 }
               ]
@@ -16021,6 +16029,7 @@
               "en": "No, what did He teach him?",
               "ru": "Нет, а чему?",
               "de": "Nein, was denn?",
+              "uz": "Yo‘q, nimani o‘rgatgan?",
               "fr": "Non, qu'est-ce qu'Il lui a appris ?",
               "reply": [
                 {
@@ -16029,6 +16038,7 @@
                   "en": "He taught him the names of all things. Knowledge is a great gift from Allah.",
                   "ru": "Он научил его именам всех вещей. Знание — великий дар Аллаха.",
                   "de": "Er lehrte ihn die Namen aller Dinge. Wissen ist ein großes Geschenk von Allah.",
+                  "uz": "U Odamga hamma narsaning ismini o‘rgatdi. Ilm — Allohning ulug‘ ne’mati.",
                   "fr": "Il lui a appris les noms de toutes les choses. Le savoir est un grand cadeau d'Allah."
                 }
               ]
@@ -16050,6 +16060,7 @@
               "en": "Did the angels know these names?",
               "ru": "А ангелы знали эти имена?",
               "de": "Kannten die Engel diese Namen?",
+              "uz": "Farishtalar bu ismlarni bilishganmi?",
               "fr": "Et les anges, ils connaissaient ces noms ?",
               "reply": [
                 {
@@ -16058,6 +16069,7 @@
                   "en": "No. Allah asked them, and they said they knew only what He had taught them. Then Adam told them the names.",
                   "ru": "Нет. Аллах спросил их, и они сказали, что знают только то, чему Он их научил. Тогда Адам назвал им имена.",
                   "de": "Nein. Allah fragte sie, und sie sagten, dass sie nur wissen, was Er sie gelehrt hat. Da nannte Adam ihnen die Namen.",
+                  "uz": "Yo‘q. Alloh ulardan so‘radi, ular esa faqat Alloh o‘rgatgan narsani bilishlarini aytishdi. Shunda Odam ularga ismlarni aytib berdi.",
                   "fr": "Non. Allah les a interrogés, et ils ont dit qu'ils savaient seulement ce qu'Il leur avait appris. Alors Adam leur a dit les noms."
                 },
                 {
@@ -16066,6 +16078,7 @@
                   "en": "Then Allah told the angels to bow down to Adam to honour him, and they did. But Iblis was proud and refused.",
                   "ru": "Потом Аллах велел ангелам поклониться Адаму в знак почёта, и они поклонились. А Иблис возгордился и отказался.",
                   "de": "Dann befahl Allah den Engeln, sich vor Adam niederzuwerfen, um ihn zu ehren, und sie taten es. Aber Iblis war hochmütig und weigerte sich.",
+                  "uz": "Keyin Alloh farishtalarga Odamni izzat qilib, unga sajda qilishni buyurdi va ular sajda qilishdi. Iblis esa kibr qilib, bosh tortdi.",
                   "fr": "Puis Allah a ordonné aux anges de se prosterner devant Adam pour l'honorer, et ils l'ont fait. Mais Iblis était orgueilleux et a refusé."
                 }
               ]
@@ -16087,6 +16100,7 @@
               "en": "Where did Adam live?",
               "ru": "А где жил Адам?",
               "de": "Wo lebte Adam?",
+              "uz": "Odam qayerda yashagan?",
               "fr": "Et où vivait Adam ?",
               "reply": [
                 {
@@ -16096,6 +16110,7 @@
                   "en": "Allah let him and his wife live in the Garden and eat whatever they liked, except from one tree that He told them to stay away from.",
                   "ru": "Аллах поселил его с женой в Раю. Они могли есть всё, что хотели, кроме плодов одного дерева, к которому Он запретил приближаться.",
                   "de": "Allah ließ ihn und seine Frau im Garten wohnen. Sie durften essen, was sie wollten, nur nicht von einem Baum, den Er ihnen verboten hatte.",
+                  "uz": "Alloh uni va juftini jannatda yashatdi. Ular u yerdagi xohlagan narsalaridan yeyishardi, faqat Alloh qaytargan bitta daraxtdan yemasliklari kerak edi.",
                   "fr": "Allah l'a fait vivre avec sa femme au Paradis. Ils pouvaient manger tout ce qu'ils voulaient, sauf d'un seul arbre qu'Il leur avait interdit."
                 }
               ]
@@ -16109,6 +16124,7 @@
           "en": "What did Allah teach Adam, peace be upon him?",
           "ru": "Чему Аллах научил Адама, мир ему?",
           "de": "Was hat Allah Adam, Friede sei mit ihm, gelehrt?",
+          "uz": "Alloh Odam alayhissalomga nimani o‘rgatgan?",
           "fr": "Qu'est-ce qu'Allah a appris à Adam, que la paix soit sur lui ?",
           "options": [
             {
@@ -16116,6 +16132,7 @@
               "en": "All the names",
               "ru": "Всем именам",
               "de": "Alle Namen",
+              "uz": "Hamma ismlarni",
               "fr": "Tous les noms",
               "correct": true
             },
@@ -16124,6 +16141,7 @@
               "en": "How to build ships",
               "ru": "Строить корабли",
               "de": "Schiffe zu bauen",
+              "uz": "Kema yasashni",
               "fr": "À construire des bateaux"
             },
             {
@@ -16131,6 +16149,7 @@
               "en": "The language of the birds",
               "ru": "Языку птиц",
               "de": "Die Sprache der Vögel",
+              "uz": "Qushlar tilini",
               "fr": "La langue des oiseaux"
             }
           ],
@@ -16139,6 +16158,7 @@
             "en": "Remember what Adam told the angels…",
             "ru": "Вспомни, что Адам назвал ангелам…",
             "de": "Denk daran, was Adam den Engeln nannte…",
+            "uz": "Odam farishtalarga nimani aytib berganini esla…",
             "fr": "Souviens-toi de ce qu'Adam a dit aux anges…"
           },
           "praise": {
@@ -16146,6 +16166,7 @@
             "en": "Well done, my darling! And we too learn something new every day.",
             "ru": "Молодец! И мы тоже каждый день узнаём что-то новое.",
             "de": "Gut gemacht, mein Schatz! Auch wir lernen jeden Tag etwas Neues.",
+            "uz": "Barakalla, jonim! Biz ham har kuni yangi narsa o‘rganamiz.",
             "fr": "Bravo ! Et nous aussi, on apprend quelque chose de nouveau chaque jour."
           }
         },
@@ -16164,6 +16185,7 @@
               "en": "Did he eat from the tree?",
               "ru": "А он съел плод с дерева?",
               "de": "Hat er von dem Baum gegessen?",
+              "uz": "U daraxtdan yedimi?",
               "fr": "Est-ce qu'il a mangé de l'arbre ?",
               "reply": [
                 {
@@ -16173,6 +16195,7 @@
                   "en": "Shaytan whispered to them both and lied to them. Adam forgot, and they both ate from the tree.",
                   "ru": "Шайтан нашептал им обоим и обманул их. Адам забыл, и они оба поели с дерева.",
                   "de": "Der Schaitan flüsterte beiden etwas ein und log sie an. Adam vergaß es, und sie aßen beide von dem Baum.",
+                  "uz": "Shayton ularni vasvasa qildi va aldadi. Odam unutdi va ikkalasi daraxtdan yedi.",
                   "fr": "Le Shaytan leur a chuchoté des mensonges à tous les deux. Adam a oublié, et ils ont mangé de l'arbre."
                 },
                 {
@@ -16181,6 +16204,7 @@
                   "en": "But they were sorry at once. They were not proud like Iblis.",
                   "ru": "Но они сразу раскаялись и не возгордились, как Иблис.",
                   "de": "Aber es tat ihnen gleich leid. Sie waren nicht hochmütig wie Iblis.",
+                  "uz": "Lekin ular darrov pushaymon bo‘lishdi, Iblisga o‘xshab kibrlanishmadi.",
                   "fr": "Mais ils ont tout de suite regretté. Ils n'ont pas été orgueilleux comme Iblis."
                 }
               ]
@@ -16202,6 +16226,7 @@
               "en": "What did they say to Allah?",
               "ru": "И что они сказали Аллаху?",
               "de": "Was haben sie zu Allah gesagt?",
+              "uz": "Ular Allohga nima deyishdi?",
               "fr": "Et qu'ont-ils dit à Allah ?",
               "reply": [
                 {
@@ -16210,6 +16235,7 @@
                   "en": "They said: “Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.”",
                   "ru": "Они сказали: «Господь наш! Мы поступили несправедливо к себе, и если Ты не простишь нас и не помилуешь, мы окажемся среди потерпевших убыток».",
                   "de": "Sie sagten: „Unser Herr, wir haben uns selbst Unrecht getan. Und wenn Du uns nicht vergibst und Dich unser nicht erbarmst, gehören wir ganz gewiss zu den Verlierern.“",
+                  "uz": "Ular: «Ey Robbimiz, biz o‘zimizga zulm qildik. Agar Sen bizni mag‘firat qilmasang va bizga rahm qilmasang, albatta, ziyon ko‘rganlardan bo‘lamiz», deyishdi.",
                   "fr": "Ils ont dit : « Notre Seigneur, nous nous sommes fait du tort à nous-mêmes. Et si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons parmi les perdants. »"
                 },
                 {
@@ -16218,6 +16244,7 @@
                   "en": "And Allah forgave them. Then they went down to live on the earth, and Allah promised to send guidance.",
                   "ru": "И Аллах простил их. Потом они спустились жить на землю, и Аллах обещал послать верное руководство.",
                   "de": "Und Allah vergab ihnen. Dann kamen sie auf die Erde, um dort zu leben, und Allah versprach ihnen Rechtleitung.",
+                  "uz": "Alloh ularni mag‘firat qildi va tavbasini qabul etdi. Keyin ular yashash uchun yerga tushishdi va Alloh ularga hidoyat yuborishni va’da qildi.",
                   "fr": "Et Allah leur a pardonné. Puis ils sont descendus vivre sur la terre, et Allah a promis d'envoyer Sa guidée."
                 }
               ]
@@ -16231,6 +16258,7 @@
           "en": "Come, let's hear how Allah accepted Adam's repentance, from Surat al-Baqarah.",
           "ru": "Давай послушаем аят из суры «Аль-Бакара» о том, как Аллах принял покаяние Адама.",
           "de": "Komm, lass uns aus der Sure al-Baqara hören, wie Allah Adams Reue annahm.",
+          "uz": "Kel, Alloh Odamning tavbasini qanday qabul qilganini Baqara surasidan eshitamiz.",
           "fr": "Viens, écoutons dans la sourate al-Baqara comment Allah a accepté le repentir d'Adam."
         },
         {
@@ -16245,6 +16273,7 @@
           "en": "So what do we learn from the story of Adam, peace be upon him?",
           "ru": "Так чему нас учит история Адама, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Adam, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Odam alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Adam, que la paix soit sur lui, nous apprend ?",
           "options": [
             {
@@ -16252,6 +16281,7 @@
               "en": "When we make a mistake, we admit it and ask Allah to forgive us",
               "ru": "Если мы ошиблись, надо признаться и просить у Аллаха прощения",
               "de": "Wenn wir einen Fehler machen, geben wir ihn zu und bitten Allah um Vergebung",
+              "uz": "Xato qilsak, tan olamiz va Allohdan kechirim so‘raymiz",
               "fr": "Quand on fait une erreur, on la reconnaît et on demande pardon à Allah",
               "correct": true
             },
@@ -16260,6 +16290,7 @@
               "en": "When we make a mistake, we hide it and lie",
               "ru": "Если мы ошиблись, надо скрыть это и солгать",
               "de": "Wenn wir einen Fehler machen, verstecken wir ihn und lügen",
+              "uz": "Xato qilsak, yashirib, yolg‘on gapiramiz",
               "fr": "Quand on fait une erreur, on la cache et on ment"
             },
             {
@@ -16267,6 +16298,7 @@
               "en": "When we make a mistake, we blame someone else",
               "ru": "Если мы ошиблись, надо обвинить другого",
               "de": "Wenn wir einen Fehler machen, geben wir anderen die Schuld",
+              "uz": "Xato qilsak, boshqani ayblaymiz",
               "fr": "Quand on fait une erreur, on accuse quelqu'un d'autre"
             }
           ],
@@ -16275,6 +16307,7 @@
             "en": "Remember what Adam and his wife said after their mistake…",
             "ru": "Вспомни, что сказали Адам и его жена после ошибки…",
             "de": "Denk daran, was Adam und seine Frau nach ihrem Fehler sagten…",
+            "uz": "Xatodan keyin Odam bilan jufti nima deyishganini esla…",
             "fr": "Souviens-toi de ce qu'Adam et sa femme ont dit après leur erreur…"
           },
           "praise": {
@@ -16282,6 +16315,7 @@
             "en": "Excellent, my boy! The door of repentance is open, and Allah is Forgiving and Merciful.",
             "ru": "Отлично, сынок! Дверь покаяния открыта, Аллах — Прощающий, Милосердный.",
             "de": "Ausgezeichnet, mein Junge! Die Tür der Reue steht offen, und Allah ist vergebend und barmherzig.",
+            "uz": "Juda soz, bolajonim! Tavba eshigi ochiq, Alloh kechirimli va rahmli.",
             "fr": "Excellent ! La porte du repentir est ouverte, et Allah est Pardonneur et Miséricordieux."
           }
         },
@@ -16292,6 +16326,7 @@
           "en": "If I make a mistake, I'll say “Astaghfirullah” and put it right!",
           "ru": "Если я ошибусь, скажу: «Астагфируллах» — и всё исправлю!",
           "de": "Wenn ich einen Fehler mache, sage ich „Astaghfirullah“ und mache ihn wieder gut!",
+          "uz": "Xato qilsam, «Astag‘firulloh» deyman va xatoimni tuzataman!",
           "fr": "Si je fais une erreur, je dirai « Astaghfirullah » et je la réparerai !"
         },
         {
@@ -16304,6 +16339,7 @@
         "en": "You learned the story of Adam, peace be upon him, and repentance.",
         "ru": "Теперь ты знаешь историю Адама, мир ему, и покаяния.",
         "de": "Du hast die Geschichte von Adam, Friede sei mit ihm, und der Reue gelernt.",
+        "uz": "Sen Odam alayhissalom va tavba qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Adam, que la paix soit sur lui, et du repentir."
       },
       "narration": {
@@ -16311,6 +16347,7 @@
         "en": "Go to Aunt Salma and Sheikh Younis east of the oasis, near the northern path.",
         "ru": "Иди к тёте Сальме и шейху Юнусу к востоку от оазиса, возле северной тропы.",
         "de": "Geh zu Tante Salma und Scheich Younis östlich der Oase, in der Nähe des nördlichen Weges.",
+        "uz": "Vohaning sharqiga, shimoliy so‘qmoq yaqiniga bor, u yerda Salma xola bilan Yunus domla bor.",
         "fr": "Va voir Tante Salma et Cheikh Younis à l'est de l'oasis, près du chemin du nord."
       }
     },

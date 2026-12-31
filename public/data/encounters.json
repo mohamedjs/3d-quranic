@@ -14195,6 +14195,7 @@
         "en": "Abdur-Rahman ibn Awf: Where Is the Market?",
         "ru": "Абдуррахман ибн Ауф: где здесь рынок?",
         "de": "Abdur-Rahman ibn Auf: Wo ist der Markt?",
+        "uz": "Abdurahmon ibn Avf: bozor qayerda?",
         "fr": "Abdur-Rahman ibn Awf : où est le marché ?"
       },
       "host": "hamdan",
@@ -14324,6 +14325,7 @@
         "en": "Hello, my boy! Come and hear about an honest, generous trader among the companions of the Prophet ﷺ.",
         "ru": "Здравствуй, сынок! Подойди, послушай о честном и щедром торговце из сподвижников Пророка ﷺ.",
         "de": "Hallo, mein Junge! Komm und hör von einem ehrlichen, großzügigen Händler unter den Gefährten des Propheten ﷺ.",
+        "uz": "Salom, bolajonim! Kel, Payg‘ambarimizning ﷺ sahobalaridan bo‘lgan rostgo‘y va saxiy bir savdogar haqida qissa eshit.",
         "fr": "Bonjour, mon grand ! Viens écouter l'histoire d'un marchand honnête et généreux, un compagnon du Prophète ﷺ."
       },
       "locked": {
@@ -14331,6 +14333,7 @@
         "en": "Hello, my boy! First hear “Abu Ayyub al-Ansari: Honouring the Guest” in the south-east of the village, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Абу Аюб аль-Ансари: гостеприимство» на юго-востоке деревни, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Abu Ayyub al-Ansari: Den Gast ehren“ im Südosten des Dorfes an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval qishloqning janubi-sharqida «Abu Ayyub Ansoriy: mehmonni izzat qilish» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Abu Ayyub al-Ansari : honorer l'invité », c'est au sud-est du village ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -14338,6 +14341,7 @@
         "en": "Work honestly, thank those who help you, and give to those in need.",
         "ru": "Трудись честно, благодари тех, кто тебе помогает, и делись с нуждающимися.",
         "de": "Arbeite ehrlich, danke denen, die dir helfen, und gib denen, die etwas brauchen.",
+        "uz": "Halol ishla, senga yordam berganga rahmat ayt va muhtojga ber.",
         "fr": "Travaille honnêtement, remercie ceux qui t'aident, et donne à ceux qui en ont besoin."
       },
       "sources": [
@@ -14358,6 +14362,7 @@
           "en": "Hello, my boy! I am a trader, and I love stories about honest traders. Today's story is about one of the ten who were promised Paradise: Abdur-Rahman ibn Awf, may Allah be pleased with him.",
           "ru": "Здравствуй, сынок! Я торговец и люблю истории о честных торговцах. Сегодня мы расскажем об одном из десяти, кого обрадовали вестью о Рае: об Абдуррахмане ибн Ауфе, да будет доволен им Аллах.",
           "de": "Hallo, mein Junge! Ich bin Händler und mag Geschichten über ehrliche Händler. Heute geht es um einen der zehn, denen das Paradies versprochen wurde: Abdur-Rahman ibn Auf, möge Allah Wohlgefallen an ihm haben.",
+          "uz": "Salom, bolajonim! Men savdogarman, halol savdogarlar haqidagi qissalarni yaxshi ko‘raman. Bugungi qissamiz jannat bashorati berilgan o‘n kishidan biri — Abdurahmon ibn Avf roziyallohu anhu haqida.",
           "fr": "Bonjour, mon grand ! Je suis marchand, et j'adore les histoires de marchands honnêtes. Aujourd'hui, on va te parler d'un des dix à qui le Paradis a été promis : Abdur-Rahman ibn Awf, qu'Allah l'agrée."
         },
         {
@@ -14367,6 +14372,7 @@
           "en": "Have you heard of Abdur-Rahman ibn Awf before, my darling?",
           "ru": "Ты уже знаешь, кто такой Абдуррахман ибн Ауф?",
           "de": "Hast du schon einmal von Abdur-Rahman ibn Auf gehört, mein Schatz?",
+          "uz": "Abdurahmon ibn Avf haqida oldin eshitganmisan, jonim?",
           "fr": "Tu as déjà entendu parler d'Abdur-Rahman ibn Awf ?",
           "options": [
             {
@@ -14374,6 +14380,7 @@
               "en": "Yes, he emigrated from Makkah to Madinah!",
               "ru": "Да, он переселился из Мекки в Медину!",
               "de": "Ja, er ist von Mekka nach Medina ausgewandert!",
+              "uz": "Ha, u Makkadan Madinaga hijrat qilgan!",
               "fr": "Oui, il a émigré de La Mecque à Médine !",
               "reply": [
                 {
@@ -14382,6 +14389,7 @@
                   "en": "Well done, my darling! The emigrants left their homes and their wealth in Makkah and came to Madinah for the sake of Allah.",
                   "ru": "Молодец! Переселенцы оставили в Мекке дома и имущество и пришли в Медину ради Аллаха.",
                   "de": "Gut gemacht, mein Schatz! Die Auswanderer ließen ihre Häuser und ihren Besitz in Mekka zurück und kamen für Allah nach Medina.",
+                  "uz": "Barakalla, jonim! Muhojirlar Alloh yo‘lida Makkadagi uylari va mol-mulkini tashlab, Madinaga kelishgan.",
                   "fr": "Bravo ! Les émigrés ont laissé leurs maisons et leurs biens à La Mecque, et ils sont venus à Médine pour Allah."
                 }
               ]
@@ -14391,6 +14399,7 @@
               "en": "No, tell me about him!",
               "ru": "Нет, расскажите мне о нём!",
               "de": "Nein, erzählt mir von ihm!",
+              "uz": "Yo‘q, u haqda menga aytib bering!",
               "fr": "Non, racontez-moi son histoire !",
               "reply": [
                 {
@@ -14399,6 +14408,7 @@
                   "en": "He was one of the emigrants. They left their homes and their wealth in Makkah and came to Madinah for the sake of Allah.",
                   "ru": "Он был одним из переселенцев. Они оставили в Мекке дома и имущество и пришли в Медину ради Аллаха.",
                   "de": "Er war einer der Auswanderer. Sie ließen ihre Häuser und ihren Besitz in Mekka zurück und kamen für Allah nach Medina.",
+                  "uz": "U muhojirlardan edi. Ular Alloh yo‘lida Makkadagi uylari va mol-mulkini tashlab, Madinaga kelishgan.",
                   "fr": "C'était un des émigrés. Ils ont laissé leurs maisons et leurs biens à La Mecque, et ils sont venus à Médine pour Allah."
                 }
               ]
@@ -14420,6 +14430,7 @@
               "en": "How did he live in Madinah, far from his home?",
               "ru": "А как он жил в Медине, вдали от дома?",
               "de": "Wie hat er in Medina gelebt, so weit weg von zu Hause?",
+              "uz": "U uyidan uzoqda, Madinada qanday yashadi?",
               "fr": "Comment a-t-il vécu à Médine, si loin de chez lui ?",
               "reply": [
                 {
@@ -14429,6 +14440,7 @@
                   "en": "The Prophet ﷺ made him a brother to a man of Madinah named Sa'd ibn al-Rabi', may Allah be pleased with him. They became brothers for the sake of Allah.",
                   "ru": "Пророк ﷺ побратал его с жителем Медины по имени Саад ибн ар-Раби, да будет доволен им Аллах. Они стали братьями ради Аллаха.",
                   "de": "Der Prophet ﷺ machte ihn zum Bruder eines Mannes aus Medina namens Sad ibn ar-Rabi, möge Allah Wohlgefallen an ihm haben. So wurden sie Brüder für Allah.",
+                  "uz": "Payg‘ambarimiz ﷺ uni Sa’d ibn Rabi’ roziyallohu anhu degan madinalik kishi bilan birodar qilib qo‘ydilar. Ikkalasi Alloh yo‘lida aka-uka bo‘lib qoldi.",
                   "fr": "Le Prophète ﷺ a fait de lui le frère d'un homme de Médine, Sa'd ibn ar-Rabi', qu'Allah l'agrée. Ils sont devenus frères pour Allah."
                 },
                 {
@@ -14438,6 +14450,7 @@
                   "en": "Sa'd was rich and generous, and he offered his new brother half of everything he owned!",
                   "ru": "Саад был богат и щедр: он предложил новому брату половину своего имущества!",
                   "de": "Sad war reich und großzügig und bot seinem neuen Bruder die Hälfte seines Besitzes an!",
+                  "uz": "Sa’d boy va saxiy edi, u yangi birodariga molining yarmini berishni taklif qildi!",
                   "fr": "Sa'd était riche et généreux : il a proposé à son nouveau frère la moitié de ses biens !"
                 }
               ]
@@ -14459,6 +14472,7 @@
               "en": "Half of everything! Did Abdur-Rahman take it?",
               "ru": "Половину всего! И Абдуррахман взял?",
               "de": "Die Hälfte von allem! Hat Abdur-Rahman sie genommen?",
+              "uz": "Butun molining yarmini-ya! Abdurahmon uni oldimi?",
               "fr": "La moitié de tout ! Et Abdur-Rahman l'a prise ?",
               "reply": [
                 {
@@ -14467,6 +14481,7 @@
                   "en": "No. He asked Allah to bless Sa'd's family and his wealth, and then he asked them to show him the way to the market.",
                   "ru": "Нет. Он попросил Аллаха благословить семью и имущество Саада, а потом попросил показать ему дорогу на рынок.",
                   "de": "Nein. Er bat Allah, Sads Familie und seinen Besitz zu segnen, und dann bat er darum, ihm den Weg zum Markt zu zeigen.",
+                  "uz": "Yo‘q, u Allohdan Sa’dning oilasi va moliga baraka berishini so‘radi, keyin esa bozorni ko‘rsatib qo‘yishlarini iltimos qildi.",
                   "fr": "Non. Il a demandé à Allah de bénir la famille et les biens de Sa'd, puis il a demandé qu'on lui montre le chemin du marché."
                 },
                 {
@@ -14475,6 +14490,7 @@
                   "en": "He thanked his brother with the most beautiful prayer, and chose to work for himself!",
                   "ru": "Он ответил брату прекрасной мольбой и решил трудиться сам!",
                   "de": "Er dankte seinem Bruder mit dem schönsten Bittgebet und wollte lieber selbst arbeiten!",
+                  "uz": "U birodariga eng chiroyli duo bilan rahmat aytdi va o‘zi mehnat qilishni afzal ko‘rdi!",
                   "fr": "Il a remercié son frère avec la plus belle des invocations, et il a préféré travailler lui-même !"
                 }
               ]
@@ -14488,6 +14504,7 @@
           "en": "What did Abdur-Rahman, may Allah be pleased with him, ask for after praying for his brother?",
           "ru": "О чём попросил Абдуррахман, да будет доволен им Аллах, после мольбы за брата?",
           "de": "Worum bat Abdur-Rahman, möge Allah Wohlgefallen an ihm haben, nachdem er für seinen Bruder gebetet hatte?",
+          "uz": "Abdurahmon roziyallohu anhu birodariga duo qilgandan keyin nima so‘radi?",
           "fr": "Qu'a demandé Abdur-Rahman, qu'Allah l'agrée, après avoir prié pour son frère ?",
           "options": [
             {
@@ -14495,6 +14512,7 @@
               "en": "To be shown the way to the market",
               "ru": "Показать ему дорогу на рынок",
               "de": "Dass man ihm den Weg zum Markt zeigt",
+              "uz": "Bozorni ko‘rsatib qo‘yishlarini",
               "fr": "Qu'on lui montre le chemin du marché",
               "correct": true
             },
@@ -14503,6 +14521,7 @@
               "en": "To be given a big house",
               "ru": "Дать ему большой дом",
               "de": "Dass man ihm ein großes Haus gibt",
+              "uz": "Katta uy berishlarini",
               "fr": "Qu'on lui donne une grande maison"
             },
             {
@@ -14510,6 +14529,7 @@
               "en": "To be taken back to Makkah",
               "ru": "Отвезти его обратно в Мекку",
               "de": "Dass man ihn nach Mekka zurückbringt",
+              "uz": "Makkaga qaytarib borishlarini",
               "fr": "Qu'on le ramène à La Mecque"
             }
           ],
@@ -14518,6 +14538,7 @@
             "en": "Think of the place where people buy and sell…",
             "ru": "Вспомни, где люди продают и покупают…",
             "de": "Denk an den Ort, wo die Leute kaufen und verkaufen…",
+            "uz": "Odamlar oldi-sotdi qiladigan joyni esla…",
             "fr": "Pense à l'endroit où les gens achètent et vendent…"
           },
           "praise": {
@@ -14525,6 +14546,7 @@
             "en": "Well done, my boy! He wanted to work and earn his own living.",
             "ru": "Молодец, сынок! Он хотел трудиться и сам зарабатывать на жизнь.",
             "de": "Gut gemacht, mein Junge! Er wollte arbeiten und sein Brot selbst verdienen.",
+            "uz": "Barakalla, bolajonim! U o‘zi ishlab, rizqini o‘zi topmoqchi edi.",
             "fr": "Bravo ! Il voulait travailler et gagner sa vie lui-même."
           }
         },
@@ -14543,6 +14565,7 @@
               "en": "What did he do at the market?",
               "ru": "И что он делал на рынке?",
               "de": "Was hat er auf dem Markt gemacht?",
+              "uz": "U bozorda nima qildi?",
               "fr": "Et qu'a-t-il fait au marché ?",
               "reply": [
                 {
@@ -14552,6 +14575,7 @@
                   "en": "He bought and sold, and that day he came home with his profit: some butter and dried yoghurt.",
                   "ru": "Он торговал и в тот же день вернулся с прибылью: с маслом и сушёным творогом.",
                   "de": "Er kaufte und verkaufte, und an diesem Tag kam er mit seinem Gewinn nach Hause: etwas Butter und getrocknetem Joghurt.",
+                  "uz": "U oldi-sotdi qildi va o‘sha kuniyoq qurt va sariyog‘ foyda qilib qaytdi. Qurt — quritilgan sut.",
                   "fr": "Il a acheté et vendu, et ce jour-là, il est rentré avec son bénéfice : du beurre et du yaourt séché."
                 },
                 {
@@ -14561,6 +14585,7 @@
                   "en": "He took it to the family he was staying with. And after that he went to the market every morning.",
                   "ru": "Он отнёс это семье, у которой жил. И с тех пор ходил на рынок каждое утро.",
                   "de": "Er brachte es der Familie, bei der er wohnte. Und danach ging er jeden Morgen zum Markt.",
+                  "uz": "Ularni o‘zi turadigan xonadonga olib keldi. Shundan keyin har kuni ertalab bozorga boradigan bo‘ldi.",
                   "fr": "Il l'a apporté à la famille qui le logeait. Et après ça, il est allé au marché tous les matins."
                 }
               ]
@@ -14582,6 +14607,7 @@
               "en": "And what did he do when he had plenty?",
               "ru": "А что он делал, когда у него стало много денег?",
               "de": "Und was tat er, als er viel hatte?",
+              "uz": "Moli ko‘paygach, uni nima qildi?",
               "fr": "Et qu'a-t-il fait quand il a eu beaucoup d'argent ?",
               "reply": [
                 {
@@ -14590,6 +14616,7 @@
                   "en": "He was generous. He left a garden to the wives of the Prophet ﷺ, and it was sold for four hundred thousand!",
                   "ru": "Он был щедр. Он завещал жёнам Пророка ﷺ сад, и его продали за четыреста тысяч!",
                   "de": "Er war großzügig. Er vermachte den Frauen des Propheten ﷺ einen Garten, und der wurde für vierhunderttausend verkauft!",
+                  "uz": "U saxiy edi. Payg‘ambarimizning ﷺ ayollariga bir bog‘ni vasiyat qildi va u to‘rt yuz mingga sotildi!",
                   "fr": "Il était généreux. Il a légué un jardin aux épouses du Prophète ﷺ, et ce jardin a été vendu quatre cent mille pièces !"
                 }
               ]
@@ -14603,6 +14630,7 @@
           "en": "First we pray, then we work and seek the bounty of Allah. Come, let's hear a verse from Surat al-Jumu'ah in the sheikh's voice.",
           "ru": "Сначала мы молимся, а потом трудимся и ищем милость Аллаха. Давай послушаем аят из суры «Аль-Джуму'а» в чтении шейха.",
           "de": "Erst beten wir, dann arbeiten wir und suchen Allahs Gaben. Komm, lass uns einen Vers aus der Sure al-Dschumua mit der Stimme des Scheichs anhören.",
+          "uz": "Avval namoz o‘qiymiz, keyin ishlab, Allohning fazlidan rizq so‘raymiz. Kel, Jumu’a surasidan bir oyatni qorining ovozida eshitamiz.",
           "fr": "D'abord on prie, ensuite on travaille et on cherche les bienfaits d'Allah. Viens, écoutons un verset de la sourate al-Jumu'a avec la voix du cheikh."
         },
         {
@@ -14617,6 +14645,7 @@
           "en": "So what do we learn from the story of Abdur-Rahman ibn Awf, may Allah be pleased with him?",
           "ru": "Так чему нас учит история Абдуррахмана ибн Ауфа, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Abdur-Rahman ibn Auf, möge Allah Wohlgefallen an ihm haben?",
+          "uz": "Xo‘sh, Abdurahmon ibn Avf roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Abdur-Rahman ibn Awf, qu'Allah l'agrée, nous apprend ?",
           "options": [
             {
@@ -14624,6 +14653,7 @@
               "en": "To work honestly, pray for those who help us, and be generous",
               "ru": "Честно трудиться, молиться за тех, кто нам помогает, и быть щедрыми",
               "de": "Ehrlich zu arbeiten, für die zu beten, die uns helfen, und großzügig zu sein",
+              "uz": "Halol ishlaymiz, yordam bergan odamni duo qilamiz va saxiy bo‘lamiz",
               "fr": "Travailler honnêtement, prier pour ceux qui nous aident, et être généreux",
               "correct": true
             },
@@ -14632,6 +14662,7 @@
               "en": "To wait for people to give us everything",
               "ru": "Ждать, что люди дадут нам всё",
               "de": "Darauf zu warten, dass uns die Leute alles geben",
+              "uz": "Hamma narsani odamlar berishini kutib o‘tiramiz",
               "fr": "Attendre que les gens nous donnent tout"
             },
             {
@@ -14639,6 +14670,7 @@
               "en": "Not to thank anyone",
               "ru": "Никого не благодарить",
               "de": "Niemandem zu danken",
+              "uz": "Hech kimga rahmat aytmaymiz",
               "fr": "Ne remercier personne"
             }
           ],
@@ -14647,6 +14679,7 @@
             "en": "Remember what he prayed for his brother, and where he went next…",
             "ru": "Вспомни, о чём он молился за брата и куда пошёл потом…",
             "de": "Denk daran, was er für seinen Bruder erbat und wohin er dann ging…",
+            "uz": "Esla: u birodariga nima deb duo qildi va keyin qayerga bordi…",
             "fr": "Souviens-toi de sa prière pour son frère, et de l'endroit où il est allé ensuite…"
           },
           "praise": {
@@ -14654,6 +14687,7 @@
             "en": "Excellent, my darling! Honest work, prayer and generosity bring us so much good.",
             "ru": "Отлично! Честный труд, мольба и щедрость приносят много добра.",
             "de": "Ausgezeichnet, mein Schatz! Ehrliche Arbeit, Bittgebete und Großzügigkeit bringen uns viel Gutes.",
+            "uz": "Juda soz, jonim! Halol mehnat, duo va saxiylik bizga ko‘p yaxshilik olib keladi.",
             "fr": "Excellent ! Le travail honnête, les invocations et la générosité nous apportent beaucoup de bien."
           }
         },
@@ -14664,6 +14698,7 @@
           "en": "I will do my work well, and ask Allah to bless everyone who helps me!",
           "ru": "Я буду стараться в делах и просить Аллаха благословить каждого, кто мне помогает!",
           "de": "Ich gebe mir bei meiner Arbeit Mühe und bitte Allah, jeden zu segnen, der mir hilft!",
+          "uz": "Men ishimni g‘ayrat bilan qilaman va menga yordam bergan har bir kishiga Allohdan baraka so‘rayman!",
           "fr": "Je ferai bien mon travail, et je demanderai à Allah de bénir tous ceux qui m'aident !"
         },
         {
@@ -14676,6 +14711,7 @@
         "en": "You learned the story of Abdur-Rahman ibn Awf and honest work.",
         "ru": "Теперь ты знаешь историю Абдуррахмана ибн Ауфа о честном труде.",
         "de": "Du hast die Geschichte von Abdur-Rahman ibn Auf und der ehrlichen Arbeit gelernt.",
+        "uz": "Sen Abdurahmon ibn Avf va halol mehnat qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Abdur-Rahman ibn Awf et du travail honnête."
       },
       "narration": {
@@ -14683,6 +14719,7 @@
         "en": "Visit Uncle Hamdan and Aunt Salma in the south-west of the village, west of the street.",
         "ru": "Навести дядю Хамдана и тётю Сальму на юго-западе деревни, к западу от улицы.",
         "de": "Besuche Onkel Hamdan und Tante Salma im Südwesten des Dorfes, westlich der Straße.",
+        "uz": "Qishloqning janubi-g‘arbiga, ko‘chaning g‘arbiga bor, u yerda Hamdon amaki bilan Salma xola bor.",
         "fr": "Rends visite à Oncle Hamdan et Tante Salma au sud-ouest du village, à l'ouest de la rue."
       }
     },

@@ -6345,6 +6345,7 @@
         "en": "Umar ibn al-Khattab: The Caring Leader",
         "ru": "Умар ибн аль-Хаттаб: милосердный правитель",
         "de": "Umar ibn al-Khattab: Der fürsorgliche Anführer",
+        "uz": "Umar ibn Xattob: mehribon amir",
         "fr": "Umar ibn al-Khattab : le chef attentionné"
       },
       "host": "hamdan",
@@ -6474,6 +6475,7 @@
         "en": "Hello, little one! The market is busy today… it reminds me of a story that happened in the market of Madinah.",
         "ru": "Здравствуй, малыш! Сегодня на рынке много народу… Это напоминает мне историю, которая случилась на рынке Медины.",
         "de": "Hallo, Kleiner! Auf dem Markt ist heute viel los… das erinnert mich an eine Geschichte, die auf dem Markt von Medina passiert ist.",
+        "uz": "Salom, jajji mehmon! Bugun bozor gavjum… Bu menga Madina bozorida bo‘lgan bir voqeani eslatadi.",
         "fr": "Bonjour, mon petit ! Il y a du monde au marché aujourd'hui… Ça me rappelle une histoire qui s'est passée au marché de Médine."
       },
       "locked": {
@@ -6481,6 +6483,7 @@
         "en": "Hello, little one! First hear “Abu Bakr al-Siddiq” on the road to the Old Homestead, then come to us.",
         "ru": "Здравствуй, малыш! Сначала послушай историю «Абу Бакр ас-Сиддик» на дороге к старому дому, а потом приходи к нам.",
         "de": "Hallo, Kleiner! Hör dir zuerst „Abu Bakr as-Siddiq“ auf dem Weg zum alten Gehöft an, dann komm zu uns.",
+        "uz": "Salom, jajji mehmon! Avval eski hovliga boradigan yo‘lda «Abu Bakr Siddiq» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Abu Bakr as-Siddiq », c'est sur la route de la vieille ferme ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -6488,6 +6491,7 @@
         "en": "Help those in need, and ask how the people around you are doing.",
         "ru": "Помогай нуждающимся и спрашивай, как дела у тех, кто рядом с тобой.",
         "de": "Hilf denen, die etwas brauchen, und frag die Menschen um dich herum, wie es ihnen geht.",
+        "uz": "Muhtojga yordam ber, atrofingdagi odamlarning holini so‘rab tur.",
         "fr": "Aide ceux qui en ont besoin, et intéresse-toi aux gens autour de toi."
       },
       "sources": [
@@ -6504,6 +6508,7 @@
           "en": "Hello, little one! Come among the stalls. Did you know that the leader of the believers, Umar ibn al-Khattab, may Allah be pleased with him, used to go out to the market and walk among the people?",
           "ru": "Здравствуй, малыш! Иди сюда, между лавками. А ты знаешь, что повелитель правоверных Умар ибн аль-Хаттаб, да будет доволен им Аллах, выходил на рынок и ходил среди людей?",
           "de": "Hallo, Kleiner! Komm zwischen die Stände. Wusstest du, dass der Anführer der Gläubigen, Umar ibn al-Khattab, möge Allah Wohlgefallen an ihm haben, auf den Markt ging und zwischen den Menschen umherlief?",
+          "uz": "Salom, jajji mehmon! Kel, do‘konchalar orasiga. Bilasanmi, mo‘minlar amiri Umar ibn Xattob roziyallohu anhu bozorga chiqib, odamlar orasida yurardi?",
           "fr": "Bonjour, mon petit ! Viens, entre les étals. Tu sais que le chef des croyants, Umar ibn al-Khattab, qu'Allah l'agrée, allait lui-même au marché, au milieu des gens ?"
         },
         {
@@ -6522,11 +6527,13 @@
                   "en": "Yes, my darling. He was one of the Prophet's ﷺ closest companions, and became the leader of the Muslims after Abu Bakr. He was called “al-Faruq”, because he told right apart from wrong.",
                   "ru": "Да, мой хороший. Он был одним из самых близких сподвижников Пророка ﷺ и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи.",
                   "de": "Ja, mein Schatz. Er war einer der engsten Gefährten des Propheten ﷺ und wurde nach Abu Bakr der Anführer der Muslime. Man nannte ihn „al-Faruq“, weil er Richtig und Falsch auseinanderhielt.",
+                  "uz": "Ha, jonim. U Payg‘ambarimizning ﷺ eng yaqin sahobalaridan biri, Abu Bakr Siddiqdan keyin musulmonlarning xalifasi bo‘lgan, Alloh ikkalasidan rozi bo‘lsin. U haqni botildan ajratgani uchun «Foruq» deb atalgan.",
                   "fr": "Oui ! C'était l'un des meilleurs amis du Prophète ﷺ, et il est devenu le chef des musulmans après Abu Bakr. On l'appelait « al-Farouq », parce qu'il savait faire la différence entre le vrai et le faux."
                 }
               ],
               "ru": "Сподвижник Пророка ﷺ?",
               "de": "Ein Gefährte des Propheten ﷺ?",
+              "uz": "Payg‘ambarimizning ﷺ sahobasimi?",
               "fr": "Un compagnon du Prophète ﷺ ?"
             },
             {
@@ -6539,16 +6546,19 @@
                   "en": "He was one of the Prophet's ﷺ closest companions, and became the leader of the Muslims after Abu Bakr. He was called “al-Faruq”, because he told right apart from wrong.",
                   "ru": "Он был одним из самых близких сподвижников Пророка ﷺ и стал халифом мусульман после Абу Бакра ас-Сиддика (р.а.). Его прозвали «аль-Фарук», потому что он отличал истину от лжи.",
                   "de": "Er war einer der engsten Gefährten des Propheten ﷺ und wurde nach Abu Bakr der Anführer der Muslime. Man nannte ihn „al-Faruq“, weil er Richtig und Falsch auseinanderhielt.",
+                  "uz": "U Payg‘ambarimizning ﷺ eng yaqin sahobalaridan biri, Abu Bakr Siddiqdan keyin musulmonlarning xalifasi bo‘lgan, Alloh ikkalasidan rozi bo‘lsin. U haqni botildan ajratgani uchun «Foruq» deb atalgan.",
                   "fr": "C'était l'un des meilleurs amis du Prophète ﷺ, et il est devenu le chef des musulmans après Abu Bakr. On l'appelait « al-Farouq », parce qu'il savait faire la différence entre le vrai et le faux."
                 }
               ],
               "ru": "Нет, а кто он?",
               "de": "Nein — wer war er?",
+              "uz": "Yo‘q, u kim?",
               "fr": "Non, c'était qui ?"
             }
           ],
           "ru": "А ты знаешь, кто такой Умар ибн аль-Хаттаб?",
           "de": "Weißt du, wer Umar ibn al-Khattab war?",
+          "uz": "Umar ibn Xattob kim bo‘lganini bilasanmi?",
           "fr": "Tu sais qui était Umar ibn al-Khattab ?"
         },
         {
@@ -6567,11 +6577,13 @@
                   "en": "He was firm about what is right and gentle with the weak. He feared Allah greatly, and he knew he would answer to Allah for the people.",
                   "ru": "Он был твёрд в истине и милосерден к слабым. Он очень боялся Аллаха и знал, что отвечает перед Аллахом за людей.",
                   "de": "Er war streng, wenn es um das Richtige ging, und sanft mit den Schwachen. Er fürchtete Allah sehr und wusste, dass er sich vor Allah für die Menschen verantworten muss.",
+                  "uz": "U haqda qattiq turar, ojizlarga rahmdil edi, Allohdan juda qo‘rqardi va odamlar uchun Alloh oldida javob berishini bilardi.",
                   "fr": "Il était ferme pour défendre ce qui est juste, et doux avec les plus faibles. Il craignait beaucoup Allah, et il savait qu'un jour, Allah lui demanderait comment il s'était occupé des gens."
                 }
               ],
               "ru": "А каким он был с людьми?",
               "de": "Wie war er mit den Menschen?",
+              "uz": "U odamlar bilan qanday muomala qilardi?",
               "fr": "Comment était-il avec les gens ?"
             }
           ],
@@ -6596,6 +6608,7 @@
                   "en": "Aslam, Umar's helper, told: I went out with Umar to the market, and a young woman caught up with him and said: “O leader of the believers, my husband has died and left little children. They have no crops and no sheep.”",
                   "ru": "Аслям, помощник Умара, рассказывал: «Я вышел с Умаром на рынок, и его догнала молодая женщина и сказала: „О повелитель правоверных, мой муж умер и оставил маленьких детей. У них нет ни посевов, ни овец“».",
                   "de": "Aslam, Umars Helfer, erzählte: Ich ging mit Umar auf den Markt, und eine junge Frau holte ihn ein und sagte: „O Anführer der Gläubigen, mein Mann ist gestorben und hat kleine Kinder hinterlassen. Sie haben kein Feld und keine Schafe.“",
+                  "uz": "Umarning xizmatkori Aslam aytib bergan: men Umar bilan bozorga chiqdim. Unga bir yosh ayol yetib kelib: «Ey mo‘minlar amiri, erim vafot etdi, kichkina bolalar qoldi. Ularning na ekini bor, na qo‘yi», dedi.",
                   "fr": "Aslam, qui aidait Umar, raconte : un jour, au marché, une jeune femme a rattrapé Umar et lui a dit : « Ô chef des croyants, mon mari est mort et il a laissé de petits enfants. Ils n'ont ni récolte, ni moutons. »"
                 },
                 {
@@ -6604,11 +6617,13 @@
                   "en": "And she said: “I am the daughter of Khufaf ibn Ima' al-Ghifari — my father was with the Prophet ﷺ at al-Hudaybiyah.”",
                   "ru": "И она сказала: «Я дочь Хуфафа ибн Иму аль-Гифари. Мой отец был с Пророком ﷺ при Худайбии».",
                   "de": "Und sie sagte: „Ich bin die Tochter von Khufaf ibn Ima' al-Ghifari — mein Vater war mit dem Propheten ﷺ in al-Hudaibiya.“",
+                  "uz": "U yana: «Men Xufof ibn Iymo G‘iforiyning qiziman, otam Payg‘ambarimiz ﷺ bilan Hudaybiyada qatnashgan», dedi.",
                   "fr": "Et elle a ajouté : « Je suis la fille de Khufaf ibn Ima' al-Ghifari. Mon père était avec le Prophète ﷺ à al-Hudaybiya. »"
                 }
               ],
               "ru": "А что случилось на рынке?",
               "de": "Was ist auf dem Markt passiert?",
+              "uz": "Bozorda nima bo‘ldi?",
               "fr": "Et qu'est-ce qui s'est passé au marché ?"
             }
           ],
@@ -6634,6 +6649,7 @@
                   "en": "No! Umar stopped with her and didn't walk on. He said: “Welcome to a family close to us.” Then he went to a strong camel tied up in the yard.",
                   "ru": "Нет! Умар остановился с ней и не ушёл. Он сказал: «Добро пожаловать родне близкой!» Потом он пошёл к сильному верблюду, который был привязан во дворе.",
                   "de": "Nein! Umar blieb bei ihr stehen und ging nicht weiter. Er sagte: „Willkommen, eine Familie, die uns nahesteht.“ Dann ging er zu einem kräftigen Kamel, das im Hof angebunden war.",
+                  "uz": "Yo‘q! Umar ketib qolmadi, uning yonida to‘xtadi va: «Yaqin nasabga marhabo!» dedi. Keyin hovlida bog‘lab qo‘yilgan baquvvat tuyaning oldiga bordi.",
                   "fr": "Non ! Umar s'est arrêté pour l'écouter. Il lui a dit : « Bienvenue à une famille qui nous est chère. » Puis il est allé chercher un chameau bien solide, attaché dans la cour."
                 },
                 {
@@ -6643,11 +6659,13 @@
                   "en": "He loaded it with two big sacks full of food, put money and clothes between them, handed her the rope and said: “Lead it home — it won't run out before Allah brings you something good.”",
                   "ru": "Он навьючил на него два больших мешка с едой, положил между ними деньги и одежду, дал ей повод и сказал: «Веди его. Это не закончится, пока Аллах не пошлёт вам добро».",
                   "de": "Er belud es mit zwei großen Säcken voller Essen, legte Geld und Kleidung dazwischen, gab ihr das Seil und sagte: „Führ es nach Hause — es wird nicht ausgehen, bevor Allah dir etwas Gutes schenkt.“",
+                  "uz": "Unga ikkita katta qopni oziq-ovqatga to‘ldirib ortdi, o‘rtasiga pul va kiyim qo‘ydi, keyin ayolga jilovini tutqazib: «Buni yetaklab ket, Alloh sizlarga yaxshilik yetkazguncha bu tugamaydi», dedi.",
                   "fr": "Il l'a chargé de deux grands sacs pleins de nourriture, a mis de l'argent et des vêtements entre les deux, lui a tendu la corde et lui a dit : « Emmène-le chez toi. Il te durera jusqu'à ce qu'Allah t'apporte du bien. »"
                 }
               ],
               "ru": "А Умар оставил её и пошёл дальше?",
               "de": "Ist Umar einfach weitergegangen?",
+              "uz": "Umar uni qoldirib ketib qoldimi?",
               "fr": "Umar a continué son chemin ?"
             }
           ],
@@ -6668,6 +6686,7 @@
               "correct": true,
               "ru": "Верблюда с едой, деньгами и одеждой",
               "de": "Ein Kamel, beladen mit Essen, Geld und Kleidung",
+              "uz": "Oziq-ovqat, pul va kiyim ortilgan tuya",
               "fr": "Un chameau chargé de nourriture, d'argent et de vêtements"
             },
             {
@@ -6675,6 +6694,7 @@
               "en": "One single coin",
               "ru": "Одну монетку",
               "de": "Eine einzige Münze",
+              "uz": "Bittagina tanga",
               "fr": "Une seule pièce"
             },
             {
@@ -6682,6 +6702,7 @@
               "en": "Nothing at all",
               "ru": "Ничего не дал",
               "de": "Gar nichts",
+              "uz": "Hech narsa bermadi",
               "fr": "Rien du tout"
             }
           ],
@@ -6690,6 +6711,7 @@
             "en": "Remember what he loaded onto the strong camel…",
             "ru": "Вспомни: что он навьючил на сильного верблюда?",
             "de": "Denk daran, was er auf das kräftige Kamel geladen hat…",
+            "uz": "Esla: u baquvvat tuyaga nimalarni ortdi?",
             "fr": "Souviens-toi de ce qu'il a mis sur le chameau…"
           },
           "praise": {
@@ -6697,10 +6719,12 @@
             "en": "Well done! He gave her plenty — enough for her children.",
             "ru": "Молодец! Он дал ей много — столько, чтобы хватило её детям.",
             "de": "Gut gemacht! Er gab ihr reichlich — genug für ihre Kinder.",
+            "uz": "Barakalla! U bolalariga yetadigan katta yordam berdi.",
             "fr": "Bravo ! Il lui a donné beaucoup, assez pour tous ses enfants."
           },
           "ru": "Что Умар дал женщине и её детям?",
           "de": "Was hat Umar der Frau und ihren Kindern gegeben?",
+          "uz": "Umar ayol bilan uning bolalariga nima berdi?",
           "fr": "Qu'est-ce qu'Umar a donné à la femme et à ses enfants ?"
         },
         {
@@ -6719,6 +6743,7 @@
                   "en": "Yes — a man said: “O leader of the believers, you gave her too much!” Umar said: her father and brother gave a great deal in serving the Muslims, and we are still benefiting from what they did.",
                   "ru": "Сказал! Один человек сказал: «О повелитель правоверных, ты дал ей слишком много!» А Умар ответил: её отец и брат много сделали, служа мусульманам, и мы до сих пор пользуемся тем, что они сделали.",
                   "de": "Doch — ein Mann sagte: „O Anführer der Gläubigen, du hast ihr zu viel gegeben!“ Umar sagte: Ihr Vater und ihr Bruder haben viel für die Muslime gegeben, und wir haben immer noch Nutzen von dem, was sie getan haben.",
+                  "uz": "Dedi, bir kishi: «Ey mo‘minlar amiri, unga juda ko‘p berdingiz!» dedi. Umar esa: uning otasi bilan akasi musulmonlarga xizmat qilib ko‘p narsa berishgan, biz hali ham ularning xizmatidan foydalanyapmiz, dedi.",
                   "fr": "Si ! Un homme a dit : « Ô chef des croyants, tu lui as trop donné ! » Umar a répondu que son père et son frère avaient beaucoup fait pour les musulmans, et qu'on en profitait encore."
                 },
                 {
@@ -6727,11 +6752,13 @@
                   "en": "Meaning: good people's kindness is never forgotten — we repay it to their children.",
                   "ru": "То есть добро хороших людей не забывается, и мы помним его и отплачиваем их детям.",
                   "de": "Das heißt: Die Güte guter Menschen wird nie vergessen — wir geben sie ihren Kindern zurück.",
+                  "uz": "Ya’ni: yaxshi odamlarning yaxshiligi unutilmaydi, biz buni ularning bolalariga qaytaramiz.",
                   "fr": "Ça veut dire : on n'oublie jamais la bonté des gens bien, et on la rend à leurs enfants."
                 }
               ],
               "ru": "А разве никто не сказал ему, что он дал ей слишком много?",
               "de": "Hat niemand gesagt, dass er ihr zu viel gegeben hat?",
+              "uz": "Hech kim unga «juda ko‘p berdingiz» demadimi?",
               "fr": "Personne n'a dit qu'il lui avait trop donné ?"
             }
           ],
@@ -6756,6 +6783,7 @@
                   "en": "Because Allah tells us to look after orphans and people in need. Her children had become orphans — an orphan is a child whose father has died.",
                   "ru": "Потому что Аллах велел нам заботиться о сироте и нуждающемся. А её дети стали сиротами. Сирота — это ребёнок, у которого умер отец.",
                   "de": "Weil Allah uns sagt, dass wir uns um Waisen und Menschen in Not kümmern sollen. Ihre Kinder waren Waisen geworden — eine Waise ist ein Kind, dessen Vater gestorben ist.",
+                  "uz": "Chunki Alloh bizga yetim va muhtojga qarashni buyurgan. Ayolning bolalari yetim qolgandi. Yetim — otasi vafot etgan bola.",
                   "fr": "Parce qu'Allah nous demande de prendre soin des orphelins et des gens dans le besoin. Ses enfants étaient orphelins : un orphelin, c'est un enfant dont le papa est mort."
                 },
                 {
@@ -6764,11 +6792,13 @@
                   "en": "And two verses of the Quran tell us: be kind to the orphan and never harsh, and speak gently to anyone who asks you for help.",
                   "ru": "В Коране есть два аята, которые говорят нам: будь добр к сироте и не обижай его, и мягко говори с тем, кто просит тебя о помощи.",
                   "de": "Und zwei Verse des Korans sagen uns: Sei gut zur Waise und nie hart, und sprich freundlich mit jedem, der dich um Hilfe bittet.",
+                  "uz": "Qur’ondagi ikki oyat bizga shunday deydi: yetimga yaxshilik qil, unga qattiqlik qilma, sendan yordam so‘ragan odamga muloyim gapir.",
                   "fr": "Et deux versets du Coran nous disent d'être gentils avec l'orphelin, jamais durs, et de parler doucement à celui qui nous demande de l'aide."
                 }
               ],
               "ru": "А почему Умар так о ней заботился?",
               "de": "Warum war es Umar so wichtig?",
+              "uz": "Nega Umar unga shunchalik g‘amxo‘rlik qildi?",
               "fr": "Pourquoi c'était si important pour Umar ?"
             }
           ],
@@ -6784,6 +6814,7 @@
           "en": "Come, let's hear the two verses in the sheikh's voice.",
           "ru": "Давай послушаем эти два аята голосом шейха.",
           "de": "Komm, lass uns die beiden Verse mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons les deux versets avec la voix du cheikh."
         },
         {
@@ -6803,6 +6834,7 @@
               "correct": true,
               "ru": "Жалеть сирот и нуждающихся и помогать им",
               "de": "Gut zu Waisen und Menschen in Not zu sein und ihnen zu helfen",
+              "uz": "Yetim va muhtojlarga rahm qilib, yordam beramiz",
               "fr": "Être gentils avec les orphelins et les gens dans le besoin, et les aider"
             },
             {
@@ -6810,6 +6842,7 @@
               "en": "To walk quickly through the market",
               "ru": "Быстро ходить по рынку",
               "de": "Schnell über den Markt zu gehen",
+              "uz": "Bozorda tez-tez yuramiz",
               "fr": "Traverser vite le marché"
             },
             {
@@ -6817,6 +6850,7 @@
               "en": "To help only people we know",
               "ru": "Помогать только знакомым",
               "de": "Nur Leuten zu helfen, die wir kennen",
+              "uz": "Faqat o‘zimiz tanigan odamlarga yordam beramiz",
               "fr": "Aider seulement les gens qu'on connaît"
             }
           ],
@@ -6825,6 +6859,7 @@
             "en": "Remember what Umar did when he heard what the woman needed…",
             "ru": "Вспомни: что сделал Умар, когда услышал, в чём нуждается женщина?",
             "de": "Denk daran, was Umar tat, als er hörte, was die Frau brauchte…",
+            "uz": "Esla: Umar ayolning muhtojligini eshitib, nima qildi?",
             "fr": "Souviens-toi de ce qu'a fait Umar quand la femme lui a parlé…"
           },
           "praise": {
@@ -6832,10 +6867,12 @@
             "en": "Excellent! A true leader is kind to people and asks how they are — and you can help too.",
             "ru": "Отлично! Настоящий правитель милосерден к людям и спрашивает, как у них дела. И ты тоже можешь помогать.",
             "de": "Ausgezeichnet! Ein echter Anführer ist gut zu den Menschen und fragt, wie es ihnen geht — und du kannst auch helfen.",
+            "uz": "Juda soz! Haqiqiy rahbar odamlarga rahmdil bo‘ladi va ularning holini so‘raydi. Sen ham yordam bera olasan.",
             "fr": "Excellent ! Un vrai chef est gentil avec les gens et s'occupe d'eux. Et toi aussi, tu peux aider !"
           },
           "ru": "Так чему нас учит история Умара, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Umar?",
+          "uz": "Xo‘sh, Umar roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Umar nous apprend ?"
         },
         {
@@ -6845,6 +6882,7 @@
           "en": "I'll help anyone in need, and be kind to orphans!",
           "ru": "Я буду помогать тем, кто нуждается, и буду добрым к сиротам!",
           "de": "Ich helfe jedem, der etwas braucht, und bin gut zu Waisen!",
+          "uz": "Men muhtojlarga yordam beraman va yetimlarga mehribon bo‘laman!",
           "fr": "J'aiderai ceux qui en ont besoin, et je serai gentil avec les orphelins !"
         },
         {
@@ -6857,6 +6895,7 @@
         "en": "You learned the story of Umar ibn al-Khattab, the caring leader.",
         "ru": "Ты узнал историю Умара ибн аль-Хаттаба, милосердного правителя.",
         "de": "Du hast die Geschichte von Umar ibn al-Khattab, dem fürsorglichen Anführer, gelernt.",
+        "uz": "Sen mehribon amir Umar ibn Xattob qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Umar ibn al-Khattab, le chef attentionné."
       },
       "narration": {
@@ -6864,6 +6903,7 @@
         "en": "Go to the market by the village stall — Uncle Hamdan and Grandma Amina are waiting for you.",
         "ru": "Иди на рынок к деревенской лавке, дядя Хамдан и бабушка Амина ждут тебя.",
         "de": "Geh zum Markt beim Dorfstand — Onkel Hamdan und Oma Amina warten auf dich.",
+        "uz": "Qishloq do‘koni yonidagi bozorga bor, Hamdon amaki bilan Amina buvi seni kutishyapti.",
         "fr": "Va au marché, près de l'étal du village : Oncle Hamdan et Mamie Amina t'attendent."
       }
     },
@@ -6880,6 +6920,7 @@
         "en": "Uthman ibn Affan: The Well of Rumah",
         "ru": "Усман ибн Аффан: колодец Рума",
         "de": "Uthman ibn Affan: Der Brunnen von Ruma",
+        "uz": "Usmon ibn Affon: Ruma qudug‘i",
         "fr": "Uthman ibn Affan : le puits de Rumah"
       },
       "host": "farmer",
@@ -6970,6 +7011,7 @@
         "en": "Hello, my son! Come to the well… how lovely cool water is!",
         "ru": "Здравствуй, сынок! Иди сюда, к колодцу… Как же хороша прохладная вода!",
         "de": "Hallo, mein Junge! Komm zum Brunnen… wie schön kühles Wasser ist!",
+        "uz": "Salom, bolajonim! Quduq yoniga kel… muzdek suv qanday yaxshi!",
         "fr": "Bonjour, mon grand ! Viens au puits… Qu'est-ce qu'elle est bonne, cette eau fraîche !"
       },
       "locked": {
@@ -6977,6 +7019,7 @@
         "en": "Hello, my son! First hear “Umar ibn al-Khattab” at the market, then come back to me.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Умар ибн аль-Хаттаб» на рынке, а потом приходи ко мне.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Umar ibn al-Khattab“ auf dem Markt an, dann komm wieder zu mir.",
+        "uz": "Salom, bolajonim! Avval bozorda «Umar ibn Xattob» qissasini eshit, keyin mening oldimga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Umar ibn al-Khattab », c'est au marché ! Et après, n'hésite pas à revenir me voir !"
       },
       "after": {
@@ -6984,6 +7027,7 @@
         "en": "What you give for good grows with Allah — like a grain of wheat.",
         "ru": "То, что ты отдаёшь на добро, у Аллаха растёт, как пшеничное зёрнышко.",
         "de": "Was du für das Gute gibst, wächst bei Allah — wie ein Weizenkorn.",
+        "uz": "Yaxshilik yo‘lida sarflaganing Alloh huzurida bug‘doy donidek ko‘payadi.",
         "fr": "Ce que tu donnes pour faire le bien grandit auprès d'Allah, comme un grain de blé."
       },
       "sources": [
@@ -7001,6 +7045,7 @@
           "en": "Hello, my son! In our village we thank Allah for this well — we drink from it and water our plants. Imagine a whole town with only one well of sweet water!",
           "ru": "Здравствуй, сынок! Мы в деревне благодарим Аллаха за этот колодец: из него мы пьём и поливаем. Представь целый город, где пресная вода есть только в одном колодце!",
           "de": "Hallo, mein Junge! In unserem Dorf danken wir Allah für diesen Brunnen — wir trinken daraus und gießen unsere Pflanzen. Stell dir eine ganze Stadt vor, die nur einen einzigen Brunnen mit süßem Wasser hat!",
+          "uz": "Salom, bolajonim! Qishlog‘imizda shu quduq uchun Allohga hamd aytamiz, undan ichamiz va ekin sug‘oramiz. Tasavvur qil: butun bir shaharda bor-yo‘g‘i bitta chuchuk suvli quduq bor!",
           "fr": "Bonjour, mon petit ! Dans notre village, on remercie Allah pour ce puits : on y boit, et on arrose nos plantes. Imagine une ville entière avec un seul puits d'eau douce !"
         },
         {
@@ -7019,11 +7064,13 @@
                   "en": "Listen, my son — it is the story of a very generous companion.",
                   "ru": "Слушай, сынок. Это история об очень щедром сподвижнике.",
                   "de": "Hör zu, mein Junge — es ist die Geschichte eines sehr großzügigen Gefährten.",
+                  "uz": "Eshit, bolajonim, bu juda saxiy bir sahobaning qissasi.",
                   "fr": "Avec plaisir ! C'est l'histoire d'un compagnon très généreux."
                 }
               ],
               "ru": "Нет, дедушка. А какая у него история?",
               "de": "Nein, Opa — was ist seine Geschichte?",
+              "uz": "Yo‘q, bobojon, uning qissasi qanaqa?",
               "fr": "Non, Papi, raconte !"
             },
             {
@@ -7036,16 +7083,19 @@
                   "en": "Yes! A well in Madinah, and it has a beautiful story.",
                   "ru": "Да! Колодец в светлой Медине, и у него красивая история.",
                   "de": "Ja! Ein Brunnen in Medina, und er hat eine schöne Geschichte.",
+                  "uz": "Ha! Madinai Munavvaradagi quduq, uning chiroyli qissasi bor.",
                   "fr": "Oui ! Un puits à Médine, avec une très belle histoire."
                 }
               ],
               "ru": "Колодец в Медине?",
               "de": "Ein Brunnen in Medina?",
+              "uz": "Madinadagi quduqmi?",
               "fr": "Un puits à Médine ?"
             }
           ],
           "ru": "Ты слышал о колодце Рума?",
           "de": "Hast du schon vom Brunnen von Ruma gehört?",
+          "uz": "«Ruma» qudug‘i haqida eshitganmisan?",
           "fr": "Tu as déjà entendu parler du puits de Rumah ?"
         },
         {
@@ -7065,11 +7115,13 @@
                   "en": "When the Prophet ﷺ came to Madinah, the only sweet, fresh water there was the well of Rumah. It did not belong to the Muslims, and people needed its water.",
                   "ru": "Когда Пророк ﷺ пришёл в Медину, хорошая пресная вода была там только в колодце Рума. Он не принадлежал мусульманам, а людям нужна была его вода.",
                   "de": "Als der Prophet ﷺ nach Medina kam, war der Brunnen von Ruma das einzige süße, frische Wasser dort. Er gehörte nicht den Muslimen, und die Leute brauchten sein Wasser.",
+                  "uz": "Payg‘ambarimiz ﷺ Madinaga kelganlarida, u yerda Ruma qudug‘idan boshqa shirin, toza suv yo‘q edi. Quduq musulmonlarniki emasdi, odamlarga esa uning suvi kerak edi.",
                   "fr": "Quand le Prophète ﷺ est arrivé à Médine, la seule eau douce et fraîche, c'était celle du puits de Rumah. Il n'appartenait pas aux musulmans, et pourtant tout le monde avait besoin de son eau."
                 }
               ],
               "ru": "А почему этот колодец был таким важным?",
               "de": "Warum war dieser Brunnen so wichtig?",
+              "uz": "Nega bu quduq muhim edi?",
               "fr": "Pourquoi ce puits était-il si important ?"
             }
           ],
@@ -7095,6 +7147,7 @@
                   "en": "The Messenger of Allah ﷺ said: “Who will buy the well of Rumah and put his bucket in it alongside the buckets of the Muslims — for something better than it in Paradise?”",
                   "ru": "Посланник Аллаха ﷺ сказал: «Кто купит колодец Рума и опустит своё ведро вместе с вёдрами мусульман — за лучшее, чем он, в Раю?»",
                   "de": "Der Gesandte Allahs ﷺ sagte: „Wer kauft den Brunnen von Ruma und lässt seinen Eimer darin neben den Eimern der Muslime — für etwas Besseres als ihn im Paradies?“",
+                  "uz": "Rasululloh ﷺ: «Kim Ruma qudug‘ini sotib olib, jannatda undan yaxshirog‘i evaziga o‘z chelagini musulmonlarning chelaklari qatoriga qo‘yadi?» dedilar.",
                   "fr": "Le Messager d'Allah ﷺ a dit : « Qui achètera le puits de Rumah et y mettra son seau avec les seaux des musulmans, pour quelque chose de meilleur au Paradis ? »"
                 },
                 {
@@ -7104,11 +7157,13 @@
                   "en": "Meaning: whoever buys it and gives its water to everyone — drinking from it just like them — will have a far greater reward in Paradise.",
                   "ru": "То есть: кто купит его и отдаст его воду всем людям, будет пить из него, как и они, и получит ещё бо́льшую награду в Раю.",
                   "de": "Das heißt: Wer ihn kauft und sein Wasser allen gibt — und selbst genauso daraus trinkt wie sie — bekommt eine viel größere Belohnung im Paradies.",
+                  "uz": "Ya’ni: kim uni sotib olib, suvini hamma odamlarga bersa va o‘zi ham ular qatori ichsa, unga jannatda bundan ulug‘roq mukofot bor.",
                   "fr": "Ça veut dire : celui qui l'achète et le partage avec tout le monde, en y puisant comme les autres, aura une récompense bien plus grande au Paradis."
                 }
               ],
               "ru": "А что сказал Пророк ﷺ?",
               "de": "Was hat der Prophet ﷺ gesagt?",
+              "uz": "Payg‘ambarimiz ﷺ nima dedilar?",
               "fr": "Qu'a dit le Prophète ﷺ ?"
             }
           ],
@@ -7134,11 +7189,13 @@
                   "en": "Uthman ibn Affan, may Allah be pleased with him! He said: “I bought it with my own money.” And he gave its water to all the Muslims.",
                   "ru": "Усман ибн Аффан, да будет доволен им Аллах! Он сказал: «Я купил его на свои собственные деньги». И отдал его воду всем мусульманам.",
                   "de": "Uthman ibn Affan, möge Allah Wohlgefallen an ihm haben! Er sagte: „Ich habe ihn mit meinem eigenen Geld gekauft.“ Und er gab sein Wasser allen Muslimen.",
+                  "uz": "Usmon ibn Affon roziyallohu anhu! U: «Men uni o‘z molimdan sotib oldim», degan. Va suvini hamma musulmonlarga bergan.",
                   "fr": "Uthman ibn Affan, qu'Allah l'agrée ! Il a dit : « Je l'ai acheté avec mon propre argent. » Et il a donné son eau à tous les musulmans."
                 }
               ],
               "ru": "А кто его купил?",
               "de": "Wer hat ihn gekauft?",
+              "uz": "Uni kim sotib oldi?",
               "fr": "Qui l'a acheté ?"
             }
           ],
@@ -7163,6 +7220,7 @@
                   "en": "Yes, my son! He was one of the most generous companions. With his own money he equipped many people in a time of hardship, and he enlarged the Prophet's ﷺ mosque.",
                   "ru": "Да, сынок! Он был одним из самых щедрых сподвижников. На свои деньги он снарядил многих людей в тяжёлое, трудное время и расширил мечеть Пророка ﷺ.",
                   "de": "Ja, mein Junge! Er war einer der großzügigsten Gefährten. Mit seinem eigenen Geld rüstete er in einer schweren Zeit viele Menschen aus, und er vergrößerte die Moschee des Propheten ﷺ.",
+                  "uz": "Ha, bolajonim! U eng saxiy sahobalardan edi. Qiyinchilik va tanglik paytida ko‘p odamlarni o‘z moli bilan ta’minlagan va Payg‘ambarimizning ﷺ masjidini kengaytirgan.",
                   "fr": "Oui ! C'était l'un des compagnons les plus généreux. Avec son propre argent, il a aidé beaucoup de gens dans un moment difficile, et il a agrandi la mosquée du Prophète ﷺ."
                 },
                 {
@@ -7171,11 +7229,13 @@
                   "en": "He was called “Dhu al-Nurayn” — the one with two lights — because he married two of the Prophet's ﷺ daughters, one after the other.",
                   "ru": "Его прозвали «Зу-н-Нурайн» — «обладатель двух светочей», потому что он женился на двух дочерях Пророка ﷺ, одной после другой.",
                   "de": "Man nannte ihn „Dhu an-Nurain“ — den mit den zwei Lichtern —, weil er nacheinander zwei Töchter des Propheten ﷺ heiratete.",
+                  "uz": "U «Zunnurayn», ya’ni «ikki nur sohibi» deb atalgan, chunki Payg‘ambarimizning ﷺ ikki qiziga, birin-ketin, uylangan.",
                   "fr": "On l'appelait « Dhu an-Nurayn », celui aux deux lumières, parce qu'il a épousé deux filles du Prophète ﷺ, l'une après l'autre."
                 }
               ],
               "ru": "А Усман был щедрым и в другом?",
               "de": "War Uthman auch auf andere Weise großzügig?",
+              "uz": "Usmon boshqa ishlarda ham saxiymidi?",
               "fr": "Uthman était généreux d'autres façons aussi ?"
             }
           ],
@@ -7201,6 +7261,7 @@
                   "en": "I'm a farmer — I know this well! I plant one grain of wheat and ears of wheat grow. Allah gives us an example in the Quran: one grain grows seven ears, and every ear has a hundred grains!",
                   "ru": "Я фермер и хорошо это знаю! Я сажаю одно пшеничное зёрнышко, и вырастают колосья. Аллах привёл нам пример в Коране: одно зерно выращивает семь колосьев, а в каждом колосе — сто зёрен!",
                   "de": "Ich bin Bauer — das weiß ich gut! Ich pflanze ein Weizenkorn, und daraus wachsen Ähren. Allah gibt uns im Koran ein Beispiel: Aus einem Korn wachsen sieben Ähren, und in jeder Ähre sind hundert Körner!",
+                  "uz": "Men dehqonman, buni yaxshi bilaman! Bitta bug‘doy donini eksam, boshoqlar o‘sib chiqadi. Alloh bizga Qur’onda misol keltirgan: bitta don yettita boshoq chiqaradi, har boshoqda yuzta don bo‘ladi!",
                   "fr": "Moi qui suis fermier, je connais bien ça ! Je plante un grain de blé, et des épis poussent. Dans le Coran, Allah nous donne cet exemple : un grain fait pousser sept épis, et chaque épi a cent grains !"
                 },
                 {
@@ -7210,11 +7271,13 @@
                   "en": "That is how Allah multiplies the reward of those who spend their money on good — and Allah multiplies it even more for whom He wills.",
                   "ru": "Вот так Аллах умножает награду тому, кто тратит своё богатство на добро. И Аллах умножает, кому пожелает.",
                   "de": "So vervielfacht Allah die Belohnung derer, die ihr Geld für das Gute ausgeben — und Allah vervielfacht sie noch mehr, wem Er will.",
+                  "uz": "Molini yaxshilikka sarflagan kishining savobini Alloh mana shunday ko‘paytiradi. Alloh xohlagan kishiga yana ham ko‘paytirib beradi.",
                   "fr": "C'est comme ça qu'Allah multiplie la récompense de ceux qui donnent leur argent pour faire le bien. Et Il la multiplie encore plus pour qui Il veut."
                 }
               ],
               "ru": "Дедушка, а как растёт награда за милостыню?",
               "de": "Opa, wie wächst die Belohnung fürs Geben?",
+              "uz": "Sadaqaning savobi qanday ko‘payadi, bobojon?",
               "fr": "Papi, comment la récompense du don grandit ?"
             }
           ],
@@ -7230,6 +7293,7 @@
           "en": "Come, let's hear this verse in the sheikh's voice.",
           "ru": "Давай послушаем этот аят голосом шейха.",
           "de": "Komm, lass uns diesen Vers mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, shu oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons ce verset avec la voix du cheikh."
         },
         {
@@ -7249,6 +7313,7 @@
               "correct": true,
               "ru": "Семьсот зёрен",
               "de": "Siebenhundert Körner",
+              "uz": "Yetti yuzta don",
               "fr": "Sept cents grains"
             },
             {
@@ -7256,6 +7321,7 @@
               "en": "Two grains",
               "ru": "Два зерна",
               "de": "Zwei Körner",
+              "uz": "Ikkita don",
               "fr": "Deux grains"
             },
             {
@@ -7263,6 +7329,7 @@
               "en": "Ten grains",
               "ru": "Десять зёрен",
               "de": "Zehn Körner",
+              "uz": "O‘nta don",
               "fr": "Dix grains"
             }
           ],
@@ -7271,6 +7338,7 @@
             "en": "Seven ears, and a hundred grains in every ear…",
             "ru": "Семь колосьев, а в каждом колосе — сто зёрен…",
             "de": "Sieben Ähren, und hundert Körner in jeder Ähre…",
+            "uz": "Yettita boshoq, har boshoqda yuzta don…",
             "fr": "Sept épis, et cent grains dans chaque épi…"
           },
           "praise": {
@@ -7278,10 +7346,12 @@
             "en": "Excellent! Seven times a hundred is seven hundred — and Allah multiplies even more for whom He wills.",
             "ru": "Отлично! Семь раз по сто — семьсот. А Аллах умножает ещё больше, кому пожелает.",
             "de": "Ausgezeichnet! Sieben mal hundert ist siebenhundert — und Allah vervielfacht noch mehr, wem Er will.",
+            "uz": "Juda soz! Yetti karra yuz — yetti yuz. Alloh xohlagan kishiga bundan ham ko‘paytirib beradi.",
             "fr": "Excellent ! Sept fois cent, ça fait sept cents ! Et Allah multiplie encore plus pour qui Il veut."
           },
           "ru": "В примере из аята: сколько зёрен получается из одного зерна?",
           "de": "Wie viele Körner werden im Beispiel des Verses aus einem Korn?",
+          "uz": "Oyatdagi misolda bitta don nechta don bo‘ladi?",
           "fr": "Dans l'exemple du verset, un seul grain devient combien de grains ?"
         },
         {
@@ -7296,6 +7366,7 @@
               "correct": true,
               "ru": "Отдавать на добро и делиться с людьми тем, что им полезно",
               "de": "Für das Gute zu geben und zu teilen, was den Menschen hilft",
+              "uz": "Yaxshilik yo‘lida sarflaymiz va odamlarga foydali narsani baham ko‘ramiz",
               "fr": "Donner pour le bien et partager ce qui aide les gens"
             },
             {
@@ -7303,6 +7374,7 @@
               "en": "To keep everything for ourselves",
               "ru": "Оставлять всё себе",
               "de": "Alles für uns selbst zu behalten",
+              "uz": "Hamma narsani o‘zimizga olib qolamiz",
               "fr": "Tout garder pour soi"
             },
             {
@@ -7310,6 +7382,7 @@
               "en": "To sell water to thirsty people for a high price",
               "ru": "Продавать воду жаждущим задорого",
               "de": "Durstigen Menschen Wasser teuer zu verkaufen",
+              "uz": "Chanqagan odamga suvni qimmatga sotamiz",
               "fr": "Vendre l'eau très cher à ceux qui ont soif"
             }
           ],
@@ -7318,6 +7391,7 @@
             "en": "Remember who Uthman gave the well water to…",
             "ru": "Вспомни: кому Усман отдал воду из колодца?",
             "de": "Denk daran, wem Uthman das Brunnenwasser gegeben hat…",
+            "uz": "Esla: Usmon quduq suvini kimlarga berdi?",
             "fr": "Souviens-toi à qui Uthman a donné l'eau du puits…"
           },
           "praise": {
@@ -7325,10 +7399,12 @@
             "en": "Excellent! Even a cup of water you give a thirsty person is a lovely charity.",
             "ru": "Отлично! Даже стакан воды, который ты дашь жаждущему, — прекрасная милостыня.",
             "de": "Ausgezeichnet! Sogar ein Becher Wasser, den du einem Durstigen gibst, ist eine schöne Spende.",
+            "uz": "Juda soz! Chanqagan odamga bir piyola suv berishing ham chiroyli sadaqa.",
             "fr": "Excellent ! Même un verre d'eau donné à quelqu'un qui a soif, c'est une belle aumône."
           },
           "ru": "Так чему нас учит история Усмана, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Uthman?",
+          "uz": "Xo‘sh, Usmon roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Uthman nous apprend ?"
         },
         {
@@ -7338,6 +7414,7 @@
           "en": "I'll give water to the thirsty and share what I have!",
           "ru": "Я буду поить жаждущих и делиться тем, что у меня есть!",
           "de": "Ich gebe den Durstigen Wasser und teile, was ich habe!",
+          "uz": "Men chanqaganga suv beraman va bor narsamni baham ko‘raman!",
           "fr": "Je donnerai de l'eau à ceux qui ont soif et je partagerai ce que j'ai !"
         },
         {
@@ -7350,6 +7427,7 @@
         "en": "You learned the story of Uthman ibn Affan and the well of Rumah.",
         "ru": "Ты узнал историю Усмана ибн Аффана и колодца Рума.",
         "de": "Du hast die Geschichte von Uthman ibn Affan und dem Brunnen von Ruma gelernt.",
+        "uz": "Sen Usmon ibn Affon va Ruma qudug‘i qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Uthman ibn Affan et du puits de Rumah."
       },
       "narration": {
@@ -7357,6 +7435,7 @@
         "en": "Go to the village well on the square — Grandpa Salim is waiting by the well.",
         "ru": "Иди к деревенскому колодцу на площади, дедушка Салим ждёт тебя у колодца.",
         "de": "Geh zum Dorfbrunnen auf dem Platz — Opa Salim wartet am Brunnen.",
+        "uz": "Maydondagi qishloq qudug‘iga bor, Salim bobo quduq yonida seni kutyapti.",
         "fr": "Va au puits sur la place du village : Papi Salim t'y attend."
       }
     },
@@ -8941,6 +9020,7 @@
           "en": "Come, let's hear the two verses in the sheikh's voice.",
           "ru": "Давай послушаем эти два аята голосом шейха.",
           "de": "Komm, lass uns die beiden Verse mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, ikkita oyatni qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons les deux versets avec la voix du cheikh."
         },
         {

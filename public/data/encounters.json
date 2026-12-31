@@ -13681,6 +13681,7 @@
         "en": "Abu Ayyub al-Ansari: Honouring the Guest",
         "ru": "Абу Аюб аль-Ансари: гостеприимство",
         "de": "Abu Ayyub al-Ansari: Den Gast ehren",
+        "uz": "Abu Ayyub Ansoriy: mehmonni izzat qilish",
         "fr": "Abu Ayyub al-Ansari : honorer l'invité"
       },
       "host": "hamdan",
@@ -13810,6 +13811,7 @@
         "en": "Hello, my boy! Come hear about the warmest host in Madinah: Abu Ayyub al-Ansari, may Allah be pleased with him.",
         "ru": "Здравствуй, сынок! Подойди послушать о самом радушном хозяине в Медине — Абу Аюбе аль-Ансари, да будет доволен им Аллах.",
         "de": "Hallo, mein Junge! Komm und hör vom herzlichsten Gastgeber in Medina: Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben.",
+        "uz": "Salom, bolajonim! Kel, senga Madinadagi eng mehmondo‘st odam — Abu Ayyub Ansoriy roziyallohu anhu haqida aytib beraman.",
         "fr": "Bonjour, mon grand ! Viens écouter l'histoire de l'hôte le plus accueillant de Médine : Abu Ayyub al-Ansari, qu'Allah l'agrée."
       },
       "locked": {
@@ -13817,6 +13819,7 @@
         "en": "Hello, my boy! First hear “Ali ibn Abi Talib: The Night of the Hijra and the Trusts” west of the square, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Али ибн Абу Талиб: ночь хиджры и вверенное» к западу от площади, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Ali ibn Abi Talib: Die Nacht der Hidschra und die anvertrauten Dinge“ westlich vom Platz an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval maydonning g‘arbida «Ali ibn Abu Tolib: hijrat kechasi va omonatlar» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Ali ibn Abi Talib : la nuit de l'Hégire et les dépôts », c'est à l'ouest de la place ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -13824,6 +13827,7 @@
         "en": "Welcome your guest with a smile and good manners, and share what you have with love.",
         "ru": "Встречай гостя с улыбкой и уважением и делись тем, что у тебя есть, от всего сердца.",
         "de": "Empfange deinen Gast mit einem Lächeln und gutem Benehmen und teile, was du hast, mit Liebe.",
+        "uz": "Mehmonni tabassum va odob bilan kutib ol, bor narsangni mehr bilan baham ko‘r.",
         "fr": "Accueille tes invités avec le sourire et de bonnes manières, et partage ce que tu as avec amour."
       },
       "sources": [
@@ -13842,6 +13846,7 @@
           "en": "Hello, my boy! When I travel for trade, I am always glad when someone opens their door with a smile. Today we'll tell of the warmest hospitality in Madinah!",
           "ru": "Здравствуй, сынок! В торговых поездках я всегда рад тем, кто открывает дверь с улыбкой. А сегодня мы расскажем о самом тёплом гостеприимстве в Медине!",
           "de": "Hallo, mein Junge! Wenn ich für den Handel reise, freue ich mich immer, wenn jemand seine Tür mit einem Lächeln öffnet. Heute erzählen wir von der herzlichsten Gastfreundschaft in Medina!",
+          "uz": "Salom, bolajonim! Savdo uchun safar qilganimda, kim eshigini tabassum bilan ochsa, xursand bo‘laman. Bugun esa Madinadagi eng ulug‘ mehmondorlik haqida gapiramiz!",
           "fr": "Bonjour, mon grand ! Quand je voyage pour mon commerce, je suis toujours content quand quelqu'un m'ouvre sa porte avec le sourire. Aujourd'hui, on va te raconter le plus bel accueil de tout Médine !"
         },
         {
@@ -13860,11 +13865,13 @@
                   "en": "Well done, my darling! I am so proud of you. That is how the noble companion Abu Ayyub al-Ansari, may Allah be pleased with him, welcomed the Prophet ﷺ.",
                   "ru": "Молодец, мой милый! Я горжусь тобой. Так же славный сподвижник Абу Аюб аль-Ансари, да будет доволен им Аллах, встретил Пророка ﷺ.",
                   "de": "Gut gemacht, mein Schatz! Ich bin so stolz auf dich. So hat der edle Gefährte Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ empfangen.",
+                  "uz": "Barakalla, jonim! Men sen bilan faxrlanaman. Ulug‘ sahoba Abu Ayyub Ansoriy roziyallohu anhu Payg‘ambarimizni ﷺ mana shunday kutib olgan.",
                   "fr": "Bravo ! Je suis fier de toi. C'est comme ça que le noble compagnon Abu Ayyub al-Ansari, qu'Allah l'agrée, a accueilli le Prophète ﷺ."
                 }
               ],
               "ru": "Встречу с улыбкой и усажу на лучшее место!",
               "de": "Ich empfange ihn mit einem Lächeln und gebe ihm den besten Platz!",
+              "uz": "Tabassum bilan kutib olib, eng yaxshi joyga o‘tqazaman!",
               "fr": "Je l'accueille avec le sourire et je lui donne la meilleure place !"
             },
             {
@@ -13877,16 +13884,19 @@
                   "en": "Wonderful, my boy! That is just how Abu Ayyub al-Ansari, may Allah be pleased with him, honoured the Prophet ﷺ when he arrived in Madinah.",
                   "ru": "Замечательно, сынок! Именно так Абу Аюб аль-Ансари, да будет доволен им Аллах, принял Пророка ﷺ, когда тот прибыл в Медину.",
                   "de": "Wunderbar, mein Junge! Genau so hat Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ geehrt, als er in Medina ankam.",
+                  "uz": "Ajoyib, bolajonim! Payg‘ambarimiz ﷺ Madinaga kelganlarida Abu Ayyub Ansoriy roziyallohu anhu u zotni mana shunday izzat qilgan.",
                   "fr": "Très bien ! C'est exactement comme ça qu'Abu Ayyub al-Ansari, qu'Allah l'agrée, a reçu le Prophète ﷺ quand il est arrivé à Médine."
                 }
               ],
               "ru": "Угощу его едой и водой!",
               "de": "Ich biete ihm freundlich Essen und Wasser an!",
+              "uz": "Muloyimlik bilan ovqat va suv beraman!",
               "fr": "Je lui offre gentiment à manger et à boire !"
             }
           ],
           "ru": "Когда к вам приходит гость, мой милый, как ты его встречаешь?",
           "de": "Wenn ein Gast zu dir nach Hause kommt, mein Schatz, wie empfängst du ihn?",
+          "uz": "Uyingizga mehmon kelsa, jonim, uni qanday kutib olasan?",
           "fr": "Quand un invité vient chez toi, comment est-ce que tu l'accueilles ?"
         },
         {
@@ -13905,6 +13915,7 @@
                   "en": "The people of Madinah rejoiced and came out to welcome the Prophet ﷺ and Abu Bakr, may Allah be pleased with him, and everyone wished to host him.",
                   "ru": "Жители Медины обрадовались и вышли встречать Пророка ﷺ и Абу Бакра, да будет доволен им Аллах, и каждый мечтал принять его у себя.",
                   "de": "Die Leute von Medina freuten sich und kamen heraus, um den Propheten ﷺ und Abu Bakr, möge Allah Wohlgefallen an ihm haben, willkommen zu heißen, und jeder wollte ihn bei sich aufnehmen.",
+                  "uz": "Madinaliklar quvonib, Payg‘ambarimiz ﷺ bilan Abu Bakr roziyallohu anhuni kutib olgani chiqishdi va hamma u zotni mehmon qilishni orzu qildi.",
                   "fr": "Les gens de Médine étaient tout heureux, et ils sont sortis accueillir le Prophète ﷺ et Abu Bakr, qu'Allah l'agrée. Chacun voulait le recevoir chez lui !"
                 },
                 {
@@ -13913,11 +13924,13 @@
                   "en": "The Prophet ﷺ stopped near the house of Abu Ayyub, may Allah be pleased with him; Abu Ayyub eagerly offered his home and door and hurried to prepare a place for them to rest.",
                   "ru": "Пророк ﷺ остановился у дома Абу Аюба, да будет доволен им Аллах. Абу Аюб радостно предложил свой дом и поспешил приготовить место для отдыха.",
                   "de": "Der Prophet ﷺ hielt in der Nähe des Hauses von Abu Ayyub, möge Allah Wohlgefallen an ihm haben, an; Abu Ayyub bot ihm eifrig sein Haus und seine Tür an und beeilte sich, ihnen einen Platz zum Ausruhen vorzubereiten.",
+                  "uz": "Payg‘ambarimiz ﷺ Abu Ayyub roziyallohu anhuning uyi yaqiniga tushdilar. Abu Ayyub uyi va eshigini ochib, ularga dam oladigan joy hozirlashga shoshildi.",
                   "fr": "Le Prophète ﷺ s'est arrêté près de la maison d'Abu Ayyub, qu'Allah l'agrée. Abu Ayyub lui a ouvert sa maison avec joie, et s'est dépêché de leur préparer un endroit pour se reposer."
                 }
               ],
               "ru": "Как жители Медины встретили Пророка ﷺ?",
               "de": "Wie haben die Leute von Medina den Propheten ﷺ empfangen, als er ankam?",
+              "uz": "Payg‘ambarimiz ﷺ kelganlarida madinaliklar u zotni qanday kutib olishdi?",
               "fr": "Comment les gens de Médine ont-ils accueilli le Prophète ﷺ à son arrivée ?"
             }
           ],
@@ -13942,6 +13955,7 @@
                   "en": "The house had two floors: the Prophet ﷺ stayed on the lower floor, and Abu Ayyub, may Allah be pleased with him, on the upper floor.",
                   "ru": "Дом был двухэтажным: Пророк ﷺ поселился на нижнем этаже, а Абу Аюб, да будет доволен им Аллах, — на верхнем.",
                   "de": "Das Haus hatte zwei Stockwerke: Der Prophet ﷺ wohnte unten, und Abu Ayyub, möge Allah Wohlgefallen an ihm haben, oben.",
+                  "uz": "Uy ikki qavatli edi. Payg‘ambarimiz ﷺ pastki qavatda, Abu Ayyub roziyallohu anhu esa yuqori qavatda yashadi.",
                   "fr": "La maison avait deux étages : le Prophète ﷺ habitait en bas, et Abu Ayyub, qu'Allah l'agrée, en haut."
                 },
                 {
@@ -13950,11 +13964,13 @@
                   "en": "One night, Abu Ayyub woke up feeling shy to walk above the roof under which the Messenger of Allah ﷺ was staying, so they moved aside and spent the night in a corner!",
                   "ru": "Однажды ночью Абу Аюб проснулся и постеснялся ходить по полу над крышей, под которой спал Посланник Аллаха ﷺ, поэтому они отошли в угол комнаты и провели там ночь!",
                   "de": "Eines Nachts wachte Abu Ayyub auf und schämte sich, über dem Dach zu laufen, unter dem der Gesandte Allahs ﷺ wohnte, darum gingen sie zur Seite und verbrachten die Nacht in einer Ecke!",
+                  "uz": "Bir kechasi Abu Ayyub uyg‘onib, ostida Rasululloh ﷺ turgan shiftning ustida yurishdan uyaldi va xonaning bir chetiga o‘tib, o‘sha yerda tunab qoldi!",
                   "fr": "Une nuit, Abu Ayyub s'est réveillé, gêné de marcher juste au-dessus du Messager d'Allah ﷺ. Alors sa famille et lui se sont mis dans un coin, et ils y ont passé la nuit !"
                 }
               ],
               "ru": "Какую вежливость проявил Абу Аюб к Пророку ﷺ у себя дома?",
               "de": "Wie hat sich Abu Ayyub in seinem Haus gegenüber dem Propheten ﷺ verhalten?",
+              "uz": "Abu Ayyub o‘z uyida Payg‘ambarimizga ﷺ qanday odob ko‘rsatdi?",
               "fr": "Comment Abu Ayyub se comportait-il avec le Prophète ﷺ chez lui ?"
             }
           ],
@@ -13975,6 +13991,7 @@
               "correct": true,
               "ru": "Из уважения, не желая ходить над тем местом, где был Пророк ﷺ",
               "de": "Aus Respekt, weil er nicht über dem Propheten ﷺ laufen wollte",
+              "uz": "Uyalgani va odob saqlagani uchun: ostida Payg‘ambarimiz ﷺ turgan shift ustida yurmaslik uchun",
               "fr": "Par respect, pour ne pas marcher au-dessus du Prophète ﷺ"
             },
             {
@@ -13982,6 +13999,7 @@
               "en": "Because the room was too cold",
               "ru": "Потому что в комнате было слишком холодно",
               "de": "Weil das Zimmer zu kalt war",
+              "uz": "Chunki xona juda sovuq edi",
               "fr": "Parce que la pièce était trop froide"
             },
             {
@@ -13989,6 +14007,7 @@
               "en": "Because he was looking for a lamp",
               "ru": "Потому что он искал светильник",
               "de": "Weil er eine Lampe suchte",
+              "uz": "Chunki u chiroq qidirayotgandi",
               "fr": "Parce qu'il cherchait une lampe"
             }
           ],
@@ -13997,6 +14016,7 @@
             "en": "Remember which floor the Prophet ﷺ stayed on, and which floor Abu Ayyub was on…",
             "ru": "Вспомни, на каком этаже жил Пророк ﷺ, а на каком — Абу Аюб…",
             "de": "Denk daran, in welchem Stockwerk der Prophet ﷺ wohnte und in welchem Abu Ayyub war…",
+            "uz": "Esla: Payg‘ambarimiz ﷺ qayerda, Abu Ayyub qayerda yashardi…",
             "fr": "Souviens-toi à quel étage logeait le Prophète ﷺ, et à quel étage était Abu Ayyub…"
           },
           "praise": {
@@ -14004,10 +14024,12 @@
             "en": "Well done, my boy! He respected and honoured the Prophet ﷺ with all his heart.",
             "ru": "Молодец, сынок! Он уважал и почитал Пророка ﷺ всем сердцем.",
             "de": "Gut gemacht, mein Junge! Er hat den Propheten ﷺ von ganzem Herzen respektiert und geehrt.",
+            "uz": "Barakalla, bolajonim! U Payg‘ambarimizni ﷺ chin qalbdan hurmat va izzat qilardi.",
             "fr": "Bravo ! Il respectait le Prophète ﷺ de tout son cœur."
           },
           "ru": "Почему Абу Аюб, да будет доволен им Аллах, отошёл в угол комнаты в ту ночь?",
           "de": "Warum ist Abu Ayyub, möge Allah Wohlgefallen an ihm haben, in dieser Nacht an die Seite des Zimmers gegangen?",
+          "uz": "Abu Ayyub roziyallohu anhu o‘sha kechasi nega xonaning chetiga o‘tib oldi?",
           "fr": "Pourquoi Abu Ayyub, qu'Allah l'agrée, s'est-il mis dans un coin de la pièce cette nuit-là ?"
         },
         {
@@ -14026,6 +14048,7 @@
                   "en": "Abu Ayyub told the Prophet ﷺ, who gently said the lower floor was more comfortable for him; yet Abu Ayyub politely insisted he could not live above him.",
                   "ru": "Абу Аюб рассказал об этом Пророку ﷺ, и Пророк ﷺ мягко заметил, что нижний этаж ему удобнее, но Абу Аюб вежливо настоял, что не может жить выше него.",
                   "de": "Abu Ayyub erzählte es dem Propheten ﷺ, der freundlich sagte, dass das untere Stockwerk für ihn bequemer sei; doch Abu Ayyub bestand höflich darauf, dass er nicht über ihm wohnen könne.",
+                  "uz": "Abu Ayyub buni Payg‘ambarimizga ﷺ aytdi. Payg‘ambarimiz ﷺ pastki qavat o‘zlariga qulayroq ekanini aytdilar, lekin Abu Ayyub u zotdan yuqorida yashay olmasligini odob bilan qattiq turib so‘radi.",
                   "fr": "Abu Ayyub l'a raconté au Prophète ﷺ, qui lui a dit gentiment que le rez-de-chaussée était plus pratique pour lui. Mais Abu Ayyub a insisté poliment : il ne pouvait pas habiter au-dessus de lui."
                 },
                 {
@@ -14034,11 +14057,13 @@
                   "en": "So the Prophet ﷺ kindly moved upstairs and Abu Ayyub moved downstairs, preparing food for him with love. That is how the Ansar shared their homes with the Muhajirun!",
                   "ru": "Тогда Пророк ﷺ перешёл на верхний этаж, а Абу Аюб — на нижний, и с любовью готовил для него еду. Так ансары делились своими домами с мухаджирами!",
                   "de": "Also zog der Prophet ﷺ freundlich nach oben und Abu Ayyub nach unten, und er bereitete ihm mit Liebe das Essen zu. So haben die Ansar ihre Häuser mit den Muhadschirun geteilt!",
+                  "uz": "Shunda Payg‘ambarimiz ﷺ yuqoriga, Abu Ayyub pastga ko‘chdi va u zotga mehr bilan ovqat tayyorlab turdi. Ansorlar muhojirlar bilan uylarini mana shunday baham ko‘rishdi!",
                   "fr": "Alors le Prophète ﷺ est monté à l'étage et Abu Ayyub est descendu, et il lui préparait à manger avec amour. C'est comme ça que les Ansar ont partagé leurs maisons avec les Muhajirun !"
                 }
               ],
               "ru": "А что случилось утром?",
               "de": "Und was ist am Morgen passiert?",
+              "uz": "Ertalab nima bo‘ldi?",
               "fr": "Et que s'est-il passé le matin ?"
             }
           ],
@@ -14054,6 +14079,7 @@
           "en": "Allah praised the Ansar in the Quran because they “love those who emigrated to them”. Come, let's hear the verse in the sheikh's voice.",
           "ru": "Аллах похвалил ансаров в Коране за то, что они «любят переселившихся к ним». Давай послушаем аят в чтении шейха.",
           "de": "Allah lobte die Ansar im Koran, weil sie „diejenigen lieben, die zu ihnen ausgewandert sind“. Komm, lass uns den Vers mit der Stimme des Scheichs anhören.",
+          "uz": "Alloh Qur’onda ansorlarni maqtab: «O‘z yurtlariga hijrat qilib kelganlarni sevarlar», degan. Kel, oyatni qorining ovozida eshitamiz.",
           "fr": "Allah a fait l'éloge des Ansar dans le Coran parce qu'ils « aiment ceux qui émigrent vers eux ». Viens, écoutons le verset avec la voix du cheikh."
         },
         {
@@ -14068,6 +14094,7 @@
           "en": "Whenever I welcome a guest into my home, I remember the generosity and lovely manners of Abu Ayyub, may Allah be pleased with him.",
           "ru": "Всякий раз, когда я встречаю гостя у себя дома, я вспоминаю щедрость и прекрасную вежливость Абу Аюба, да будет доволен им Аллах.",
           "de": "Immer wenn ich einen Gast in meinem Haus empfange, denke ich an die Großzügigkeit und das schöne Benehmen von Abu Ayyub, möge Allah Wohlgefallen an ihm haben.",
+          "uz": "Uyimga mehmon kelsa, doim Abu Ayyub roziyallohu anhuning saxiyligi va chiroyli odobini eslayman.",
           "fr": "Chaque fois que je reçois un invité chez moi, je pense à la générosité et aux belles manières d'Abu Ayyub, qu'Allah l'agrée."
         },
         {
@@ -14082,6 +14109,7 @@
               "correct": true,
               "ru": "Встречать гостей с уважением и любовью и делиться тем, что у нас есть",
               "de": "Gäste mit Respekt und Liebe zu empfangen und zu teilen, was wir haben",
+              "uz": "Mehmonni odob va muhabbat bilan izzat qilamiz, bor narsamizni baham ko‘ramiz",
               "fr": "Accueillir les invités avec respect et amour, et partager ce que nous avons"
             },
             {
@@ -14089,6 +14117,7 @@
               "en": "Not to welcome guests into our home",
               "ru": "Не принимать гостей в своём доме",
               "de": "Keine Gäste in unser Haus zu lassen",
+              "uz": "Uyimizda mehmon kutmaymiz",
               "fr": "Ne pas accueillir d'invités chez nous"
             },
             {
@@ -14096,6 +14125,7 @@
               "en": "To keep everything only for ourselves",
               "ru": "Оставлять всё только себе",
               "de": "Alles nur für uns selbst zu behalten",
+              "uz": "Hamma narsani faqat o‘zimizga olib qolamiz",
               "fr": "Tout garder seulement pour nous"
             }
           ],
@@ -14104,6 +14134,7 @@
             "en": "Remember how Abu Ayyub, may Allah be pleased with him, welcomed and honoured the Prophet ﷺ…",
             "ru": "Вспомни, как Абу Аюб, да будет доволен им Аллах, встретил и уважил Пророка ﷺ…",
             "de": "Denk daran, wie Abu Ayyub, möge Allah Wohlgefallen an ihm haben, den Propheten ﷺ empfangen und geehrt hat…",
+            "uz": "Esla: Abu Ayyub roziyallohu anhu Payg‘ambarimizni ﷺ qanday kutib olib, izzat qildi…",
             "fr": "Souviens-toi comment Abu Ayyub, qu'Allah l'agrée, a accueilli et honoré le Prophète ﷺ…"
           },
           "praise": {
@@ -14111,10 +14142,12 @@
             "en": "Excellent, my darling! Honouring guests and sharing are among a believer's loveliest manners.",
             "ru": "Отлично, мой милый! Гостеприимство и щедрость — прекрасные качества верующего.",
             "de": "Ausgezeichnet, mein Schatz! Gäste zu ehren und zu teilen gehört zum schönsten Benehmen eines Gläubigen.",
+            "uz": "Juda soz, jonim! Mehmonni izzat qilish va baham ko‘rish mo‘minning eng chiroyli xulqlaridan.",
             "fr": "Excellent ! Bien recevoir ses invités et partager, ce sont parmi les plus belles manières du croyant."
           },
           "ru": "Так чему нас учит история Абу Аюба аль-Ансари, да будет доволен им Аллах?",
           "de": "Was lernen wir also aus der Geschichte von Abu Ayyub al-Ansari, möge Allah Wohlgefallen an ihm haben?",
+          "uz": "Xo‘sh, Abu Ayyub Ansoriy roziyallohu anhuning qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire d'Abu Ayyub al-Ansari, qu'Allah l'agrée, nous apprend ?"
         },
         {
@@ -14124,6 +14157,7 @@
           "en": "I will welcome every guest who visits us with a smile and good manners, and share what I have!",
           "ru": "Я буду встречать каждого гостя с улыбкой и уважением и делиться тем, что у меня есть!",
           "de": "Ich werde jeden Gast, der uns besucht, mit einem Lächeln und gutem Benehmen empfangen und teilen, was ich habe!",
+          "uz": "Men uyimizga kelgan har bir mehmonni tabassum va odob bilan kutib olaman va bor narsamni baham ko‘raman!",
           "fr": "J'accueillerai tous nos invités avec le sourire et de bonnes manières, et je partagerai ce que j'ai !"
         },
         {
@@ -14136,6 +14170,7 @@
         "en": "You learned the story of Abu Ayyub al-Ansari and honouring the guest.",
         "ru": "Ты узнал историю Абу Аюба аль-Ансари о гостеприимстве.",
         "de": "Du hast die Geschichte von Abu Ayyub al-Ansari gelernt und wie man den Gast ehrt.",
+        "uz": "Sen Abu Ayyub Ansoriy va mehmonni izzat qilish qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire d'Abu Ayyub al-Ansari et de l'hospitalité."
       },
       "narration": {
@@ -14143,6 +14178,7 @@
         "en": "Visit Uncle Hamdan and Grandma Amina in the south-east of the village, near the houses.",
         "ru": "Навести дядю Хамдана и бабушку Амину на юго-востоке деревни, возле домов.",
         "de": "Besuche Onkel Hamdan und Oma Amina im Südosten des Dorfes, bei den Häusern.",
+        "uz": "Qishloqning janubi-sharqiga, uylar yoniga bor, u yerda Hamdon amaki bilan Amina buvi bor.",
         "fr": "Rends visite à Oncle Hamdan et Mamie Amina au sud-est du village, près des maisons."
       }
     },

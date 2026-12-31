@@ -4,7 +4,7 @@
     python3 tools/studio_batches.py            # Arabic: every line · English/Russian: only lines with no voice yet
     python3 tools/studio_batches.py --lang=de --studio=tools/voice_studio_de   # one language into its own studio folder
     python3 tools/studio_batches.py --girl     # the girl hero's Arabic lines (tools/voice_lines_girl.json) → tools/voice_studio_girl
-    python3 tools/studio_batches.py --girl --lang=en   # girl hero lines for en/fr/de/ru → tools/voice_studio_girl_<l>
+    python3 tools/studio_batches.py --girl --lang=en   # girl hero lines for en/fr/de/ru/uz → tools/voice_studio_girl_<l>
     python3 tools/studio_batches.py --girl --only=ID,ID   # only these lines, one take per speaker (ar__fix__<speaker>__01),
                                                           # added to batches.json next to the takes already there
     python3 tools/studio_batches.py --stories=ID,ID --studio=tools/voice_studio_new_seven   # new stories only: every spoken line
@@ -23,7 +23,7 @@ import sys
 ARG = lambda k: next((a.split('=', 1)[1] for a in sys.argv if a.startswith(f'--{k}=')), None)
 GIRL = '--girl' in sys.argv
 STORIES = ARG('stories').split(',') if ARG('stories') else None
-LANGS = (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru', 'fr', 'de']) if STORIES else (ARG('lang').split(',') if ARG('lang') else ['ar']) if GIRL else (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru'])
+LANGS = (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru', 'fr', 'de', 'uz']) if STORIES else (ARG('lang').split(',') if ARG('lang') else ['ar']) if GIRL else (ARG('lang').split(',') if ARG('lang') else ['ar', 'en', 'ru'])
 DEFAULT_OUT = ('tools/voice_studio_girl' if LANGS == ['ar'] else f'tools/voice_studio_girl_{LANGS[0]}') if GIRL else 'tools/voice_studio'
 OUT = ROOT / (ARG('studio') or DEFAULT_OUT)
 ONLY = set(ARG('only').split(',')) if ARG('only') else None   # line ids to record again
@@ -47,12 +47,15 @@ STYLE = {
     'de': ('{profile} Read in clear, natural standard German (Hochdeutsch), Arabic names said the Arabic way, '
            'natural storytelling for children. Read every paragraph word for word, nothing else, '
            'and leave a silent pause of about two seconds between paragraphs.'),
+    'uz': ('{profile} Read in clear, natural standard Uzbek of Tashkent (the text is Uzbek in Latin script), '
+           'Arabic names said the way Uzbeks say them, natural storytelling for children. '
+           'Read every paragraph word for word, nothing else, and leave a silent pause of about two seconds between paragraphs.'),
 }
-PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему', 'de': 'Friede sei mit ihm', 'fr': 'paix et salut sur lui'}
+PBUH = {'ar': 'صلى الله عليه وسلم', 'en': 'peace be upon him', 'ru': 'мир ему', 'de': 'Friede sei mit ihm', 'fr': 'paix et salut sur lui', 'uz': 'sollallohu alayhi vasallam'}
 
 
 def spoken(text, lang):
-    if lang in ('de', 'fr'):   # „den Propheten ﷺ empfangen“ → „den Propheten, Friede sei mit ihm, empfangen“
+    if lang in ('de', 'fr', 'uz'):   # „den Propheten ﷺ empfangen“ → „den Propheten, Friede sei mit ihm, empfangen“
         text = re.sub(r'\s*ﷺ', f', {PBUH[lang]},', text)
         text = re.sub(r',\s*([,.!?;:“”…])', r'\1', text)
     return re.sub(r'\s+', ' ', text.replace('ﷺ', PBUH[lang])).strip()

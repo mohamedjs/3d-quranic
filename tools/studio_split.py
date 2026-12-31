@@ -27,7 +27,8 @@ SR, FRAME = 16000, 160                 # 10 ms frames
 SIL_DB, MIN_GAP = -40, 0.35            # silence threshold, shortest pause counted as a cut
 MIN_SCORE = 0.6
 WHISPER = {'ar': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'ru': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo',
-           'en': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'de': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'fr': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo'}
+           'en': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'de': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo', 'fr': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo',
+           'uz': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo'}
 
 
 def norm(t):

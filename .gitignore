@@ -50,6 +50,12 @@ tools/voice_studio_fr/node_modules/
 tools/voice_studio_fr/takes_rejected/
 tools/voice_studio_fr/record.log
 tools/voice_studio_fr/report.json
+tools/voice_studio_uz/takes/
+tools/voice_studio_uz/lines/
+tools/voice_studio_uz/node_modules/
+tools/voice_studio_uz/takes_rejected/
+tools/voice_studio_uz/record.log
+tools/voice_studio_uz/report.json
 tools/voice_studio_*/rec.out
 tools/voice_studio*/takes_imported_*/
 tools/voice_studio_girl/takes/

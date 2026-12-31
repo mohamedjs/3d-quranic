@@ -7,7 +7,7 @@ for (const m of Object.values(GIRL)) for (const [b, g] of Object.entries(m)) if 
 
 export const heroOf = h => (h === 'girl' ? 'girl' : 'boy');    // no choice made yet: the boy
 export const bare = f => f.split('?')[0];
-export const voiceFile = f => { const m = /^audio\/(?:(en|ru|de|fr)\/)?([^/]+)\//.exec(f); return m && { lang: m[1] || 'ar', story: m[2] }; };
+export const voiceFile = f => { const m = /^audio\/(?:(en|ru|de|fr|uz)\/)?([^/]+)\//.exec(f); return m && { lang: m[1] || 'ar', story: m[2] }; };
 
 // audio/manifest.json → Map(file without ?v= → 'boy' | 'girl' | 'both'). Its keys are the spoken lines ("<text>" or
 // "<story>/<speaker>|<text>"), resolved like Voice.recorded(): the girl has her own takes

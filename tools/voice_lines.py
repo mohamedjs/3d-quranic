@@ -6,7 +6,7 @@
    (src/game/systems/girlLines.js). `encs` lists every story where that speaker says it.
    Greetings are bubbles, never spoken: no take."""
 import ast, json, hashlib, os, re, sys
-L = sys.argv[1] if len(sys.argv) > 1 else "ar"   # ar | en | fr | de | ru
+L = sys.argv[1] if len(sys.argv) > 1 else "ar"   # ar | en | fr | de | ru | uz (uz has no GIRL_UZ map: her takes are only her own lines)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 data = json.load(open(os.path.join(ROOT, 'public/data/encounters.json')))
 

@@ -11,7 +11,7 @@
 import json, os, sys, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]
-LANG = next((a.split('=')[1] for a in sys.argv if a.startswith('--lang=')), 'ar')   # --lang=en|fr|de|ru
+LANG = next((a.split('=')[1] for a in sys.argv if a.startswith('--lang=')), 'ar')   # --lang=en|fr|de|ru|uz
 GIRL = '--girl' in sys.argv
 fname = ('voice_lines_girl.json' if LANG == 'ar' else f'voice_lines_girl_{LANG}.json') if GIRL else ('voice_lines.json' if LANG == 'ar' else f'voice_lines_{LANG}.json')
 lines = json.load(open(os.path.join(ROOT, 'tools', fname)))

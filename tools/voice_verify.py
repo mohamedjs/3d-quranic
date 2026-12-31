@@ -50,7 +50,8 @@ def edges(want, heard):
 
 
 PBUH = {'ar': ' صلى الله عليه وسلم ', 'en': ' peace be upon him ', 'ru': ' мир ему ',
-        'de': ' Friede sei mit ihm ', 'fr': ' paix et salut sur lui '}
+        'de': ' Friede sei mit ihm ', 'fr': ' paix et salut sur lui ',
+        'uz': ' sollallohu alayhi vasallam '}
 NUM_WORDS = [
     ('300', ('trois cents', 'dreihundert')),
     ('100', ('cent', 'hundert')),

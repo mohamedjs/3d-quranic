@@ -13171,6 +13171,7 @@
         "en": "The Owners of the Garden",
         "ru": "Хозяева сада",
         "de": "Die Besitzer des Gartens",
+        "uz": "Bog‘ egalari",
         "fr": "Les propriétaires du jardin"
       },
       "host": "aunt",
@@ -13298,6 +13299,7 @@
         "en": "Hello, my darling! Come under the palms to hear the story of “The Owners of the Garden” from Surat al-Qalam.",
         "ru": "Здравствуй, мой милый! Подойди под пальмы — послушаем историю о хозяевах сада из суры «Аль-Калям».",
         "de": "Hallo, mein Schatz! Komm unter die Palmen und hör die Geschichte von den „Besitzern des Gartens“ aus der Sure al-Qalam.",
+        "uz": "Salom, jonim! Xurmolar soyasiga kel, Qalam surasidagi «Bog‘ egalari» qissasini eshitamiz.",
         "fr": "Bonjour, mon chéri ! Viens sous les palmiers, je vais te raconter l'histoire des « propriétaires du jardin », dans la sourate al-Qalam."
       },
       "locked": {
@@ -13305,6 +13307,7 @@
         "en": "Hello, my darling! First hear “Luqman's Advice to His Son” in the east of the village, then come to us.",
         "ru": "Здравствуй, мой милый! Сначала послушай историю «Наставления Лукмана сыну» на востоке деревни, а потом приходи к нам.",
         "de": "Hallo, mein Schatz! Hör dir zuerst „Luqmans Rat an seinen Sohn“ im Osten des Dorfes an, dann komm zu uns.",
+        "uz": "Salom, jonim! Avval qishloqning sharqida «Luqmonning o‘g‘liga nasihatlari» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Les conseils de Luqman à son fils », c'est à l'est du village ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -13312,6 +13315,7 @@
         "en": "Always say “in sha Allah”, share with the poor, and turn back to Allah after a mistake.",
         "ru": "Всегда говори «ин ша Аллах», делись с бедными и обращайся к Аллаху после ошибки.",
         "de": "Sag immer „in scha Allah“, teile mit den Armen und kehre nach einem Fehler zu Allah zurück.",
+        "uz": "Doim «inshaalloh» de, kambag‘allar bilan baham ko‘r va xato qilsang, Allohga tavba qil.",
         "fr": "Dis toujours « in cha Allah », partage avec les pauvres, et reviens vers Allah quand tu fais une erreur."
       },
       "sources": [
@@ -13328,6 +13332,7 @@
           "en": "Hello, my darling! I was tending the oasis orchard with Grandpa Salim when I remembered an amazing story in Surat al-Qalam: “The Owners of the Garden”.",
           "ru": "Здравствуй, мой милый! Я ухаживала за садом оазиса вместе с дедушкой Салимом и вспомнила удивительную историю из суры «Аль-Калям» — о хозяевах сада.",
           "de": "Hallo, mein Schatz! Ich habe mit Opa Salim den Garten der Oase gepflegt, als mir eine erstaunliche Geschichte aus der Sure al-Qalam einfiel: „Die Besitzer des Gartens“.",
+          "uz": "Salom, jonim! Salim bobong bilan vohadagi bog‘ga qarayotgan edik, «Qalam» surasidagi ajoyib bir qissa, «Bog‘ egalari» qissasi esimga tushdi.",
           "fr": "Bonjour, mon chéri ! Je m'occupais du verger avec Papi Salim, et ça m'a rappelé une histoire étonnante de la sourate al-Qalam : « Les propriétaires du jardin »."
         },
         {
@@ -13346,11 +13351,13 @@
                   "en": "Well done, my son! As for the owners of that garden — a great orchard — they thought very differently.",
                   "ru": "Молодец, сынок! А вот хозяева того большого сада рассудили совсем иначе.",
                   "de": "Gut gemacht, mein Junge! Die Besitzer jenes Gartens — eines großen Obstgartens — dachten aber ganz anders.",
+                  "uz": "Barakalla, bolajonim! Bog‘, ya’ni katta mevazor egalari esa butunlay boshqacha o‘ylashgan.",
                   "fr": "Bravo ! Mais les propriétaires de ce jardin, un grand verger, ne pensaient pas du tout comme ça."
                 }
               ],
               "ru": "Да, щедрость приносит благословение!",
               "de": "Ja — Teilen bringt Segen in unsere Versorgung!",
+              "uz": "Ha, baham ko‘rsak, rizqqa baraka kiradi!",
               "fr": "Oui — le partage met de la bénédiction dans notre subsistance !"
             },
             {
@@ -13363,16 +13370,19 @@
                   "en": "Listen, little one, to what happened to their garden, and how they learned a lesson they could never forget!",
                   "ru": "Послушай, малыш, что случилось с их садом и какой незабываемый урок они получили!",
                   "de": "Hör zu, Kleiner, was mit ihrem Garten passiert ist und wie sie eine Lehre gelernt haben, die sie nie vergessen konnten!",
+                  "uz": "Eshit, jajjim, ularning bog‘iga nima bo‘lganini va ular qanday unutilmas saboq olganini!",
                   "fr": "Écoute ce qui est arrivé à leur jardin, et la leçon qu'ils n'ont jamais oubliée !"
                 }
               ],
               "ru": "Да! А что за история о хозяевах сада?",
               "de": "Ja! Und was ist die Geschichte der Besitzer des Gartens?",
+              "uz": "Ha! Bog‘ egalari qissasi qanaqa?",
               "fr": "Oui ! Et quelle est l'histoire des propriétaires du jardin ?"
             }
           ],
           "ru": "Когда в прекрасном саду созреют плоды, сынок, радостно ли делиться ими с бедными?",
           "de": "Wenn die Früchte eines schönen Gartens reif werden, mein Junge, sollen wir sie dann gern mit den Armen teilen?",
+          "uz": "Chiroyli bog‘ning mevasi pishsa, bolajonim, uni kambag‘allar bilan xursand bo‘lib baham ko‘ramizmi?",
           "fr": "Quand les fruits d'un beau jardin sont mûrs, est-ce qu'on doit les partager de bon cœur avec les pauvres ?"
         },
         {
@@ -13391,6 +13401,7 @@
                   "en": "They swore they would pick all their garden's fruit early in the morning, without saying “in sha Allah” — the Quran says they made no exception.",
                   "ru": "Они поклялись собрать все плоды своего сада ранним утром и забыли сказать «ин ша Аллах» — Коран говорит, что они не сделали оговорки.",
                   "de": "Sie schworen, alle Früchte ihres Gartens früh am Morgen zu ernten, ohne „in scha Allah“ zu sagen — der Koran sagt, sie machten keine Ausnahme.",
+                  "uz": "Ular bog‘ining hamma mevasini erta tongda uzib olishga qasam ichishdi va «inshaalloh» deyishni unutishdi. Qur’on: «Va istisno qilmadilar», deydi.",
                   "fr": "Ils ont juré de cueillir tous les fruits de leur jardin tôt le matin, sans dire « in cha Allah ». Le Coran dit qu'ils ne firent aucune réserve."
                 },
                 {
@@ -13399,11 +13410,13 @@
                   "en": "And they whispered on the way to keep every poor person out: “Let no needy person enter it upon you today.”",
                   "ru": "И по дороге они шептались, чтобы ничего не дать беднякам: «Пусть сегодня ни один бедняк не войдёт туда к вам».",
                   "de": "Und auf dem Weg flüsterten sie einander zu, um jeden Armen fernzuhalten: „Heute soll ja kein Bedürftiger bei euch hineinkommen.“",
+                  "uz": "Yo‘lda ular kambag‘allarga hech narsa bermaslikka pichirlashib kelishishdi: «Bugun bog‘ga huzuringizga biror miskin kirmasin».",
                   "fr": "Et en chemin, ils se disaient tout bas, pour qu'aucun pauvre ne vienne : « Qu'aucun pauvre n'y entre aujourd'hui chez vous. »"
                 }
               ],
               "ru": "Что поклялись сделать хозяева сада?",
               "de": "Was haben die Besitzer des Gartens geschworen?",
+              "uz": "Bog‘ egalari nima qilishga qasam ichishdi?",
               "fr": "Qu'ont juré les propriétaires du jardin ?"
             }
           ],
@@ -13428,6 +13441,7 @@
                   "en": "During the night while they slept, Allah sent a calamity that burnt the garden, leaving it black and bare like a dark night.",
                   "ru": "Ночью, пока они спали, Аллах наслал на сад бедствие, и он выгорел дочерна, оставшись пустым, словно тёмная ночь.",
                   "de": "In der Nacht, während sie schliefen, schickte Allah ein Unheil, das den Garten verbrannte, sodass er schwarz und kahl war wie eine dunkle Nacht.",
+                  "uz": "Kechasi ular uxlab yotganda, Alloh bog‘ga bir balo yubordi, u bog‘ni kuydirib ketdi. Bog‘ qorong‘i tundek qop-qora va mevasiz bo‘lib qoldi.",
                   "fr": "Pendant la nuit, pendant qu'ils dormaient, Allah a envoyé un malheur qui a brûlé le jardin. Il est devenu tout noir, comme une nuit sombre."
                 },
                 {
@@ -13436,11 +13450,13 @@
                   "en": "When they saw it they didn't recognise it and said: “Indeed, we have lost our way!” Then they realised it was their garden and they had been deprived of its fruit.",
                   "ru": "Увидев его, они не узнали сад и сказали: «Мы сбились с пути!» А потом поняли, что это их сад и они лишились его плодов.",
                   "de": "Als sie ihn sahen, erkannten sie ihn nicht und sagten: „Wir haben uns wohl verirrt!“ Dann merkten sie, dass es ihr Garten war und dass ihnen seine Früchte verwehrt worden waren.",
+                  "uz": "Uni ko‘rib, tanimay: «Biz adashib qolibmiz!» deyishdi. Keyin bu o‘z bog‘lari ekanini va uning mevasidan mahrum bo‘lishganini tushunishdi.",
                   "fr": "Quand ils l'ont vu, ils ne l'ont pas reconnu et ont dit : « Nous nous sommes trompés de chemin ! » Puis ils ont compris que c'était bien leur jardin, et qu'ils avaient tout perdu."
                 }
               ],
               "ru": "И что они увидели, когда пришли в сад?",
               "de": "Was haben sie gefunden, als sie zum Garten kamen?",
+              "uz": "Bog‘ga yetib borganlarida nimani ko‘rishdi?",
               "fr": "Qu'ont-ils trouvé en arrivant au jardin ?"
             }
           ],
@@ -13461,6 +13477,7 @@
               "correct": true,
               "ru": "Не пустили бедных и не сказали «ин ша Аллах»",
               "de": "Sie hielten die Armen fern und sagten nicht „in scha Allah“",
+              "uz": "Kambag‘allarni qaytarishdi va «inshaalloh» deyishmadi",
               "fr": "Ils ont écarté les pauvres et n'ont pas dit « in cha Allah »"
             },
             {
@@ -13468,6 +13485,7 @@
               "en": "They woke up much too late for the garden",
               "ru": "Проснулись слишком поздно для работы в саду",
               "de": "Sie sind viel zu spät für den Garten aufgewacht",
+              "uz": "Bog‘ga juda kech uyg‘onishdi",
               "fr": "Ils se sont réveillés beaucoup trop tard pour le jardin"
             },
             {
@@ -13475,6 +13493,7 @@
               "en": "They planted only a few trees",
               "ru": "Посадили слишком мало деревьев",
               "de": "Sie haben nur wenige Bäume gepflanzt",
+              "uz": "Juda oz daraxt ekishdi",
               "fr": "Ils n'ont planté que quelques arbres"
             }
           ],
@@ -13483,6 +13502,7 @@
             "en": "Remember what they forgot to say, and whom they wanted to keep out of the garden…",
             "ru": "Вспомни, какие слова они забыли сказать и кого хотели не пустить в сад…",
             "de": "Denk daran, was sie vergessen haben zu sagen und wen sie aus dem Garten fernhalten wollten…",
+            "uz": "Esla: ular nima deyishni unutishdi va kimni bog‘ga kiritmoqchi bo‘lmadi…",
             "fr": "Souviens-toi de ce qu'ils ont oublié de dire, et de qui ils voulaient écarter du jardin…"
           },
           "praise": {
@@ -13490,10 +13510,12 @@
             "en": "Well done, my darling! They were stingy to the poor and forgot Allah's will.",
             "ru": "Молодец, мой милый! Они пожадничали для бедных и забыли о воле Аллаха.",
             "de": "Gut gemacht, mein Schatz! Sie waren geizig zu den Armen und vergaßen Allahs Willen.",
+            "uz": "Barakalla, jonim! Ular kambag‘allarga baxillik qilishdi va Allohning xohishini unutishdi.",
             "fr": "Bravo ! Ils ont été avares avec les pauvres, et ils ont oublié qu'il faut la volonté d'Allah."
           },
           "ru": "Какие две большие ошибки совершили хозяева сада?",
           "de": "Welche zwei großen Fehler haben die Besitzer des Gartens gemacht?",
+          "uz": "Bog‘ egalari qanday ikkita katta xato qilishdi?",
           "fr": "Quelles sont les deux grosses erreurs des propriétaires du jardin ?"
         },
         {
@@ -13512,6 +13534,7 @@
                   "en": "The wisest among them reminded them to glorify Allah; they felt sorry, admitted their wrong, and said: “Glory be to our Lord! Indeed, we were wrongdoers.”",
                   "ru": "Самый разумный из них напомнил им о прославлении Аллаха. Они раскаялись, признали вину и сказали: «Пречист наш Господь! Воистину, мы были несправедливы».",
                   "de": "Der Vernünftigste unter ihnen erinnerte sie daran, Allah zu preisen; es tat ihnen leid, sie gaben ihr Unrecht zu und sagten: „Preis sei unserem Herrn! Wir waren wahrlich Ungerechte.“",
+                  "uz": "Ularning eng oqili Allohni poklab zikr qilishni eslatdi. Shunda ular pushaymon bo‘lib, gunohini tan olishdi: «Robbimiz ayblardan pok, albatta, biz zolimlardan edik».",
                   "fr": "Le plus sage d'entre eux leur a rappelé de glorifier Allah. Ils ont regretté, ils ont reconnu leur erreur et ont dit : « Gloire à notre Seigneur ! Nous étions vraiment injustes. »"
                 },
                 {
@@ -13520,11 +13543,13 @@
                   "en": "They turned back to Allah hoping for His mercy: “Perhaps our Lord will give us better than it; indeed, to our Lord we turn.” Allah loves those who repent.",
                   "ru": "Они покаялись и обратились к Аллаху с надеждой: «Быть может, наш Господь даст нам взамен лучший сад. Воистину, к Господу мы устремляемся». Аллах любит кающихся.",
                   "de": "Sie kehrten zu Allah um und hofften auf Seine Barmherzigkeit: „Vielleicht gibt uns unser Herr etwas Besseres dafür; zu unserem Herrn wenden wir uns.“ Allah liebt die, die bereuen.",
+                  "uz": "Ular Allohga tavba qilib, Uning rahmatidan umid qilishdi: «Shoyad, Robbimiz uning o‘rniga yaxshirog‘ini bersa. Biz o‘z Robbimizga yuzlanamiz». Alloh tavba qiluvchilarni yaxshi ko‘radi.",
                   "fr": "Ils sont revenus vers Allah en espérant Sa miséricorde : « Peut-être notre Seigneur nous donnera-t-Il mieux en échange ; c'est vers notre Seigneur que nous nous tournons. » Allah aime ceux qui reviennent vers Lui."
                 }
               ],
               "ru": "А что они сделали, когда поняли свою ошибку?",
               "de": "Was haben sie gemacht, als sie ihren Fehler erkannten?",
+              "uz": "Xatosini bilgach, ular nima qilishdi?",
               "fr": "Qu'ont-ils fait quand ils ont compris leur erreur ?"
             }
           ],
@@ -13540,6 +13565,7 @@
           "en": "Come, let's hear the verses from Surat al-Qalam in the sheikh's voice.",
           "ru": "Давай послушаем аяты из суры «Аль-Калям» в чтении шейха.",
           "de": "Komm, lass uns die Verse aus der Sure al-Qalam mit der Stimme des Scheichs anhören.",
+          "uz": "Kel, Qalam surasi oyatlarini qorining ovozida eshitamiz.",
           "fr": "Viens, écoutons avec la voix du cheikh les versets de la sourate al-Qalam."
         },
         {
@@ -13554,6 +13580,7 @@
           "en": "In my orchard I always make sure to say “in sha Allah”, and leave a share of the fruit for the poor and needy.",
           "ru": "В своём саду я всегда стараюсь говорить «ин ша Аллах» и оставляю долю плодов для бедных и нуждающихся.",
           "de": "In meinem Garten achte ich immer darauf, „in scha Allah“ zu sagen und einen Teil der Früchte für die Armen und Bedürftigen übrig zu lassen.",
+          "uz": "Men o‘z bog‘imda doim «inshaalloh» deyishga va kambag‘al, muhtojlarga mevadan ulush qoldirishga harakat qilaman.",
           "fr": "Dans mon verger, je fais toujours attention à dire « in cha Allah », et à garder une part des fruits pour les pauvres."
         },
         {
@@ -13568,6 +13595,7 @@
               "correct": true,
               "ru": "Делиться с бедными, говорить «ин ша Аллах» и каяться после ошибки",
               "de": "Mit den Armen zu teilen, „in scha Allah“ zu sagen und nach einem Fehler zu Allah zurückzukehren",
+              "uz": "Kambag‘allar bilan baham ko‘ramiz, «inshaalloh» deymiz va xato qilsak, tavba qilamiz",
               "fr": "Partager avec les pauvres, dire « in cha Allah », et revenir vers Allah après une erreur"
             },
             {
@@ -13575,6 +13603,7 @@
               "en": "To hide our good things from people in need",
               "ru": "Прятать свои блага от нуждающихся",
               "de": "Unsere guten Sachen vor Menschen in Not zu verstecken",
+              "uz": "Yaxshi narsalarimizni muhtojlardan yashiramiz",
               "fr": "Cacher nos bonnes choses aux gens dans le besoin"
             },
             {
@@ -13582,6 +13611,7 @@
               "en": "Never to admit our mistakes",
               "ru": "Никогда не признавать своих ошибок",
               "de": "Unsere Fehler nie zuzugeben",
+              "uz": "Xatomizni hech qachon tan olmaymiz",
               "fr": "Ne jamais reconnaître nos erreurs"
             }
           ],
@@ -13590,6 +13620,7 @@
             "en": "Remember the mistake they regretted, and how they turned back to Allah afterwards…",
             "ru": "Вспомни ошибку, о которой они пожалели, и как они потом обратились к Аллаху…",
             "de": "Denk an den Fehler, den sie bereuten, und wie sie danach zu Allah zurückkehrten…",
+            "uz": "Esla: ular qaysi xatosiga pushaymon bo‘lishdi va keyin Allohga qanday qaytishdi…",
             "fr": "Souviens-toi de l'erreur qu'ils ont regrettée, et comment ils sont revenus vers Allah ensuite…"
           },
           "praise": {
@@ -13597,10 +13628,12 @@
             "en": "Excellent, my son! Generosity, relying on Allah, and sincere repentance bless our lives.",
             "ru": "Отлично, сынок! Щедрость, упование на Аллаха и искреннее покаяние благословляют нашу жизнь.",
             "de": "Ausgezeichnet, mein Junge! Großzügigkeit, Vertrauen auf Allah und aufrichtige Reue bringen Segen in unser Leben.",
+            "uz": "Juda soz, bolajonim! Saxiylik, Allohga tavakkal va chin tavba hayotimizga baraka kiritadi.",
             "fr": "Excellent ! La générosité, la confiance en Allah et le regret sincère mettent de la bénédiction dans nos vies."
           },
           "ru": "Так чему нас учит история о хозяевах сада?",
           "de": "Was lernen wir also aus der Geschichte der Besitzer des Gartens?",
+          "uz": "Xo‘sh, bog‘ egalari qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire des propriétaires du jardin nous apprend ?"
         },
         {
@@ -13610,6 +13643,7 @@
           "en": "I will always say “in sha Allah”, share with others, and turn to Allah if I make a mistake!",
           "ru": "Я всегда буду говорить «ин ша Аллах», делиться с другими и обращаться к Аллаху, если ошибусь!",
           "de": "Ich werde immer „in scha Allah“ sagen, mit anderen teilen und mich an Allah wenden, wenn ich einen Fehler mache!",
+          "uz": "Men doim «inshaalloh» deyman, boshqalar bilan baham ko‘raman va xato qilsam, Allohga qaytaman!",
           "fr": "Je dirai toujours « in cha Allah », je partagerai avec les autres, et je reviendrai vers Allah si je fais une erreur !"
         },
         {
@@ -13622,6 +13656,7 @@
         "en": "You learned the story of the Owners of the Garden.",
         "ru": "Ты узнал историю о хозяевах сада.",
         "de": "Du hast die Geschichte der Besitzer des Gartens gelernt.",
+        "uz": "Sen bog‘ egalari qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire des propriétaires du jardin."
       },
       "narration": {
@@ -13629,6 +13664,7 @@
         "en": "Go to Aunt Salma and Grandpa Salim north-west of the oasis pond, among the palms.",
         "ru": "Иди к тёте Сальме и дедушке Салиму к северо-западу от пруда оазиса, среди пальм.",
         "de": "Geh zu Tante Salma und Opa Salim nordwestlich vom Teich der Oase, zwischen den Palmen.",
+        "uz": "Vohadagi hovuzdan shimoli-g‘arbga, xurmolar orasiga bor, u yerda Salma xola bilan Salim bobo bor.",
         "fr": "Va voir Tante Salma et Papi Salim au nord-ouest de l'étang de l'oasis, parmi les palmiers."
       }
     },

@@ -43,8 +43,22 @@ function versionVoices(root, files) {
   return text;
 }
 
+// On the public website (Cloudflare Pages sets CF_PAGES=1) the front page is the landing page with the
+// store links, and the browser game moves to /play. Every other build (the Android and iOS apps, GitHub
+// Pages, local) keeps the game at index.html.
+const LANDING_HOME = process.env.CF_PAGES === '1';
+const SHELL_FILE = LANDING_HOME ? 'play.html' : 'index.html';
+const SITE = 'https://3d-quranic.pages.dev';
+function landingHome(html) {
+  const out = html.replaceAll(`${SITE}/get"`, `${SITE}/"`)
+    // the game added to the home screen before the move still starts at "/": send it on to the game
+    .replace('<meta charset="utf-8">', `$&\n<script>if (navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) location.replace('/play' + location.search + location.hash);</script>`);
+  if (!out.includes("location.replace('/play'")) throw new Error('landing page: <meta charset> not found');
+  return out;
+}
+
 export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
-  let config, manifestOut = null;
+  let config, manifestOut = null, webManifestOut = null;
   return {
     name: 'quran-journey-pwa',
     apply: 'build', enforce: 'post',          // after Vite has emitted index.html
@@ -78,19 +92,31 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
         }
       }
       manifestOut = versionVoices(config.root, files);
+      if (LANDING_HOME) {
+        const m = JSON.parse(fs.readFileSync(path.join(config.publicDir, 'manifest.webmanifest'), 'utf8'));
+        webManifestOut = JSON.stringify({ ...m, start_url: './play' }, null, 2);
+        files.set('manifest.webmanifest', { size: Buffer.byteLength(webManifestOut), rev: md5(webManifestOut) });
+        files.set(SHELL_FILE, files.get('index.html')); files.delete('index.html');
+      }
       const list = [...files].filter(([u]) => !SKIP.some(re => re.test(u)) && u !== 'sw.js')
         .map(([url, { size, rev }]) => ({ url, rev, size, core: !OPTIONAL.some(re => re.test(url)) }))
         .sort((a, b) => (a.core !== b.core ? (a.core ? -1 : 1) : a.url.localeCompare(b.url)));
       const version = md5(JSON.stringify(list.map(e => e.url + e.rev)));
       const total = list.reduce((a, e) => a + e.size, 0), core = list.filter(e => e.core).reduce((a, e) => a + e.size, 0);
-      const sw = `self.__VERSION = ${JSON.stringify(version)};\nself.__PRECACHE = ${JSON.stringify(list)};\n` + fs.readFileSync(path.resolve(config.root, swSource), 'utf8');
+      const sw = `self.__SHELL = ${JSON.stringify(SHELL_FILE)};\nself.__VERSION = ${JSON.stringify(version)};\nself.__PRECACHE = ${JSON.stringify(list)};\n` + fs.readFileSync(path.resolve(config.root, swSource), 'utf8');
       this.emitFile({ type: 'asset', fileName: 'sw.js', source: sw });
       this.emitFile({ type: 'asset', fileName: 'precache-report.json', source: JSON.stringify({ version, files: list.length, bytes: total, coreBytes: core }, null, 1) });
       config.logger.info(`\n[pwa] sw.js ${version}: precache ${list.length} files, ${(total / 1048576).toFixed(1)} MB (installed at once: ${(core / 1048576).toFixed(1)} MB)`);
     },
     // Vite copies public/ as it is; the versioned manifest replaces that copy once the build is written.
     closeBundle() {
-      if (manifestOut) fs.writeFileSync(path.resolve(config.root, config.build.outDir, 'audio/manifest.json'), manifestOut);
+      const dist = f => path.resolve(config.root, config.build.outDir, f);
+      if (manifestOut) fs.writeFileSync(dist('audio/manifest.json'), manifestOut);
+      if (webManifestOut) {
+        fs.writeFileSync(dist('manifest.webmanifest'), webManifestOut);
+        fs.renameSync(dist('index.html'), dist(SHELL_FILE));
+        fs.writeFileSync(dist('index.html'), landingHome(fs.readFileSync(dist('get.html'), 'utf8')));
+      }
     },
   };
 }

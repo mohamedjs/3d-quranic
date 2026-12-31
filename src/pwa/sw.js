@@ -1,6 +1,7 @@
 /* Quran Journey — service worker (hand-written, no Workbox: npm could not install it here).
  * Built by tools/vite-pwa.js, which prepends
  *   self.__PRECACHE = [{ url, rev, size, core }]   (paths relative to this file)
+ *   self.__SHELL    = 'index.html', or 'play.html' on the website, where "/" is the landing page
  *   self.__VERSION  = '<hash of that list>'
  *
  * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
@@ -16,6 +17,7 @@
  */
 const PRECACHE = self.__PRECACHE || [];
 const VERSION = self.__VERSION || 'dev';
+const SHELL_FILE = self.__SHELL || 'index.html', GAME_AT_ROOT = SHELL_FILE === 'index.html';
 const SHELL = 'qj-shell';                 // one cache; keys carry the revision: <url>?__rev=<rev>
 const HI_ASSETS = 'qj-hi-assets';         // runtime cache for lazy High/Ultra textures & _hi.glb props
 const API = 'qj-quran-api', AUDIO = 'qj-quran-audio', FONTS = 'qj-fonts', STAMPS = 'qj-quran-stamps';
@@ -28,7 +30,7 @@ const scope = new URL(self.registration.scope);
 const abs = u => new URL(u, scope).href;
 const keyFor = e => abs(e.url) + (e.url.includes('?') ? '&' : '?') + '__rev=' + e.rev;
 const byUrl = new Map(PRECACHE.map(e => [abs(e.url), e]));
-byUrl.set(scope.href, byUrl.get(abs('index.html')));                 // "./" is the shell too
+if (GAME_AT_ROOT) byUrl.set(scope.href, byUrl.get(abs(SHELL_FILE)));  // "./" is the shell too
 // Some hosts redirect (Cloudflare Pages: /index.html → /, /privacy.html → /privacy). A response
 // that went through a redirect must never answer a navigation (Chrome fails it with ERR_FAILED),
 // so it is rebuilt as a plain response before it is cached or served.
@@ -234,8 +236,10 @@ self.addEventListener('fetch', e => {
   if (url.origin === scope.origin) {
     const clean = url.origin + url.pathname;
     if (req.mode === 'navigate' && clean.startsWith(scope.href)) {
-      const shell = byUrl.get(abs('index.html'));
-      if (shell && (clean === scope.href || /\/(index\.html)?$/.test(clean))) { e.respondWith(fromShell(req, shell)); return; }
+      const shell = byUrl.get(abs(SHELL_FILE)), root = /\/(index\.html)?$/.test(clean);
+      if (shell && (GAME_AT_ROOT ? root : clean === abs('play'))) { e.respondWith(fromShell(req, shell)); return; }
+      // the landing page is never cached; offline, "/" still opens the game that is on the device
+      if (shell && root) { e.respondWith(fetch(req).catch(() => fromShell(req, shell))); return; }
     }
     const entry = byUrl.get(clean);
     if (entry) { e.respondWith(fromShell(req, entry)); return; }

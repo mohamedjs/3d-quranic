@@ -11,6 +11,9 @@ npm run dev          # http://localhost:5173
 npm run build        # → dist/ (+ sw.js, offline PWA), served by Apache at http://localhost/old/3d-quranic/dist/
 ```
 
+On the website (Cloudflare Pages, `CF_PAGES=1`) the build puts the landing page (`public/get.html`) at `/` and the
+browser game at `/play`; every other build, the Android and iOS apps included, keeps the game at `index.html`.
+
 Opening `index.html` straight from disk (`file://`) will not work; it must be served.
 The original single-file version still runs at `classic/`.
 

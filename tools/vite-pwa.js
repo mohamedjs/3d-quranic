@@ -43,13 +43,11 @@ function versionVoices(root, files) {
   return text;
 }
 
-// On the public website (Cloudflare Pages sets CF_PAGES=1) the front page is the landing page with the
-// store links, and the browser game moves to /play. The old GitHub Pages address (WEB_HOME=redirect in
-// build.yml) does the same, but its front page sends visitors on to the website's landing page. Every
-// other build (the Android and iOS apps, local) keeps the game at index.html.
+// The website (Cloudflare Pages) has the game at "/" and the landing page at /get, like every other build.
+// Only the old GitHub Pages address (WEB_HOME=redirect in build.yml) differs: its game is at /play and its
+// front page sends visitors on to the website's landing page.
 const REDIRECT_HOME = process.env.WEB_HOME === 'redirect';
-const LANDING_HOME = process.env.CF_PAGES === '1' || REDIRECT_HOME;
-const SHELL_FILE = LANDING_HOME ? 'play.html' : 'index.html';
+const SHELL_FILE = REDIRECT_HOME ? 'play.html' : 'index.html';
 const SITE = 'https://3d-quranic.pages.dev';
 // the game added to the home screen before the move still starts at the front page: send it on to the game
 const IS_APP = `navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches`;
@@ -59,20 +57,13 @@ const redirectHome = () => `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>رحلة مع القرآن</title>
-<link rel="canonical" href="${SITE}/">
-<script>location.replace((${IS_APP} ? './play' : '${SITE}/') + location.search + location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0; url=${SITE}/"></noscript>
+<link rel="canonical" href="${SITE}/get">
+<script>location.replace((${IS_APP} ? './play' : '${SITE}/get') + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=${SITE}/get"></noscript>
 </head>
-<body><a href="${SITE}/">رحلة مع القرآن</a></body>
+<body><a href="${SITE}/get">رحلة مع القرآن</a></body>
 </html>
 `;
-function landingHome(html) {
-  const out = html.replaceAll(`${SITE}/get"`, `${SITE}/"`)
-    .replace('<meta charset="utf-8">', `$&\n<script>if (${IS_APP}) location.replace('/play' + location.search + location.hash);</script>`);
-  if (!out.includes("location.replace('/play'")) throw new Error('landing page: <meta charset> not found');
-  return out;
-}
-
 export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
   let config, manifestOut = null, webManifestOut = null;
   return {
@@ -108,7 +99,7 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
         }
       }
       manifestOut = versionVoices(config.root, files);
-      if (LANDING_HOME) {
+      if (REDIRECT_HOME) {
         const m = JSON.parse(fs.readFileSync(path.join(config.publicDir, 'manifest.webmanifest'), 'utf8'));
         webManifestOut = JSON.stringify({ ...m, start_url: './play' }, null, 2);
         files.set('manifest.webmanifest', { size: Buffer.byteLength(webManifestOut), rev: md5(webManifestOut) });
@@ -131,7 +122,7 @@ export default function pwa({ swSource = 'src/pwa/sw.js' } = {}) {
       if (webManifestOut) {
         fs.writeFileSync(dist('manifest.webmanifest'), webManifestOut);
         fs.renameSync(dist('index.html'), dist(SHELL_FILE));
-        fs.writeFileSync(dist('index.html'), REDIRECT_HOME ? redirectHome() : landingHome(fs.readFileSync(dist('get.html'), 'utf8')));
+        fs.writeFileSync(dist('index.html'), redirectHome());
       }
     },
   };

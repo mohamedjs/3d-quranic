@@ -1272,10 +1272,10 @@
 "text": "Namoz o‘qisam, Ka’baga yuzlanaman va Allohga itoat qilishga shoshilaman!"
 },
 {
-"id": "uz/the-guest-and-the-lamp/amina-faf3b7639c",
+"id": "uz/the-guest-and-the-lamp/amina-5ab3631d51",
 "enc": "the-guest-and-the-lamp",
 "speaker": "amina",
-"text": "Salom, jonim! Eshik yonidagi chiroqqa qara… u menga bir saxiy mehmondorlik haqidagi qissani eslatadi."
+"text": "Salom, jonim! Eshik yonidagi chiroqqa qara… u menga saxiy mehmondo‘stlik haqidagi bir qissani eslatadi."
 },
 {
 "id": "uz/the-guest-and-the-lamp/amina-a8d6bf3be7",
@@ -1890,10 +1890,10 @@
 "text": "Oisha roziyallohu anho aytib bergan: Abu Bakr safar uchun ikkita tuya tayyorladi va ular yo‘lni yaxshi biladigan bir kishini yo‘l boshlovchi qilib yollashdi."
 },
 {
-"id": "uz/abu-bakr-the-cave/hamdan-6e1c2ab016",
+"id": "uz/abu-bakr-the-cave/hamdan-efbba75cfb",
 "enc": "abu-bakr-the-cave",
 "speaker": "hamdan",
-"text": "Uning singlisi, Abu Bakrning qizi Asmo belbog‘ining bir bo‘lagini kesib, oziq-ovqat xaltasining og‘zini bog‘ladi. Shuning uchun u «ikki belbog‘ sohibasi» deb ataldi."
+"text": "Oishaning opasi, Abu Bakrning qizi Asmo belbog‘ining bir bo‘lagini kesib, oziq-ovqat xaltasining og‘zini bog‘ladi. Shuning uchun u «ikki belbog‘ sohibasi» deb ataldi."
 },
 {
 "id": "uz/abu-bakr-the-cave/player-8eb43764dc",
@@ -2112,10 +2112,10 @@
 "text": "Hech kim unga «juda ko‘p berdingiz» demadimi?"
 },
 {
-"id": "uz/umar-and-the-widow/hamdan-530fd489c6",
+"id": "uz/umar-and-the-widow/hamdan-81ef1a3675",
 "enc": "umar-and-the-widow",
 "speaker": "hamdan",
-"text": "Dedi, bir kishi: «Ey mo‘minlar amiri, unga juda ko‘p berdingiz!» dedi. Umar esa: uning otasi bilan akasi musulmonlarga xizmat qilib ko‘p narsa berishgan, biz hali ham ularning xizmatidan foydalanyapmiz, dedi."
+"text": "Dedi. Bir kishi: «Ey mo‘minlar amiri, unga juda ko‘p berdingiz!» dedi. Umar esa: «Uning otasi bilan akasi musulmonlarga xizmat qilib ko‘p narsa berishgan, biz hali ham ularning xizmatidan foydalanyapmiz», deb javob berdi."
 },
 {
 "id": "uz/umar-and-the-widow/amina-bf8173cd65",
@@ -2346,10 +2346,10 @@
 "text": "Men chanqaganga suv beraman va bor narsamni baham ko‘raman!"
 },
 {
-"id": "uz/ali-and-the-trusts/amina-db960756ca",
+"id": "uz/ali-and-the-trusts/amina-44cdc99570",
 "enc": "ali-and-the-trusts",
 "speaker": "amina",
-"text": "Salom, jonim! «Omonat» nima ekanini bilasanmi? Kel, senga bir qissam bor."
+"text": "Salom, jonim! «Omonat» nima ekanini bilasanmi? Kel, senga bir qissa aytib beraman."
 },
 {
 "id": "uz/ali-and-the-trusts/amina-0c925de823",
@@ -2400,10 +2400,10 @@
 "text": "Ali ibn Abu Tolib kim?"
 },
 {
-"id": "uz/ali-and-the-trusts/amina-7f92e693ee",
+"id": "uz/ali-and-the-trusts/amina-e52cb89298",
 "enc": "ali-and-the-trusts",
 "speaker": "amina",
-"text": "U Payg‘ambarimizning ﷺ amakivachchalari. Kichikligida u zotning uyida yashagan, bolalardan birinchi bo‘lib u zotga iymon keltirgan va keyinchalik to‘rtinchi xulafoi roshidin bo‘lgan."
+"text": "U Payg‘ambarimizning ﷺ amakivachchalari. Kichikligida u zotning uyida yashagan, bolalardan birinchi bo‘lib u zotga iymon keltirgan va keyinchalik xulafoi roshidinning to‘rtinchisi bo‘lgan."
 },
 {
 "id": "uz/ali-and-the-trusts/player-43c3d66af8",
@@ -3288,10 +3288,10 @@
 "text": "Men onamga yaxshilik qilaman va Allohning hamma payg‘ambarlarini yaxshi ko‘raman!"
 },
 {
-"id": "uz/muhammad-the-trustworthy/farmer-91b05e3d81",
+"id": "uz/muhammad-the-trustworthy/farmer-addba0df3b",
 "enc": "muhammad-the-trustworthy",
 "speaker": "farmer",
-"text": "Salom, bolajonim! Tepaliklar oldi qanday tinch va yaxshi… Kel, senga o‘zimiz eng yaxshi ko‘radigan zot haqida aytib beramiz."
+"text": "Salom, bolajonim! Tepaliklar yonida qanday yoqimli jimjitlik… Kel, senga o‘zimiz eng yaxshi ko‘radigan zot haqida aytib beramiz."
 },
 {
 "id": "uz/muhammad-the-trustworthy/farmer-50bde02171",
@@ -3336,10 +3336,10 @@
 "text": "Ular u zotni «Al-Amin», ya’ni «ishonchli» deb atashardi, chunki u zot hech qachon yolg‘on gapirmasdilar va omonatga xiyonat qilmasdilar."
 },
 {
-"id": "uz/muhammad-the-trustworthy/player-45d889ede5",
+"id": "uz/muhammad-the-trustworthy/player-44e69779ac",
 "enc": "muhammad-the-trustworthy",
 "speaker": "player",
-"text": "Ular rostdan ham u zotga ishonishadimi?"
+"text": "Ular rostdan ham u zotga ishonishardimi?"
 },
 {
 "id": "uz/muhammad-the-trustworthy/farmer-d36bfec44c",
@@ -3732,16 +3732,16 @@
 "text": "Chumoli nima qildi?"
 },
 {
-"id": "uz/sulayman-and-the-ant/aunt-3883cfbe49",
+"id": "uz/sulayman-and-the-ant/aunt-4170d7cfee",
 "enc": "sulayman-and-the-ant",
 "speaker": "aunt",
-"text": "Kichkina bir chumoli ulkan qo‘shin kelayotganini ko‘rdi, sheriklari uchun qo‘rqdi va ovozi boricha qichqirdi: «Ey chumolilar, inlaringizga kiringlar, tag‘in Sulaymon va uning lashkarlari o‘zlari sezmagan holda sizlarni bosib ketmasin!»"
+"text": "Kichkina bir chumoli ulkan qo‘shin kelayotganini ko‘rdi, sheriklari uchun qo‘rqdi va ovozi boricha qichqirdi: «Ey chumolilar, maskanlaringga kiringlar, Sulaymon va uning askarlari sizlarni bilmasdan ezib yubormasinlar!»"
 },
 {
-"id": "uz/sulayman-and-the-ant/amina-a2671a9444",
+"id": "uz/sulayman-and-the-ant/amina-0297dccad2",
 "enc": "sulayman-and-the-ant",
 "speaker": "amina",
-"text": "Chumolining aqli va insofiga qara! U sheriklarini ogohlantirdi va «o‘zlari sezmagan holda» dedi, ya’ni ular bizga ataylab ozor bermasligini bilardi."
+"text": "Chumolining aqli va insofiga qara! U sheriklarini ogohlantirdi va «bilmasdan» dedi, ya’ni ular bizga ataylab ozor bermasligini bilardi."
 },
 {
 "id": "uz/sulayman-and-the-ant/player-28e72a8fd4",
@@ -3762,10 +3762,10 @@
 "text": "Qo‘shinni ko‘rgan chumoli nega boshqa chumolilarni chaqirdi?"
 },
 {
-"id": "uz/sulayman-and-the-ant/aunt-579875d5f4",
+"id": "uz/sulayman-and-the-ant/aunt-919be4f5ba",
 "enc": "sulayman-and-the-ant",
 "speaker": "aunt",
-"text": "Uning gapini esla: «Inlaringizga kiringlar»…"
+"text": "Uning gapini esla: «Maskanlaringga kiringlar»…"
 },
 {
 "id": "uz/sulayman-and-the-ant/aunt-d6fe3d440d",
@@ -3780,10 +3780,10 @@
 "text": "Sulaymon alayhissalom jilmayganidan keyin nima dedi?"
 },
 {
-"id": "uz/sulayman-and-the-ant/aunt-5ff5d0cfe8",
+"id": "uz/sulayman-and-the-ant/aunt-932af1674c",
 "enc": "sulayman-and-the-ant",
 "speaker": "aunt",
-"text": "U darrov Allohga shukr va duo bilan yuzlandi: «Robbim, menga va ota-onamga bergan ne’matingga shukr qilishimga va Sen rozi bo‘ladigan solih amal qilishimga meni muvaffaq qilgin»."
+"text": "U darrov Allohga shukr va duo bilan yuzlandi: «Robbim, meni O‘zing menga va ota-onamga bergan ne’matlaringga shukr etishimga va Sen rozi bo‘ladigan solih amallar qilishimga muyassar etgin»."
 },
 {
 "id": "uz/sulayman-and-the-ant/amina-a474046724",
@@ -4392,16 +4392,16 @@
 "text": "Barakalla, bolajonim! U Payg‘ambarimizni ﷺ chin qalbdan hurmat va izzat qilardi."
 },
 {
-"id": "uz/abu-ayyub-the-host/amina-2c08f9b232",
+"id": "uz/abu-ayyub-the-host/amina-014adb924a",
 "enc": "abu-ayyub-the-host",
 "speaker": "amina",
-"text": "Abu Ayyub buni Payg‘ambarimizga ﷺ aytdi. Payg‘ambarimiz ﷺ pastki qavat o‘zlariga qulayroq ekanini aytdilar, lekin Abu Ayyub u zotdan yuqorida yashay olmasligini odob bilan qattiq turib so‘radi."
+"text": "Abu Ayyub buni Payg‘ambarimizga ﷺ aytdi. Payg‘ambarimiz ﷺ pastki qavat o‘zlariga qulayroq ekanini aytdilar, lekin Abu Ayyub u zotdan yuqorida yashamaslikda odob bilan qattiq turib oldi."
 },
 {
-"id": "uz/abu-ayyub-the-host/hamdan-379b9dc005",
+"id": "uz/abu-ayyub-the-host/hamdan-6bc5ea3f04",
 "enc": "abu-ayyub-the-host",
 "speaker": "hamdan",
-"text": "Shunda Payg‘ambarimiz ﷺ yuqoriga, Abu Ayyub pastga ko‘chdi va u zotga mehr bilan ovqat tayyorlab turdi. Ansorlar muhojirlar bilan uylarini mana shunday baham ko‘rishdi!"
+"text": "Shunda Payg‘ambarimiz ﷺ yuqori qavatga ko‘chdilar, Abu Ayyub esa pastga tushdi va u zotga mehr bilan ovqat tayyorlab turdi. Ansorlar muhojirlar bilan uylarini mana shunday baham ko‘rishdi!"
 },
 {
 "id": "uz/abu-ayyub-the-host/amina-d16052db39",
@@ -4440,10 +4440,10 @@
 "text": "Men uyimizga kelgan har bir mehmonni tabassum va odob bilan kutib olaman va bor narsamni baham ko‘raman!"
 },
 {
-"id": "uz/abdur-rahman-and-the-market/hamdan-6f4879099b",
+"id": "uz/abdur-rahman-and-the-market/hamdan-7211c1e46b",
 "enc": "abdur-rahman-and-the-market",
 "speaker": "hamdan",
-"text": "Salom, bolajonim! Kel, Payg‘ambarimizning ﷺ sahobalaridan bo‘lgan rostgo‘y va saxiy bir savdogar haqida qissa eshit."
+"text": "Salom, bolajonim! Kel, Payg‘ambarimizning ﷺ sahobalaridan bo‘lgan rostgo‘y va saxiy bir savdogar haqida aytib beraman."
 },
 {
 "id": "uz/abdur-rahman-and-the-market/hamdan-cfec097cf5",
@@ -4890,10 +4890,10 @@
 "text": "Sahobalari u zotni har kecha qo‘riqlayverishdimi?"
 },
 {
-"id": "uz/saad-the-night-guard/sheikh-d628fe3472",
+"id": "uz/saad-the-night-guard/sheikh-ae22ca96a5",
 "enc": "saad-the-night-guard",
 "speaker": "sheikh",
-"text": "Ular qo‘riqlab turishardi, toki Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha. Shunda u zot ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi."
+"text": "Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha, ular u zotni qo‘riqlab turishardi. Shunda u zot ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi."
 },
 {
 "id": "uz/saad-the-night-guard/sheikh-e078c15168",
@@ -5214,10 +5214,10 @@
 "text": "Qissa qanday tugadi?"
 },
 {
-"id": "uz/shuayb-and-the-fair-scale/farmer-113c7b5ea9",
+"id": "uz/shuayb-and-the-fair-scale/farmer-6070e5f601",
 "enc": "shuayb-and-the-fair-scale",
 "speaker": "farmer",
-"text": "Alloh Shu’ayb bilan u bilan iymon keltirganlarni O‘z rahmati ila qutqardi. Zulmda davom etganlar esa hamma narsadan ayrilishdi."
+"text": "Alloh Shu’aybni va u bilan birga iymon keltirganlarni O‘z rahmati ila qutqardi. Zulmda davom etganlar esa hamma narsadan ayrilishdi."
 },
 {
 "id": "uz/shuayb-and-the-fair-scale/hamdan-106e5aa5ab",
@@ -5424,16 +5424,16 @@
 "text": "Ha, u Maryamga qaragan!"
 },
 {
-"id": "uz/zakariyya-and-the-quiet-dua/amina-32a770cc0f",
+"id": "uz/zakariyya-and-the-quiet-dua/amina-f4476980c4",
 "enc": "zakariyya-and-the-quiet-dua",
 "speaker": "amina",
-"text": "Barakalla, jonim! U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan."
+"text": "Barakalla, jonim! U Maryam alayhassalomni kichikligida o‘z kafilligiga olib, unga g‘amxo‘rlik qilgan."
 },
 {
-"id": "uz/zakariyya-and-the-quiet-dua/amina-af97b13f0f",
+"id": "uz/zakariyya-and-the-quiet-dua/amina-72c885b94f",
 "enc": "zakariyya-and-the-quiet-dua",
 "speaker": "amina",
-"text": "U ulug‘ payg‘ambar. U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan."
+"text": "U ulug‘ payg‘ambar. U Maryam alayhassalomni kichikligida o‘z kafilligiga olib, unga g‘amxo‘rlik qilgan."
 },
 {
 "id": "uz/zakariyya-and-the-quiet-dua/player-7ca8ca2001",
@@ -5496,10 +5496,10 @@
 "text": "Ha! U namoz o‘qib turganida farishtalar unga nido qilib, Yahyo ismli farzand xushxabarini berishdi!"
 },
 {
-"id": "uz/zakariyya-and-the-quiet-dua/farmer-1d188695b1",
+"id": "uz/zakariyya-and-the-quiet-dua/farmer-db23a306b6",
 "enc": "zakariyya-and-the-quiet-dua",
 "speaker": "farmer",
-"text": "Unga Yahyo deb ismni Allohning O‘zi qo‘ydi, undan oldin hech kimga bu ism berilmagan edi!"
+"text": "Unga Yahyo deb Allohning O‘zi ism qo‘ydi, undan oldin hech kimga bu ism berilmagan edi!"
 },
 {
 "id": "uz/zakariyya-and-the-quiet-dua/player-d5e1deef07",

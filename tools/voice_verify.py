@@ -87,13 +87,15 @@ def check(want, heard, lang=None):
         want, heard = uz_fold(want), uz_fold(heard)
     sc = score(want, heard)
     mp, xp, ms, xs = edges(want, heard)
-    edge = 9 if lang == 'uz' else EDGE        # Whisper often mishears a short Uzbek word at a line's end
     why = []
+    # Whisper often mishears a short Uzbek word at a line's edge: a misheard word leaves other letters in its place,
+    # a cut leaves (almost) none. So 6-8 "missing" letters with about as many others heard there pass in uz.
+    misheard = lambda miss, extra: lang == 'uz' and miss < 9 and extra >= miss - 2
     if sc < MIN_SCORE: why.append(f'score {sc:.2f}')
-    if mp >= edge: why.append(f'start cut: {mp} letters missing')
-    if xp >= edge: why.append(f'start: {xp} extra letters')
-    if ms >= edge: why.append(f'end cut: {ms} letters missing')
-    if xs >= edge: why.append(f'end: {xs} extra letters')
+    if mp >= EDGE and not misheard(mp, xp): why.append(f'start cut: {mp} letters missing')
+    if xp >= EDGE: why.append(f'start: {xp} extra letters')
+    if ms >= EDGE and not misheard(ms, xs): why.append(f'end cut: {ms} letters missing')
+    if xs >= EDGE: why.append(f'end: {xs} extra letters')
     return round(sc, 2), why
 
 

@@ -1,7 +1,7 @@
 /* Quran Journey — service worker (hand-written, no Workbox: npm could not install it here).
  * Built by tools/vite-pwa.js, which prepends
  *   self.__PRECACHE = [{ url, rev, size, core }]   (paths relative to this file)
- *   self.__SHELL    = 'index.html', or 'play.html' on the website, where "/" is the landing page
+ *   self.__SHELL    = 'index.html', or 'play.html' on GitHub Pages, where "/" sends visitors to the landing page
  *   self.__VERSION  = '<hash of that list>'
  *
  * · precache: the app shell, JS/CSS chunks, self-hosted woff2 fonts, story data, UI svgs, all models (+ Draco decoder),
@@ -237,7 +237,7 @@ self.addEventListener('fetch', e => {
     const clean = url.origin + url.pathname;
     if (req.mode === 'navigate' && clean.startsWith(scope.href)) {
       const shell = byUrl.get(abs(SHELL_FILE)), root = /\/(index\.html)?$/.test(clean);
-      if (shell && (GAME_AT_ROOT ? root : clean === abs('play'))) { e.respondWith(fromShell(req, shell)); return; }
+      if (shell && ((GAME_AT_ROOT && root) || clean === abs('play'))) { e.respondWith(fromShell(req, shell)); return; }
       // the landing page is never cached; offline, "/" still opens the game that is on the device
       if (shell && root) { e.respondWith(fetch(req).catch(() => fromShell(req, shell))); return; }
     }

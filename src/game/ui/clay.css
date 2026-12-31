@@ -264,6 +264,8 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 #support .sup-pay:hover:not(:disabled) { filter: brightness(1.05); transform: translateY(-1px); }
 #support .sup-pay:active:not(:disabled) { transform: scale(.98); }
 #support .sup-pay:disabled { opacity: .55; cursor: default; }
+#support .sup-amounts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#support .sup-amounts.one { grid-template-columns: 1fr; }
 #support .sup-done { min-width: 150px; min-height: 46px; padding: 10px 26px; border: 0; border-radius: 999px;
   background: var(--c-bg2); color: var(--c-ink); font: 800 16px/1.2 var(--ui); box-shadow: var(--clay-sm); }
 #support .sup-done:active { box-shadow: var(--clay-well); transform: scale(.97); }
@@ -300,3 +302,14 @@ body.touch #install-pop.show { transform: translate(-50%, 0) scale(1); }
 #first .heroes b { font: 800 22px/1.2 var(--ui); }
 #first .heroes button:focus-visible { outline: 0; box-shadow: var(--clay-sm), 0 0 0 3px var(--c-teal); }
 #first .heroes button:active { box-shadow: var(--clay-well); transform: scale(.98); }
+
+/* ---- the heart that opens it: under the points on the game screen, in the top corner of the title screen ------------ */
+#hud-support, #title-support { display: grid; place-items: center; color: #fff; background: var(--c-coral); box-shadow: var(--clay-color); cursor: pointer; transition: transform .12s, filter .15s; }
+#hud-support[hidden], #title-support[hidden] { display: none; }
+#hud-support:hover, #title-support:hover { filter: brightness(1.06); }
+#hud-support:active, #title-support:active { transform: scale(.93); }
+#hud-support { position: absolute; top: 230px; inset-inline-end: 24px; width: 48px; height: 48px; border: 0; border-radius: 50%; font-size: 24px; }
+#title-support { position: absolute; z-index: 2; top: calc(var(--sa-t) + 16px); inset-inline-end: calc(var(--sa-r) + 16px); display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; font: 800 15px/1.2 var(--ui); }
+#title-support .ic { font-size: 20px; }
+@media (max-width: 700px) { #hud-support { top: 184px; } }
+@media (max-height: 500px) { #hud-support { top: 10px; inset-inline-end: 118px; width: 44px; height: 44px; font-size: 22px; } }

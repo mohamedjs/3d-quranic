@@ -378,6 +378,15 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
     if (storyFinished) askReview(save.done.length);
   }
 
+  // «Support the game», from the heart on the game screen or on the title screen
+  async function openSupport(prods) {
+    if (mode === 'title') { if (!starting) await ui.supportCard(prods); return; }
+    if (mode !== 'explore') return;
+    setMode('panel'); player.enabled = false; player.target = null;
+    await ui.supportCard(prods);
+    setMode('explore'); player.enabled = true;
+  }
+
   async function panel(kind) {
     if (mode !== 'explore') return;
     setMode('panel'); player.enabled = false; player.target = null;
@@ -501,6 +510,7 @@ export function createGame({ camera, mapCanvas, data, scene, colliders }) {
   // New Journey: pick the difficulty first (Easy 20 % · Medium 50 % · Hard 90 % of each story's coins)
   $('btn-new').onclick = () => withHero(() => ui.difficultyPicker(d => begin(true, d)));
   $('btn-settings').onclick = () => ui.settings(() => { wiping = true; try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } clearBackup().then(() => location.reload()); }, { canChangeQuality: canChangeQuality() });
+  setTimeout(() => ui.supportButtons(openSupport), 2500);          // after the world has loaded
   $('btn-continue').hidden = !(save.done.length || save.pos);
   document.querySelector('#reward .medal').innerHTML = MEDAL;
   lastLang = save.settings.lang;

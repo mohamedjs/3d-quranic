@@ -6,7 +6,7 @@ import { canDownload, verseOnly, downloadAllStories, offlineMissing, offlineKey 
 import { pwa, canInstall, installApp, isStandalone } from '../../pwa/pwa.js';
 import { categoryIcon, DIFF_KEYS } from '../systems/progress.js';
 import { isMobile } from '../systems/quality.js';
-import { supportAvailable, loadProduct, buy } from '../systems/support.js';
+import { supportAvailable, loadProducts, buy } from '../systems/support.js';
 import { isTouchDevice } from './joystick.js';
 import { reviewAvailable, openReviewPage } from '../systems/review.js';
 
@@ -72,7 +72,7 @@ export const STR = {
     difficulty: 'مستوى الصعوبة', diffNote: 'يُطبَّق على القصص التي لم تُفتح بعد', gateObj: 'اجمع العملات', gatePrep: 'نجهّز العملات على الطريق…', gateOpen: 'فتحت القصة! 🎉',
     gateLine: n => `اجمع ${n === 1 ? 'عملة واحدة أخرى' : n === 2 ? 'عملتين أخريين' : n <= 10 ? `${arDigits(n)} عملات أخرى` : `${arDigits(n)} عملة أخرى`} على الطريق لتفتح القصة!`,
     stGated: 'اجمع العملات', stChain: 'بعد القصة السابقة', catEmpty: 'قصص هذا القسم قريبًا إن شاء الله', coinsWord: 'عملة',
-    stickRow: 'مكان عصا الحركة', stickLeft: 'الشمال', stickRight: 'اليمين', rateRow: 'قيّم اللعبة', rateGo: 'قيّم', supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل',
+    stickRow: 'مكان عصا الحركة', stickLeft: 'الشمال', stickRight: 'اليمين', rateRow: 'قيّم اللعبة', rateGo: 'قيّم', supRow: 'ادعم اللعبة', supOpen: 'للأهل', supGate: 'سؤال للأهل', supPick: 'اختر المبلغ',
     supText: 'دفعة اختيارية لمرة واحدة تساعدنا على تطوير اللعبة. كل القصص متاحة بدونها.',
     supPay: 'ادعم بـ {price}', supThanks: 'شكرًا لدعمكم!',
     supPending: 'الدفع قيد الانتظار، وسيكتمل من المتجر.', supError: 'لم يتم الدفع. حاول مرة أخرى.',
@@ -101,7 +101,7 @@ export const STR = {
     difficulty: 'Difficulty', diffNote: 'Applies to the stories that are not open yet', gateObj: 'Collect coins', gatePrep: 'Laying out the coins on the way…', gateOpen: 'Story unlocked! 🎉',
     gateLine: n => `Collect ${n} more coin${n === 1 ? '' : 's'} on the way to open the story!`,
     stGated: 'Collect coins', stChain: 'After the previous story', catEmpty: 'Stories for this section are coming soon, in sha Allah', coinsWord: 'coins',
-    stickRow: 'Joystick side', stickLeft: 'Left', stickRight: 'Right', rateRow: 'Rate the game', rateGo: 'Rate', supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents',
+    stickRow: 'Joystick side', stickLeft: 'Left', stickRight: 'Right', rateRow: 'Rate the game', rateGo: 'Rate', supRow: 'Support the game', supOpen: 'For parents', supGate: 'A question for parents', supPick: 'Choose an amount',
     supText: 'An optional one-time payment that helps us improve the game. Every story is available without it.',
     supPay: 'Support with {price}', supThanks: 'Thank you for your support!',
     supPending: 'The payment is pending. The store will complete it.', supError: 'The payment did not go through. Please try again.',
@@ -130,7 +130,7 @@ export const STR = {
     difficulty: 'Уровень сложности', diffNote: 'Действует для историй, которые ещё не открыты', gateObj: 'Собери монеты', gatePrep: 'Раскладываем монеты на пути…', gateOpen: 'История открыта! 🎉',
     gateLine: n => `Собери ещё ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'монету' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'монеты' : 'монет'} на пути, чтобы открыть историю!`,
     stGated: 'Собери монеты', stChain: 'После предыдущей истории', catEmpty: 'Истории этого раздела скоро появятся, ин ша Аллах', coinsWord: 'монет',
-    stickRow: 'Сторона джойстика', stickLeft: 'Слева', stickRight: 'Справа', rateRow: 'Оценить игру', rateGo: 'Оценить', supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей',
+    stickRow: 'Сторона джойстика', stickLeft: 'Слева', stickRight: 'Справа', rateRow: 'Оценить игру', rateGo: 'Оценить', supRow: 'Поддержать игру', supOpen: 'Для родителей', supGate: 'Вопрос для родителей', supPick: 'Выберите сумму',
     supText: 'Необязательный разовый платёж, который помогает развивать игру. Все истории доступны и без него.',
     supPay: 'Поддержать: {price}', supThanks: 'Спасибо за поддержку!',
     supPending: 'Платёж ожидает завершения в магазине приложений.', supError: 'Платёж не прошёл. Попробуйте ещё раз.',
@@ -159,7 +159,7 @@ export const STR = {
     difficulty: 'Schwierigkeit', diffNote: 'Gilt für die Geschichten, die noch nicht offen sind', gateObj: 'Sammle Münzen', gatePrep: 'Die Münzen werden auf den Weg gelegt…', gateOpen: 'Geschichte freigeschaltet! 🎉',
     gateLine: n => `Sammle noch ${n === 1 ? 'eine Münze' : `${n} Münzen`} auf dem Weg, um die Geschichte zu öffnen!`,
     stGated: 'Sammle Münzen', stChain: 'Nach der vorigen Geschichte', catEmpty: 'Die Geschichten dieses Bereichs kommen bald, in scha Allah', coinsWord: 'Münzen',
-    stickRow: 'Joystick-Seite', stickLeft: 'Links', stickRight: 'Rechts', rateRow: 'Das Spiel bewerten', rateGo: 'Bewerten', supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern',
+    stickRow: 'Joystick-Seite', stickLeft: 'Links', stickRight: 'Rechts', rateRow: 'Das Spiel bewerten', rateGo: 'Bewerten', supRow: 'Das Spiel unterstützen', supOpen: 'Für Eltern', supGate: 'Eine Frage für Eltern', supPick: 'Wählt einen Betrag',
     supText: 'Eine freiwillige einmalige Zahlung, die uns hilft, das Spiel zu verbessern. Alle Geschichten gibt es auch ohne sie.',
     supPay: 'Mit {price} unterstützen', supThanks: 'Danke für eure Unterstützung!',
     supPending: 'Die Zahlung steht noch aus. Der App-Store schließt sie ab.', supError: 'Die Zahlung hat nicht geklappt. Bitte versuche es erneut.',
@@ -188,7 +188,7 @@ export const STR = {
     difficulty: 'Difficulté', diffNote: 'S’applique aux histoires pas encore ouvertes', gateObj: 'Ramasse des pièces', gatePrep: 'On pose les pièces sur le chemin…', gateOpen: 'Histoire ouverte ! 🎉',
     gateLine: n => `Ramasse encore ${n === 1 ? 'une pièce' : `${n} pièces`} sur le chemin pour ouvrir l’histoire !`,
     stGated: 'Ramasse des pièces', stChain: 'Après l’histoire précédente', catEmpty: 'Les histoires de cette partie arrivent bientôt, in cha Allah', coinsWord: 'pièces',
-    stickRow: 'Côté du joystick', stickLeft: 'Gauche', stickRight: 'Droite', rateRow: 'Noter le jeu', rateGo: 'Noter', supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents',
+    stickRow: 'Côté du joystick', stickLeft: 'Gauche', stickRight: 'Droite', rateRow: 'Noter le jeu', rateGo: 'Noter', supRow: 'Soutenir le jeu', supOpen: 'Pour les parents', supGate: 'Une question pour les parents', supPick: 'Choisissez un montant',
     supText: 'Un paiement unique et facultatif qui nous aide à améliorer le jeu. Toutes les histoires restent accessibles sans lui.',
     supPay: 'Soutenir : {price}', supThanks: 'Merci pour votre soutien !',
     supPending: 'Le paiement est en attente. La boutique le finalisera.', supError: 'Le paiement n’a pas abouti. Réessayez.',
@@ -258,6 +258,7 @@ export class UI {
     for (const b of $('dock').children) b.title = S[b.dataset.open === 'settings' ? 'settings' : b.dataset.open];
     $('walk').title = S.walk; $('walk').setAttribute('aria-label', S.walk);
     for (const b of document.querySelectorAll('#zoom button[data-zoom]')) { b.title = S[b.dataset.zoom === 'in' ? 'zoomIn' : 'zoomOut']; b.setAttribute('aria-label', b.title); }
+    for (const b of document.querySelectorAll('.sup-heart')) { b.title = S.supRow; b.setAttribute('aria-label', S.supRow); const l = b.querySelector('span'); if (l) l.textContent = S.supRow; }
     this.setPoints();
     pwa.relabel?.();
   }
@@ -716,10 +717,10 @@ export class UI {
     }).catch(() => {});
     const sup = f.querySelector('.sup-row');
     if (sup && supportAvailable()) {
-      loadProduct().then(prod => {
-        if (!prod || !f.isConnected) return;
+      loadProducts().then(prods => {
+        if (!prods.length || !f.isConnected) return;
         sup.hidden = false;
-        sup.querySelector('.sup-go').onclick = () => this.supportCard(prod);
+        sup.querySelector('.sup-go').onclick = () => this.supportCard(prods);
       });
     }
     const rate = f.querySelector('.rate-go');
@@ -729,9 +730,10 @@ export class UI {
 
   // Separate overlay card for «Support the game» (for parents, in the phone apps only). Lives outside the settings
   // <form> and preserves Settings' closePanel so Escape / Android back closes this card first and Settings second.
-  supportCard(prod) {
+  // Resolves when the card is closed.
+  supportCard(prods) {
     const prev = $('support');
-    if (prev && !prev.dataset.closing) return;
+    if (prev && !prev.dataset.closing) return Promise.resolve();
     prev?.remove();
     const S = this.S, ar = this.save.settings.lang === 'ar';
     const num = n => (ar ? arDigits(n) : String(n));
@@ -741,7 +743,8 @@ export class UI {
       <div class="sup-body"></div></div>`;
     document.body.append(el);
     const body = el.querySelector('.sup-body');
-    let closed = false, busy = false;
+    let closed = false, busy = false, done;
+    const whenClosed = new Promise(res => { done = res; });
     const prevClose = this.closePanel;
     const close = () => {
       if (closed) return;
@@ -750,6 +753,7 @@ export class UI {
       el.dataset.closing = '1';
       el.classList.remove('show');
       setTimeout(() => el.remove(), 220);
+      done();
     };
     this.closePanel = close;
     el.querySelector('.x').onclick = close;
@@ -762,11 +766,20 @@ export class UI {
       }
       return arr;
     };
-    const payLabel = esc(S.supPay).replace('{price}', `<bdi>${esc(prod.price)}</bdi>`);
-    const runPay = async btn => {
+    // several amounts: one button each with only the price; a single one keeps «Support with …»
+    const amounts = () => {
+      const many = prods.length > 1;
+      return `${many ? `<p class="sup-gate">${esc(S.supPick)}</p>` : ''}<div class="sup-amounts${many ? '' : ' one'}">${prods.map(p => {
+        const price = `<bdi>${esc(p.price)}</bdi>`;
+        return `<button type="button" class="sup-pay" data-id="${esc(p.id)}"${many ? ` aria-label="${esc(S.supPay.replace('{price}', p.price))}"` : ''}>${many ? price : esc(S.supPay).replace('{price}', () => price)}</button>`;
+      }).join('')}</div>`;
+    };
+    const bindAmounts = () => { for (const b of body.querySelectorAll('.sup-pay')) b.onclick = () => runPay(b.dataset.id); };
+    const runPay = async id => {
       if (busy || closed) return;
-      busy = true; btn.disabled = true;
-      const res = await buy();
+      busy = true;
+      for (const b of body.querySelectorAll('.sup-pay')) b.disabled = true;
+      const res = await buy(id);
       busy = false;
       if (closed) return;
       if (res === 'paid') showEnd(S.supThanks, 'ok');
@@ -775,16 +788,12 @@ export class UI {
       else showPay();
     };
     const showPay = () => {
-      body.innerHTML = `<p class="sup-text">${esc(S.supText)}</p>
-        <button type="button" class="sup-pay">${payLabel}</button>`;
-      const btn = body.querySelector('.sup-pay');
-      btn.onclick = () => runPay(btn);
+      body.innerHTML = `<p class="sup-text">${esc(S.supText)}</p>${amounts()}`;
+      bindAmounts();
     };
     const showError = () => {
-      body.innerHTML = `<p class="sup-msg err">${esc(S.supError)}</p>
-        <button type="button" class="sup-pay">${payLabel}</button>`;
-      const btn = body.querySelector('.sup-pay');
-      btn.onclick = () => runPay(btn);
+      body.innerHTML = `<p class="sup-msg err">${esc(S.supError)}</p>${amounts()}`;
+      bindAmounts();
     };
     const showEnd = (text, cls) => {
       body.innerHTML = `<p class="sup-msg${cls ? ' ' + cls : ''}">${esc(text)}</p>
@@ -810,6 +819,20 @@ export class UI {
     };
     showGate(null);
     requestAnimationFrame(() => el.classList.add('show'));
+    return whenClosed;
+  }
+
+  // The heart on the game screen and the title screen. Hidden until the store returns the amounts, so it is never a
+  // dead button; the parents' question comes before any price.
+  supportButtons(onOpen) {
+    if (!supportAvailable()) return;
+    const show = () => loadProducts().then(prods => {
+      if (!prods.length) return;
+      removeEventListener('online', show);
+      for (const b of document.querySelectorAll('.sup-heart')) { b.hidden = false; b.onclick = () => onOpen(prods); }
+    });
+    addEventListener('online', show);
+    show();
   }
 
   // "New in the journey": the same card as the reward, with the message we posted in news.json.

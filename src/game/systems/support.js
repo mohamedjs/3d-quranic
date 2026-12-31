@@ -1,8 +1,12 @@
-// One-time «Support the game» payment through Google Play or the App Store (phone apps only).
+// One-time «Support the game» payments (four amounts) through Google Play or the App Store (phone apps only).
 // The only file in the app that imports @capgo/native-purchases.
 // No telemetry, no storage, no logging of purchase tokens or order ids.
 
-export const PRODUCT_ID = 'support_game';
+// About $2, $5, $10 and $20; the store decides the price in each country.
+export const PRODUCT_IDS = ['support_2', 'support_5', 'support_10', 'support_20'];
+// The single amount of the versions before 1.0.9. Shown only while the store doesn't return the four above.
+const OLD_ID = 'support_game';
+const ALL_IDS = [...PRODUCT_IDS, OLD_ID];
 
 const platform = () => (typeof window !== 'undefined' && window.Capacitor?.getPlatform?.()) || 'web';
 const isAndroid = () => platform() === 'android';
@@ -22,28 +26,34 @@ function devFake() {
 // The plugin is used inside `then`, never returned: Capacitor plugin proxies look like promises and hang.
 const billing = fn => import('@capgo/native-purchases').then(({ NativePurchases }) => fn(NativePurchases));
 
-let productReq = null;
+let productsReq = null;
 
 export function supportAvailable() {
   if (import.meta.env.DEV && devFake()) return true;
   return hasStore();
 }
 
-export function loadProduct() {
+// → [{ id, price }], smallest amount first; empty when the store can't be reached. The prices are the store's own text.
+export function loadProducts() {
   if (import.meta.env.DEV) {
     const fake = devFake();
-    if (fake) return Promise.resolve(fake === 'none' ? null : { price: '100 EGP' });
+    if (fake) return Promise.resolve(fake === 'none' ? [] : PRODUCT_IDS.map((id, n) => ({ id, price: ['$1.99', '$4.99', '$9.99', '$19.99'][n] })));
   }
-  if (!hasStore()) return Promise.resolve(null);
-  if (productReq) return productReq;
-  productReq = billing(NP => NP.getProduct({ productIdentifier: PRODUCT_ID, productType: 'inapp' }))
+  if (!hasStore()) return Promise.resolve([]);
+  if (productsReq) return productsReq;
+  productsReq = billing(NP => NP.getProducts({ productIdentifiers: ALL_IDS, productType: 'inapp' }))
     .then(res => {
-      const price = res?.product?.priceString;
-      return typeof price === 'string' && price.trim() ? { price } : null;
+      const found = new Map();
+      for (const p of Array.isArray(res?.products) ? res.products : []) {
+        const price = p?.priceString;
+        if (ALL_IDS.includes(p?.identifier) && !found.has(p.identifier) && typeof price === 'string' && price.trim()) found.set(p.identifier, { id: p.identifier, price });
+      }
+      const tiers = PRODUCT_IDS.filter(id => found.has(id)).map(id => found.get(id));
+      return tiers.length ? tiers : found.has(OLD_ID) ? [found.get(OLD_ID)] : [];
     })
-    .catch(() => null)
-    .finally(() => { productReq = null; });
-  return productReq;
+    .catch(() => [])
+    .finally(() => { productsReq = null; });
+  return productsReq;
 }
 
 // Android only: on iOS the plugin itself finishes every transaction, late ones included.
@@ -53,7 +63,7 @@ export async function finishLeftovers() {
     const res = await billing(NP => NP.getPurchases({ productType: 'inapp' }));
     const purchases = Array.isArray(res?.purchases) ? res.purchases : [];
     for (const p of purchases) {
-      if (p?.productIdentifier !== PRODUCT_ID) continue;
+      if (!ALL_IDS.includes(p?.productIdentifier)) continue;
       if (p.purchaseState !== '1') continue;   // leave PENDING and other states alone
       if (!p.purchaseToken) continue;
       try {
@@ -63,14 +73,14 @@ export async function finishLeftovers() {
   } catch { /* ignore */ }
 }
 
-const purchaseOnce = () => billing(NP => NP.purchaseProduct({
-  productIdentifier: PRODUCT_ID,
+const purchaseOnce = id => billing(NP => NP.purchaseProduct({
+  productIdentifier: id,
   productType: 'inapp',
   quantity: 1,
   isConsumable: true,
 }));
 
-export async function buy() {
+export async function buy(id) {
   if (import.meta.env.DEV) {
     const fake = devFake();
     if (fake) {
@@ -81,7 +91,7 @@ export async function buy() {
   if (!hasStore()) return 'error';
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      await purchaseOnce();
+      await purchaseOnce(id);
       return 'paid';
     } catch (err) {
       // Android gives a code; iOS gives only a message (@capgo/native-purchases 8.11.2).

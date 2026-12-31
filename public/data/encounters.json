@@ -16902,6 +16902,7 @@
         "en": "Dawud: The Mountains and Birds Sing Praise",
         "ru": "Дауд, мир ему: горы и птицы славят Аллаха",
         "de": "Dawud: Berge und Vögel loben Allah",
+        "uz": "Dovud alayhissalom: tog‘lar va qushlar tasbeh aytadi",
         "fr": "Dawud : les montagnes et les oiseaux glorifient Allah"
       },
       "host": "sheikh",
@@ -17030,6 +17031,7 @@
         "en": "Assalamu alaykum, my boy! Listen to the birds above the hills… come and hear about a prophet they used to praise Allah with.",
         "ru": "Ассаляму алейкум, сынок! Послушай птиц над холмами… Подойди, мы расскажем о пророке, вместе с которым они славили Аллаха.",
         "de": "Assalamu alaikum, mein Junge! Hör mal, die Vögel über den Hügeln… Komm, wir erzählen dir von einem Propheten, mit dem sie Allah lobten.",
+        "uz": "Assalomu alaykum, bolajonim! Tepaliklar ustidagi qushlar ovoziga quloq sol… kel, senga qushlar birga tasbeh aytgan payg‘ambar haqida aytib beramiz.",
         "fr": "Assalamou alaykoum, mon grand ! Écoute les oiseaux au-dessus des collines… Viens, on va te parler d'un prophète avec qui ils glorifiaient Allah."
       },
       "locked": {
@@ -17037,6 +17039,7 @@
         "en": "Hello, my boy! First hear “Shu'ayb and the Fair Scale” on the desert road, then come to us.",
         "ru": "Здравствуй, сынок! Сначала послушай историю «Шуайб, мир ему, и честные весы» на дороге в пустыню, а потом приходи к нам.",
         "de": "Hallo, mein Junge! Hör dir zuerst „Schuaib und die gerechte Waage“ am Wüstenweg an, dann komm zu uns.",
+        "uz": "Salom, bolajonim! Avval sahro yo‘lida «Shu’ayb alayhissalom va adolatli tarozi» qissasini eshit, keyin bizning oldimizga kel.",
         "fr": "Bonjour, mon petit ! Si tu veux écouter « Shu'ayb et la balance juste », c'est sur la route du désert ! Et après, n'hésite pas à revenir nous voir !"
       },
       "after": {
@@ -17044,6 +17047,7 @@
         "en": "Praise Allah often, and do your work well.",
         "ru": "Часто восхваляй Аллаха и делай своё дело хорошо.",
         "de": "Lobe Allah oft und mach deine Arbeit gut.",
+        "uz": "Allohga ko‘p tasbeh ayt va ishingni puxta qil.",
         "fr": "Glorifie Allah souvent, et fais bien ton travail."
       },
       "sources": [
@@ -17064,6 +17068,7 @@
           "en": "Assalamu alaykum, my boy! How beautiful the morning is by the mountains! It makes me think of Allah's prophet Dawud, peace be upon him. Allah gave him the Zabur, wisdom and a kingdom.",
           "ru": "Ассаляму алейкум, сынок! Как прекрасно утро у гор! Здесь я вспоминаю пророка Аллаха Дауда, мир ему. Аллах дал ему Забур, мудрость и царство.",
           "de": "Assalamu alaikum, mein Junge! Wie schön der Morgen bei den Bergen ist! Hier denke ich an Allahs Propheten Dawud, Friede sei mit ihm. Allah gab ihm den Zabur, Weisheit und ein Königreich.",
+          "uz": "Assalomu alaykum, bolajonim! Tog‘lar yonida tong qanday go‘zal! Bu yerda Allohning payg‘ambari Dovud alayhissalom esimga tushadi. Alloh unga Zabur, hikmat va podshohlik bergan.",
           "fr": "Assalamou alaykoum, mon grand ! Que le matin est beau près des montagnes ! Ici, je pense au prophète Dawud, que la paix soit sur lui. Allah lui a donné le Zabur, la sagesse et un royaume."
         },
         {
@@ -17073,6 +17078,7 @@
           "en": "Do you know who praised Allah together with Dawud, peace be upon him?",
           "ru": "Ты знаешь, кто славил Аллаха вместе с Даудом, мир ему?",
           "de": "Weißt du, wer Allah zusammen mit Dawud, Friede sei mit ihm, gelobt hat?",
+          "uz": "Dovud alayhissalom bilan birga Allohga kim tasbeh aytganini bilasanmi?",
           "fr": "Tu sais qui glorifiait Allah avec Dawud, que la paix soit sur lui ?",
           "options": [
             {
@@ -17080,6 +17086,7 @@
               "en": "The mountains and the birds!",
               "ru": "Горы и птицы!",
               "de": "Die Berge und die Vögel!",
+              "uz": "Tog‘lar va qushlar!",
               "fr": "Les montagnes et les oiseaux !",
               "reply": [
                 {
@@ -17089,6 +17096,7 @@
                   "en": "Well done, my darling! They praised Allah with him, morning and evening.",
                   "ru": "Молодец! Они славили Аллаха вместе с ним утром и вечером.",
                   "de": "Gut gemacht, mein Schatz! Sie lobten Allah mit ihm, morgens und abends.",
+                  "uz": "Barakalla, jonim! Ular u bilan birga ertayu kech tasbeh aytishardi.",
                   "fr": "Bravo ! Ils glorifiaient Allah avec lui, matin et soir."
                 }
               ]
@@ -17098,6 +17106,7 @@
               "en": "No, who was it?",
               "ru": "Нет, а кто?",
               "de": "Nein, wer denn?",
+              "uz": "Yo‘q, u bilan birga kim tasbeh aytgan?",
               "fr": "Non, c'était qui ?",
               "reply": [
                 {
@@ -17107,6 +17116,7 @@
                   "en": "The mountains and the birds! They praised Allah with him, morning and evening.",
                   "ru": "Горы и птицы! Они славили Аллаха вместе с ним утром и вечером.",
                   "de": "Die Berge und die Vögel! Sie lobten Allah mit ihm, morgens und abends.",
+                  "uz": "Tog‘lar va qushlar! Ular u bilan birga ertayu kech tasbeh aytishardi.",
                   "fr": "Les montagnes et les oiseaux ! Ils glorifiaient Allah avec lui, matin et soir."
                 }
               ]
@@ -17128,6 +17138,7 @@
               "en": "Mountains that praise Allah! How?",
               "ru": "Горы славят Аллаха! Как это?",
               "de": "Berge, die Allah loben! Wie geht das?",
+              "uz": "Tog‘lar tasbeh aytadimi! Qanday qilib?",
               "fr": "Des montagnes qui glorifient Allah ! Comment ça ?",
               "reply": [
                 {
@@ -17137,6 +17148,7 @@
                   "en": "Everything praises Allah, but we don't understand how. And Allah made the mountains praise Him along with Dawud. That was a special gift.",
                   "ru": "Всё вокруг славит Аллаха, только мы этого не понимаем. А с Даудом Аллах велел горам славить Его вместе. Это был особый дар.",
                   "de": "Alles lobt Allah, nur verstehen wir es nicht. Und Allah ließ die Berge zusammen mit Dawud Sein Lob sprechen. Das war ein besonderes Geschenk.",
+                  "uz": "Hamma narsa Allohga hamd ila tasbeh aytadi, lekin biz ularning tasbehini tushunmaymiz. Alloh tog‘larni Dovud bilan birga tasbeh aytadigan qildi. Bu Allohning unga bergan fazli edi.",
                   "fr": "Tout glorifie Allah, mais nous ne le comprenons pas. Et Allah a fait que les montagnes Le glorifient avec Dawud. C'était un cadeau spécial."
                 }
               ]
@@ -17158,6 +17170,7 @@
               "en": "What else did Allah give him?",
               "ru": "А что ещё Аллах дал ему?",
               "de": "Was hat Allah ihm noch gegeben?",
+              "uz": "Alloh unga yana nima berdi?",
               "fr": "Qu'est-ce qu'Allah lui a donné d'autre ?",
               "reply": [
                 {
@@ -17166,6 +17179,7 @@
                   "en": "Allah made iron soft for him! And iron is very hard, as you know.",
                   "ru": "Аллах сделал для него мягким железо! А ведь железо очень твёрдое.",
                   "de": "Allah machte das Eisen für ihn weich! Und Eisen ist ja sehr hart.",
+                  "uz": "Alloh unga temirni yumshoq qilib berdi! Bilasan-ku, temir juda qattiq.",
                   "fr": "Allah a rendu le fer souple pour lui ! Et pourtant, le fer, c'est très dur."
                 },
                 {
@@ -17174,6 +17188,7 @@
                   "en": "And He taught him to make armour from it: shirts of iron rings that keep people safe from harm.",
                   "ru": "И научил его делать кольчуги — рубашки из железных колец, которые защищают людей.",
                   "de": "Und Er lehrte ihn, daraus Kettenhemden zu machen: Hemden aus Eisenringen, die Menschen schützen.",
+                  "uz": "Va unga temirdan sovut, ya’ni odamlarni ozordan asraydigan temir halqali ko‘ylak yasashni o‘rgatdi.",
                   "fr": "Et Il lui a appris à en faire des cottes de mailles : des chemises en anneaux de fer qui protègent les gens."
                 }
               ]
@@ -17187,6 +17202,7 @@
           "en": "What did Allah make soft for Dawud, peace be upon him?",
           "ru": "Что Аллах сделал мягким для Дауда, мир ему?",
           "de": "Was machte Allah für Dawud, Friede sei mit ihm, weich?",
+          "uz": "Alloh Dovud alayhissalomga nimani yumshatib berdi?",
           "fr": "Qu'est-ce qu'Allah a rendu souple pour Dawud, que la paix soit sur lui ?",
           "options": [
             {
@@ -17194,6 +17210,7 @@
               "en": "Iron",
               "ru": "Железо",
               "de": "Das Eisen",
+              "uz": "Temirni",
               "fr": "Le fer",
               "correct": true
             },
@@ -17202,6 +17219,7 @@
               "en": "Wood",
               "ru": "Дерево",
               "de": "Das Holz",
+              "uz": "Yog‘ochni",
               "fr": "Le bois"
             },
             {
@@ -17209,6 +17227,7 @@
               "en": "Glass",
               "ru": "Стекло",
               "de": "Das Glas",
+              "uz": "Shishani",
               "fr": "Le verre"
             }
           ],
@@ -17217,6 +17236,7 @@
             "en": "Remember what he made the armour from…",
             "ru": "Вспомни, из чего он делал кольчуги…",
             "de": "Denk daran, woraus er die Kettenhemden machte…",
+            "uz": "U sovutni nimadan yasaganini esla…",
             "fr": "Souviens-toi avec quoi il fabriquait les cottes de mailles…"
           },
           "praise": {
@@ -17224,6 +17244,7 @@
             "en": "Well done, my boy! Allah made iron soft for him, and he did his work with great care.",
             "ru": "Молодец, сынок! Аллах сделал для него железо мягким, и он работал очень старательно.",
             "de": "Gut gemacht, mein Junge! Allah machte das Eisen für ihn weich, und er arbeitete sehr sorgfältig.",
+            "uz": "Barakalla, bolajonim! Alloh unga temirni yumshatdi, u esa hunarini puxta qildi.",
             "fr": "Bravo ! Allah a rendu le fer souple pour lui, et il a fait son travail avec soin."
           }
         },
@@ -17242,6 +17263,7 @@
               "en": "He was a king, so why did he work with his hands?",
               "ru": "Он был царём, зачем же он работал руками?",
               "de": "Er war doch König. Warum hat er mit den Händen gearbeitet?",
+              "uz": "U podshoh bo‘lsa, nega o‘z qo‘li bilan ishlagan?",
               "fr": "Il était roi, alors pourquoi travaillait-il de ses mains ?",
               "reply": [
                 {
@@ -17250,6 +17272,7 @@
                   "en": "Because the best food is the food you earn yourself. The Prophet ﷺ told us that Dawud ate from the work of his own hands.",
                   "ru": "Потому что лучшая еда — та, что заработана своим трудом. Пророк ﷺ рассказал нам, что Дауд ел то, что зарабатывал своими руками.",
                   "de": "Weil das beste Essen das ist, das man sich selbst verdient. Der Prophet ﷺ hat uns erzählt, dass Dawud von der Arbeit seiner eigenen Hände aß.",
+                  "uz": "Chunki eng pokiza taom — inson o‘z mehnati bilan topgani. Payg‘ambarimiz ﷺ bizga Dovud o‘z qo‘li mehnatidan yeganini aytganlar.",
                   "fr": "Parce que la meilleure nourriture, c'est celle qu'on gagne par son travail. Le Prophète ﷺ nous a dit que Dawud mangeait de ce qu'il gagnait de ses mains."
                 },
                 {
@@ -17258,6 +17281,7 @@
                   "en": "And Allah told the family of Dawud to work in gratitude to Him. So we say thank you with what we do, not only with words.",
                   "ru": "И Аллах велел семье Дауда трудиться в благодарность Ему. Значит, благодарят не только словами, но и делами.",
                   "de": "Und Allah befahl der Familie Dawuds, aus Dankbarkeit zu arbeiten. Danke sagt man also auch mit Taten, nicht nur mit Worten.",
+                  "uz": "Alloh Dovud oilasiga shukr qilib amal qilishni buyurdi. Demak, shukr faqat so‘z bilan emas, amal bilan ham bo‘ladi.",
                   "fr": "Et Allah a dit à la famille de Dawud de travailler par gratitude. On dit donc merci aussi par ses actes, pas seulement par des mots."
                 }
               ]
@@ -17271,6 +17295,7 @@
           "en": "Come, let's hear the verses from Surat Saba about the mountains, the birds and the iron.",
           "ru": "Давай послушаем аяты из суры «Саба» о горах, птицах и железе.",
           "de": "Komm, lass uns die Verse aus der Sure Saba über die Berge, die Vögel und das Eisen anhören.",
+          "uz": "Kel, Saba’ surasidan tog‘lar, qushlar va temir haqidagi oyatlarni eshitamiz.",
           "fr": "Viens, écoutons les versets de la sourate Saba sur les montagnes, les oiseaux et le fer."
         },
         {
@@ -17285,6 +17310,7 @@
           "en": "So what do we learn from the story of Dawud, peace be upon him?",
           "ru": "Так чему нас учит история Дауда, мир ему?",
           "de": "Was lernen wir also aus der Geschichte von Dawud, Friede sei mit ihm?",
+          "uz": "Xo‘sh, Dovud alayhissalom qissasidan qanday saboq olamiz?",
           "fr": "Alors, qu'est-ce que l'histoire de Dawud, que la paix soit sur lui, nous apprend ?",
           "options": [
             {
@@ -17292,6 +17318,7 @@
               "en": "To remember Allah often, do our work well, and thank Him",
               "ru": "Часто поминать Аллаха, хорошо трудиться и благодарить Его",
               "de": "Oft an Allah zu denken, unsere Arbeit gut zu machen und Ihm zu danken",
+              "uz": "Allohni ko‘p zikr qilamiz, ishimizni puxta qilamiz va Unga shukr aytamiz",
               "fr": "Se souvenir souvent d'Allah, bien faire notre travail et Le remercier",
               "correct": true
             },
@@ -17300,6 +17327,7 @@
               "en": "To leave the work to others",
               "ru": "Оставлять работу другим",
               "de": "Die Arbeit den anderen zu überlassen",
+              "uz": "Ishni boshqalarga tashlab qo‘yamiz",
               "fr": "Laisser le travail aux autres"
             },
             {
@@ -17307,6 +17335,7 @@
               "en": "To show off what we have",
               "ru": "Гордиться тем, что у нас есть",
               "de": "Mit dem anzugeben, was wir haben",
+              "uz": "Bor narsamiz bilan kibrlanamiz",
               "fr": "Se vanter de ce qu'on a"
             }
           ],
@@ -17315,6 +17344,7 @@
             "en": "Remember: he was a king, and yet what did he do with his hands?",
             "ru": "Вспомни: он был царём, но что он делал своими руками?",
             "de": "Denk daran: Er war König, und was tat er trotzdem mit seinen Händen?",
+            "uz": "Esla: u podshoh edi, shunday bo‘lsa ham qo‘li bilan nima qilardi?",
             "fr": "Souviens-toi : il était roi, et pourtant, que faisait-il de ses mains ?"
           },
           "praise": {
@@ -17322,6 +17352,7 @@
             "en": "Excellent, my darling! Subhanallahi wa bihamdih: glory and praise be to Allah.",
             "ru": "Отлично! Субханаллахи ва бихамдих — пречист Аллах, хвала Ему!",
             "de": "Ausgezeichnet, mein Schatz! Subhanallahi wa bihamdih: Gepriesen sei Allah, und Ihm gehört das Lob.",
+            "uz": "Juda soz, jonim! Subhanallohi va bihamdih, ya’ni Alloh pokdir va Unga hamd bo‘lsin.",
             "fr": "Excellent ! Subhanallahi wa bihamdih : gloire et louange à Allah."
           }
         },
@@ -17332,6 +17363,7 @@
           "en": "Subhanallah! I will praise Allah every morning with the birds!",
           "ru": "Субханаллах! Я буду славить Аллаха каждое утро вместе с птицами!",
           "de": "Subhanallah! Ich will Allah jeden Morgen mit den Vögeln loben!",
+          "uz": "Subhanalloh! Men har tongda qushlar bilan birga Allohga tasbeh aytaman!",
           "fr": "Subhanallah ! Je glorifierai Allah chaque matin avec les oiseaux !"
         },
         {
@@ -17344,6 +17376,7 @@
         "en": "You learned the story of Dawud, peace be upon him, and the mountains that praise Allah.",
         "ru": "Теперь ты знаешь историю Дауда, мир ему, и гор, славящих Аллаха.",
         "de": "Du hast die Geschichte von Dawud, Friede sei mit ihm, und den Bergen gelernt, die Allah loben.",
+        "uz": "Sen Dovud alayhissalom va tasbeh aytadigan tog‘lar qissasini o‘rganding.",
         "fr": "Tu as appris l'histoire de Dawud, que la paix soit sur lui, et des montagnes qui glorifient Allah."
       },
       "narration": {
@@ -17351,6 +17384,7 @@
         "en": "Go up to Sheikh Younis and Aunt Salma by the hills, at the end of the north road.",
         "ru": "Поднимись к шейху Юнусу и тёте Сальме у холмов, в конце северной дороги.",
         "de": "Geh hinauf zu Scheich Younis und Tante Salma bei den Hügeln, am Ende des Nordweges.",
+        "uz": "Shimoliy yo‘l oxiridagi tepaliklarga chiq, u yerda Yunus domla bilan Salma xola bor.",
         "fr": "Monte voir Cheikh Younis et Tante Salma près des collines, au bout du chemin du nord."
       }
     },

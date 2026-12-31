@@ -460,7 +460,7 @@
           },
           "ru": "Как ты думаешь, кто остановил войско и защитил Каабу?",
           "de": "Was meinst du: Wer hat das Heer aufgehalten und die Kaaba beschützt?",
-          "uz": "Sening-cha, qo‘shinni kim to‘xtatib, Ka’bani asradi?",
+          "uz": "Seningcha, qo‘shinni kim to‘xtatib, Ka’bani asradi?",
           "fr": "À ton avis, qui a arrêté l'armée et protégé la Kaaba ?"
         },
         {
@@ -675,7 +675,7 @@
         "en": "Go to Grandma Zainab's house by the canal — she and Grandpa Salim are waiting on the mastaba.",
         "ru": "Иди к дому бабушки Зейнаб у канала: она и дедушка Салим сидят на мастабе и ждут тебя.",
         "de": "Geh zum Haus von Oma Zainab am Kanal — sie und Opa Salim warten auf der Mastaba.",
-        "uz": "Ariq bo‘yidagi Zaynab buvining uyiga bor. U bilan Salim bobo supada seni kutib o‘tirishibdi.",
+        "uz": "Ariq bo‘yidagi Zaynab buvining uyiga bor. U Salim bobo bilan supada seni kutib o‘tirishibdi.",
         "fr": "Va à la maison de Mamie Zainab près du canal — elle est assise avec Papi Salim sur le banc devant leur maison."
       }
     },
@@ -1147,7 +1147,7 @@
           "en": "There was a boy called Yusuf, the son of Prophet Ya'qub, peace be upon them both. In a dream, Yusuf saw eleven stars, the sun and the moon — all bowing down to him!",
           "ru": "Жил-был мальчик по имени Юсуф, сын пророка Якуба (мир им обоим). Однажды Юсуф увидел во сне одиннадцать звёзд, солнце и луну — и они склонялись перед ним!",
           "de": "Es gab einen Jungen namens Yusuf, den Sohn des Propheten Ya'qub, Friede sei mit ihnen beiden. Im Traum sah Yusuf elf Sterne, die Sonne und den Mond — und alle warfen sich vor ihm nieder!",
-          "uz": "Yusuf degan bir bola bor edi. U Ya’qub payg‘ambarning o‘g‘li edi, ikkalalariga Allohning salomi bo‘lsin. Yusuf tushida o‘n bitta yulduz, quyosh va oy o‘ziga sajda qilayotganini ko‘rdi!",
+          "uz": "Yusuf degan bir bola bor edi. U Ya’qub payg‘ambarning o‘g‘li edi, alayhimassalom. Yusuf tushida o‘n bitta yulduz, quyosh va oy o‘ziga sajda qilayotganini ko‘rdi!",
           "fr": "Il y avait un garçon nommé Yusuf, le fils du Prophète Ya'qub, que la paix soit sur eux deux. Dans un rêve, Yusuf vit onze étoiles, le soleil et la lune — et tous se prosternaient devant lui !"
         },
         {
@@ -1297,7 +1297,7 @@
         "en": "Visit Grandma Amina in the palm oasis — she has a story about a wonderful dream.",
         "ru": "Навести бабушку Амину в пальмовом оазисе: она знает историю об удивительном сне.",
         "de": "Besuche Oma Amina in der Palmenoase — sie hat eine Geschichte über einen wunderbaren Traum.",
-        "uz": "Xurmozor vohasidagi Amina buviningnikiga bor, unda ajoyib bir tush haqida hikoya bor.",
+        "uz": "Xurmozor vohasidagi Amina buvinikiga bor, unda ajoyib bir tush haqida hikoya bor.",
         "fr": "Rends visite à Mamie Amina dans l'oasis des palmiers — elle a une histoire sur un rêve merveilleux."
       }
     },
@@ -1502,7 +1502,7 @@
           "en": "In Ramadan we fast from dawn until sunset. The Companion Sahl ibn Sa'd, may Allah be pleased with him, told that when Allah's words “eat and drink until the white thread becomes distinct to you from the black thread” were revealed, the words “of dawn” had not yet been revealed.",
           "ru": "В Рамадан мы постимся от рассвета до заката. Сподвижник Сахль ибн Саад (р.а.) рассказал: когда Аллах ниспослал слова «Ешьте и пейте, пока не станет различима для вас белая нить от чёрной нити», слов «на рассвете» ещё не было.",
           "de": "Im Ramadan fasten wir von der Morgendämmerung bis zum Sonnenuntergang. Der Gefährte Sahl ibn Sa'd, möge Allah Wohlgefallen an ihm haben, erzählte: Als Allahs Worte „esst und trinkt, bis sich für euch der weiße Faden vom schwarzen Faden klar unterscheidet“ offenbart wurden, waren die Worte „der Morgendämmerung“ noch nicht offenbart.",
-          "uz": "Ramazonda biz tong otishidan quyosh botgunicha ro‘za tutamiz. Sahoba Sahl ibn Sa’d roziyallohu anhu shunday aytib bergan: Alloh taoloning «Oq ip qora ipdan ajralguncha yeb-ichaveringlar» degan so‘zi nozil bo‘lganda, «tongdan» degan so‘z hali nozil bo‘lmagan edi.",
+          "uz": "Ramazonda biz tong otishidan quyosh botgunicha ro‘za tutamiz. Sahoba Sahl ibn Sa’d roziyallohu anhu shunday aytib bergan: Alloh taoloning «Oq ip qora ipdan ajraguncha yeb-ichavering» degan so‘zi nozil bo‘lganda, «tongdan» degan so‘z hali nozil bo‘lmagan edi.",
           "fr": "Pendant le Ramadan, nous jeûnons de l'aube jusqu'au coucher du soleil. Le Compagnon Sahl ibn Sa'd, qu'Allah l'agrée, raconta que lorsque les paroles d'Allah « mangez et buvez jusqu'à ce que se distingue pour vous le fil blanc du fil noir » furent révélées, les mots « de l'aube » n'avaient pas encore été révélés."
         },
         {
@@ -2241,12 +2241,12 @@
             "en": "Well done! And so it was revealed: “And eat and drink until the white thread becomes distinct to you from the black thread.”",
             "ru": "Молодец! И был ниспослан аят: «Ешьте и пейте, пока не станет различима для вас белая нить от чёрной нити»",
             "de": "Gut gemacht! Und so wurde offenbart: „Und esst und trinkt, bis sich für euch der weiße Faden vom schwarzen Faden klar unterscheidet.“",
-            "uz": "Barakalla! Shunda «Oq ip qora ipdan ajralguncha yeb-ichaveringlar» degan oyat nozil bo‘ldi.",
+            "uz": "Barakalla! Shunda «Oq ip qora ipdan ajraguncha yeb-ichavering» degan oyat nozil bo‘ldi.",
             "fr": "Bravo ! Et c'est là qu'Allah a révélé : « Et mangez et buvez jusqu'à ce que se distingue pour vous le fil blanc du fil noir. »"
           },
           "ru": "Как ты думаешь, что ниспослал Аллах по милости к людям?",
           "de": "Was meinst du, was Allah aus Barmherzigkeit mit den Menschen offenbart hat?",
-          "uz": "Sening-cha, Alloh odamlarga rahm qilib, nima nozil qildi?",
+          "uz": "Seningcha, Alloh odamlarga rahm qilib, nima nozil qildi?",
           "fr": "À ton avis, qu'est-ce qu'Allah a révélé pour aider les gens ?"
         },
         {
@@ -2625,7 +2625,7 @@
                   "en": "Well done! A qinw is a date cluster — the big bunch of dates, just as it is cut from the palm.",
                   "ru": "Молодец! Кинв — это большая гроздь фиников, которую срезают с пальмы.",
                   "de": "Gut gemacht! Ein Qinw ist ein Dattelbüschel — die große Traube Datteln, so wie sie von der Palme geschnitten wird.",
-                  "uz": "Barakalla! Qinv — xurmo shingili, palmadan qanday kesib olinsa, shunday turgan katta xurmo boshi.",
+                  "uz": "Barakalla! Qinv — xurmo shingili, daraxtdan qanday kesib olinsa, shunday turgan katta xurmo boshi.",
                   "fr": "Bravo ! Un qinw, c'est un régime de dattes : la grosse grappe qu'on coupe du palmier."
                 }
               ],
@@ -3308,7 +3308,7 @@
           },
           "ru": "Как ты думаешь, был ли неправ тот человек, который вошёл через дверь?",
           "de": "Was meinst du — hat der Mann, der seine Tür benutzte, etwas falsch gemacht?",
-          "uz": "Sening-cha, eshikdan kirgan o‘sha kishi xato qildimi?",
+          "uz": "Seningcha, eshikdan kirgan o‘sha kishi xato qildimi?",
           "fr": "À ton avis, l'homme qui est passé par sa porte avait-il tort ?"
         },
         {
@@ -4230,7 +4230,7 @@
         "en": "Hello, my darling! Look at the lamp by the door… it reminds me of a story about a guest.",
         "ru": "Здравствуй, мой милый! Посмотри на светильник у двери… Он напоминает мне историю о дорогом госте.",
         "de": "Hallo, mein Schatz! Schau dir die Lampe an der Tür an… sie erinnert mich an eine Geschichte über einen Gast.",
-        "uz": "Salom, jonim! Eshik yonidagi chiroqqa qara… u menga bir saxiy mehmondorlik haqidagi qissani eslatadi.",
+        "uz": "Salom, jonim! Eshik yonidagi chiroqqa qara… u menga saxiy mehmondo‘stlik haqidagi bir qissani eslatadi.",
         "fr": "Bonjour, mon chéri ! Regarde la lampe près de la porte… elle me rappelle une histoire d'invité."
       },
       "locked": {
@@ -6048,7 +6048,7 @@
                   "en": "And her sister Asma', Abu Bakr's daughter, cut a piece from her belt to tie the mouth of the food bag — so she was called “the one with the two belts”.",
                   "ru": "А её сестра Асма, дочь Абу Бакра, отрезала кусок от своего пояса и завязала им мешок с едой. За это её прозвали «обладательница двух поясов».",
                   "de": "Und ihre Schwester Asma', Abu Bakrs Tochter, schnitt ein Stück von ihrem Gürtel ab, um den Essenssack zuzubinden — darum nannte man sie „die mit den zwei Gürteln“.",
-                  "uz": "Uning singlisi, Abu Bakrning qizi Asmo belbog‘ining bir bo‘lagini kesib, oziq-ovqat xaltasining og‘zini bog‘ladi. Shuning uchun u «ikki belbog‘ sohibasi» deb ataldi.",
+                  "uz": "Oishaning opasi, Abu Bakrning qizi Asmo belbog‘ining bir bo‘lagini kesib, oziq-ovqat xaltasining og‘zini bog‘ladi. Shuning uchun u «ikki belbog‘ sohibasi» deb ataldi.",
                   "fr": "Et Asma', la fille d'Abu Bakr, a coupé un morceau de sa ceinture pour fermer le sac de provisions. C'est pour ça qu'on l'a appelée « celle aux deux ceintures » !"
                 }
               ],
@@ -6743,7 +6743,7 @@
                   "en": "Yes — a man said: “O leader of the believers, you gave her too much!” Umar said: her father and brother gave a great deal in serving the Muslims, and we are still benefiting from what they did.",
                   "ru": "Сказал! Один человек сказал: «О повелитель правоверных, ты дал ей слишком много!» А Умар ответил: её отец и брат много сделали, служа мусульманам, и мы до сих пор пользуемся тем, что они сделали.",
                   "de": "Doch — ein Mann sagte: „O Anführer der Gläubigen, du hast ihr zu viel gegeben!“ Umar sagte: Ihr Vater und ihr Bruder haben viel für die Muslime gegeben, und wir haben immer noch Nutzen von dem, was sie getan haben.",
-                  "uz": "Dedi, bir kishi: «Ey mo‘minlar amiri, unga juda ko‘p berdingiz!» dedi. Umar esa: uning otasi bilan akasi musulmonlarga xizmat qilib ko‘p narsa berishgan, biz hali ham ularning xizmatidan foydalanyapmiz, dedi.",
+                  "uz": "Dedi. Bir kishi: «Ey mo‘minlar amiri, unga juda ko‘p berdingiz!» dedi. Umar esa: «Uning otasi bilan akasi musulmonlarga xizmat qilib ko‘p narsa berishgan, biz hali ham ularning xizmatidan foydalanyapmiz», deb javob berdi.",
                   "fr": "Si ! Un homme a dit : « Ô chef des croyants, tu lui as trop donné ! » Umar a répondu que son père et son frère avaient beaucoup fait pour les musulmans, et qu'on en profitait encore."
                 },
                 {
@@ -7555,7 +7555,7 @@
         "en": "Hello, my darling! Do you know what “amanah”, keeping a trust, means? Come — I have a story for you.",
         "ru": "Здравствуй, мой хороший! Ты знаешь, что такое «амана» — верность доверенному? Иди сюда, у меня есть для тебя история.",
         "de": "Hallo, mein Schatz! Weißt du, was „Amana“ bedeutet — etwas Anvertrautes zu bewahren? Komm — ich habe eine Geschichte für dich.",
-        "uz": "Salom, jonim! «Omonat» nima ekanini bilasanmi? Kel, senga bir qissam bor.",
+        "uz": "Salom, jonim! «Omonat» nima ekanini bilasanmi? Kel, senga bir qissa aytib beraman.",
         "fr": "Bonjour, mon chéri ! Tu sais ce que veut dire « amana » ? C'est garder ce qu'on nous confie. Viens, j'ai une histoire pour toi."
       },
       "locked": {
@@ -7658,7 +7658,7 @@
                   "en": "He was the Prophet's ﷺ cousin. He grew up in the Prophet's home as a boy, was the first boy to believe in him, and later became the fourth of the rightly guided caliphs.",
                   "ru": "Он двоюродный брат Пророка ﷺ. Он жил в его доме, когда был маленьким, первым из мальчиков уверовал в него, а потом стал четвёртым из праведных халифов.",
                   "de": "Er war der Cousin des Propheten ﷺ. Er wuchs als Junge im Haus des Propheten auf, war der erste Junge, der an ihn glaubte, und wurde später der vierte der rechtgeleiteten Kalifen.",
-                  "uz": "U Payg‘ambarimizning ﷺ amakivachchalari. Kichikligida u zotning uyida yashagan, bolalardan birinchi bo‘lib u zotga iymon keltirgan va keyinchalik to‘rtinchi xulafoi roshidin bo‘lgan.",
+                  "uz": "U Payg‘ambarimizning ﷺ amakivachchalari. Kichikligida u zotning uyida yashagan, bolalardan birinchi bo‘lib u zotga iymon keltirgan va keyinchalik xulafoi roshidinning to‘rtinchisi bo‘lgan.",
                   "fr": "C'était le cousin du Prophète ﷺ. Il a grandi chez lui depuis tout petit, il a été le premier enfant à croire en lui, et plus tard, il est devenu le quatrième calife."
                 }
               ],
@@ -10534,7 +10534,7 @@
         "en": "Hello, my son! How peaceful it is by the hills… come, we will tell you about the person we love most.",
         "ru": "Здравствуй, сынок! Как тихо и хорошо у холмов… Иди сюда, мы расскажем тебе о самом любимом для нас человеке.",
         "de": "Hallo, mein Junge! Wie friedlich es bei den Hügeln ist… komm, wir erzählen dir von dem Menschen, den wir am meisten lieben.",
-        "uz": "Salom, bolajonim! Tepaliklar oldi qanday tinch va yaxshi… Kel, senga o‘zimiz eng yaxshi ko‘radigan zot haqida aytib beramiz.",
+        "uz": "Salom, bolajonim! Tepaliklar yonida qanday yoqimli jimjitlik… Kel, senga o‘zimiz eng yaxshi ko‘radigan zot haqida aytib beramiz.",
         "fr": "Bonjour, mon grand ! Comme c'est calme près des collines… Viens, on va te parler de la personne qu'on aime le plus au monde."
       },
       "locked": {
@@ -10660,7 +10660,7 @@
               ],
               "ru": "А они правда ему верили?",
               "de": "Haben sie ihm wirklich geglaubt?",
-              "uz": "Ular rostdan ham u zotga ishonishadimi?",
+              "uz": "Ular rostdan ham u zotga ishonishardimi?",
               "fr": "Ils le croyaient vraiment ?"
             }
           ],
@@ -11883,7 +11883,7 @@
                   "en": "A tiny ant saw the mighty army approaching. Caring for her fellow ants, she called out: “O ants, enter your homes so that Sulayman and his soldiers do not crush you while they do not notice.”",
                   "ru": "Маленький муравей увидел приближающееся огромное войско, позаботился о своих собратьях и крикнул: «О муравьи! Войдите в свои жилища, чтобы Сулейман и его воины не раздавили вас, сами того не замечая».",
                   "de": "Eine winzige Ameise sah das mächtige Heer näher kommen. Weil sie sich um die anderen Ameisen sorgte, rief sie: „O ihr Ameisen, geht in eure Wohnungen, damit Sulayman und seine Heerscharen euch nicht zertreten, ohne es zu merken.“",
-                  "uz": "Kichkina bir chumoli ulkan qo‘shin kelayotganini ko‘rdi, sheriklari uchun qo‘rqdi va ovozi boricha qichqirdi: «Ey chumolilar, inlaringizga kiringlar, tag‘in Sulaymon va uning lashkarlari o‘zlari sezmagan holda sizlarni bosib ketmasin!»",
+                  "uz": "Kichkina bir chumoli ulkan qo‘shin kelayotganini ko‘rdi, sheriklari uchun qo‘rqdi va ovozi boricha qichqirdi: «Ey chumolilar, maskanlaringga kiringlar, Sulaymon va uning askarlari sizlarni bilmasdan ezib yubormasinlar!»",
                   "fr": "Une toute petite fourmi vit approcher la puissante armée. Soucieuse de ses sœurs, elle cria : « Ô fourmis, entrez dans vos demeures, de peur que Sulayman et ses armées ne vous écrasent sans s'en rendre compte. »"
                 },
                 {
@@ -11892,7 +11892,7 @@
                   "en": "Look how wise and fair the ant was! She warned her fellows, and added “while they do not notice” — knowing they would never hurt them on purpose.",
                   "ru": "Посмотри, какой умный и справедливый был муравей! Он предупредил остальных и добавил «сами того не замечая», зная, что они не причинят вреда нарочно.",
                   "de": "Schau, wie klug und gerecht die Ameise war! Sie warnte die anderen und fügte hinzu „ohne es zu merken“ — denn sie wusste, dass sie ihnen niemals absichtlich wehtun würden.",
-                  "uz": "Chumolining aqli va insofiga qara! U sheriklarini ogohlantirdi va «o‘zlari sezmagan holda» dedi, ya’ni ular bizga ataylab ozor bermasligini bilardi.",
+                  "uz": "Chumolining aqli va insofiga qara! U sheriklarini ogohlantirdi va «bilmasdan» dedi, ya’ni ular bizga ataylab ozor bermasligini bilardi.",
                   "fr": "Regarde comme la fourmi était sage et juste ! Elle a prévenu ses sœurs, et elle a ajouté « sans s'en rendre compte », parce qu'elle savait qu'ils ne leur feraient jamais de mal exprès."
                 }
               ],
@@ -11975,7 +11975,7 @@
             "en": "Remember what she said: “Enter your homes”…",
             "ru": "Вспомни слова муравья: «Войдите в свои жилища»…",
             "de": "Denk daran, was sie sagte: „Geht in eure Wohnungen“…",
-            "uz": "Uning gapini esla: «Inlaringizga kiringlar»…",
+            "uz": "Uning gapini esla: «Maskanlaringga kiringlar»…",
             "fr": "Souviens-toi de ce qu'elle a dit : « Entrez dans vos demeures »…"
           },
           "praise": {
@@ -12007,7 +12007,7 @@
                   "en": "He immediately turned to Allah in gratitude and prayer, saying: “My Lord, enable me to be grateful for Your favour which You have bestowed upon me and upon my parents, and to do righteous deeds that please You.”",
                   "ru": "Он сразу обратился к Аллаху с благодарностью и мольбой: «Господь мой! Внуши мне быть благодарным за Твою милость, которую Ты оказал мне и моим родителям, и совершать праведные дела, которыми Ты будешь доволен».",
                   "de": "Er wandte sich sofort dankbar und betend an Allah und sagte: „Mein Herr, gib mir ein, für Deine Gunst dankbar zu sein, die Du mir und meinen Eltern erwiesen hast, und rechtschaffen zu handeln, womit Du zufrieden bist.“",
-                  "uz": "U darrov Allohga shukr va duo bilan yuzlandi: «Robbim, menga va ota-onamga bergan ne’matingga shukr qilishimga va Sen rozi bo‘ladigan solih amal qilishimga meni muvaffaq qilgin».",
+                  "uz": "U darrov Allohga shukr va duo bilan yuzlandi: «Robbim, meni O‘zing menga va ota-onamga bergan ne’matlaringga shukr etishimga va Sen rozi bo‘ladigan solih amallar qilishimga muyassar etgin».",
                   "fr": "Il se tourna tout de suite vers Allah avec reconnaissance et prière, en disant : « Seigneur, permets-moi de rendre grâce pour le bienfait dont Tu m'as comblé ainsi que mes parents, et de faire une bonne œuvre que Tu agrées. »"
                 },
                 {
@@ -14048,7 +14048,7 @@
                   "en": "Abu Ayyub told the Prophet ﷺ, who gently said the lower floor was more comfortable for him; yet Abu Ayyub politely insisted he could not live above him.",
                   "ru": "Абу Аюб рассказал об этом Пророку ﷺ, и Пророк ﷺ мягко заметил, что нижний этаж ему удобнее, но Абу Аюб вежливо настоял, что не может жить выше него.",
                   "de": "Abu Ayyub erzählte es dem Propheten ﷺ, der freundlich sagte, dass das untere Stockwerk für ihn bequemer sei; doch Abu Ayyub bestand höflich darauf, dass er nicht über ihm wohnen könne.",
-                  "uz": "Abu Ayyub buni Payg‘ambarimizga ﷺ aytdi. Payg‘ambarimiz ﷺ pastki qavat o‘zlariga qulayroq ekanini aytdilar, lekin Abu Ayyub u zotdan yuqorida yashay olmasligini odob bilan qattiq turib so‘radi.",
+                  "uz": "Abu Ayyub buni Payg‘ambarimizga ﷺ aytdi. Payg‘ambarimiz ﷺ pastki qavat o‘zlariga qulayroq ekanini aytdilar, lekin Abu Ayyub u zotdan yuqorida yashamaslikda odob bilan qattiq turib oldi.",
                   "fr": "Abu Ayyub l'a raconté au Prophète ﷺ, qui lui a dit gentiment que le rez-de-chaussée était plus pratique pour lui. Mais Abu Ayyub a insisté poliment : il ne pouvait pas habiter au-dessus de lui."
                 },
                 {
@@ -14057,7 +14057,7 @@
                   "en": "So the Prophet ﷺ kindly moved upstairs and Abu Ayyub moved downstairs, preparing food for him with love. That is how the Ansar shared their homes with the Muhajirun!",
                   "ru": "Тогда Пророк ﷺ перешёл на верхний этаж, а Абу Аюб — на нижний, и с любовью готовил для него еду. Так ансары делились своими домами с мухаджирами!",
                   "de": "Also zog der Prophet ﷺ freundlich nach oben und Abu Ayyub nach unten, und er bereitete ihm mit Liebe das Essen zu. So haben die Ansar ihre Häuser mit den Muhadschirun geteilt!",
-                  "uz": "Shunda Payg‘ambarimiz ﷺ yuqoriga, Abu Ayyub pastga ko‘chdi va u zotga mehr bilan ovqat tayyorlab turdi. Ansorlar muhojirlar bilan uylarini mana shunday baham ko‘rishdi!",
+                  "uz": "Shunda Payg‘ambarimiz ﷺ yuqori qavatga ko‘chdilar, Abu Ayyub esa pastga tushdi va u zotga mehr bilan ovqat tayyorlab turdi. Ansorlar muhojirlar bilan uylarini mana shunday baham ko‘rishdi!",
                   "fr": "Alors le Prophète ﷺ est monté à l'étage et Abu Ayyub est descendu, et il lui préparait à manger avec amour. C'est comme ça que les Ansar ont partagé leurs maisons avec les Muhajirun !"
                 }
               ],
@@ -14325,7 +14325,7 @@
         "en": "Hello, my boy! Come and hear about an honest, generous trader among the companions of the Prophet ﷺ.",
         "ru": "Здравствуй, сынок! Подойди, послушай о честном и щедром торговце из сподвижников Пророка ﷺ.",
         "de": "Hallo, mein Junge! Komm und hör von einem ehrlichen, großzügigen Händler unter den Gefährten des Propheten ﷺ.",
-        "uz": "Salom, bolajonim! Kel, Payg‘ambarimizning ﷺ sahobalaridan bo‘lgan rostgo‘y va saxiy bir savdogar haqida qissa eshit.",
+        "uz": "Salom, bolajonim! Kel, Payg‘ambarimizning ﷺ sahobalaridan bo‘lgan rostgo‘y va saxiy bir savdogar haqida aytib beraman.",
         "fr": "Bonjour, mon grand ! Viens écouter l'histoire d'un marchand honnête et généreux, un compagnon du Prophète ﷺ."
       },
       "locked": {
@@ -15696,7 +15696,7 @@
                   "en": "They guarded him until Allah sent down: “And Allah will protect you from the people.” Then he told them they could leave, because Allah was protecting him.",
                   "ru": "Они охраняли его, пока Аллах не ниспослал: «Аллах защитит тебя от людей». Тогда он сказал им расходиться, потому что его хранит Аллах.",
                   "de": "Sie bewachten ihn, bis Allah herabsandte: „Und Allah wird dich vor den Menschen schützen.“ Da sagte er ihnen, dass sie gehen können, weil Allah ihn beschützt.",
-                  "uz": "Ular qo‘riqlab turishardi, toki Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha. Shunda u zot ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi.",
+                  "uz": "Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha, ular u zotni qo‘riqlab turishardi. Shunda u zot ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi.",
                   "fr": "Ils ont veillé sur lui jusqu'à ce qu'Allah révèle : « Et Allah te protégera des gens. » Alors il leur a dit de rentrer, car Allah le protégeait."
                 }
               ]
@@ -16782,7 +16782,7 @@
                   "en": "Allah saved Shu'ayb and those who believed with him, by His mercy. But those who kept on being unfair lost everything.",
                   "ru": "Аллах по Своей милости спас Шуайба и тех, кто уверовал вместе с ним. А те, кто упорствовал в несправедливости, потеряли всё.",
                   "de": "Allah rettete Schuaib und die Gläubigen mit ihm durch Seine Barmherzigkeit. Aber die, die weiter ungerecht waren, verloren alles.",
-                  "uz": "Alloh Shu’ayb bilan u bilan iymon keltirganlarni O‘z rahmati ila qutqardi. Zulmda davom etganlar esa hamma narsadan ayrilishdi.",
+                  "uz": "Alloh Shu’aybni va u bilan birga iymon keltirganlarni O‘z rahmati ila qutqardi. Zulmda davom etganlar esa hamma narsadan ayrilishdi.",
                   "fr": "Allah a sauvé Shu'ayb et ceux qui avaient cru avec lui, par Sa miséricorde. Mais ceux qui ont continué à être injustes ont tout perdu."
                 }
               ]
@@ -17591,7 +17591,7 @@
                   "en": "Well done, my darling! He took care of Maryam, peace be upon her, when she was little.",
                   "ru": "Молодец! Он заботился о Марьям, мир ей, когда она была маленькой.",
                   "de": "Gut gemacht, mein Schatz! Er sorgte für Maryam, Friede sei mit ihr, als sie klein war.",
-                  "uz": "Barakalla, jonim! U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan.",
+                  "uz": "Barakalla, jonim! U Maryam alayhassalomni kichikligida o‘z kafilligiga olib, unga g‘amxo‘rlik qilgan.",
                   "fr": "Bravo ! Il a pris soin de Maryam, que la paix soit sur elle, quand elle était petite."
                 }
               ]
@@ -17610,7 +17610,7 @@
                   "en": "He was a noble prophet who took care of Maryam, peace be upon her, when she was little.",
                   "ru": "Это благородный пророк, который заботился о Марьям, мир ей, когда она была маленькой.",
                   "de": "Er war ein edler Prophet, der für Maryam, Friede sei mit ihr, sorgte, als sie klein war.",
-                  "uz": "U ulug‘ payg‘ambar. U Maryam alayhassalom kichikligida uni o‘z kafilligiga olib, g‘amxo‘rlik qilgan.",
+                  "uz": "U ulug‘ payg‘ambar. U Maryam alayhassalomni kichikligida o‘z kafilligiga olib, unga g‘amxo‘rlik qilgan.",
                   "fr": "C'est un noble prophète qui a pris soin de Maryam, que la paix soit sur elle, quand elle était petite."
                 }
               ]
@@ -17784,7 +17784,7 @@
                   "en": "It was Allah who named him Yahya, and nobody had ever had that name before!",
                   "ru": "Имя Яхья дал ему Сам Аллах, и до него так никого не звали!",
                   "de": "Allah selbst gab ihm den Namen Yahya, und niemand hatte vorher so geheißen!",
-                  "uz": "Unga Yahyo deb ismni Allohning O‘zi qo‘ydi, undan oldin hech kimga bu ism berilmagan edi!",
+                  "uz": "Unga Yahyo deb Allohning O‘zi ism qo‘ydi, undan oldin hech kimga bu ism berilmagan edi!",
                   "fr": "C'est Allah qui l'a nommé Yahya, et personne n'avait porté ce nom avant lui !"
                 }
               ]

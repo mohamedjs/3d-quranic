@@ -5805,7 +5805,7 @@
             "en": "The Traveller",
             "ru": "Путешественник",
             "de": "Der Reisende",
-            "uz": "Sayyoh",
+            "uz": "Yo‘lovchi",
             "fr": "Le voyageur"
           },
           "look": {
@@ -8239,7 +8239,7 @@
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl es mir!",
-              "uz": "Yo‘q, menga aytib bering!",
+              "uz": "Yo‘q, aytib bering!",
               "fr": "Non, raconte-moi !"
             }
           ],
@@ -8942,7 +8942,7 @@
               ],
               "ru": "А они послушали его?",
               "de": "Haben sie zugehört?",
-              "uz": "Ular uning gapini eshitishdimi?",
+              "uz": "Ular tinglashdimi?",
               "fr": "Ils l'ont écouté ?"
             }
           ],
@@ -10743,7 +10743,7 @@
               ],
               "ru": "А он умел читать?",
               "de": "Konnte er lesen?",
-              "uz": "U zot o‘qishni bilarmidilar?",
+              "uz": "U zot o‘qiy olarmidilar?",
               "fr": "Il savait lire ?"
             }
           ],
@@ -11246,7 +11246,7 @@
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl sie mir!",
-              "uz": "Yo‘q, menga aytib bering!",
+              "uz": "Yo‘q, aytib bering!",
               "fr": "Non — raconte-moi !"
             }
           ],
@@ -11818,7 +11818,7 @@
               ],
               "ru": "Нет, расскажите мне!",
               "de": "Nein — erzähl es mir!",
-              "uz": "Yo‘q, menga aytib bering!",
+              "uz": "Yo‘q, aytib bering!",
               "fr": "Non — raconte-moi !"
             }
           ],
@@ -15696,7 +15696,7 @@
                   "en": "They guarded him until Allah sent down: “And Allah will protect you from the people.” Then he told them they could leave, because Allah was protecting him.",
                   "ru": "Они охраняли его, пока Аллах не ниспослал: «Аллах защитит тебя от людей». Тогда он сказал им расходиться, потому что его хранит Аллах.",
                   "de": "Sie bewachten ihn, bis Allah herabsandte: „Und Allah wird dich vor den Menschen schützen.“ Da sagte er ihnen, dass sie gehen können, weil Allah ihn beschützt.",
-                  "uz": "Ular qo‘riqlab turishardi, toki Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha. Shunda Payg‘ambarimiz ﷺ ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi.",
+                  "uz": "Ular qo‘riqlab turishardi, toki Alloh: «Alloh seni odamlardan saqlaydi», degan oyatni nozil qilguncha. Shunda u zot ularga ketishlarini aytdilar, chunki u zotni Alloh asraydi.",
                   "fr": "Ils ont veillé sur lui jusqu'à ce qu'Allah révèle : « Et Allah te protégera des gens. » Alors il leur a dit de rentrer, car Allah le protégeait."
                 }
               ]
@@ -17106,7 +17106,7 @@
               "en": "No, who was it?",
               "ru": "Нет, а кто?",
               "de": "Nein, wer denn?",
-              "uz": "Yo‘q, u bilan birga kim tasbeh aytgan?",
+              "uz": "Yo‘q, kim tasbeh aytgan?",
               "fr": "Non, c'était qui ?",
               "reply": [
                 {

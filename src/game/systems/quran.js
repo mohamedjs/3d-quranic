@@ -19,7 +19,9 @@ export const TRANSLATION_EN = 20;  // Saheeh International
 export const TRANSLATION_RU = 45;  // Elmir Kuliev (Russian meaning)
 // Meanings asked for only while the game is in that language, so the cached (offline) answers of
 // the other languages keep the exact URL they always had.
-export const TRANSLATION_LOCAL = { de: 27, fr: 31 };  // Bubenheim & Elyas (German) · Muhammad Hamidullah (French)
+export const TRANSLATION_LOCAL = { de: 27, fr: 31, uz: 55 };  // Bubenheim & Elyas (German) · Muhammad Hamidullah (French) · Muhammad Sodiq Muhammad Yusuf (Uzbek)
+// The Uzbek text comes with typewriter apostrophes: o‘ and g‘ take U+2018, the tutuq sign U+2019.
+export const uzApostrophes = t => t.replace(/([ogOG])['`ʻ‘’]/g, '$1‘').replace(/['`]/g, '’');
 let quranLang = 'ar';
 export const setQuranLang = lang => { quranLang = lang; };
 export const TAFSIR_AR = 16;       // Tafsir al-Muyassar
@@ -100,7 +102,7 @@ export const QuranService = {
     return {
       key: v.verse_key, surah: +key.split(':')[0], verse: v.verse_number, arabicText: v.text_uthmani, words,
       end: v.words.find(w => w.char_type_name === 'end')?.text_uthmani ?? String(v.verse_number),
-      translation: tr(v, TRANSLATION_EN), translationRu: tr(v, TRANSLATION_RU), translationLocal: localId ? tr(v, localId) : '',
+      translation: tr(v, TRANSLATION_EN), translationRu: tr(v, TRANSLATION_RU), translationLocal: localId ? (quranLang === 'uz' ? uzApostrophes(tr(v, localId)) : tr(v, localId)) : '',
       audioUrl: verseAudio(j),
       timing: normalizeSegments(v.audio?.segments, words.length), reciter,
     };

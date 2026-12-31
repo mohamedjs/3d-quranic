@@ -8,6 +8,7 @@ const LANGS = {
   ru: { name: 'Русский', ask: 'Выбери язык', wait: 'Строим мир…', hero: 'Выбери героя', boy: 'Мальчик', girl: 'Девочка' },
   de: { name: 'Deutsch', ask: 'Wähle deine Sprache', wait: 'Die Welt wird gebaut…', hero: 'Wähle deinen Helden', boy: 'Junge', girl: 'Mädchen' },
   fr: { name: 'Français', ask: 'Choisis ta langue', wait: 'On construit le monde…', hero: 'Choisis ton héros', boy: 'Garçon', girl: 'Fille' },
+  uz: { name: 'O‘zbekcha', ask: 'Tilni tanla', wait: 'Dunyo qurilyapti…', hero: 'Qahramoningni tanla', boy: 'O‘g‘il bola', girl: 'Qiz bola' },
 };
 const readSave = () => { try { return JSON.parse(localStorage.getItem(SAVE_KEY)) ?? {}; } catch { return {}; } };
 

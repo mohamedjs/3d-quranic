@@ -13,7 +13,7 @@ import { GIRL } from './girlLines.js';
 const box = () => document.getElementById('dialogue');
 const $ = s => box().querySelector(s);
 
-const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi' }, role: { ar: '', en: '', ru: '', de: '', fr: '' } };
+const YOU = { name: { ar: 'أنا', en: 'Me', ru: 'Я', de: 'Ich', fr: 'Moi', uz: 'Men' }, role: { ar: '', en: '', ru: '', de: '', fr: '', uz: '' } };
 
 // tools/voice_lines.py speaker_ids(): a single-character story whose character has no id in the data
 // (Hamdan, Amina, Salim…) gets the id "main" in cast.js, but its recordings are named after the character.

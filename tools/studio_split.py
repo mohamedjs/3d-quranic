@@ -38,6 +38,21 @@ def norm(t):
     return re.sub(r'[^a-z0-9äöüßàâçéèêëîïôûùÿœæа-яء-ي]', '', t)
 
 
+# Whisper is weak on Uzbek: left alone it often writes it as Azeri, Persian or Kazakh. A short Latin Uzbek prompt (not the
+# line's own words) keeps it in Latin script, and both texts are folded to the sounds it cannot tell apart before comparing.
+PROMPT = {'uz': 'Assalomu alaykum, bolajonim! Bugun senga o‘zbek tilida chiroyli bir qissa aytib beraman. Qani, yonimga o‘tir.'}
+UZ_FOLD = str.maketrans({'ə': 'a', 'o': 'a', 'ı': 'i', 'ü': 'u', 'ö': 'a', 'ç': 'c', 'c': 'j', 'ş': 's', 'ğ': 'g', 'ñ': 'n', 'x': 'h', 'q': 'k', 'w': 'v', 'e': 'i'})
+
+
+CYR = str.maketrans(dict(zip('абвгдежзийклмнопрстуфхцыэәіұүөқғңһў',
+                             'abvgdejziyklmnoprstufhsiaaiuuaaknhu', strict=True))) | str.maketrans({'ч': 'ç', 'ш': 'ş', 'ю': 'yu', 'я': 'ya', 'ь': '', 'ъ': ''})
+
+
+def uz_fold(t):
+    t = t.lower().translate(CYR).replace('ch', 'ç').replace('sh', 'ş').replace('gh', 'g').replace('kh', 'h').replace('ng', 'n')
+    return re.sub(r'(.)\1+', r'\1', norm(t.translate(UZ_FOLD)))
+
+
 def score(want, heard):
     a, b = norm(want), norm(heard)
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() if a and b else 0.0
@@ -96,21 +111,22 @@ def split(b, take):
     """Whisper the whole take with word times, align its letters to the script's letters,
     and cut between lines at the longest silence between one line's last letter and the next one's first."""
     x = load(take)
+    fold = uz_fold if b['lang'] == 'uz' else norm
     pad = int(SR * 0.3)
     xp = np.pad(x, (pad, pad))
     words = [w for sg in whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, word_timestamps=True, condition_on_previous_text=False,
-                                                       initial_prompt=' '.join(l['text'] for l in b['lines'])[:400])[0]
+                                                       initial_prompt=(PROMPT.get(b['lang'], '') + ' ' + ' '.join(l['text'] for l in b['lines']))[:400].strip())[0]
              for w in sg.words]
     hc, ht = [], []                                   # heard letters and their times
     for w in words:
-        t = norm(w.word)
+        t = fold(w.word)
         ws = max(0.0, w.start - 0.3)
         we = max(ws, w.end - 0.3)
         for i, c in enumerate(t):
             hc.append(c); ht.append(ws + (we - ws) * (i + .5) / len(t))
     wc, wl = [], []                                   # wanted letters and their line index
     for li, L in enumerate(b['lines']):
-        for c in norm(L['text']):
+        for c in fold(L['text']):
             wc.append(c); wl.append(li)
     m = difflib.SequenceMatcher(None, wc, hc, autojunk=False)
     first, last = {}, {}
@@ -170,7 +186,7 @@ def write_checked(b, take, res, per_line=False):
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(dst)],
                                    capture_output=True, text=True).stdout.strip() or 0)
         xp = np.pad(load(dst), (int(SR * 0.3), int(SR * 0.3)))
-        seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False)
+        seg, _ = whisper(b['lang']).transcribe(xp, language=b['lang'], beam_size=5, condition_on_previous_text=False, initial_prompt=PROMPT.get(b['lang']))
         r['heard'] = ''.join(sg.text for sg in seg).strip()
         r['score'], r['why'] = check(r['want'], r['heard'], lang=b['lang'])
         if dur < 0.3: r['why'].append(f'empty file ({dur:.2f} s)')

@@ -3,7 +3,7 @@ Status: Ready     Builds on: docs/024-girl-voice.md, docs/025-girl-voice-en-fr-d
 
 Worktree `/var/www/html/old/3d-quranic-uz`, branch `feat/uzbek` (cut from `origin/apps`). Work only here. Do not push, do not
 merge, do not touch other worktrees, `main`, keystores, Play Console, App Store Connect or Chrome on 9222. Record NO audio in this step.
-Never open `keystore.properties` or `*.jks`. Commit locally in small steps.
+Never open `keystore.properties` or `*.jks`. Do not commit: Claude reviews and commits.
 
 A mother asked for Uzbek so that her children understand the stories. Language code `uz`, name shown to players: `O‘zbekcha`.
 
@@ -21,8 +21,8 @@ A mother asked for Uzbek so that her children understand the stories. Language c
   Companions: Abu Bakr, Umar, Usmon, Ali with `roziyallohu anhu` where the Arabic has رضي الله عنه.
 - Never add, drop or soften a religious fact. Quran words quoted inside a dialogue follow the meaning in the Muhammad Sodiq Muhammad
   Yusuf translation (quran.com translation id **55**, Latin; endpoint `https://api.quran.com/api/v4/verses/by_key/<s>:<a>?translations=55`).
-  If a line is unclear, translate it plainly and list it in section 8.
-- First write `docs/uzbek-style.md`: these rules plus a glossary of every name, place, role and repeated game word, and keep to it.
+  If a line is unclear, translate it plainly and list it in `tools/uzbek/doubts.md`.
+- First write `tools/uzbek/STYLE.md`: these rules plus a glossary of every name, place, role and repeated game word, and keep to it.
 
 ## 2. Text
 - `public/data/encounters.json`: every object that has `ar`/`en`/`ru`/`de`/`fr` strings gets `uz` (1588 strings). Keep the file's formatting: the
@@ -66,4 +66,5 @@ After everything is in, reread every story in Uzbek from start to end as an Uzbe
 Recording, store texts, versions, uploads, website, analytics, payments, the parents page.
 
 ## 8. Decisions and doubts
-(Neon fills this in: lines you were unsure about, with id, Arabic and your Uzbek.)
+Write `tools/uzbek/doubts.md`: every line you were unsure about, with its id, the Arabic and your Uzbek.
+A small unclear point is not a reason to stop: take the plain choice, note it there and go on.

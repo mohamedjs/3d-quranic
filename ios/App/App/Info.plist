@@ -11,6 +11,9 @@
 		<string>ar</string>
 		<string>en</string>
 		<string>ru</string>
+		<string>de</string>
+		<string>fr</string>
+		<string>uz</string>
 	</array>
 	<key>CFBundleDisplayName</key>
         <string>رحلة مع القرآن</string>

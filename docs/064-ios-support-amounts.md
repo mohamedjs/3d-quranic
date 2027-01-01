@@ -18,10 +18,10 @@ Keep `support_game` (Approved): the released app uses it, and the new one falls 
 the four.
 
 ## B. Build on the Mac
-First merge Uzbek and `feat/support-tiers`, and push the merged branch.
+Uzbek is already merged into `feat/support-tiers`; build that branch.
 ```bash
 git fetch origin
-git checkout <merged branch>
+git checkout feat/support-tiers
 git pull
 npm ci
 npm run build      # VITE_ALL_STORIES must not be set
